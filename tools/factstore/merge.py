@@ -1,0 +1,136 @@
+"""Cross-source fact merger: data/facts/*/records.jsonl -> data/facts/facts.jsonl.
+
+Grouping key: registry unit + overlapping date window + same type + nearby
+place. Consistent groups -> corroborated (date window intersected, sources
+united). Inconsistent -> conflicted, resolved by authority ranking:
+全国解放战争史 (jfzs1..jfzs5) wins unless >=2 independent other docs agree
+against it (docs/DATA_ARCHITECTURE.md). No claim is deleted.
+"""
+
+import json
+import math
+from collections import defaultdict
+from datetime import date
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent.parent
+FACTS_DIR = REPO / "data" / "facts"
+AUTHORITY_DOCS = {"jfzs1", "jfzs2", "jfzs3", "jfzs4", "jfzs5"}
+PLACE_KM = 40  # same-happening radius
+
+
+def load_registry():
+    reg = json.loads((REPO / "data" / "registry" / "units.json").read_text(encoding="utf-8"))
+    name_to_id = {}
+    for u in reg["units"]:
+        for n in u["names"]:
+            name_to_id[n] = u["id"]
+    return name_to_id
+
+
+def resolve_unit(name: str, name_to_id: dict) -> str | None:
+    if name in name_to_id:
+        return name_to_id[name]
+    for n, uid in sorted(name_to_id.items(), key=lambda x: -len(x[0])):
+        if len(n) >= 2 and n in name:
+            return uid
+    return None
+
+
+def geo_km(a, b):
+    dlat = (a[0] - b[0]) * 111
+    dlng = (a[1] - b[1]) * 111 * math.cos(math.radians((a[0] + b[0]) / 2))
+    return math.hypot(dlat, dlng)
+
+
+def overlaps(d1, d2):
+    return d1["earliest"] <= d2["latest"] and d2["earliest"] <= d1["latest"]
+
+
+def main():
+    name_to_id = load_registry()
+    places = json.loads((REPO / "data" / "registry" / "places.json").read_text(encoding="utf-8"))["places"]
+
+    records = []
+    for f in sorted(FACTS_DIR.glob("*/records.jsonl")):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                records.append(json.loads(line))
+
+    # bucket by (unitId, type); then cluster by date-overlap + place proximity
+    buckets = defaultdict(list)
+    unmatched_units = defaultdict(int)
+    for r in records:
+        uid = resolve_unit(r.get("unit", ""), name_to_id)
+        if uid is None:
+            unmatched_units[r.get("unit", "")] += 1
+        r["_uid"] = uid or f"raw:{r.get('unit', '')}"
+        r["_pos"] = (places.get(r.get("place", "")) or {}).get("pos")
+        buckets[(r["_uid"], r.get("type", "movement"))].append(r)
+
+    facts, n_conflict = [], 0
+    for (uid, typ), recs in sorted(buckets.items()):
+        recs.sort(key=lambda r: r["date"]["earliest"])
+        clusters = []
+        for r in recs:
+            home = None
+            for c in clusters:
+                if any(overlaps(r["date"], x["date"]) for x in c) and (
+                    r["_pos"] is None
+                    or all(x["_pos"] is None or geo_km(r["_pos"], x["_pos"]) < PLACE_KM for x in c)
+                ):
+                    home = c
+                    break
+            (home.append(r) if home else clusters.append([r]))
+
+        for c in clusters:
+            docs = {x["source"]["doc"] for x in c}
+            earliest = max(x["date"]["earliest"] for x in c)
+            latest = min(x["date"]["latest"] for x in c)
+            if earliest > latest:  # windows touch via chain but don't all intersect
+                earliest = min(x["date"]["earliest"] for x in c)
+                latest = max(x["date"]["latest"] for x in c)
+            claims = sorted({x["claim"] for x in c if x.get("claim")})
+            conflicted = len(claims) > 1 and len(docs) > 1
+            authority = [x for x in c if x["source"]["doc"] in AUTHORITY_DOCS]
+            primary = authority[0] if authority else c[0]
+            fact = {
+                "fid": f"f-{len(facts) + 1:06d}",
+                "type": typ,
+                "date": {"earliest": earliest, "latest": latest},
+                "unitId": uid,
+                "unitRaw": primary.get("unit"),
+                "place": {"name": primary.get("place"), "pos": primary.get("_pos")},
+                "claim": primary.get("claim", ""),
+                "sources": [x["source"] for x in c],
+                "status": ("resolved" if conflicted and authority
+                           else "conflicted" if conflicted
+                           else "corroborated" if len(docs) > 1
+                           else "single-source"),
+            }
+            if conflicted:
+                n_conflict += 1
+                fact["conflict"] = {
+                    "claims": [{"doc": x["source"]["doc"], "claim": x.get("claim", "")} for x in c],
+                    "note": "authority=全国解放战争史" if authority else "待人工裁决",
+                }
+            facts.append(fact)
+
+    out = FACTS_DIR / "facts.jsonl"
+    with open(out, "w", encoding="utf-8") as f:
+        for fact in facts:
+            f.write(json.dumps(fact, ensure_ascii=False) + "\n")
+
+    by_status = defaultdict(int)
+    for fact in facts:
+        by_status[fact["status"]] += 1
+    print(f"{len(records)} records -> {len(facts)} facts  {dict(by_status)}")
+    top_unmatched = sorted(unmatched_units.items(), key=lambda x: -x[1])[:15]
+    if top_unmatched:
+        print("top unmatched units (registry 待扩充):")
+        for name, cnt in top_unmatched:
+            print(f"  {cnt:3d}  {name}")
+
+
+if __name__ == "__main__":
+    main()

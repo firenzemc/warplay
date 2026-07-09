@@ -1,4 +1,11 @@
-# Warplay Scenario File Format (v1)
+# Warplay Scenario File Format
+
+Two versions coexist. **v1** (below) is self-contained and remains fully
+supported — hand-authored scenarios can stay on it. **v2** adds what
+multi-source, chronicle-scale data needs; see the Version 2 section at the
+end. The engine accepts both.
+
+# Version 1
 
 A scenario file is a single self-contained JSON document describing one
 campaign: the sides, the units and how they move over time, and the notable
@@ -141,6 +148,86 @@ language is kept from APP-6; the classic mainland 战史图 red/blue arrow style
 is a candidate for a future frontline/offensive overlay renderer. Files may
 set `symbology` to reserve future renderers; unknown values fall back to the
 default.
+
+# Version 2 (additive)
+
+Set `"version": 2`. Everything in v1 stays valid; v2 adds:
+
+## Imprecise dates
+
+Anywhere v1 takes a `"YYYY-MM-DD"` string, v2 also accepts
+`{ "earliest": "1946-04-10", "latest": "1946-04-20" }` (中旬 etc.). The
+engine renders the midpoint and treats the span as uncertainty (shown in
+popups as "约"). Narrow the window whenever context allows — a bounded event
+(如"四平失守后三日内") beats a calendar decade.
+
+## Unit origin — no more units out of thin air
+
+```jsonc
+"origin": {
+  "date": "1946-01-15",
+  "type": "created",        // created | renamed-from | merged-from |
+                            // split-from | entered-theater | defected-from
+  "from": ["山东军区第3师", "冀热辽第16军分区曾克林部"],   // 番号或单位id
+  "note": "于辽阳合编成立"
+}
+```
+
+Rendered as a birth marker/animation at the first keyframe. `fate` (v1) is
+the matching end-of-life; v2 adds fate type `"disbanded"`. Together they
+cover 创建、改称、合并、分解、易帜、投降、覆灭。
+
+## Inferred positions
+
+Keyframes may carry `"inferred": true` — the position is our interpolation
+or editorial guess, not a sourced location. The engine renders the unit
+translucent with a dashed trail there, and the popup says 位置为推测.
+Additionally the engine stops interpolating across gaps > 30 days regardless
+of flag: the unit holds its last sourced position with a 史料空白 hint.
+
+## Control areas and frontlines
+
+```jsonc
+"areas": [
+  { "date": "1946-05-01", "side": "pla",
+    "polygon": [[lat,lng], ...], "label": "北满根据地", "inferred": true }
+],
+"frontlines": [
+  { "date": "1946-06-07", "points": [[lat,lng], ...], "note": "停战线" }
+]
+```
+
+Coarse polygons are fine — 控制区 is impressionistic by nature; mark them
+`inferred` unless a source draws the line. Attack/defense roles inside
+events stay **text-only for now** (description/result); we deliberately
+defer structured 攻防角色 until the corpus shows what shapes exist.
+
+## Unit hierarchy
+
+Units may declare a parent within the scenario:
+
+```jsonc
+{ "id": "3z-7s", "parent": "3z", "echelon": "division", ... }
+```
+
+Divisions/regiments are first-class units with their own tracks — the same
+rendering machinery applies. The engine may later use `parent` for
+expand/collapse and echelon-level filtering; files should carry the
+relation now so the data outlives the current renderer. Time-varying
+subordination (师调隶) lives in the registry (`subordination` list), not in
+scenario files — a scenario spans a period short enough to pin one parent;
+when it doesn't, split the unit entry at the transfer date.
+
+## Registry linkage (pipeline-generated scenarios)
+
+```jsonc
+"units": [ { "id": "3z", "registryId": "pla-nena-3z", ... } ],
+"track": [ { "date": ..., "factRefs": ["f-004217"], ... } ]
+```
+
+Optional for hand-authored files, required for scenarios generated from the
+fact layer (`docs/DATA_ARCHITECTURE.md`). `registryId` is what lets two
+scenarios (or two books) agree they are talking about the same 部队.
 
 ## Authoring guidance (for humans and AI)
 
