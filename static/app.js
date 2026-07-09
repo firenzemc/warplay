@@ -13,6 +13,8 @@ const FATE_LABELS = {
 const EVENT_GLYPHS = { battle: "⚔", defection: "🏳", decision: "◎", movement: "➤", other: "•" };
 const PHASE_COLORS = ["#5a8770", "#b08a4f", "#7a5f9e", "#4f7fa8"];
 
+const ALL = "__all__";
+
 const state = {
   scenario: null,
   t: 0,            // float days since period.start
@@ -21,6 +23,7 @@ const state = {
   timer: null,
   units: [],       // enriched units with day-indexed keyframes + leaflet layers
   events: [],      // enriched events with markers
+  enabledSrcs: new Set(),  // global mode: visible source scenarios
 };
 
 const map = L.map("map", { zoomControl: true });
@@ -58,6 +61,12 @@ async function init() {
   const list = await (await fetch("api/scenarios")).json();
   const sel = $("scenario-select");
   sel.innerHTML = "";
+  if (list.length > 1) {
+    const opt = document.createElement("option");
+    opt.value = ALL;
+    opt.textContent = "🌍 全局时间线（全部史料）";
+    sel.appendChild(opt);
+  }
   for (const s of list) {
     const opt = document.createElement("option");
     opt.value = s.id;
@@ -66,10 +75,34 @@ async function init() {
   }
   sel.onchange = () => loadScenario(sel.value);
   const wanted = new URLSearchParams(location.search).get("scenario");
-  const first = list.find((s) => s.id === wanted) || list[0];
+  const first = wanted === ALL ? { id: ALL } : list.find((s) => s.id === wanted) || list[0];
   if (!first) return;
   sel.value = first.id;
   await loadScenario(first.id);
+}
+
+function mergeScenarios(list) {
+  const starts = list.map((s) => s.period.start).sort();
+  const ends = list.map((s) => s.period.end).sort();
+  const sides = [];
+  for (const s of list)
+    for (const side of s.sides)
+      if (!sides.find((x) => x.id === side.id)) sides.push(side);
+  return {
+    id: ALL,
+    title: "全局时间线",
+    period: { start: starts[0], end: ends[ends.length - 1] },
+    map: { center: [38.8, 119.5], zoom: 5 },
+    summary: "全部已收录史料的部队行动与战斗，归一到同一张地图和时间轴。用下方图层开关聚焦某部史料，或全部打开做全景观察。",
+    sources: [...new Set(list.flatMap((s) => s.sources || []))],
+    sides,
+    units: list.flatMap((s) =>
+      s.units.map((u) => ({ ...u, id: `${s.id}:${u.id}`, src: s.id, srcTitle: s.title }))),
+    events: list.flatMap((s) =>
+      s.events.map((e) => ({ ...e, id: `${s.id}:${e.id}`, src: s.id, srcTitle: s.title }))),
+    phases: [],
+    subScenarios: list.map((s) => ({ id: s.id, title: s.title, period: s.period })),
+  };
 }
 
 async function loadScenario(id) {
@@ -77,7 +110,17 @@ async function loadScenario(id) {
   for (const u of state.units) { u.marker?.remove(); u.trail?.remove(); }
   for (const e of state.events) e.marker?.remove();
 
-  const sc = await (await fetch(`api/scenarios/${id}`)).json();
+  let sc;
+  if (id === ALL) {
+    const metas = await (await fetch("api/scenarios")).json();
+    const full = await Promise.all(
+      metas.map((m) => fetch(`api/scenarios/${m.id}`).then((r) => r.json())));
+    sc = mergeScenarios(full);
+    state.enabledSrcs = new Set(full.map((s) => s.id));
+  }
+  else {
+    sc = await (await fetch(`api/scenarios/${id}`)).json();
+  }
   state.scenario = sc;
   const t0 = Date.parse(sc.period.start + "T00:00:00Z");
   state.totalDays = parseDay(sc.period.end, t0);
@@ -115,14 +158,35 @@ async function loadScenario(id) {
 }
 
 function renderLegend(sc) {
-  $("legend").innerHTML = sc.sides
+  let html = sc.sides
     .map((side) => {
       const n = sc.units.filter((u) => u.side === side.id).length;
       return `<div class="legend-row">
         <span class="legend-swatch" style="border-color:${side.color};background:${side.color}33"></span>
-        <span>${side.name}（${n} 个单位）</span></div>`;
+        <span>${side.name.split("（")[0]}（${n} 个单位）</span></div>`;
     })
     .join("");
+  if (sc.subScenarios) {
+    html += `<div class="legend-title">史料图层</div>` + sc.subScenarios
+      .map((s) => `<label class="legend-row src-toggle">
+        <input type="checkbox" data-src="${s.id}" checked>
+        <span>${s.title}</span>
+        <span class="src-period">${s.period.start.slice(0, 7)} ~ ${s.period.end.slice(0, 7)}</span>
+      </label>`)
+      .join("");
+  }
+  $("legend").innerHTML = html;
+  for (const box of $("legend").querySelectorAll("input[data-src]")) {
+    box.onchange = () => {
+      box.checked ? state.enabledSrcs.add(box.dataset.src) : state.enabledSrcs.delete(box.dataset.src);
+      renderEventList();
+      render();
+    };
+  }
+}
+
+function srcHidden(x) {
+  return x.src && !state.enabledSrcs.has(x.src);
 }
 
 function renderPhaseBand(sc) {
@@ -183,6 +247,7 @@ function unitPopupHtml(u, snap) {
   rows.push(`状态：${snap.eliminated ? FATE_LABELS[u.fate.type] : (STATUS_LABELS[snap.status] || snap.status)}`);
   if (snap.eliminated && u.fate.note) rows.push(`<span class="pop-fate">${u.fate.note}</span>`);
   else if (snap.note) rows.push(`<span class="pop-note">${snap.note}</span>`);
+  if (u.srcTitle) rows.push(`<span class="pop-note">史料：${u.srcTitle}</span>`);
   return `<h3>${u.name}</h3>${rows.join("<br>")}`;
 }
 
@@ -198,7 +263,7 @@ function render() {
   const t = state.t;
 
   for (const u of state.units) {
-    const snap = unitAt(u, t);
+    const snap = srcHidden(u) ? null : unitAt(u, t);
     if (!snap) {
       u.marker?.remove(); u.trail?.remove();
       u.marker = null; u.trail = null; u.iconKey = "";
@@ -231,7 +296,7 @@ function render() {
   }
 
   for (const e of state.events) {
-    const st = t < e.startD ? "hidden" : t <= e.endD + 0.999 ? "active" : "past";
+    const st = srcHidden(e) || t < e.startD ? "hidden" : t <= e.endD + 0.999 ? "active" : "past";
     if (st !== e.markerState) {
       e.marker?.remove(); e.marker = null;
       if (st !== "hidden") {
@@ -252,10 +317,19 @@ function render() {
   $("date-display").textContent = fmtDate(t);
   const day = Math.floor(t);
   const t0 = Date.parse(state.scenario.period.start + "T00:00:00Z");
-  const phase = (state.scenario.phases || []).find(
-    (p) => day >= parseDay(p.start, t0) && day <= parseDay(p.end, t0)
-  );
-  $("phase-display").textContent = phase ? phase.name : "";
+  if (state.scenario.subScenarios) {
+    const active = state.scenario.subScenarios.filter(
+      (s) => state.enabledSrcs.has(s.id) &&
+        day >= parseDay(s.period.start, t0) && day <= parseDay(s.period.end, t0)
+    );
+    $("phase-display").textContent = active.length
+      ? "进行中：" + active.map((s) => s.title).join("、") : "";
+  } else {
+    const phase = (state.scenario.phases || []).find(
+      (p) => day >= parseDay(p.start, t0) && day <= parseDay(p.end, t0)
+    );
+    $("phase-display").textContent = phase ? phase.name : "";
+  }
 
   for (const li of $("event-list").children) {
     const e = state.events.find((x) => x.id === li.dataset.id);
@@ -271,12 +345,14 @@ function renderEventList() {
   ul.innerHTML = "";
   const events = [...state.events].sort((a, b) => a.startD - b.startD);
   for (const e of events) {
-    const hay = `${e.name} ${e.description || ""} ${e.result || ""}`.toLowerCase();
+    if (srcHidden(e)) continue;
+    const hay = `${e.name} ${e.description || ""} ${e.result || ""} ${e.srcTitle || ""}`.toLowerCase();
     if (q && !hay.includes(q)) continue;
     const li = document.createElement("li");
     li.dataset.id = e.id;
     li.className = `importance-${e.importance || 2}`;
-    li.innerHTML = `${EVENT_GLYPHS[e.type] || "•"} ${e.name}<span class="ev-date">${e.start}</span>` +
+    const srcTag = e.srcTitle ? `<span class="ev-src">${e.srcTitle}</span> ` : "";
+    li.innerHTML = `${EVENT_GLYPHS[e.type] || "•"} ${srcTag}${e.name}<span class="ev-date">${e.start}</span>` +
       (e.result && (e.importance || 2) <= 2 ? `<span class="ev-result">${e.result}</span>` : "");
     li.onclick = () => jumpToEvent(e);
     ul.appendChild(li);

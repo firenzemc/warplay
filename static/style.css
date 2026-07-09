@@ -24,6 +24,14 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 #legend { padding: 10px 16px; border-bottom: 1px solid #333947; font-size: 12px; }
 .legend-row { display: flex; align-items: center; gap: 8px; margin: 4px 0; }
 .legend-swatch { width: 14px; height: 10px; border-radius: 2px; border: 1.5px solid; }
+.legend-title { margin-top: 8px; font-size: 11px; color: #8f8c85; letter-spacing: 1px; }
+.src-toggle { cursor: pointer; }
+.src-toggle input { accent-color: #e0533d; }
+.src-period { margin-left: auto; font-size: 10px; color: #6f6c66; font-variant-numeric: tabular-nums; }
+.ev-src {
+  display: inline-block; padding: 0 5px; border-radius: 4px; font-size: 10px;
+  background: #3d4456; color: #c9c6bf; font-weight: 400;
+}
 
 #events-panel { flex: 1; display: flex; flex-direction: column; min-height: 0; padding: 10px 12px; }
 #event-search {
