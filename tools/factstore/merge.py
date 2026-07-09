@@ -17,6 +17,10 @@ REPO = Path(__file__).resolve().parent.parent.parent
 FACTS_DIR = REPO / "data" / "facts"
 AUTHORITY_DOCS = {"jfzs1", "jfzs2", "jfzs3", "jfzs4", "jfzs5"}
 PLACE_KM = 40  # same-happening radius
+# merge scope: the liberation war. Records outside are kept in per-doc
+# stores (e.g. pla-zhanshi-1 turned out to be the 1927-37 volume) but
+# excluded from this war's fact table.
+SCOPE = ("1945-07-01", "1950-06-30")
 
 
 def load_registry():
@@ -51,11 +55,16 @@ def main():
     name_to_id = load_registry()
     places = json.loads((REPO / "data" / "registry" / "places.json").read_text(encoding="utf-8"))["places"]
 
-    records = []
+    records, out_of_scope = [], 0
     for f in sorted(FACTS_DIR.glob("*/records.jsonl")):
         for line in f.read_text(encoding="utf-8").splitlines():
-            if line.strip():
-                records.append(json.loads(line))
+            if not line.strip():
+                continue
+            r = json.loads(line)
+            if r["date"]["latest"] < SCOPE[0] or r["date"]["earliest"] > SCOPE[1]:
+                out_of_scope += 1
+                continue
+            records.append(r)
 
     # bucket by (unitId, type); then cluster by date-overlap + place proximity
     buckets = defaultdict(list)
@@ -75,10 +84,22 @@ def main():
         for r in recs:
             home = None
             for c in clusters:
-                if any(overlaps(r["date"], x["date"]) for x in c) and (
-                    r["_pos"] is None
-                    or all(x["_pos"] is None or geo_km(r["_pos"], x["_pos"]) < PLACE_KM for x in c)
-                ):
+                if not any(overlaps(r["date"], x["date"]) for x in c):
+                    continue
+                # same-doc: date overlap suffices (splits of one narrative).
+                # cross-doc: demand BOTH positions known and close — bare
+                # namesake units (华野10纵 vs 东野10纵) otherwise collide.
+                ok = True
+                for x in c:
+                    same_doc = x["source"]["doc"] == r["source"]["doc"]
+                    if same_doc:
+                        if r["_pos"] and x["_pos"] and geo_km(r["_pos"], x["_pos"]) >= PLACE_KM:
+                            ok = False
+                    elif not (r["_pos"] and x["_pos"] and geo_km(r["_pos"], x["_pos"]) < PLACE_KM):
+                        ok = False
+                    if not ok:
+                        break
+                if ok:
                     home = c
                     break
             (home.append(r) if home else clusters.append([r]))

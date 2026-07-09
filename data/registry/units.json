@@ -1,265 +1,816 @@
 {
-  "format": "warplay-unit-registry",
-  "version": 1,
-  "note": "部队权威名录：跨史料的单位身份。种子覆盖东北战区，随语料导入增长。names 含各时期番号变体，用于抽取归并；lifecycle 记录创建/改称/合并/易帜/覆灭；commanders 带任期（将领视角检索用，严禁按人名做无任期的静态映射）。",
-  "units": [
+ "format": "warplay-unit-registry",
+ "version": 1,
+ "note": "部队权威名录：跨史料的单位身份。种子覆盖东北战区，随语料导入增长。names 含各时期番号变体，用于抽取归并；lifecycle 记录创建/改称/合并/易帜/覆灭；commanders 带任期（将领视角检索用，严禁按人名做无任期的静态映射）。",
+ "units": [
+  {
+   "id": "pla-nena-hq",
+   "names": [
+    "东北人民自治军总部",
+    "东北民主联军总部",
+    "东北军区",
+    "东北野战军总部",
+    "东野总部"
+   ],
+   "side": "pla",
+   "echelon": "front",
+   "lifecycle": [
     {
-      "id": "pla-nena-hq",
-      "names": ["东北人民自治军总部", "东北民主联军总部", "东北军区", "东北野战军总部", "东野总部"],
-      "side": "pla", "echelon": "front",
-      "lifecycle": [
-        { "date": "1945-10-31", "event": "created", "note": "东北人民自治军成立" },
-        { "date": "1946-01-14", "event": "renamed", "to": "东北民主联军" },
-        { "date": "1948-01-01", "event": "renamed", "to": "东北人民解放军（军区与野战军分称）" },
-        { "date": "1948-08-14", "event": "renamed", "to": "东北野战军（与东北军区机关分开）" }
-      ],
-      "commanders": [{ "name": "林彪", "role": "司令员", "from": "1945-10", "to": "1949-03" }, { "name": "罗荣桓", "role": "政委", "from": "1946-06", "to": "1949-03" }]
+     "date": "1945-10-31",
+     "event": "created",
+     "note": "东北人民自治军成立"
     },
     {
-      "id": "pla-nena-1z",
-      "names": ["东北民主联军第1纵队", "东北人民解放军第1纵队", "东北野战军第1纵队", "1纵"],
-      "side": "pla", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1946-08-15", "event": "created", "from": ["山东军区第1师", "山东军区第2师", "万毅东北挺进纵队（滨海支队）"], "note": "于吉林敦化地区合编" },
-        { "date": "1948-11-13", "event": "renamed", "to": "中国人民解放军第38军" }
-      ],
-      "commanders": [
-        { "name": "万毅", "role": "司令员", "from": "1946-08", "to": "1947-05" },
-        { "name": "李天佑", "role": "司令员", "from": "1947-05", "to": "1948-11" }
-      ]
+     "date": "1946-01-14",
+     "event": "renamed",
+     "to": "东北民主联军"
     },
     {
-      "id": "pla-nena-2z",
-      "names": ["东北民主联军第2纵队", "东北人民解放军第2纵队", "东北野战军第2纵队", "2纵"],
-      "side": "pla", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1946-09-15", "event": "created", "from": ["新四军第3师主力（8旅、10旅、独立旅）"], "note": "黄克诚部为基础" },
-        { "date": "1948-11-13", "event": "renamed", "to": "中国人民解放军第39军" }
-      ],
-      "commanders": [{ "name": "刘震", "role": "司令员", "from": "1946-09", "to": "1948-11" }]
+     "date": "1948-01-01",
+     "event": "renamed",
+     "to": "东北人民解放军（军区与野战军分称）"
     },
     {
-      "id": "pla-nena-3z",
-      "names": ["东北民主联军第3纵队", "东北人民解放军第3纵队", "东北野战军第3纵队", "3纵"],
-      "side": "pla", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1946-01-15", "event": "created", "from": ["山东军区第3师", "冀热辽第16军分区曾克林部"], "note": "于辽阳、本溪地区合编" },
-        { "date": "1948-11-13", "event": "renamed", "to": "中国人民解放军第40军" }
-      ],
-      "commanders": [
-        { "name": "程世才", "role": "司令员", "from": "1946-01", "to": "1946-08" },
-        { "name": "曾克林", "role": "司令员", "from": "1946-08", "to": "1947-09" },
-        { "name": "韩先楚", "role": "司令员", "from": "1947-09", "to": "1948-11" }
-      ]
-    },
-    {
-      "id": "pla-nena-4z",
-      "names": ["东北民主联军第4纵队", "东北人民解放军第4纵队", "东北野战军第4纵队", "4纵"],
-      "side": "pla", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1946-02-15", "event": "created", "from": ["胶东军区第5师、第6师渡海部队（吴克华、彭嘉庆部）"], "note": "于辽东半岛合编" },
-        { "date": "1948-11-13", "event": "renamed", "to": "中国人民解放军第41军" }
-      ],
-      "commanders": [
-        { "name": "吴克华", "role": "司令员", "from": "1946-02", "to": "1948-03" },
-        { "name": "吴克华", "role": "司令员", "from": "1948-08", "to": "1948-11", "note": "胡奇才1948年3-8月代理" }
-      ]
-    },
-    {
-      "id": "pla-nena-5z",
-      "names": ["东北人民解放军第5纵队", "东北野战军第5纵队", "5纵"],
-      "side": "pla", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1948-03-15", "event": "created", "from": ["辽东军区独立第1、2、3师"], "note": "" },
-        { "date": "1948-11-13", "event": "renamed", "to": "中国人民解放军第42军" }
-      ],
-      "commanders": [{ "name": "万毅", "role": "司令员", "from": "1948-03", "to": "1948-11" }]
-    },
-    {
-      "id": "pla-nena-6z",
-      "names": ["东北民主联军第6纵队", "东北人民解放军第6纵队", "东北野战军第6纵队", "6纵"],
-      "side": "pla", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1946-10-15", "event": "created", "from": ["新四军第3师7旅", "山东军区第7师（杨国夫部）"], "note": "" },
-        { "date": "1948-11-13", "event": "renamed", "to": "中国人民解放军第43军" }
-      ],
-      "commanders": [
-        { "name": "陈光", "role": "司令员", "from": "1946-10", "to": "1947-08" },
-        { "name": "洪学智", "role": "司令员", "from": "1947-08", "to": "1948-11" }
-      ]
-    },
-    {
-      "id": "pla-nena-7z",
-      "names": ["东北民主联军第7纵队", "东北人民解放军第7纵队", "东北野战军第7纵队", "7纵"],
-      "side": "pla", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1947-08-15", "event": "created", "from": ["西满军区部队（邓华纵队）"], "note": "" },
-        { "date": "1948-11-13", "event": "renamed", "to": "中国人民解放军第44军" }
-      ],
-      "commanders": [{ "name": "邓华", "role": "司令员", "from": "1947-08", "to": "1948-11" }]
-    },
-    {
-      "id": "pla-nena-8z",
-      "names": ["东北民主联军第8纵队", "东北人民解放军第8纵队", "东北野战军第8纵队", "8纵"],
-      "side": "pla", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1947-08-15", "event": "created", "from": ["冀察热辽军区独立师"], "note": "" },
-        { "date": "1948-11-13", "event": "renamed", "to": "中国人民解放军第45军" }
-      ],
-      "commanders": [
-        { "name": "黄永胜", "role": "司令员", "from": "1947-08", "to": "1948-05" },
-        { "name": "段苏权", "role": "司令员", "from": "1948-05", "to": "1948-11" }
-      ]
-    },
-    {
-      "id": "pla-nena-9z",
-      "names": ["东北民主联军第9纵队", "东北人民解放军第9纵队", "东北野战军第9纵队", "9纵"],
-      "side": "pla", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1947-08-15", "event": "created", "from": ["冀察热辽军区独立师"], "note": "" },
-        { "date": "1948-11-13", "event": "renamed", "to": "中国人民解放军第46军" }
-      ],
-      "commanders": [{ "name": "詹才芳", "role": "司令员", "from": "1947-08", "to": "1948-11" }]
-    },
-    {
-      "id": "pla-nena-10z",
-      "names": ["东北民主联军第10纵队", "东北人民解放军第10纵队", "东北野战军第10纵队", "10纵"],
-      "side": "pla", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1947-09-15", "event": "created", "from": ["东北民主联军独立第1师（前身含第359旅）", "独立第2师", "独立第3师"], "note": "" },
-        { "date": "1948-11-13", "event": "renamed", "to": "中国人民解放军第47军" }
-      ],
-      "commanders": [{ "name": "梁兴初", "role": "司令员", "from": "1947-09", "to": "1948-11" }]
-    },
-    {
-      "id": "pla-nena-11z",
-      "names": ["东北人民解放军第11纵队", "东北野战军第11纵队", "11纵"],
-      "side": "pla", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1948-03-15", "event": "created", "from": ["冀察热辽军区独立第1、2、3师"], "note": "" },
-        { "date": "1948-11-13", "event": "renamed", "to": "中国人民解放军第48军" }
-      ],
-      "commanders": [{ "name": "贺晋年", "role": "司令员", "from": "1948-03", "to": "1948-11" }]
-    },
-    {
-      "id": "pla-nena-12z",
-      "names": ["东北人民解放军第12纵队", "东北野战军第12纵队", "12纵"],
-      "side": "pla", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1948-03-15", "event": "created", "from": ["北满独立第2、4师及西满独立师"], "note": "" },
-        { "date": "1948-11-13", "event": "renamed", "to": "中国人民解放军第49军" }
-      ],
-      "commanders": [{ "name": "钟伟", "role": "司令员", "from": "1948-03", "to": "1948-11" }]
-    },
-    {
-      "id": "pla-nena-pz",
-      "names": ["东北野战军炮兵纵队", "炮纵", "炮兵司令部"],
-      "side": "pla", "echelon": "corps",
-      "lifecycle": [{ "date": "1948-08-15", "event": "created", "from": ["东北军区炮兵部队"], "note": "此前为军区炮兵司令部体制" }],
-      "commanders": [
-        { "name": "朱瑞", "role": "炮兵司令员", "from": "1946-10", "to": "1948-10", "note": "1948-10-01 义县前线牺牲" },
-        { "name": "苏进", "role": "代司令员", "from": "1948-10", "to": "1948-11" }
-      ]
-    },
-    {
-      "id": "roc-ne-hq",
-      "names": ["东北保安司令长官部", "国民党军东北行辕", "东北剿匪总司令部", "东北剿总"],
-      "side": "roc", "echelon": "front",
-      "lifecycle": [
-        { "date": "1945-10-01", "event": "created", "note": "杜聿明任东北保安司令长官" },
-        { "date": "1947-08-15", "event": "renamed", "note": "陈诚以参谋总长兼东北行辕主任接手" },
-        { "date": "1948-01-17", "event": "renamed", "to": "东北剿匪总司令部", "note": "卫立煌任总司令" },
-        { "date": "1948-11-02", "event": "destroyed", "note": "沈阳解放" }
-      ],
-      "commanders": [
-        { "name": "杜聿明", "role": "保安司令长官", "from": "1945-10", "to": "1947-08" },
-        { "name": "陈诚", "role": "行辕主任", "from": "1947-08", "to": "1948-01" },
-        { "name": "卫立煌", "role": "剿总总司令", "from": "1948-01", "to": "1948-11" }
-      ]
-    },
-    {
-      "id": "roc-x1j",
-      "names": ["新编第1军", "新1军", "新一军"],
-      "side": "roc", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1946-01-13", "event": "entered-theater", "note": "自华南海运秦皇岛入东北" },
-        { "date": "1947-09-15", "event": "split", "note": "分出新38师等编成新7军" },
-        { "date": "1948-10-28", "event": "destroyed", "note": "随廖耀湘兵团覆灭于辽西" }
-      ],
-      "commanders": [
-        { "name": "孙立人", "role": "军长", "from": "1943-01", "to": "1947-04" },
-        { "name": "潘裕昆", "role": "军长", "from": "1947-04", "to": "1948-10" }
-      ]
-    },
-    {
-      "id": "roc-x6j",
-      "names": ["新编第6军", "新6军", "新六军"],
-      "side": "roc", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1946-01-13", "event": "entered-theater", "note": "海运秦皇岛入东北" },
-        { "date": "1947-09-15", "event": "split", "note": "分出新22师一部等参与编成新3军" },
-        { "date": "1948-10-28", "event": "destroyed", "note": "随廖耀湘兵团覆灭于辽西" }
-      ],
-      "commanders": [
-        { "name": "廖耀湘", "role": "军长", "from": "1944-08", "to": "1947-08" },
-        { "name": "李涛", "role": "军长", "from": "1947-08", "to": "1948-10" }
-      ]
-    },
-    {
-      "id": "roc-x5j",
-      "names": ["新编第5军", "新5军"],
-      "side": "roc", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1947-10-15", "event": "created", "from": ["第52军195师等"], "note": "" },
-        { "date": "1948-01-07", "event": "destroyed", "note": "冬季攻势中于公主屯被全歼，军长陈林达被俘" }
-      ],
-      "commanders": [{ "name": "陈林达", "role": "军长", "from": "1947-10", "to": "1948-01" }]
-    },
-    {
-      "id": "roc-60j",
-      "names": ["第60军", "60军"],
-      "side": "roc", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1946-04-15", "event": "entered-theater", "note": "滇军，海运越南海防→东北" },
-        { "date": "1948-10-17", "event": "side-changed", "to": "中国人民解放军第50军", "note": "曾泽生率部长春起义" }
-      ],
-      "commanders": [{ "name": "曾泽生", "role": "军长", "from": "1945-10", "to": "1948-10" }]
-    },
-    {
-      "id": "roc-71j",
-      "names": ["第71军", "71军"],
-      "side": "roc", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1946-01-13", "event": "entered-theater", "note": "海运入东北" },
-        { "date": "1948-10-28", "event": "destroyed", "note": "随廖耀湘兵团覆灭" }
-      ],
-      "commanders": [
-        { "name": "陈明仁", "role": "军长", "from": "1946-01", "to": "1947-08", "note": "四平攻坚战守方" },
-        { "name": "向凤武", "role": "军长", "from": "1947-08", "to": "1948-10" }
-      ]
-    },
-    {
-      "id": "roc-52j",
-      "names": ["第52军", "52军"],
-      "side": "roc", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1945-11-13", "event": "entered-theater", "note": "自秦皇岛登陆，攻山海关" },
-        { "date": "1948-11-02", "event": "disbanded", "note": "军部及一个师自营口海运撤逃，余部被歼；后在关内重建" }
-      ],
-      "commanders": [
-        { "name": "赵公武", "role": "军长", "from": "1945-01", "to": "1947-10" },
-        { "name": "刘玉章", "role": "军长", "from": "1947-10", "to": "1948-11" }
-      ]
-    },
-    {
-      "id": "roc-13j",
-      "names": ["第13军", "13军"],
-      "side": "roc", "echelon": "corps",
-      "lifecycle": [
-        { "date": "1945-10-30", "event": "entered-theater", "note": "自秦皇岛登陆，攻山海关，后长期位于热河" },
-        { "date": "1947-06-01", "event": "merged-into", "note": "热河划归华北作战序列，脱离东北战场" }
-      ],
-      "commanders": [{ "name": "石觉", "role": "军长", "from": "1945-02", "to": "1948-12" }]
+     "date": "1948-08-14",
+     "event": "renamed",
+     "to": "东北野战军（与东北军区机关分开）"
     }
-  ]
+   ],
+   "commanders": [
+    {
+     "name": "林彪",
+     "role": "司令员",
+     "from": "1945-10",
+     "to": "1949-03"
+    },
+    {
+     "name": "罗荣桓",
+     "role": "政委",
+     "from": "1946-06",
+     "to": "1949-03"
+    }
+   ]
+  },
+  {
+   "id": "pla-nena-1z",
+   "names": [
+    "东北民主联军第1纵队",
+    "东北人民解放军第1纵队",
+    "东北野战军第1纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-08-15",
+     "event": "created",
+     "from": [
+      "山东军区第1师",
+      "山东军区第2师",
+      "万毅东北挺进纵队（滨海支队）"
+     ],
+     "note": "于吉林敦化地区合编"
+    },
+    {
+     "date": "1948-11-13",
+     "event": "renamed",
+     "to": "中国人民解放军第38军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "万毅",
+     "role": "司令员",
+     "from": "1946-08",
+     "to": "1947-05"
+    },
+    {
+     "name": "李天佑",
+     "role": "司令员",
+     "from": "1947-05",
+     "to": "1948-11"
+    }
+   ]
+  },
+  {
+   "id": "pla-nena-2z",
+   "names": [
+    "东北民主联军第2纵队",
+    "东北人民解放军第2纵队",
+    "东北野战军第2纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-09-15",
+     "event": "created",
+     "from": [
+      "新四军第3师主力（8旅、10旅、独立旅）"
+     ],
+     "note": "黄克诚部为基础"
+    },
+    {
+     "date": "1948-11-13",
+     "event": "renamed",
+     "to": "中国人民解放军第39军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "刘震",
+     "role": "司令员",
+     "from": "1946-09",
+     "to": "1948-11"
+    }
+   ]
+  },
+  {
+   "id": "pla-nena-3z",
+   "names": [
+    "东北民主联军第3纵队",
+    "东北人民解放军第3纵队",
+    "东北野战军第3纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-01-15",
+     "event": "created",
+     "from": [
+      "山东军区第3师",
+      "冀热辽第16军分区曾克林部"
+     ],
+     "note": "于辽阳、本溪地区合编"
+    },
+    {
+     "date": "1948-11-13",
+     "event": "renamed",
+     "to": "中国人民解放军第40军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "程世才",
+     "role": "司令员",
+     "from": "1946-01",
+     "to": "1946-08"
+    },
+    {
+     "name": "曾克林",
+     "role": "司令员",
+     "from": "1946-08",
+     "to": "1947-09"
+    },
+    {
+     "name": "韩先楚",
+     "role": "司令员",
+     "from": "1947-09",
+     "to": "1948-11"
+    }
+   ]
+  },
+  {
+   "id": "pla-nena-4z",
+   "names": [
+    "东北民主联军第4纵队",
+    "东北人民解放军第4纵队",
+    "东北野战军第4纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-02-15",
+     "event": "created",
+     "from": [
+      "胶东军区第5师、第6师渡海部队（吴克华、彭嘉庆部）"
+     ],
+     "note": "于辽东半岛合编"
+    },
+    {
+     "date": "1948-11-13",
+     "event": "renamed",
+     "to": "中国人民解放军第41军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "吴克华",
+     "role": "司令员",
+     "from": "1946-02",
+     "to": "1948-03"
+    },
+    {
+     "name": "吴克华",
+     "role": "司令员",
+     "from": "1948-08",
+     "to": "1948-11",
+     "note": "胡奇才1948年3-8月代理"
+    }
+   ]
+  },
+  {
+   "id": "pla-nena-5z",
+   "names": [
+    "东北人民解放军第5纵队",
+    "东北野战军第5纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1948-03-15",
+     "event": "created",
+     "from": [
+      "辽东军区独立第1、2、3师"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1948-11-13",
+     "event": "renamed",
+     "to": "中国人民解放军第42军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "万毅",
+     "role": "司令员",
+     "from": "1948-03",
+     "to": "1948-11"
+    }
+   ]
+  },
+  {
+   "id": "pla-nena-6z",
+   "names": [
+    "东北民主联军第6纵队",
+    "东北人民解放军第6纵队",
+    "东北野战军第6纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-10-15",
+     "event": "created",
+     "from": [
+      "新四军第3师7旅",
+      "山东军区第7师（杨国夫部）"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1948-11-13",
+     "event": "renamed",
+     "to": "中国人民解放军第43军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陈光",
+     "role": "司令员",
+     "from": "1946-10",
+     "to": "1947-08"
+    },
+    {
+     "name": "洪学智",
+     "role": "司令员",
+     "from": "1947-08",
+     "to": "1948-11"
+    }
+   ]
+  },
+  {
+   "id": "pla-nena-7z",
+   "names": [
+    "东北民主联军第7纵队",
+    "东北人民解放军第7纵队",
+    "东北野战军第7纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1947-08-15",
+     "event": "created",
+     "from": [
+      "西满军区部队（邓华纵队）"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1948-11-13",
+     "event": "renamed",
+     "to": "中国人民解放军第44军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "邓华",
+     "role": "司令员",
+     "from": "1947-08",
+     "to": "1948-11"
+    }
+   ]
+  },
+  {
+   "id": "pla-nena-8z",
+   "names": [
+    "东北民主联军第8纵队",
+    "东北人民解放军第8纵队",
+    "东北野战军第8纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1947-08-15",
+     "event": "created",
+     "from": [
+      "冀察热辽军区独立师"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1948-11-13",
+     "event": "renamed",
+     "to": "中国人民解放军第45军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "黄永胜",
+     "role": "司令员",
+     "from": "1947-08",
+     "to": "1948-05"
+    },
+    {
+     "name": "段苏权",
+     "role": "司令员",
+     "from": "1948-05",
+     "to": "1948-11"
+    }
+   ]
+  },
+  {
+   "id": "pla-nena-9z",
+   "names": [
+    "东北民主联军第9纵队",
+    "东北人民解放军第9纵队",
+    "东北野战军第9纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1947-08-15",
+     "event": "created",
+     "from": [
+      "冀察热辽军区独立师"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1948-11-13",
+     "event": "renamed",
+     "to": "中国人民解放军第46军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "詹才芳",
+     "role": "司令员",
+     "from": "1947-08",
+     "to": "1948-11"
+    }
+   ]
+  },
+  {
+   "id": "pla-nena-10z",
+   "names": [
+    "东北民主联军第10纵队",
+    "东北人民解放军第10纵队",
+    "东北野战军第10纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1947-09-15",
+     "event": "created",
+     "from": [
+      "东北民主联军独立第1师（前身含第359旅）",
+      "独立第2师",
+      "独立第3师"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1948-11-13",
+     "event": "renamed",
+     "to": "中国人民解放军第47军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "梁兴初",
+     "role": "司令员",
+     "from": "1947-09",
+     "to": "1948-11"
+    }
+   ]
+  },
+  {
+   "id": "pla-nena-11z",
+   "names": [
+    "东北人民解放军第11纵队",
+    "东北野战军第11纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1948-03-15",
+     "event": "created",
+     "from": [
+      "冀察热辽军区独立第1、2、3师"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1948-11-13",
+     "event": "renamed",
+     "to": "中国人民解放军第48军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "贺晋年",
+     "role": "司令员",
+     "from": "1948-03",
+     "to": "1948-11"
+    }
+   ]
+  },
+  {
+   "id": "pla-nena-12z",
+   "names": [
+    "东北人民解放军第12纵队",
+    "东北野战军第12纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1948-03-15",
+     "event": "created",
+     "from": [
+      "北满独立第2、4师及西满独立师"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1948-11-13",
+     "event": "renamed",
+     "to": "中国人民解放军第49军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "钟伟",
+     "role": "司令员",
+     "from": "1948-03",
+     "to": "1948-11"
+    }
+   ]
+  },
+  {
+   "id": "pla-nena-pz",
+   "names": [
+    "东北野战军炮兵纵队",
+    "炮兵司令部"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1948-08-15",
+     "event": "created",
+     "from": [
+      "东北军区炮兵部队"
+     ],
+     "note": "此前为军区炮兵司令部体制"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "朱瑞",
+     "role": "炮兵司令员",
+     "from": "1946-10",
+     "to": "1948-10",
+     "note": "1948-10-01 义县前线牺牲"
+    },
+    {
+     "name": "苏进",
+     "role": "代司令员",
+     "from": "1948-10",
+     "to": "1948-11"
+    }
+   ]
+  },
+  {
+   "id": "roc-ne-hq",
+   "names": [
+    "东北保安司令长官部",
+    "国民党军东北行辕",
+    "东北剿匪总司令部",
+    "东北剿总"
+   ],
+   "side": "roc",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1945-10-01",
+     "event": "created",
+     "note": "杜聿明任东北保安司令长官"
+    },
+    {
+     "date": "1947-08-15",
+     "event": "renamed",
+     "note": "陈诚以参谋总长兼东北行辕主任接手"
+    },
+    {
+     "date": "1948-01-17",
+     "event": "renamed",
+     "to": "东北剿匪总司令部",
+     "note": "卫立煌任总司令"
+    },
+    {
+     "date": "1948-11-02",
+     "event": "destroyed",
+     "note": "沈阳解放"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "杜聿明",
+     "role": "保安司令长官",
+     "from": "1945-10",
+     "to": "1947-08"
+    },
+    {
+     "name": "陈诚",
+     "role": "行辕主任",
+     "from": "1947-08",
+     "to": "1948-01"
+    },
+    {
+     "name": "卫立煌",
+     "role": "剿总总司令",
+     "from": "1948-01",
+     "to": "1948-11"
+    }
+   ]
+  },
+  {
+   "id": "roc-x1j",
+   "names": [
+    "新编第1军",
+    "新一军"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-01-13",
+     "event": "entered-theater",
+     "note": "自华南海运秦皇岛入东北"
+    },
+    {
+     "date": "1947-09-15",
+     "event": "split",
+     "note": "分出新38师等编成新7军"
+    },
+    {
+     "date": "1948-10-28",
+     "event": "destroyed",
+     "note": "随廖耀湘兵团覆灭于辽西"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "孙立人",
+     "role": "军长",
+     "from": "1943-01",
+     "to": "1947-04"
+    },
+    {
+     "name": "潘裕昆",
+     "role": "军长",
+     "from": "1947-04",
+     "to": "1948-10"
+    }
+   ]
+  },
+  {
+   "id": "roc-x6j",
+   "names": [
+    "新编第6军",
+    "新六军"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-01-13",
+     "event": "entered-theater",
+     "note": "海运秦皇岛入东北"
+    },
+    {
+     "date": "1947-09-15",
+     "event": "split",
+     "note": "分出新22师一部等参与编成新3军"
+    },
+    {
+     "date": "1948-10-28",
+     "event": "destroyed",
+     "note": "随廖耀湘兵团覆灭于辽西"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "廖耀湘",
+     "role": "军长",
+     "from": "1944-08",
+     "to": "1947-08"
+    },
+    {
+     "name": "李涛",
+     "role": "军长",
+     "from": "1947-08",
+     "to": "1948-10"
+    }
+   ]
+  },
+  {
+   "id": "roc-x5j",
+   "names": [
+    "新编第5军"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1947-10-15",
+     "event": "created",
+     "from": [
+      "第52军195师等"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1948-01-07",
+     "event": "destroyed",
+     "note": "冬季攻势中于公主屯被全歼，军长陈林达被俘"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陈林达",
+     "role": "军长",
+     "from": "1947-10",
+     "to": "1948-01"
+    }
+   ]
+  },
+  {
+   "id": "roc-60j",
+   "names": [
+    "第60军"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-04-15",
+     "event": "entered-theater",
+     "note": "滇军，海运越南海防→东北"
+    },
+    {
+     "date": "1948-10-17",
+     "event": "side-changed",
+     "to": "中国人民解放军第50军",
+     "note": "曾泽生率部长春起义"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "曾泽生",
+     "role": "军长",
+     "from": "1945-10",
+     "to": "1948-10"
+    }
+   ]
+  },
+  {
+   "id": "roc-71j",
+   "names": [
+    "第71军"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-01-13",
+     "event": "entered-theater",
+     "note": "海运入东北"
+    },
+    {
+     "date": "1948-10-28",
+     "event": "destroyed",
+     "note": "随廖耀湘兵团覆灭"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陈明仁",
+     "role": "军长",
+     "from": "1946-01",
+     "to": "1947-08",
+     "note": "四平攻坚战守方"
+    },
+    {
+     "name": "向凤武",
+     "role": "军长",
+     "from": "1947-08",
+     "to": "1948-10"
+    }
+   ]
+  },
+  {
+   "id": "roc-52j",
+   "names": [
+    "第52军"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1945-11-13",
+     "event": "entered-theater",
+     "note": "自秦皇岛登陆，攻山海关"
+    },
+    {
+     "date": "1948-11-02",
+     "event": "disbanded",
+     "note": "军部及一个师自营口海运撤逃，余部被歼；后在关内重建"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "赵公武",
+     "role": "军长",
+     "from": "1945-01",
+     "to": "1947-10"
+    },
+    {
+     "name": "刘玉章",
+     "role": "军长",
+     "from": "1947-10",
+     "to": "1948-11"
+    }
+   ]
+  },
+  {
+   "id": "roc-13j",
+   "names": [
+    "第13军"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1945-10-30",
+     "event": "entered-theater",
+     "note": "自秦皇岛登陆，攻山海关，后长期位于热河"
+    },
+    {
+     "date": "1947-06-01",
+     "event": "merged-into",
+     "note": "热河划归华北作战序列，脱离东北战场"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "石觉",
+     "role": "军长",
+     "from": "1945-02",
+     "to": "1948-12"
+    }
+   ]
+  }
+ ]
 }
