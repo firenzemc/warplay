@@ -204,8 +204,9 @@ function render() {
       u.marker = null; u.trail = null; u.iconKey = "";
       continue;
     }
-    // trail: keyframe path up to t, ending at the interpolated position
-    const pts = u.keyframes.filter((k) => k.d <= t).map((k) => k.pos);
+    // trail: keyframe path up to t (recent window only), ending at the interpolated position
+    const TRAIL_MAX_DAYS = 180;
+    const pts = u.keyframes.filter((k) => k.d <= t && k.d >= t - TRAIL_MAX_DAYS).map((k) => k.pos);
     if (!snap.eliminated) pts.push(snap.pos);
     if (!u.trail) {
       u.trail = L.polyline(pts, { color: u.sideColor, weight: 2.5, opacity: 0.55, dashArray: "1 6" }).addTo(map);

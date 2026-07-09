@@ -22,3 +22,6 @@ __pycache__/
 # Editors
 .vscode/
 .idea/
+
+# copyrighted source material, kept local only
+reference/
