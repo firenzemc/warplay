@@ -1,0 +1,311 @@
+{
+  "format": "warplay-scenario",
+  "version": 1,
+  "id": "liaoshen-1948",
+  "title": "辽沈战役",
+  "titleEn": "Liaoshen Campaign",
+  "period": { "start": "1948-09-12", "end": "1948-11-02" },
+  "map": { "center": [41.5, 122.2], "zoom": 7 },
+  "summary": "1948年9月12日至11月2日，东北野战军70余万人在东北战场对国民党军卫立煌集团55万人发起战略决战。以主力南下北宁线、攻克锦州封闭东北大门为枢纽，先后解放长春、于辽西围歼廖耀湘兵团、解放沈阳营口，共歼灭国民党军47.2万余人，解放东北全境，使全国军事力量对比发生根本转折。",
+  "sources": [
+    "军事科学院军事历史研究部《中国人民解放军全国解放战争史》第四卷（军事科学出版社）",
+    "《辽沈战役》丛书（中共党史资料出版社，1988）",
+    "《中国人民解放军第四野战军战史》（解放军出版社）"
+  ],
+  "symbology": "app6-simplified",
+  "sides": [
+    { "id": "pla", "name": "中国人民解放军", "color": "#C8362B" },
+    { "id": "roc", "name": "国民党军（国民革命军）", "color": "#2B5DA8" }
+  ],
+  "units": [
+    {
+      "id": "dy-hq",
+      "side": "pla",
+      "name": "东北野战军指挥部",
+      "shortName": "东野指挥部",
+      "echelon": "front",
+      "kind": "hq",
+      "commander": "林彪（司令员）、罗荣桓（政委）、刘亚楼（参谋长）",
+      "track": [
+        { "date": "1948-09-12", "pos": [45.35, 126.31], "status": "idle", "note": "战役开始时指挥机关位于双城" },
+        { "date": "1948-10-05", "pos": [42.39, 122.54], "status": "idle", "note": "指挥所进至彰武附近" },
+        { "date": "1948-10-10", "pos": [41.20, 121.40], "status": "idle", "note": "前进指挥所进抵锦州前线牤牛屯" }
+      ]
+    },
+    {
+      "id": "dy-jinzhou",
+      "side": "pla",
+      "name": "东野攻锦集团",
+      "shortName": "攻锦集团",
+      "echelon": "front",
+      "kind": "infantry",
+      "commander": "林彪、罗荣桓直接指挥（2、3、7、8、9纵及炮纵等）",
+      "strength": 250000,
+      "track": [
+        { "date": "1948-09-12", "pos": [42.00, 121.60], "status": "moving", "note": "主力隐蔽南下，直扑北宁线（兵力为约数）" },
+        { "date": "1948-10-01", "pos": [41.53, 121.24], "status": "attacking", "note": "攻克义县，打通锦州北面通道；炮兵司令员朱瑞牺牲" },
+        { "date": "1948-10-09", "pos": [41.15, 121.16], "status": "attacking", "note": "扫清锦州外围据点" },
+        { "date": "1948-10-15", "pos": [41.10, 121.13], "status": "attacking", "note": "31小时攻克锦州，封闭东北大门" },
+        { "date": "1948-10-20", "pos": [41.12, 121.20], "status": "idle", "note": "锦州地区休整" },
+        { "date": "1948-10-25", "pos": [41.45, 121.90], "status": "moving", "note": "主力回师辽西，迎击廖耀湘兵团" },
+        { "date": "1948-10-28", "pos": [41.62, 122.15], "status": "attacking", "note": "参加辽西围歼战" },
+        { "date": "1948-11-01", "pos": [41.79, 123.20], "status": "attacking", "note": "向沈阳追击" },
+        { "date": "1948-11-02", "pos": [41.80, 123.43], "status": "idle", "note": "沈阳解放" }
+      ]
+    },
+    {
+      "id": "dy-tashan",
+      "side": "pla",
+      "name": "东野塔山阻击集团",
+      "shortName": "塔山集团",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "第2兵团程子华统一指挥（4、11纵及两个独立师）",
+      "strength": 80000,
+      "track": [
+        { "date": "1948-09-12", "pos": [40.50, 120.10], "status": "moving", "note": "沿绥中、兴城方向开进（兵力为约数）" },
+        { "date": "1948-10-05", "pos": [40.96, 120.96], "status": "defending", "note": "抢占塔山、白台山一线阵地，正面掩护攻锦" },
+        { "date": "1948-10-15", "pos": [40.96, 120.96], "status": "defending", "note": "顶住东进兵团六昼夜轮番猛攻，阵地未失" },
+        { "date": "1948-10-20", "pos": [40.96, 120.96], "status": "idle", "note": "阻击任务完成" }
+      ]
+    },
+    {
+      "id": "dy-heishan",
+      "side": "pla",
+      "name": "东野黑山阻击集团",
+      "shortName": "黑山集团",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "梁兴初（10纵司令员，附1纵3师等）",
+      "strength": 50000,
+      "track": [
+        { "date": "1948-09-12", "pos": [42.20, 122.30], "status": "idle", "note": "位于彰武以南，掩护主力侧后（兵力为约数）" },
+        { "date": "1948-10-20", "pos": [41.69, 122.12], "status": "defending", "note": "抢占黑山、大虎山阵地，挡住廖耀湘兵团南下" },
+        { "date": "1948-10-25", "pos": [41.69, 122.12], "status": "defending", "note": "三昼夜阻击战胜利，为主力回师赢得时间" },
+        { "date": "1948-10-26", "pos": [41.66, 122.16], "status": "attacking", "note": "转入对廖耀湘兵团的围歼" },
+        { "date": "1948-10-28", "pos": [41.64, 122.20], "status": "idle", "note": "辽西会战结束" }
+      ]
+    },
+    {
+      "id": "dy-changchun",
+      "side": "pla",
+      "name": "东野长春围困集团",
+      "shortName": "围长集团",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "萧劲光（第1兵团司令员）",
+      "strength": 100000,
+      "track": [
+        { "date": "1948-09-12", "pos": [43.88, 125.32], "status": "defending", "note": "对长春久困长围，军事包围与经济封锁并施（兵力为约数）" },
+        { "date": "1948-10-19", "pos": [43.88, 125.32], "status": "idle", "note": "长春和平解放" }
+      ]
+    },
+    {
+      "id": "kmt-dbjz",
+      "side": "roc",
+      "name": "东北剿总",
+      "shortName": "卫立煌部",
+      "echelon": "front",
+      "kind": "hq",
+      "commander": "卫立煌（总司令）",
+      "track": [
+        { "date": "1948-09-12", "pos": [41.80, 123.43], "status": "idle", "note": "坐镇沈阳，所部55万人困守沈阳、锦州、长春三个孤立地区" },
+        { "date": "1948-10-30", "pos": [41.80, 123.43], "status": "idle", "note": "卫立煌乘机飞离沈阳" }
+      ],
+      "fate": { "date": "1948-11-02", "type": "destroyed", "note": "沈阳解放，剿总机构覆灭" }
+    },
+    {
+      "id": "kmt-fhj",
+      "side": "roc",
+      "name": "锦州指挥所（范汉杰集团）",
+      "shortName": "范汉杰集团",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "范汉杰（东北剿总副总司令兼锦州指挥所主任）",
+      "strength": 100000,
+      "track": [
+        { "date": "1948-09-12", "pos": [41.10, 121.13], "status": "defending", "note": "守备义县至山海关一线，重点锦州" },
+        { "date": "1948-10-01", "pos": [41.10, 121.13], "status": "defending", "note": "义县失守，锦州陷于孤立" },
+        { "date": "1948-10-09", "pos": [41.10, 121.13], "status": "encircled", "note": "外围据点逐次被夺，困守城垣" }
+      ],
+      "fate": { "date": "1948-10-15", "type": "destroyed", "note": "锦州失守，约10万守军被歼，范汉杰被俘" }
+    },
+    {
+      "id": "kmt-9bt",
+      "side": "roc",
+      "name": "第9兵团（西进兵团）",
+      "shortName": "廖耀湘兵团",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "廖耀湘",
+      "strength": 110000,
+      "track": [
+        { "date": "1948-09-12", "pos": [41.85, 123.20], "status": "idle", "note": "以沈阳地区精锐（含新1军、新6军）编成" },
+        { "date": "1948-10-11", "pos": [42.20, 122.50], "status": "attacking", "note": "出辽西攻占彰武、新立屯，企图切断东野补给线并援锦" },
+        { "date": "1948-10-21", "pos": [41.75, 122.35], "status": "attacking", "note": "锦州失守后奉命经黑山南下营口，受阻于黑山、大虎山" },
+        { "date": "1948-10-26", "pos": [41.62, 122.20], "status": "encircled", "note": "指挥系统被打乱（胡家窝棚），退路尽断，被围于辽西平原" }
+      ],
+      "fate": { "date": "1948-10-28", "type": "destroyed", "note": "兵团约10万人覆灭，廖耀湘被俘" }
+    },
+    {
+      "id": "kmt-east",
+      "side": "roc",
+      "name": "东进兵团",
+      "shortName": "侯镜如兵团",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "侯镜如（第17兵团司令官）",
+      "strength": 90000,
+      "track": [
+        { "date": "1948-10-09", "pos": [40.73, 120.83], "status": "attacking", "note": "以华北及山东海运部队在锦西、葫芦岛集结，猛攻塔山增援锦州" },
+        { "date": "1948-10-15", "pos": [40.73, 120.83], "status": "idle", "note": "六昼夜攻击失败，锦州已失" }
+      ],
+      "fate": { "date": "1948-11-02", "type": "withdrawn", "note": "战役结束后自葫芦岛海运撤离" }
+    },
+    {
+      "id": "kmt-changchun",
+      "side": "roc",
+      "name": "长春守军（第1兵团）",
+      "shortName": "郑洞国部",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "郑洞国（东北剿总副总司令兼第1兵团司令官）",
+      "strength": 100000,
+      "track": [
+        { "date": "1948-09-12", "pos": [43.88, 125.32], "status": "encircled", "note": "新7军、第60军等被围困半年，空运补给断绝" },
+        { "date": "1948-10-17", "pos": [43.88, 125.32], "status": "encircled", "note": "第60军军长曾泽生率部起义" }
+      ],
+      "fate": { "date": "1948-10-19", "type": "surrendered", "note": "新7军放下武器，郑洞国投诚，长春和平解放" }
+    },
+    {
+      "id": "kmt-8bt",
+      "side": "roc",
+      "name": "第8兵团（沈阳守备）",
+      "shortName": "周福成部",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "周福成",
+      "strength": 130000,
+      "track": [
+        { "date": "1948-09-12", "pos": [41.78, 123.45], "status": "defending", "note": "担任沈阳守备（含剿总直属部队）" },
+        { "date": "1948-10-30", "pos": [41.78, 123.45], "status": "defending", "note": "廖兵团覆灭、卫立煌飞离后士气瓦解" }
+      ],
+      "fate": { "date": "1948-11-02", "type": "destroyed", "note": "沈阳解放，守军13万余人被歼或放下武器" }
+    },
+    {
+      "id": "kmt-52a",
+      "side": "roc",
+      "name": "第52军",
+      "shortName": "52军",
+      "echelon": "corps",
+      "kind": "infantry",
+      "commander": "刘玉章",
+      "strength": 30000,
+      "track": [
+        { "date": "1948-10-24", "pos": [40.67, 122.23], "status": "defending", "note": "自辽阳南下重占营口，图打开海上撤退通道" }
+      ],
+      "fate": { "date": "1948-11-02", "type": "withdrawn", "note": "军部及一个师海运撤逃，未及登船的万余人被歼，营口解放" }
+    }
+  ],
+  "events": [
+    {
+      "id": "beining-open",
+      "name": "北宁线作战发起",
+      "type": "movement",
+      "start": "1948-09-12",
+      "pos": [40.32, 120.20],
+      "importance": 2,
+      "units": ["dy-jinzhou", "dy-tashan"],
+      "description": "东北野战军主力秘密南下，向北宁线锦州至唐山段发起攻击，连克绥中、兴城等地，战役开始。",
+      "result": "北宁线被切断，锦州与关内联系孤立"
+    },
+    {
+      "id": "yixian",
+      "name": "攻克义县",
+      "type": "battle",
+      "start": "1948-10-01",
+      "pos": [41.53, 121.24],
+      "importance": 3,
+      "units": ["dy-jinzhou", "kmt-fhj"],
+      "description": "攻克锦州北面屏障义县，歼守军暂编第20师。东野炮兵司令员朱瑞在前沿排除地雷时牺牲。",
+      "result": "锦州完全孤立，攻锦准备完成"
+    },
+    {
+      "id": "tashan",
+      "name": "塔山阻击战",
+      "type": "battle",
+      "start": "1948-10-10",
+      "end": "1948-10-15",
+      "pos": [40.96, 120.96],
+      "importance": 1,
+      "units": ["dy-tashan", "kmt-east"],
+      "description": "国民党军东进兵团11个师在海空火力支援下猛攻塔山、白台山阵地，企图增援锦州。东野4纵等部依托野战工事死守。",
+      "result": "六昼夜阵地未失，东进兵团始终未能前进一步，保障了锦州攻坚"
+    },
+    {
+      "id": "jinzhou",
+      "name": "锦州攻坚战",
+      "type": "battle",
+      "start": "1948-10-09",
+      "end": "1948-10-15",
+      "pos": [41.10, 121.13],
+      "importance": 1,
+      "units": ["dy-jinzhou", "kmt-fhj"],
+      "description": "东野集中5个纵队及炮纵攻击锦州，10月14日发起总攻，经31小时激战破城。",
+      "result": "歼守军约10万人，俘范汉杰；东北大门封闭，卫立煌集团陷入'关门打狗'态势"
+    },
+    {
+      "id": "changchun",
+      "name": "长春起义与和平解放",
+      "type": "defection",
+      "start": "1948-10-17",
+      "end": "1948-10-19",
+      "pos": [43.88, 125.32],
+      "importance": 2,
+      "units": ["kmt-changchun", "dy-changchun"],
+      "description": "锦州失守震动长春守军。10月17日第60军军长曾泽生率2.6万人起义，19日新7军放下武器，郑洞国投诚。",
+      "result": "长春和平解放，10万守军起义、投诚或被改编"
+    },
+    {
+      "id": "heishan",
+      "name": "黑山、大虎山阻击战",
+      "type": "battle",
+      "start": "1948-10-23",
+      "end": "1948-10-25",
+      "pos": [41.69, 122.12],
+      "importance": 2,
+      "units": ["dy-heishan", "kmt-9bt"],
+      "description": "廖耀湘兵团为夺路南逃营口，以优势兵力猛攻黑山、大虎山阵地，10纵等部死守三昼夜。",
+      "result": "廖兵团南下通道被堵死，东野主力自锦州回师完成合围"
+    },
+    {
+      "id": "liaoxi",
+      "name": "辽西会战（围歼廖耀湘兵团）",
+      "type": "battle",
+      "start": "1948-10-26",
+      "end": "1948-10-28",
+      "pos": [41.62, 122.20],
+      "importance": 1,
+      "units": ["dy-jinzhou", "dy-heishan", "kmt-9bt"],
+      "description": "东野主力多路穿插，将廖耀湘兵团分割包围于黑山以东约120平方公里的辽西平原上；3纵一部端掉胡家窝棚兵团指挥部，敌指挥体系瘫痪。",
+      "result": "两昼夜全歼第9兵团约10万人，俘廖耀湘；国民党军在东北的机动兵团覆灭"
+    },
+    {
+      "id": "shenyang",
+      "name": "解放沈阳、营口",
+      "type": "battle",
+      "start": "1948-11-01",
+      "end": "1948-11-02",
+      "pos": [41.80, 123.43],
+      "importance": 1,
+      "units": ["dy-jinzhou", "kmt-8bt", "kmt-dbjz", "kmt-52a"],
+      "description": "东野乘胜向沈阳、营口追击，沈阳守军抵抗迅速瓦解。",
+      "result": "11月2日沈阳、营口解放，东北全境解放；战役共歼灭国民党军47.2万余人"
+    }
+  ],
+  "phases": [
+    { "name": "第一阶段：攻克锦州，解放长春", "start": "1948-09-12", "end": "1948-10-19" },
+    { "name": "第二阶段：辽西会战", "start": "1948-10-20", "end": "1948-10-28" },
+    { "name": "第三阶段：解放沈阳、营口", "start": "1948-10-29", "end": "1948-11-02" }
+  ]
+}

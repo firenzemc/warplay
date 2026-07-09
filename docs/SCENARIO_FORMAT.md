@@ -131,12 +131,16 @@ Optional named stages shown on the timeline.
 ## Symbology
 
 The default `app6-simplified` renders each unit as a NATO-APP6-inspired
-rectangle: side color fill, echelon marks above the frame (XXXXX front,
-XXXX army group, XXX corps), a kind glyph (infantry ⨯-field, HQ flag), and
-`shortName` below. It is deliberately *inspired-by*, not standards-compliant —
-Chinese Civil War orders of battle don't map cleanly onto APP-6, and
-readability for lay users wins. Files may set `symbology` to reserve future
-renderers; unknown values fall back to the default.
+rectangle: side color fill, a kind glyph (infantry ⨯-field, HQ flag), and
+`shortName` below. Echelon is shown as a plain Chinese tag above the frame
+(野战军 / 兵团 / 军·纵队 / 师; `hq` units show 指挥部) instead of APP-6 X-marks:
+1940s Chinese orders of battle stop at these levels, and NATO's finer
+echelon granularity (brigades, motorized battalions…) is meaningless for
+them, while Chinese tags read instantly for lay users. The frame-and-color
+language is kept from APP-6; the classic mainland 战史图 red/blue arrow style
+is a candidate for a future frontline/offensive overlay renderer. Files may
+set `symbology` to reserve future renderers; unknown values fall back to the
+default.
 
 ## Authoring guidance (for humans and AI)
 

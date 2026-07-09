@@ -45,7 +45,7 @@ def list_scenarios():
             "period": s["period"],
             "summary": s["summary"],
         }
-        for s in load_scenarios().values()
+        for s in sorted(load_scenarios().values(), key=lambda s: s["period"]["start"])
     ]
 
 

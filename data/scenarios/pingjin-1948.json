@@ -1,0 +1,298 @@
+{
+  "format": "warplay-scenario",
+  "version": 1,
+  "id": "pingjin-1948",
+  "title": "平津战役",
+  "titleEn": "Pingjin Campaign",
+  "period": { "start": "1948-11-29", "end": "1949-01-31" },
+  "map": { "center": [40.0, 116.4], "zoom": 7 },
+  "summary": "1948年11月29日至1949年1月31日，东北野战军与华北军区部队共100万人，对国民党军傅作义集团约60万人发起战略决战。以'先打两头、后取中间'的方针，先切断其西逃南撤通路并分割包围于平、津、张、塘、新保安五处，尔后攻克新保安、张家口、天津，最终促成北平和平解放，共歼灭和改编国民党军52万余人。",
+  "sources": [
+    "军事科学院军事历史研究部《中国人民解放军全国解放战争史》第四卷（军事科学出版社）",
+    "《平津战役》丛书（中共党史资料出版社，1991）",
+    "《中国人民解放军第四野战军战史》（解放军出版社）",
+    "《聂荣臻回忆录》（解放军出版社）"
+  ],
+  "symbology": "app6-simplified",
+  "sides": [
+    { "id": "pla", "name": "中国人民解放军", "color": "#C8362B" },
+    { "id": "roc", "name": "国民党军（国民革命军）", "color": "#2B5DA8" }
+  ],
+  "units": [
+    {
+      "id": "pj-hq",
+      "side": "pla",
+      "name": "平津前线司令部",
+      "shortName": "平津前指",
+      "echelon": "front",
+      "kind": "hq",
+      "commander": "林彪、罗荣桓、聂荣臻（1949年1月10日成立总前委，林彪为书记）",
+      "track": [
+        { "date": "1948-12-15", "pos": [40.05, 117.40], "status": "idle", "note": "指挥机关驻蓟县孟家楼，统一指挥东北、华北参战部队" },
+        { "date": "1949-01-10", "pos": [40.05, 117.40], "status": "idle", "note": "中央决定成立平津前线总前委" }
+      ]
+    },
+    {
+      "id": "dy-main",
+      "side": "pla",
+      "name": "东北野战军主力",
+      "shortName": "东野主力",
+      "echelon": "front",
+      "kind": "infantry",
+      "commander": "林彪（司令员）、罗荣桓（政委）",
+      "strength": 550000,
+      "track": [
+        { "date": "1948-11-29", "pos": [39.85, 118.10], "status": "moving", "note": "辽沈战役后不经休整，自11月下旬取喜峰口、冷口捷径秘密入关（兵力为约数）" },
+        { "date": "1948-12-12", "pos": [39.75, 117.55], "status": "moving", "note": "经蓟县、玉田向平津疾进" },
+        { "date": "1948-12-20", "pos": [39.40, 117.30], "status": "attacking", "note": "完成对天津、塘沽的分割包围，并以一部围困北平东面" },
+        { "date": "1949-01-14", "pos": [39.13, 117.20], "status": "attacking", "note": "由刘亚楼统一指挥5个纵队总攻天津" },
+        { "date": "1949-01-15", "pos": [39.13, 117.20], "status": "idle", "note": "天津解放" },
+        { "date": "1949-01-20", "pos": [39.75, 116.75], "status": "moving", "note": "转兵北平外围，形成威压" },
+        { "date": "1949-01-31", "pos": [39.90, 116.45], "status": "idle", "note": "北平和平解放，部队入城接管防务" }
+      ]
+    },
+    {
+      "id": "dy-adv",
+      "side": "pla",
+      "name": "东野先遣兵团",
+      "shortName": "先遣兵团",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "程子华",
+      "strength": 100000,
+      "track": [
+        { "date": "1948-11-29", "pos": [40.40, 116.85], "status": "attacking", "note": "先期入关，攻克密云，直逼北平（兵力为约数）" },
+        { "date": "1948-12-08", "pos": [40.28, 115.90], "status": "attacking", "note": "协同华北部队切断平张线，参加封闭第35军东返通路" },
+        { "date": "1948-12-15", "pos": [40.05, 116.20], "status": "defending", "note": "围困北平西北郊" },
+        { "date": "1949-01-31", "pos": [39.95, 116.30], "status": "idle", "note": "北平和平解放" }
+      ]
+    },
+    {
+      "id": "hb-2bt",
+      "side": "pla",
+      "name": "华北军区第2兵团",
+      "shortName": "杨得志兵团",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "杨得志",
+      "strength": 70000,
+      "track": [
+        { "date": "1948-11-29", "pos": [39.43, 115.17], "status": "moving", "note": "自紫荆关地区兼程北上平张线（兵力为约数）" },
+        { "date": "1948-12-08", "pos": [40.42, 115.32], "status": "attacking", "note": "将回撤北平的第35军合围于新保安" },
+        { "date": "1948-12-22", "pos": [40.42, 115.32], "status": "attacking", "note": "总攻新保安，全歼第35军" },
+        { "date": "1949-01-05", "pos": [40.10, 116.05], "status": "defending", "note": "东移参加对北平的围困" }
+      ]
+    },
+    {
+      "id": "hb-3bt",
+      "side": "pla",
+      "name": "华北军区第3兵团",
+      "shortName": "杨成武兵团",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "杨成武",
+      "strength": 60000,
+      "track": [
+        { "date": "1948-11-29", "pos": [40.75, 114.95], "status": "attacking", "note": "突然包围张家口，拉开战役序幕，诱傅作义西援（兵力为约数）" },
+        { "date": "1948-12-24", "pos": [40.77, 114.89], "status": "attacking", "note": "会同东野一部解放张家口" },
+        { "date": "1948-12-28", "pos": [40.77, 114.89], "status": "idle", "note": "张家口地区肃清残敌" }
+      ]
+    },
+    {
+      "id": "kmt-hbjz",
+      "side": "roc",
+      "name": "华北剿总",
+      "shortName": "傅作义部",
+      "echelon": "front",
+      "kind": "hq",
+      "commander": "傅作义（总司令）",
+      "track": [
+        { "date": "1948-11-29", "pos": [39.90, 116.40], "status": "idle", "note": "拥兵约60万，沿平绥、平津线摆'一字长蛇阵'，战守不定" },
+        { "date": "1948-12-20", "pos": [39.90, 116.40], "status": "encircled", "note": "西逃绥远、南撤江南的通路均被切断，困守北平" },
+        { "date": "1949-01-21", "pos": [39.90, 116.40], "status": "encircled", "note": "签署《关于和平解决北平问题的协议》" }
+      ],
+      "fate": { "date": "1949-01-31", "type": "surrendered", "note": "所部接受和平改编，北平和平解放" }
+    },
+    {
+      "id": "kmt-35a",
+      "side": "roc",
+      "name": "第35军",
+      "shortName": "35军",
+      "echelon": "corps",
+      "kind": "infantry",
+      "commander": "郭景云",
+      "strength": 16000,
+      "track": [
+        { "date": "1948-11-29", "pos": [39.92, 116.35], "status": "idle", "note": "傅作义起家的嫡系王牌，驻北平" },
+        { "date": "1948-12-02", "pos": [40.35, 115.60], "status": "moving", "note": "乘汽车沿平张公路驰援张家口" },
+        { "date": "1948-12-05", "pos": [40.72, 114.95], "status": "defending", "note": "抵张家口" },
+        { "date": "1948-12-06", "pos": [40.50, 115.15], "status": "moving", "note": "北平告急，奉召东返" },
+        { "date": "1948-12-08", "pos": [40.42, 115.32], "status": "encircled", "note": "被华北2兵团合围于新保安" }
+      ],
+      "fate": { "date": "1948-12-22", "type": "destroyed", "note": "全军1.6万人被歼，军长郭景云自戕" }
+    },
+    {
+      "id": "kmt-11bt",
+      "side": "roc",
+      "name": "第11兵团（张家口守军）",
+      "shortName": "孙兰峰部",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "孙兰峰",
+      "strength": 54000,
+      "track": [
+        { "date": "1948-11-29", "pos": [40.77, 114.88], "status": "defending", "note": "守备张家口地区" },
+        { "date": "1948-12-23", "pos": [40.77, 114.88], "status": "routed", "note": "35军覆灭后弃城突围，向北逃窜" }
+      ],
+      "fate": { "date": "1948-12-24", "type": "destroyed", "note": "5.4万余人被歼，张家口解放；孙兰峰率少数骑兵突围西逃" }
+    },
+    {
+      "id": "kmt-tjws",
+      "side": "roc",
+      "name": "天津警备司令部",
+      "shortName": "陈长捷部",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "陈长捷（天津警备司令）",
+      "strength": 130000,
+      "track": [
+        { "date": "1948-11-29", "pos": [39.13, 117.20], "status": "defending", "note": "凭'大天津堡垒化'工事固守，守军13万人" },
+        { "date": "1948-12-20", "pos": [39.13, 117.20], "status": "encircled", "note": "被东野主力包围，与北平、塘沽联系切断" },
+        { "date": "1949-01-14", "pos": [39.13, 117.20], "status": "encircled", "note": "拒绝放下武器，解放军发起总攻" }
+      ],
+      "fate": { "date": "1949-01-15", "type": "destroyed", "note": "29小时城破，13万守军全歼，陈长捷被俘" }
+    },
+    {
+      "id": "kmt-tanggu",
+      "side": "roc",
+      "name": "第17兵团（塘沽守军）",
+      "shortName": "塘沽守军",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "侯镜如",
+      "strength": 50000,
+      "track": [
+        { "date": "1948-11-29", "pos": [39.02, 117.65], "status": "defending", "note": "背海设防，守塘沽保海上通道" },
+        { "date": "1948-12-20", "pos": [39.02, 117.65], "status": "defending", "note": "被隔离于沿海一隅" }
+      ],
+      "fate": { "date": "1949-01-17", "type": "withdrawn", "note": "天津失守后5万余人海运南撤，塘沽解放" }
+    },
+    {
+      "id": "kmt-bpsb",
+      "side": "roc",
+      "name": "北平守备集团",
+      "shortName": "北平守军",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "李文（第4兵团）、石觉（第9兵团）等",
+      "strength": 250000,
+      "track": [
+        { "date": "1948-11-29", "pos": [39.92, 116.38], "status": "defending", "note": "中央军与傅系混编，共约25万人守备北平" },
+        { "date": "1948-12-20", "pos": [39.92, 116.38], "status": "encircled", "note": "被围于城内，外围据点相继被扫清" },
+        { "date": "1949-01-21", "pos": [39.92, 116.38], "status": "encircled", "note": "和平协议达成，准备开出城外" }
+      ],
+      "fate": { "date": "1949-01-31", "type": "surrendered", "note": "25万守军开出城外接受和平改编" }
+    }
+  ],
+  "events": [
+    {
+      "id": "zhangjiakou-open",
+      "name": "围攻张家口（战役发起）",
+      "type": "battle",
+      "start": "1948-11-29",
+      "end": "1948-12-02",
+      "pos": [40.77, 114.88],
+      "importance": 2,
+      "units": ["hb-3bt", "kmt-11bt"],
+      "description": "华北第3兵团按'抓住西线、稳住东线'的部署突然包围张家口，攻占外围要点，诱使傅作义调兵西援。",
+      "result": "傅作义急调第35军等驰援，进入战役圈套"
+    },
+    {
+      "id": "dy-entry",
+      "name": "东野主力秘密入关",
+      "type": "movement",
+      "start": "1948-11-29",
+      "end": "1948-12-15",
+      "pos": [40.00, 118.30],
+      "importance": 2,
+      "units": ["dy-main"],
+      "description": "东北野战军80余万人辽沈战役后不经休整，取喜峰口、冷口捷径夜行晓宿秘密入关，同时报纸继续发布东野在沈阳'祝捷练兵'的消息迷惑对方。",
+      "result": "傅作义集团对东野入关的时间与规模判断严重失误，未能及时决策撤退"
+    },
+    {
+      "id": "xinbaoan",
+      "name": "新保安围歼战",
+      "type": "battle",
+      "start": "1948-12-08",
+      "end": "1948-12-22",
+      "pos": [40.42, 115.32],
+      "importance": 1,
+      "units": ["kmt-35a", "hb-2bt"],
+      "description": "华北第2兵团在东野先遣部队配合下，将东返北平的第35军合围于新保安，按'围而不打'方针久困后于12月22日总攻。",
+      "result": "傅系王牌第35军1.6万人被全歼，军长郭景云自戕；傅作义丧失西撤骨干"
+    },
+    {
+      "id": "zhangjiakou",
+      "name": "张家口围歼战",
+      "type": "battle",
+      "start": "1948-12-23",
+      "end": "1948-12-24",
+      "pos": [40.77, 114.88],
+      "importance": 2,
+      "units": ["kmt-11bt", "hb-3bt"],
+      "description": "新保安失守后，张家口守军弃城向北突围，被华北第3兵团及东野一部截歼于城郊。",
+      "result": "歼灭5.4万余人，张家口解放，傅作义西逃绥远之路彻底断绝"
+    },
+    {
+      "id": "fenge",
+      "name": "分割包围完成",
+      "type": "decision",
+      "start": "1948-12-20",
+      "pos": [39.60, 116.90],
+      "importance": 2,
+      "units": ["dy-main", "dy-adv"],
+      "description": "依照中央军委'隔而不围、围而不打'的方针，东北、华北部队将傅作义集团分割于北平、天津、塘沽、新保安、张家口五个孤立地区，斩断其东西两头。",
+      "result": "傅作义集团约60万人西逃南撤通路全部封闭"
+    },
+    {
+      "id": "tianjin",
+      "name": "天津攻坚战",
+      "type": "battle",
+      "start": "1949-01-14",
+      "end": "1949-01-15",
+      "pos": [39.13, 117.20],
+      "importance": 1,
+      "units": ["kmt-tjws", "dy-main"],
+      "description": "守军拒绝放下武器后，刘亚楼指挥5个纵队34万人，以'东西对进、拦腰斩断'战法总攻天津，经29小时巷战破城。",
+      "result": "全歼守军13万人，俘天津警备司令陈长捷；天津解放使北平守军完全绝望"
+    },
+    {
+      "id": "tanggu",
+      "name": "塘沽解放",
+      "type": "movement",
+      "start": "1949-01-17",
+      "pos": [39.02, 117.65],
+      "importance": 3,
+      "units": ["kmt-tanggu"],
+      "description": "天津失守后，塘沽守军第17兵团部及5个师放弃阵地自海上南撤。",
+      "result": "塘沽解放，华北国民党军海上退路使用完毕"
+    },
+    {
+      "id": "beiping",
+      "name": "北平和平解放",
+      "type": "decision",
+      "start": "1949-01-21",
+      "end": "1949-01-31",
+      "pos": [39.90, 116.40],
+      "importance": 1,
+      "units": ["kmt-hbjz", "kmt-bpsb", "dy-main", "dy-adv"],
+      "description": "在军事重压与多轮谈判下，傅作义接受和平改编条件。1月22日起城内守军陆续开出城外听候改编，31日解放军入城接管防务。",
+      "result": "北平25万守军和平改编，古都文物完整保全；平津战役共歼灭和改编52万余人"
+    }
+  ],
+  "phases": [
+    { "name": "第一阶段：分割包围，斩断两头", "start": "1948-11-29", "end": "1948-12-21" },
+    { "name": "第二阶段：先打两头——新保安、张家口、天津", "start": "1948-12-22", "end": "1949-01-17" },
+    { "name": "第三阶段：和平解放北平", "start": "1949-01-18", "end": "1949-01-31" }
+  ]
+}

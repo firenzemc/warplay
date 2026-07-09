@@ -1,7 +1,7 @@
 /* Warplay frontend — scenario-agnostic campaign playback on a Leaflet map. */
 
 const DAY_MS = 86400000;
-const ECHELON_MARKS = { front: "XXXXX", "army-group": "XXXX", corps: "XXX", division: "XX", other: "" };
+const ECHELON_LABELS = { front: "野战军", "army-group": "兵团", corps: "军·纵队", division: "师", other: "" };
 const STATUS_LABELS = {
   idle: "驻止", moving: "行进", attacking: "进攻",
   defending: "防御", encircled: "被围", routed: "溃退",
@@ -24,6 +24,11 @@ const state = {
 };
 
 const map = L.map("map", { zoomControl: true });
+const cyclosm = L.tileLayer("https://{s}.tile-cyclosm.openstreetmap.fr/cyclosm/{z}/{x}/{y}.png", {
+  maxZoom: 20,
+  attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 贡献者 | ' +
+    '渲染 © <a href="https://www.cyclosm.org">CyclOSM</a>',
+});
 const topo = L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
   maxZoom: 17,
   attribution: '地图数据 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 贡献者, ' +
@@ -33,8 +38,8 @@ const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
   maxZoom: 19,
   attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 贡献者',
 });
-topo.addTo(map);
-L.control.layers({ "地形 (OpenTopoMap)": topo, "标准 (OSM)": osm }).addTo(map);
+cyclosm.addTo(map);
+L.control.layers({ "简洁 (CyclOSM)": cyclosm, "地形 (OpenTopoMap)": topo, "标准 (OSM)": osm }).addTo(map);
 
 const $ = (id) => document.getElementById(id);
 
@@ -163,8 +168,9 @@ function unitAt(u, t) {
 
 function unitIconHtml(u, snap) {
   const cls = `unit-symbol status-${snap.status}${snap.eliminated ? " eliminated" : ""}`;
+  const tag = u.kind === "hq" ? "指挥部" : (ECHELON_LABELS[u.echelon] ?? "");
   return `<div class="${cls}">
-    <div class="unit-echelon">${ECHELON_MARKS[u.echelon] ?? ""}</div>
+    <div class="unit-echelon">${tag}</div>
     <div class="unit-frame kind-${u.kind}" style="border-color:${u.sideColor};color:${u.sideColor}"></div>
     <div class="unit-label">${u.shortName || u.name}</div>
   </div>`;
