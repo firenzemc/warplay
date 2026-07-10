@@ -272,6 +272,45 @@ def main():
                          "source": f["sources"][0]})
     commands.sort(key=lambda c: c["date"] if isinstance(c["date"], str) else c["date"]["earliest"])
 
+    # places: control-change markers from capture facts (占领点)
+    import re as _re
+    CAPTURE = _re.compile(r"攻占|攻克|解放|收复|占领|克复")
+    control = {}
+    for f in facts:
+        if not in_window(f) or not in_bbox(f) or f["type"] == "command":
+            continue
+        name = (f["place"].get("name") or "").strip()
+        if not name or len(name) > 8 or not f["place"].get("pos"):
+            continue
+        GENERIC_PLACES = {"东北", "华北", "华东", "西北", "华中", "中原", "华南", "苏北", "苏中",
+                          "鲁南", "鲁中", "冀东", "冀中", "热河", "绥远", "大别山", "山东", "山西",
+                          "河南", "河北", "陕北", "东北全境", "全国"}
+        if name in GENERIC_PLACES:
+            continue
+        if f.get("action") != "攻占" and not CAPTURE.search(f.get("claim", "")[:30]):
+            continue
+        side = f.get("side")
+        if side not in ("pla", "roc"):
+            continue
+        d = as_scenario_date(f["date"], lo, hi)
+        day = d if isinstance(d, str) else d["earliest"]
+        control.setdefault(name, {"pos": f["place"]["pos"], "events": []})
+        control[name]["events"].append((day, d, side, f["claim"][:60], f["fid"]))
+    places = []
+    for name, info in control.items():
+        evs = sorted(info["events"], key=lambda e: e[0])
+        seq, last_side = [], None
+        for day, d, side, claim, fid in evs:
+            if side == last_side:
+                continue
+            seq.append({"date": d, "side": side, "note": claim, "factRefs": [fid]})
+            last_side = side
+        if seq:
+            places.append({"name": name, "pos": info["pos"], "control": seq})
+    places.sort(key=lambda pl: -len(pl["control"]))
+    if len(places) > 400:
+        places = places[:400]
+
     events, donor = [], None
     if cfg.get("donor_events"):
         donor_path = REPO / "data" / "scenarios" / "archive" / f"{cfg['donor_events']}.json"
@@ -318,7 +357,7 @@ def main():
         "symbology": "app6-simplified",
         "sides": [{"id": "pla", "name": "中国人民解放军", "color": "#C8362B"},
                   {"id": "roc", "name": "国民党军（国民革命军）", "color": "#2B5DA8"}],
-        "units": units, "events": events, "commands": commands,
+        "units": units, "events": events, "commands": commands, "places": places,
         "phases": cfg.get("phases") or ([p for p in donor.get("phases", []) if p["start"] >= lo] if donor else []),
     }
     out = REPO / "data" / "scenarios" / f"{cfg['id']}.json"

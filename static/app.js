@@ -107,6 +107,9 @@ function mergeScenarios(list) {
       s.units.map((u) => ({ ...u, id: `${s.id}:${u.id}`, src: s.id, srcTitle: s.title }))),
     events: list.flatMap((s) =>
       s.events.map((e) => ({ ...e, id: `${s.id}:${e.id}`, src: s.id, srcTitle: s.title }))),
+    places: list.flatMap((s) =>
+      (s.places || []).map((pl) => ({ ...pl, src: s.id }))),
+    commands: list.flatMap((s) => s.commands || []),
     phases: [],
     subScenarios: list.map((s) => ({ id: s.id, title: s.title, period: s.period })),
   };
@@ -141,6 +144,12 @@ async function loadScenario(id) {
     marker: null, trail: null, iconKey: "",
   }));
   state.commands = (sc.commands || []).map((c) => ({ ...c, ...dayOf(c.date, t0) }));
+  for (const pl of state.places || []) pl.marker?.remove();
+  state.places = (sc.places || []).map((pl) => ({
+    ...pl,
+    control: pl.control.map((c) => ({ ...c, ...dayOf(c.date, t0) })),
+    marker: null, curSide: null,
+  }));
   state.events = sc.events.map((e) => ({
     ...e,
     startD: parseDay(e.start, t0),
@@ -322,6 +331,29 @@ function render() {
         u.marker.setIcon(L.divIcon({ className: "unit-icon", html: unitIconHtml(u, snap), iconSize: [64, 40], iconAnchor: [32, 20] }));
         u.iconKey = iconKey;
       }
+    }
+  }
+
+  for (const pl of state.places || []) {
+    let cur = null;
+    if (!srcHidden(pl)) for (const c of pl.control) if (c.d <= t) cur = c;
+    const side = cur ? cur.side : null;
+    if (side !== pl.curSide) {
+      pl.marker?.remove(); pl.marker = null;
+      if (side) {
+        const color = state.scenario.sides.find((s) => s.id === side)?.color || "#666";
+        pl.marker = L.circleMarker(pl.pos, {
+          radius: 4.5, color: "#fff", weight: 1.2, fillColor: color, fillOpacity: 0.9,
+        }).addTo(map).bindTooltip(pl.name).bindPopup(() => {
+          const hist = pl.control.map((c) => {
+            const d = typeof c.date === "string" ? c.date : `约${c.date.earliest}`;
+            const sname = state.scenario.sides.find((s) => s.id === c.side)?.name.split("（")[0] || c.side;
+            return `<span class="pop-note">${d} → ${sname}${c.note ? `：${c.note}` : ""}</span>`;
+          }).join("<br>");
+          return `<h3>${pl.name} <span class="pop-note">占领点</span></h3>${hist}`;
+        });
+      }
+      pl.curSide = side;
     }
   }
 

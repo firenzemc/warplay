@@ -218,6 +218,27 @@ subordination (师调隶) lives in the registry (`subordination` list), not in
 scenario files — a scenario spans a period short enough to pin one parent;
 when it doesn't, split the unit entry at the transfer date.
 
+## Places — control-change markers (占领点)
+
+Cities/towns whose change of hands the sources explicitly record. Sparse by
+design: a place appears only from its first recorded capture — no capture
+fact, no marker (absent beats invented).
+
+```jsonc
+"places": [
+  { "name": "四平", "pos": [43.17, 124.35],
+    "control": [                       // chronological; renders as a dot
+      { "date": "1946-03-17", "side": "pla", "note": "一战四平攻克", "factRefs": ["f-000812"] },
+      { "date": "1946-05-19", "side": "roc", "note": "四平保卫战后失守" },
+      { "date": "1948-03-13", "side": "pla", "note": "四平攻坚战收复" }
+    ] }
+]
+```
+
+The engine draws a small dot in the controlling side's color, switching at
+each control date; the popup lists the full hand-over history. This is the
+lightweight precursor to control-area polygons (`areas`).
+
 ## Commands — the motivation layer
 
 Scenario-level array attaching decision documents to units:

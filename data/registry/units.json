@@ -3654,6 +3654,1547 @@
      "role": "司令官"
     }
    ]
+  },
+  {
+   "id": "pla-grp-sdlyj",
+   "names": [
+    "山东野战军"
+   ],
+   "side": "pla",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1946-01-15",
+     "event": "created",
+     "note": "日期约"
+    },
+    {
+     "date": "1947-01-15",
+     "event": "merged-into",
+     "note": "与华中野战军合并组成华东野战军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陈毅",
+     "role": "司令员",
+     "from": "1946-01",
+     "to": "1947-01"
+    }
+   ]
+  },
+  {
+   "id": "pla-grp-hzlyj",
+   "names": [
+    "华中野战军"
+   ],
+   "side": "pla",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "created",
+     "note": "日期约"
+    },
+    {
+     "date": "1947-01-15",
+     "event": "merged-into",
+     "note": "与山东野战军合并组成华东野战军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "粟裕",
+     "role": "司令员",
+     "from": "1946-05",
+     "to": "1947-01"
+    }
+   ]
+  },
+  {
+   "id": "pla-grp-jcjlyj",
+   "names": [
+    "晋察冀野战军"
+   ],
+   "side": "pla",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1946-06-15",
+     "event": "created",
+     "note": "日期约"
+    },
+    {
+     "date": "1948-05-15",
+     "event": "merged-into",
+     "note": "改编为华北军区第2兵团"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "杨得志",
+     "role": "司令员",
+     "from": "1947-06",
+     "to": "1948-05"
+    }
+   ]
+  },
+  {
+   "id": "pla-grp-sgnlyjj",
+   "names": [
+    "陕甘宁野战集团军"
+   ],
+   "side": "pla",
+   "echelon": "army-group",
+   "lifecycle": [
+    {
+     "date": "1947-02-15",
+     "event": "created",
+     "note": "日期约"
+    },
+    {
+     "date": "1947-03-15",
+     "event": "renamed",
+     "note": "改称西北野战兵团"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "张宗逊",
+     "role": "司令员",
+     "from": "1947-02",
+     "to": "1947-03"
+    }
+   ]
+  },
+  {
+   "id": "pla-grp-cxjt",
+   "names": [
+    "陈谢集团",
+    "陈谢兵团"
+   ],
+   "side": "pla",
+   "echelon": "army-group",
+   "lifecycle": [
+    {
+     "date": "1947-07-15",
+     "event": "created",
+     "note": "由第4纵队、第9纵队等组成"
+    },
+    {
+     "date": "1948-05-15",
+     "event": "merged-into",
+     "note": "所部归入中原野战军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陈赓",
+     "role": "司令员",
+     "from": "1947-07",
+     "to": "1948-05"
+    }
+   ]
+  },
+  {
+   "id": "pla-grp-ctbt",
+   "names": [
+    "陈唐兵团",
+    "华东野战军西线兵团"
+   ],
+   "side": "pla",
+   "echelon": "army-group",
+   "lifecycle": [
+    {
+     "date": "1947-08-15",
+     "event": "created",
+     "note": "由第3纵队、第8纵队、第10纵队等组成"
+    },
+    {
+     "date": "1949-02-15",
+     "event": "merged-into",
+     "note": "改编为第三野战军第8兵团"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陈士榘",
+     "role": "司令员",
+     "from": "1947-08",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-grp-wjbt",
+   "names": [
+    "韦吉兵团",
+    "苏北兵团"
+   ],
+   "side": "pla",
+   "echelon": "army-group",
+   "lifecycle": [
+    {
+     "date": "1948-03-15",
+     "event": "created",
+     "note": "由第2纵队、第11纵队、第12纵队等组成"
+    },
+    {
+     "date": "1949-02-15",
+     "event": "merged-into",
+     "note": "改编为第三野战军第7兵团"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "韦国清",
+     "role": "司令员",
+     "from": "1948-03",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-grp-xtbt",
+   "names": [
+    "许谭兵团",
+    "山东兵团"
+   ],
+   "side": "pla",
+   "echelon": "army-group",
+   "lifecycle": [
+    {
+     "date": "1947-08-15",
+     "event": "created",
+     "note": "由第7纵队、第9纵队、第13纵队等组成"
+    },
+    {
+     "date": "1949-02-15",
+     "event": "merged-into",
+     "note": "改编为第三野战军第7兵团"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "许世友",
+     "role": "司令员",
+     "from": "1947-08",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-jq-jcj",
+   "names": [
+    "晋察冀军区",
+    "八路军晋察冀军区",
+    "晋察冀野战军（军区所属）"
+   ],
+   "side": "pla",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1937-11-07",
+     "event": "created",
+     "note": "八路军晋察冀军区成立"
+    },
+    {
+     "date": "1948-05-09",
+     "event": "merged-into",
+     "note": "与晋冀鲁豫军区合并为华北军区"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "聂荣臻",
+     "role": "司令员",
+     "from": "1937-11",
+     "to": "1948-05"
+    }
+   ]
+  },
+  {
+   "id": "pla-jq-jjly",
+   "names": [
+    "晋冀鲁豫军区"
+   ],
+   "side": "pla",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1945-08-20",
+     "event": "created",
+     "note": "中共中央决定成立晋冀鲁豫军区"
+    },
+    {
+     "date": "1948-05-09",
+     "event": "merged-into",
+     "note": "与晋察冀军区合并为华北军区"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "刘伯承",
+     "role": "司令员",
+     "from": "1945-08",
+     "to": "1948-05"
+    }
+   ]
+  },
+  {
+   "id": "pla-jq-sd",
+   "names": [
+    "山东军区"
+   ],
+   "side": "pla",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1945-08-15",
+     "event": "created",
+     "note": "山东军区重建（日期约）"
+    },
+    {
+     "date": "1947-01-21",
+     "event": "merged-into",
+     "note": "并入华东军区"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "罗荣桓",
+     "role": "司令员",
+     "from": "1945-08",
+     "to": "1945-10"
+    },
+    {
+     "name": "陈毅",
+     "role": "司令员",
+     "from": "1945-10",
+     "to": "1947-01"
+    }
+   ]
+  },
+  {
+   "id": "pla-jq-hd",
+   "names": [
+    "华东军区"
+   ],
+   "side": "pla",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1947-01-21",
+     "event": "created",
+     "note": "由山东军区与华中军区合并成立"
+    },
+    {
+     "date": "1955-02-11",
+     "event": "disbanded",
+     "note": "撤销，改设为南京军区等（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陈毅",
+     "role": "司令员",
+     "from": "1947-01",
+     "to": "1955-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-jq-zy1945",
+   "names": [
+    "中原军区（1945-1946）",
+    "中原军区（李先念部）"
+   ],
+   "side": "pla",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1945-10-30",
+     "event": "created",
+     "note": "中原军区成立"
+    },
+    {
+     "date": "1946-07-15",
+     "event": "disbanded",
+     "note": "中原突围后撤销（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "李先念",
+     "role": "司令员",
+     "from": "1945-10",
+     "to": "1946-07"
+    }
+   ]
+  },
+  {
+   "id": "pla-jq-zy1948",
+   "names": [
+    "中原军区（1948重建）",
+    "中原军区（刘伯承部）"
+   ],
+   "side": "pla",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1948-05-09",
+     "event": "created",
+     "note": "中共中央决定重建中原军区"
+    },
+    {
+     "date": "1949-05-12",
+     "event": "disbanded",
+     "note": "改称第四野战军兼华中军区（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "刘伯承",
+     "role": "司令员",
+     "from": "1948-05",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-jq-sgnsj",
+   "names": [
+    "陕甘宁晋绥联防军区",
+    "陕甘宁晋绥边区联防军区"
+   ],
+   "side": "pla",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1948-03-17",
+     "event": "created",
+     "note": "由陕甘宁晋绥联防军改称（日期约）"
+    },
+    {
+     "date": "1949-02-01",
+     "event": "renamed",
+     "note": "改称西北军区"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "贺龙",
+     "role": "司令员",
+     "from": "1948-03",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-jq-xb",
+   "names": [
+    "西北军区"
+   ],
+   "side": "pla",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1949-02-01",
+     "event": "created",
+     "note": "由陕甘宁晋绥联防军区改称"
+    },
+    {
+     "date": "1955-02-11",
+     "event": "disbanded",
+     "note": "撤销（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "贺龙",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": "1949-10"
+    }
+   ]
+  },
+  {
+   "id": "pla-jq-hb",
+   "names": [
+    "华北军区"
+   ],
+   "side": "pla",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1948-05-09",
+     "event": "created",
+     "note": "由晋察冀军区和晋冀鲁豫军区合并成立"
+    },
+    {
+     "date": "1955-02-11",
+     "event": "disbanded",
+     "note": "撤销（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "聂荣臻",
+     "role": "司令员",
+     "from": "1948-05",
+     "to": "1955-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-jq-db",
+   "names": [
+    "东北军区"
+   ],
+   "side": "pla",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1948-01-01",
+     "event": "created",
+     "note": "由东北民主联军改称"
+    },
+    {
+     "date": "1955-02-11",
+     "event": "disbanded",
+     "note": "撤销（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "林彪",
+     "role": "司令员",
+     "from": "1948-01",
+     "to": "1949-08"
+    }
+   ]
+  },
+  {
+   "id": "pla-jq-hz",
+   "names": [
+    "华中军区"
+   ],
+   "side": "pla",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1945-10-25",
+     "event": "created",
+     "note": "华中军区成立（新四军军部兼）"
+    },
+    {
+     "date": "1947-01-21",
+     "event": "merged-into",
+     "note": "与山东军区合并为华东军区"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "张鼎丞",
+     "role": "司令员",
+     "from": "1945-10",
+     "to": "1947-01"
+    }
+   ]
+  },
+  {
+   "id": "pla-jq-th",
+   "names": [
+    "太行军区"
+   ],
+   "side": "pla",
+   "echelon": "army-group",
+   "subordination": "pla-jq-jjlyu"
+  },
+  {
+   "id": "pla-jq-ty",
+   "names": [
+    "太岳军区"
+   ],
+   "side": "pla",
+   "echelon": "army-group",
+   "subordination": "pla-jq-jjlyu"
+  },
+  {
+   "id": "pla-jq-jly",
+   "names": [
+    "冀鲁豫军区"
+   ],
+   "side": "pla",
+   "echelon": "army-group",
+   "subordination": "pla-jq-jjlyu"
+  },
+  {
+   "id": "pla-jq-jz",
+   "names": [
+    "冀中军区"
+   ],
+   "side": "pla",
+   "echelon": "army-group",
+   "subordination": "pla-jq-jcj"
+  },
+  {
+   "id": "pla-jq-jid",
+   "names": [
+    "冀东军区"
+   ],
+   "side": "pla",
+   "echelon": "army-group",
+   "subordination": "pla-jq-jcj"
+  },
+  {
+   "id": "pla-jq-jn",
+   "names": [
+    "冀南军区"
+   ],
+   "side": "pla",
+   "echelon": "army-group",
+   "subordination": "pla-jq-jjlyu"
+  },
+  {
+   "id": "pla-jq-jiaod",
+   "names": [
+    "胶东军区"
+   ],
+   "side": "pla",
+   "echelon": "army-group",
+   "subordination": "pla-jq-sd"
+  },
+  {
+   "id": "pla-jq-bh",
+   "names": [
+    "渤海军区"
+   ],
+   "side": "pla",
+   "echelon": "army-group",
+   "subordination": "pla-jq-sd"
+  },
+  {
+   "id": "pla-jq-lz",
+   "names": [
+    "鲁中军区"
+   ],
+   "side": "pla",
+   "echelon": "army-group",
+   "subordination": "pla-jq-sd"
+  },
+  {
+   "id": "pla-jq-ln",
+   "names": [
+    "鲁南军区"
+   ],
+   "side": "pla",
+   "echelon": "army-group",
+   "subordination": "pla-jq-sd"
+  },
+  {
+   "id": "pla-jq-sb",
+   "names": [
+    "苏北军区"
+   ],
+   "side": "pla",
+   "echelon": "army-group",
+   "subordination": "pla-jq-sd"
+  },
+  {
+   "id": "pla-jq-sz",
+   "names": [
+    "苏中军区"
+   ],
+   "side": "pla",
+   "echelon": "army-group",
+   "subordination": "pla-jq-sd"
+  },
+  {
+   "id": "roc-top-tsb",
+   "names": [
+    "国民党军统帅部",
+    "国防部",
+    "国民政府国防部",
+    "蒋介石"
+   ],
+   "side": "roc",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "created",
+     "note": "国防部成立（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "蒋介石",
+     "role": "最高统帅",
+     "from": "1946-05",
+     "to": "1949-12"
+    }
+   ]
+  },
+  {
+   "id": "roc-top-ljzs",
+   "names": [
+    "陆军总司令部",
+    "国民党陆军总司令部",
+    "国民政府陆军总司令部"
+   ],
+   "side": "roc",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1946-06-01",
+     "event": "created",
+     "note": "陆军总司令部成立（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "顾祝同",
+     "role": "总司令",
+     "from": "1946-06",
+     "to": "1948-05"
+    }
+   ]
+  },
+  {
+   "id": "roc-top-xasj",
+   "names": [
+    "西安绥靖公署",
+    "西安绥署",
+    "胡宗南集团",
+    "胡宗南部"
+   ],
+   "side": "roc",
+   "echelon": "army-group",
+   "lifecycle": [
+    {
+     "date": "1946-01-15",
+     "event": "created",
+     "note": "西安绥靖公署成立（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "胡宗南",
+     "role": "主任",
+     "from": "1946-01",
+     "to": "1949-12"
+    }
+   ]
+  },
+  {
+   "id": "roc-top-hzjc",
+   "names": [
+    "武汉行辕",
+    "华中剿匪总司令部",
+    "华中剿总",
+    "白崇禧集团"
+   ],
+   "side": "roc",
+   "echelon": "army-group",
+   "lifecycle": [
+    {
+     "date": "1946-03-15",
+     "event": "created",
+     "note": "武汉行辕成立（日期约）"
+    },
+    {
+     "date": "1948-06-15",
+     "event": "renamed",
+     "note": "改为华中剿匪总司令部（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "白崇禧",
+     "role": "主任/总司令",
+     "from": "1946-03",
+     "to": "1949-12"
+    }
+   ]
+  },
+  {
+   "id": "roc-top-zzsj",
+   "names": [
+    "郑州绥靖公署",
+    "郑州绥署"
+   ],
+   "side": "roc",
+   "echelon": "army-group",
+   "lifecycle": [
+    {
+     "date": "1946-06-15",
+     "event": "created",
+     "note": "郑州绥靖公署成立（日期约）"
+    },
+    {
+     "date": "1948-06-15",
+     "event": "disbanded",
+     "note": "撤销，改为徐州剿总（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "刘峙",
+     "role": "主任",
+     "from": "1946-06",
+     "to": "1948-06"
+    }
+   ]
+  },
+  {
+   "id": "roc-top-qzsj",
+   "names": [
+    "衢州绥靖公署",
+    "衢州绥署"
+   ],
+   "side": "roc",
+   "echelon": "army-group",
+   "lifecycle": [
+    {
+     "date": "1946-01-15",
+     "event": "created",
+     "note": "衢州绥靖公署成立（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "余汉谋",
+     "role": "主任",
+     "from": "1946-01",
+     "to": "1949-12"
+    }
+   ]
+  },
+  {
+   "id": "roc-top-dncz",
+   "names": [
+    "东南军政长官公署"
+   ],
+   "side": "roc",
+   "echelon": "army-group",
+   "lifecycle": [
+    {
+     "date": "1949-01-29",
+     "event": "created",
+     "note": "东南军政长官公署成立"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陈诚",
+     "role": "长官",
+     "from": "1949-01",
+     "to": "1949-12"
+    }
+   ]
+  },
+  {
+   "id": "roc-top-xbcz",
+   "names": [
+    "西北军政长官公署"
+   ],
+   "side": "roc",
+   "echelon": "army-group",
+   "lifecycle": [
+    {
+     "date": "1948-08-15",
+     "event": "created",
+     "note": "西北军政长官公署成立（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "张治中",
+     "role": "长官",
+     "from": "1948-08",
+     "to": "1949-12"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb1s",
+   "names": [
+    "整编第1师",
+    "国民党整编第1师",
+    "第1军（1948年恢复）"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第1军整编（日期约）"
+    },
+    {
+     "date": "1948-09-15",
+     "event": "renamed",
+     "note": "恢复第1军番号（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "罗列",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1948-09"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb3s",
+   "names": [
+    "整编第3师",
+    "国民党整编第3师",
+    "第3军（1948年恢复）"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第3军整编（日期约）"
+    },
+    {
+     "date": "1947-12-15",
+     "event": "destroyed",
+     "note": "确山战役被歼（日期约）"
+    },
+    {
+     "date": "1948-01-15",
+     "event": "created",
+     "note": "重建后恢复第3军（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "赵锡田",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1946-09"
+    },
+    {
+     "name": "李铁军",
+     "role": "师长",
+     "from": "1946-09",
+     "to": "1947-12"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb5s",
+   "names": [
+    "整编第5师",
+    "国民党整编第5师",
+    "第5军（1948年恢复）"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第5军整编（日期约）"
+    },
+    {
+     "date": "1948-09-15",
+     "event": "renamed",
+     "note": "恢复第5军番号（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "邱清泉",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1948-09"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb11s",
+   "names": [
+    "整编第11师",
+    "国民党整编第11师",
+    "第18军（1948年恢复）"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第18军整编（日期约）"
+    },
+    {
+     "date": "1948-09-15",
+     "event": "renamed",
+     "note": "恢复第18军番号（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "胡琏",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1948-09"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb25s",
+   "names": [
+    "整编第25师",
+    "国民党整编第25师",
+    "第25军（1948年恢复）"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第25军整编（日期约）"
+    },
+    {
+     "date": "1948-09-15",
+     "event": "renamed",
+     "note": "恢复第25军番号（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "黄百韬",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1948-09"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb1j",
+   "names": [
+    "整编第1军",
+    "国民党整编第1军"
+   ],
+   "side": "roc",
+   "echelon": "army-group",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "created",
+     "note": "组建（日期约）"
+    },
+    {
+     "date": "1947-03-15",
+     "event": "disbanded",
+     "note": "改编为西安绥靖公署（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "胡宗南",
+     "role": "军长",
+     "from": "1946-05",
+     "to": "1947-03"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb5j",
+   "names": [
+    "整编第5军",
+    "国民党整编第5军"
+   ],
+   "side": "roc",
+   "echelon": "army-group",
+   "lifecycle": [
+    {
+     "date": "1947-05-15",
+     "event": "created",
+     "note": "组建（日期约）"
+    },
+    {
+     "date": "1948-09-15",
+     "event": "disbanded",
+     "note": "恢复军番号后撤销（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "邱清泉",
+     "role": "军长",
+     "from": "1947-05",
+     "to": "1948-09"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb51s",
+   "names": [
+    "整编第51师",
+    "国民党整编第51师",
+    "国民党军整编第51师",
+    "第51军（1948年恢复）"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第51军整编（日期约）"
+    },
+    {
+     "date": "1947-01-20",
+     "event": "destroyed",
+     "note": "鲁南战役被歼，周毓英被俘"
+    },
+    {
+     "date": "1947-05-15",
+     "event": "created",
+     "note": "重建（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "周毓英",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1947-01"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb57s",
+   "names": [
+    "整编第57师",
+    "国民党整编第57师",
+    "国民党军整编第57师"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第57军整编（日期约）"
+    },
+    {
+     "date": "1947-09-09",
+     "event": "destroyed",
+     "note": "沙土集战役被全歼，段霖茂被俘"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "段霖茂",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1947-09"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb58s",
+   "names": [
+    "整编第58师",
+    "国民党整编第58师",
+    "国民党军整编第58师"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第58军整编（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "鲁道源",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1948-09"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb64s",
+   "names": [
+    "整编第64师",
+    "国民党整编第64师",
+    "国民党军整编第64师",
+    "第64军（1948年恢复）"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第64军整编（日期约）"
+    },
+    {
+     "date": "1948-09-24",
+     "event": "destroyed",
+     "note": "济南战役被全歼"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "黄国梁",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1948-09"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb65s",
+   "names": [
+    "整编第65师",
+    "国民党整编第65师",
+    "国民党军整编第65师",
+    "第65军（1948年恢复）"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第65军整编（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "李振",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1948-09"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb66s",
+   "names": [
+    "整编第66师",
+    "国民党整编第66师",
+    "国民党军整编第66师",
+    "第66军（1948年恢复）"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第66军整编（日期约）"
+    },
+    {
+     "date": "1947-07-22",
+     "event": "destroyed",
+     "note": "羊山集战役被全歼，宋瑞珂被俘"
+    },
+    {
+     "date": "1947-09-15",
+     "event": "created",
+     "note": "重建（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "宋瑞珂",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1947-07"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb69s",
+   "names": [
+    "整编第69师",
+    "国民党整编第69师",
+    "国民党军整编第69师"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第69军整编（日期约）"
+    },
+    {
+     "date": "1946-12-19",
+     "event": "destroyed",
+     "note": "宿北战役被全歼，戴之奇自杀"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "戴之奇",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1946-12"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb72s",
+   "names": [
+    "整编第72师",
+    "国民党整编第72师",
+    "国民党军整编第72师",
+    "第72军（1948年恢复）"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第72军整编（日期约）"
+    },
+    {
+     "date": "1947-04-26",
+     "event": "destroyed",
+     "note": "泰蒙战役被全歼，杨文瑔被俘"
+    },
+    {
+     "date": "1947-06-15",
+     "event": "created",
+     "note": "重建（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "杨文瑔",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1947-04"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb74s",
+   "names": [
+    "整编第74师",
+    "国民党整编第74师",
+    "国民党军整编第74师",
+    "第74军（1948年恢复）"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第74军整编（日期约）"
+    },
+    {
+     "date": "1947-05-16",
+     "event": "destroyed",
+     "note": "孟良崮战役被全歼，张灵甫毙命"
+    },
+    {
+     "date": "1947-09-15",
+     "event": "created",
+     "note": "重建（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "张灵甫",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1947-05"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb75s",
+   "names": [
+    "整编第75师",
+    "国民党整编第75师",
+    "国民党军整编第75师",
+    "第75军（1948年恢复）"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第75军整编（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "沈澄年",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1948-07"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb76s",
+   "names": [
+    "整编第76师",
+    "国民党整编第76师",
+    "国民党军整编第76师",
+    "第76军（1948年恢复）"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第76军整编（日期约）"
+    },
+    {
+     "date": "1947-08-20",
+     "event": "destroyed",
+     "note": "沙家店战役被全歼，廖昂被俘"
+    },
+    {
+     "date": "1947-10-15",
+     "event": "created",
+     "note": "重建（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "廖昂",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1947-08"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb83s",
+   "names": [
+    "整编第83师",
+    "国民党整编第83师",
+    "国民党军整编第83师",
+    "第83军（1948年恢复）"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第100军整编（日期约）"
+    },
+    {
+     "date": "1948-06-15",
+     "event": "renamed",
+     "note": "恢复第100军番号（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "李天霞",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1947-05"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb85s",
+   "names": [
+    "整编第85师",
+    "国民党整编第85师",
+    "国民党军整编第85师",
+    "第85军（1948年恢复）"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第85军整编（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "吴绍周",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1948-09"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb88s",
+   "names": [
+    "整编第88师",
+    "国民党整编第88师",
+    "国民党军整编第88师",
+    "第88军（1948年恢复）"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1946-05-15",
+     "event": "renamed",
+     "note": "由第88军整编（日期约）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "方先觉",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1947-09"
+    }
+   ]
+  },
+  {
+   "id": "roc-zb18s",
+   "names": [
+    "国民党第18军",
+    "国民党军第18军"
+   ],
+   "side": "roc",
+   "echelon": "corps",
+   "lifecycle": [
+    {
+     "date": "1930-08-15",
+     "event": "created",
+     "note": "由第11师扩编（日期约）"
+    },
+    {
+     "date": "1948-12-15",
+     "event": "destroyed",
+     "note": "淮海战役被全歼（双堆集）"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "胡琏",
+     "role": "军长",
+     "from": "1946-05",
+     "to": "1948-11"
+    }
+   ]
   }
  ]
 }

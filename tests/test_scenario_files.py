@@ -133,6 +133,22 @@ def test_events_are_valid_and_reference_real_units(scenario):
             assert uid in unit_ids, f"event {e['id']} references unknown unit {uid}"
 
 
+def test_places_control_sequences(scenario):
+    _, s = scenario
+    start, end = iso(s["period"]["start"]), iso(s["period"]["end"])
+    side_ids = {x["id"] for x in s["sides"]}
+    for pl in s.get("places", []):
+        assert pl["name"] and valid_pos(pl["pos"])
+        assert pl["control"], f"place {pl['name']} has empty control history"
+        last = None
+        for c in pl["control"]:
+            assert c["side"] in side_ids
+            lo, hi = drange(c["date"])
+            assert start <= lo and hi <= end
+            assert last is None or lo >= last, f"place {pl['name']} control not ordered"
+            last = lo
+
+
 def test_phases_cover_valid_ranges(scenario):
     _, s = scenario
     start, end = iso(s["period"]["start"]), iso(s["period"]["end"])
