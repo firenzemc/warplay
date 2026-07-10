@@ -44,6 +44,7 @@ def list_scenarios():
             "titleEn": s.get("titleEn"),
             "period": s["period"],
             "summary": s["summary"],
+            "map": s.get("map"),
         }
         for s in sorted(load_scenarios().values(), key=lambda s: s["period"]["start"])
     ]

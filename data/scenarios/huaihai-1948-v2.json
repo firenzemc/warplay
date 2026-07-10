@@ -403,7 +403,15 @@
     }
    ],
    "registryId": "pla-hd-hq",
-   "commander": "陈毅（司令员）"
+   "commander": "陈毅（司令员）",
+   "commanders": [
+    {
+     "name": "陈毅",
+     "role": "司令员",
+     "from": "1947-03",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-zy-hq",
@@ -739,7 +747,13 @@
     }
    ],
    "registryId": "pla-zy-hq",
-   "commander": "刘伯承（司令员）"
+   "commander": "刘伯承（司令员）",
+   "commanders": [
+    {
+     "name": "刘伯承",
+     "role": "司令员"
+    }
+   ]
   },
   {
    "id": "roc-hh-12bt",
@@ -944,6 +958,12 @@
    ],
    "registryId": "roc-hh-12bt",
    "commander": "黄维（司令官）",
+   "commanders": [
+    {
+     "name": "黄维",
+     "role": "司令官"
+    }
+   ],
    "fate": {
     "date": "1948-12-15",
     "type": "destroyed",
@@ -1053,6 +1073,12 @@
    ],
    "registryId": "roc-hh-16bt",
    "commander": "孙元良（司令官）",
+   "commanders": [
+    {
+     "name": "孙元良",
+     "role": "司令官"
+    }
+   ],
    "fate": {
     "date": "1948-12-06",
     "type": "destroyed",
@@ -1146,6 +1172,12 @@
    ],
    "registryId": "roc-hh-7bt",
    "commander": "黄百韬（司令官）",
+   "commanders": [
+    {
+     "name": "黄百韬",
+     "role": "司令官"
+    }
+   ],
    "fate": {
     "date": "1948-11-22",
     "type": "destroyed",
@@ -1255,6 +1287,12 @@
    ],
    "registryId": "roc-hh-13bt",
    "commander": "李弥（司令官）",
+   "commanders": [
+    {
+     "name": "李弥",
+     "role": "司令官"
+    }
+   ],
    "fate": {
     "date": "1949-01-10",
     "type": "destroyed",
@@ -1355,7 +1393,15 @@
     }
    ],
    "registryId": "pla-hd-6z",
-   "commander": "王必成（司令员）"
+   "commander": "王必成（司令员）",
+   "commanders": [
+    {
+     "name": "王必成",
+     "role": "司令员",
+     "from": "1947-01",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "roc-xz-hq",
@@ -1447,7 +1493,15 @@
     }
    ],
    "registryId": "roc-xz-hq",
-   "commander": "刘峙（总司令）"
+   "commander": "刘峙（总司令）",
+   "commanders": [
+    {
+     "name": "刘峙",
+     "role": "总司令",
+     "from": "1948-06",
+     "to": "1949-01"
+    }
+   ]
   },
   {
    "id": "pla-hd-13z",
@@ -1539,7 +1593,15 @@
     }
    ],
    "registryId": "pla-hd-13z",
-   "commander": "周志坚（司令员）"
+   "commander": "周志坚（司令员）",
+   "commanders": [
+    {
+     "name": "周志坚",
+     "role": "司令员",
+     "from": "1947-02",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-hd-1z",
@@ -1631,7 +1693,15 @@
     }
    ],
    "registryId": "pla-hd-1z",
-   "commander": "叶飞（司令员）"
+   "commander": "叶飞（司令员）",
+   "commanders": [
+    {
+     "name": "叶飞",
+     "role": "司令员",
+     "from": "1947-01",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-hd-7z",
@@ -1719,7 +1789,15 @@
     }
    ],
    "registryId": "pla-hd-7z",
-   "commander": "成钧（司令员）"
+   "commander": "成钧（司令员）",
+   "commanders": [
+    {
+     "name": "成钧",
+     "role": "司令员",
+     "from": "1947-01",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-hd-8z",
@@ -1807,7 +1885,15 @@
     }
    ],
    "registryId": "pla-hd-8z",
-   "commander": "王建安（司令员）"
+   "commander": "王建安（司令员）",
+   "commanders": [
+    {
+     "name": "王建安",
+     "role": "司令员",
+     "from": "1947-02",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "r-国民党第63军",
@@ -1947,6 +2033,12 @@
    ],
    "registryId": "roc-hh-2bt",
    "commander": "邱清泉（司令官）",
+   "commanders": [
+    {
+     "name": "邱清泉",
+     "role": "司令官"
+    }
+   ],
    "fate": {
     "date": "1949-01-10",
     "type": "destroyed",
@@ -2031,7 +2123,15 @@
     }
    ],
    "registryId": "pla-hd-11z",
-   "commander": "管文蔚（司令员）"
+   "commander": "管文蔚（司令员）",
+   "commanders": [
+    {
+     "name": "管文蔚",
+     "role": "司令员",
+     "from": "1947-02",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-hd-3z",
@@ -2107,7 +2207,15 @@
     }
    ],
    "registryId": "pla-hd-3z",
-   "commander": "孙继先（司令员）"
+   "commander": "孙继先（司令员）",
+   "commanders": [
+    {
+     "name": "孙继先",
+     "role": "司令员",
+     "from": "1948-03",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-hd-4z",
@@ -2171,7 +2279,15 @@
     }
    ],
    "registryId": "pla-hd-4z",
-   "commander": "陶勇（司令员）"
+   "commander": "陶勇（司令员）",
+   "commanders": [
+    {
+     "name": "陶勇",
+     "role": "司令员",
+     "from": "1947-01",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-hd-9z",
@@ -2223,7 +2339,15 @@
     }
    ],
    "registryId": "pla-hd-9z",
-   "commander": "许世友（司令员）"
+   "commander": "许世友（司令员）",
+   "commanders": [
+    {
+     "name": "许世友",
+     "role": "司令员",
+     "from": "1947-02",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "roc-hh-8bt",
@@ -2288,6 +2412,12 @@
    ],
    "registryId": "roc-hh-8bt",
    "commander": "刘汝明（司令官）",
+   "commanders": [
+    {
+     "name": "刘汝明",
+     "role": "司令官"
+    }
+   ],
    "origin": {
     "date": "1948-11-11",
     "type": "created",
@@ -2340,7 +2470,15 @@
     }
    ],
    "registryId": "pla-hd-10z",
-   "commander": "宋时轮（司令员）"
+   "commander": "宋时轮（司令员）",
+   "commanders": [
+    {
+     "name": "宋时轮",
+     "role": "司令员",
+     "from": "1947-02",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-hd-subei-bt",
@@ -2388,7 +2526,15 @@
     }
    ],
    "registryId": "pla-hd-subei-bt",
-   "commander": "韦国清（司令员）"
+   "commander": "韦国清（司令员）",
+   "commanders": [
+    {
+     "name": "韦国清",
+     "role": "司令员",
+     "from": "1948-01",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-zy-11col",
@@ -2456,7 +2602,15 @@
     }
    ],
    "registryId": "pla-zy-11col",
-   "commander": "王秉璋（司令员）"
+   "commander": "王秉璋（司令员）",
+   "commanders": [
+    {
+     "name": "王秉璋",
+     "role": "司令员",
+     "from": "1947-07",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "r-第四纵队",
@@ -2563,6 +2717,12 @@
    ],
    "registryId": "pla-zy-4z",
    "commander": "陈赓（司令员）",
+   "commanders": [
+    {
+     "name": "陈赓",
+     "role": "司令员"
+    }
+   ],
    "origin": {
     "date": "1948-11-10",
     "type": "created",
@@ -2670,6 +2830,12 @@
    ],
    "registryId": "roc-hh-6bt",
    "commander": "李延年（司令官）",
+   "commanders": [
+    {
+     "name": "李延年",
+     "role": "司令官"
+    }
+   ],
    "origin": {
     "date": "1948-11-11",
     "type": "created",

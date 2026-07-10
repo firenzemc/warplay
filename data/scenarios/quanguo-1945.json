@@ -428,6 +428,14 @@
    ],
    "registryId": "pla-hd-hq",
    "commander": "陈毅（司令员）",
+   "commanders": [
+    {
+     "name": "陈毅",
+     "role": "司令员",
+     "from": "1947-03",
+     "to": "1949-02"
+    }
+   ],
    "fate": {
     "date": "1949-01-11",
     "type": "destroyed",
@@ -813,6 +821,20 @@
    ],
    "registryId": "pla-nena-hq",
    "commander": "林彪（司令员）、罗荣桓（政委）",
+   "commanders": [
+    {
+     "name": "林彪",
+     "role": "司令员",
+     "from": "1945-10",
+     "to": "1949-03"
+    },
+    {
+     "name": "罗荣桓",
+     "role": "政委",
+     "from": "1946-06",
+     "to": "1949-03"
+    }
+   ],
    "origin": {
     "date": "1945-10-31",
     "type": "created",
@@ -1201,7 +1223,13 @@
     }
    ],
    "registryId": "pla-zy-hq",
-   "commander": "刘伯承（司令员）"
+   "commander": "刘伯承（司令员）",
+   "commanders": [
+    {
+     "name": "刘伯承",
+     "role": "司令员"
+    }
+   ]
   },
   {
    "id": "pla-xb-hq",
@@ -1602,6 +1630,26 @@
    ],
    "registryId": "pla-xb-hq",
    "commander": "彭德怀（司令员兼政治委员）、张宗逊（副司令员）、赵寿山（副司令员）",
+   "commanders": [
+    {
+     "name": "彭德怀",
+     "role": "司令员兼政治委员",
+     "from": "1947-03",
+     "to": "1950-04"
+    },
+    {
+     "name": "张宗逊",
+     "role": "副司令员",
+     "from": "1947-03",
+     "to": "1950-04"
+    },
+    {
+     "name": "赵寿山",
+     "role": "副司令员",
+     "from": "1947-07",
+     "to": "1950-04"
+    }
+   ],
    "fate": {
     "date": "1950-04-15",
     "type": "disbanded",
@@ -2007,6 +2055,14 @@
    ],
    "registryId": "pla-grp-jcjlyj",
    "commander": "杨得志（司令员）",
+   "commanders": [
+    {
+     "name": "杨得志",
+     "role": "司令员",
+     "from": "1947-06",
+     "to": "1948-05"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1946-09-01",
@@ -2410,7 +2466,15 @@
     }
    ],
    "registryId": "pla-jq-jjly",
-   "commander": "刘伯承（司令员）"
+   "commander": "刘伯承（司令员）",
+   "commanders": [
+    {
+     "name": "刘伯承",
+     "role": "司令员",
+     "from": "1945-08",
+     "to": "1948-05"
+    }
+   ]
   },
   {
    "id": "pla-jq-sd",
@@ -2819,6 +2883,20 @@
    ],
    "registryId": "pla-jq-sd",
    "commander": "罗荣桓（司令员）、陈毅（司令员）",
+   "commanders": [
+    {
+     "name": "罗荣桓",
+     "role": "司令员",
+     "from": "1945-08",
+     "to": "1945-10"
+    },
+    {
+     "name": "陈毅",
+     "role": "司令员",
+     "from": "1945-10",
+     "to": "1947-01"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1945-08-09",
@@ -3219,6 +3297,21 @@
    ],
    "registryId": "pla-nena-4z",
    "commander": "吴克华（司令员）、吴克华（司令员）",
+   "commanders": [
+    {
+     "name": "吴克华",
+     "role": "司令员",
+     "from": "1946-02",
+     "to": "1948-03"
+    },
+    {
+     "name": "吴克华",
+     "role": "司令员",
+     "from": "1948-08",
+     "to": "1948-11",
+     "note": "胡奇才1948年3-8月代理"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1946-02-01",
@@ -3611,6 +3704,14 @@
    ],
    "registryId": "pla-grp-cxjt",
    "commander": "陈赓（司令员）",
+   "commanders": [
+    {
+     "name": "陈赓",
+     "role": "司令员",
+     "from": "1947-07",
+     "to": "1948-05"
+    }
+   ],
    "origin": {
     "date": "1947-07-27",
     "type": "created",
@@ -4003,7 +4104,15 @@
     }
    ],
    "registryId": "pla-hd-10z",
-   "commander": "宋时轮（司令员）"
+   "commander": "宋时轮（司令员）",
+   "commanders": [
+    {
+     "name": "宋时轮",
+     "role": "司令员",
+     "from": "1947-02",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "roc-top-xasj",
@@ -4439,7 +4548,15 @@
     }
    ],
    "registryId": "roc-top-xasj",
-   "commander": "胡宗南（主任）"
+   "commander": "胡宗南（主任）",
+   "commanders": [
+    {
+     "name": "胡宗南",
+     "role": "主任",
+     "from": "1946-01",
+     "to": "1949-12"
+    }
+   ]
   },
   {
    "id": "pla-jq-jcj",
@@ -4859,7 +4976,15 @@
     }
    ],
    "registryId": "pla-jq-jcj",
-   "commander": "聂荣臻（司令员）"
+   "commander": "聂荣臻（司令员）",
+   "commanders": [
+    {
+     "name": "聂荣臻",
+     "role": "司令员",
+     "from": "1937-11",
+     "to": "1948-05"
+    }
+   ]
   },
   {
    "id": "pla-hd-9z",
@@ -5248,6 +5373,14 @@
    ],
    "registryId": "pla-hd-9z",
    "commander": "许世友（司令员）",
+   "commanders": [
+    {
+     "name": "许世友",
+     "role": "司令员",
+     "from": "1947-02",
+     "to": "1949-02"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1947-01-21",
@@ -5668,6 +5801,14 @@
    ],
    "registryId": "pla-grp-hzlyj",
    "commander": "粟裕（司令员）",
+   "commanders": [
+    {
+     "name": "粟裕",
+     "role": "司令员",
+     "from": "1946-05",
+     "to": "1947-01"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1945-11-01",
@@ -6064,6 +6205,14 @@
    ],
    "registryId": "pla-hd-8z",
    "commander": "王建安（司令员）",
+   "commanders": [
+    {
+     "name": "王建安",
+     "role": "司令员",
+     "from": "1947-02",
+     "to": "1949-02"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1947-01-21",
@@ -6811,6 +6960,14 @@
    ],
    "registryId": "pla-grp-sdlyj",
    "commander": "陈毅（司令员）",
+   "commanders": [
+    {
+     "name": "陈毅",
+     "role": "司令员",
+     "from": "1946-01",
+     "to": "1947-01"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1945-10-01",
@@ -7194,7 +7351,21 @@
     }
    ],
    "registryId": "pla-hd-3z",
-   "commander": "何以祥（司令员）、孙继先（司令员）"
+   "commander": "何以祥（司令员）、孙继先（司令员）",
+   "commanders": [
+    {
+     "name": "何以祥",
+     "role": "司令员",
+     "from": "1947-01",
+     "to": "1948-03"
+    },
+    {
+     "name": "孙继先",
+     "role": "司令员",
+     "from": "1948-03",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-jq-th",
@@ -7942,6 +8113,26 @@
    ],
    "registryId": "pla-nena-3z",
    "commander": "程世才（司令员）、曾克林（司令员）、韩先楚（司令员）",
+   "commanders": [
+    {
+     "name": "程世才",
+     "role": "司令员",
+     "from": "1946-01",
+     "to": "1946-08"
+    },
+    {
+     "name": "曾克林",
+     "role": "司令员",
+     "from": "1946-08",
+     "to": "1947-09"
+    },
+    {
+     "name": "韩先楚",
+     "role": "司令员",
+     "from": "1947-09",
+     "to": "1948-11"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1946-01-01",
@@ -8330,6 +8521,14 @@
    ],
    "registryId": "pla-hd-7z",
    "commander": "成钧（司令员）",
+   "commanders": [
+    {
+     "name": "成钧",
+     "role": "司令员",
+     "from": "1947-01",
+     "to": "1949-02"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1947-02-17",
@@ -9121,6 +9320,12 @@
    ],
    "registryId": "pla-zy-4z",
    "commander": "陈赓（司令员）",
+   "commanders": [
+    {
+     "name": "陈赓",
+     "role": "司令员"
+    }
+   ],
    "origin": {
     "date": "1946-07-03",
     "type": "created",
@@ -9274,6 +9479,23 @@
    ],
    "registryId": "org-cmc",
    "commander": "毛泽东（主席）、周恩来（副主席）、朱德（总司令）",
+   "commanders": [
+    {
+     "name": "毛泽东",
+     "role": "主席",
+     "from": "1945-08"
+    },
+    {
+     "name": "周恩来",
+     "role": "副主席",
+     "from": "1945-08"
+    },
+    {
+     "name": "朱德",
+     "role": "总司令",
+     "from": "1945-08"
+    }
+   ],
    "origin": {
     "date": "1945-08-20",
     "type": "created",
@@ -9548,6 +9770,12 @@
    ],
    "registryId": "roc-hh-12bt",
    "commander": "黄维（司令官）",
+   "commanders": [
+    {
+     "name": "黄维",
+     "role": "司令官"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1948-09-01",
@@ -9904,7 +10132,15 @@
     }
    ],
    "registryId": "pla-hd-6z",
-   "commander": "王必成（司令员）"
+   "commander": "王必成（司令员）",
+   "commanders": [
+    {
+     "name": "王必成",
+     "role": "司令员",
+     "from": "1947-01",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-hd-13z",
@@ -10209,6 +10445,14 @@
    ],
    "registryId": "pla-hd-13z",
    "commander": "周志坚（司令员）",
+   "commanders": [
+    {
+     "name": "周志坚",
+     "role": "司令员",
+     "from": "1947-02",
+     "to": "1949-02"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1947-09-01",
@@ -10568,7 +10812,21 @@
     }
    ],
    "registryId": "pla-nena-6z",
-   "commander": "陈光（司令员）、洪学智（司令员）"
+   "commander": "陈光（司令员）、洪学智（司令员）",
+   "commanders": [
+    {
+     "name": "陈光",
+     "role": "司令员",
+     "from": "1946-10",
+     "to": "1947-08"
+    },
+    {
+     "name": "洪学智",
+     "role": "司令员",
+     "from": "1947-08",
+     "to": "1948-11"
+    }
+   ]
   },
   {
    "id": "roc-zb74s",
@@ -10817,6 +11075,14 @@
    ],
    "registryId": "roc-zb74s",
    "commander": "张灵甫（师长）",
+   "commanders": [
+    {
+     "name": "张灵甫",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1947-05"
+    }
+   ],
    "origin": {
     "date": "1946-03-18",
     "type": "created",
@@ -11134,7 +11400,15 @@
     }
    ],
    "registryId": "pla-hd-1z",
-   "commander": "叶飞（司令员）"
+   "commander": "叶飞（司令员）",
+   "commanders": [
+    {
+     "name": "叶飞",
+     "role": "司令员",
+     "from": "1947-01",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-jq-hb",
@@ -11411,6 +11685,14 @@
    ],
    "registryId": "pla-jq-hb",
    "commander": "聂荣臻（司令员）",
+   "commanders": [
+    {
+     "name": "聂荣臻",
+     "role": "司令员",
+     "from": "1948-05",
+     "to": "1955-02"
+    }
+   ],
    "origin": {
     "date": "1948-05-09",
     "type": "created",
@@ -11731,7 +12013,21 @@
     }
    ],
    "registryId": "pla-nena-1z",
-   "commander": "万毅（司令员）、李天佑（司令员）"
+   "commander": "万毅（司令员）、李天佑（司令员）",
+   "commanders": [
+    {
+     "name": "万毅",
+     "role": "司令员",
+     "from": "1946-08",
+     "to": "1947-05"
+    },
+    {
+     "name": "李天佑",
+     "role": "司令员",
+     "from": "1947-05",
+     "to": "1948-11"
+    }
+   ]
   },
   {
    "id": "pla-hbjq-2bt",
@@ -11987,7 +12283,21 @@
     }
    ],
    "registryId": "pla-hbjq-2bt",
-   "commander": "杨得志（司令员）、罗瑞卿（第一政治委员）、杨成武（第二政治委员）"
+   "commander": "杨得志（司令员）、罗瑞卿（第一政治委员）、杨成武（第二政治委员）",
+   "commanders": [
+    {
+     "name": "杨得志",
+     "role": "司令员"
+    },
+    {
+     "name": "罗瑞卿",
+     "role": "第一政治委员"
+    },
+    {
+     "name": "杨成武",
+     "role": "第二政治委员"
+    }
+   ]
   },
   {
    "id": "roc-hh-16bt",
@@ -12208,6 +12518,12 @@
    ],
    "registryId": "roc-hh-16bt",
    "commander": "孙元良（司令官）",
+   "commanders": [
+    {
+     "name": "孙元良",
+     "role": "司令官"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1948-01-01",
@@ -12512,7 +12828,15 @@
     }
    ],
    "registryId": "pla-hd-11z",
-   "commander": "管文蔚（司令员）"
+   "commander": "管文蔚（司令员）",
+   "commanders": [
+    {
+     "name": "管文蔚",
+     "role": "司令员",
+     "from": "1947-02",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-hd-4z",
@@ -12741,6 +13065,14 @@
    ],
    "registryId": "pla-hd-4z",
    "commander": "陶勇（司令员）",
+   "commanders": [
+    {
+     "name": "陶勇",
+     "role": "司令员",
+     "from": "1947-01",
+     "to": "1949-02"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1947-02-17",
@@ -12992,7 +13324,13 @@
     }
    ],
    "registryId": "pla-zy-6z",
-   "commander": "王近山（司令员）"
+   "commander": "王近山（司令员）",
+   "commanders": [
+    {
+     "name": "王近山",
+     "role": "司令员"
+    }
+   ]
   },
   {
    "id": "pla-jq-hd",
@@ -13137,6 +13475,14 @@
    ],
    "registryId": "pla-jq-hd",
    "commander": "陈毅（司令员）",
+   "commanders": [
+    {
+     "name": "陈毅",
+     "role": "司令员",
+     "from": "1947-01",
+     "to": "1955-02"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1947-01-21",
@@ -13372,7 +13718,21 @@
     }
    ],
    "registryId": "pla-hd-2z",
-   "commander": "韦国清（司令员）、滕海清（司令员）"
+   "commander": "韦国清（司令员）、滕海清（司令员）",
+   "commanders": [
+    {
+     "name": "韦国清",
+     "role": "司令员",
+     "from": "1947-01",
+     "to": "1948-01"
+    },
+    {
+     "name": "滕海清",
+     "role": "司令员",
+     "from": "1948-01",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-nena-10z",
@@ -13560,7 +13920,15 @@
     }
    ],
    "registryId": "pla-nena-10z",
-   "commander": "梁兴初（司令员）"
+   "commander": "梁兴初（司令员）",
+   "commanders": [
+    {
+     "name": "梁兴初",
+     "role": "司令员",
+     "from": "1947-09",
+     "to": "1948-11"
+    }
+   ]
   },
   {
    "id": "pla-nena-8z",
@@ -13785,6 +14153,20 @@
    ],
    "registryId": "pla-nena-8z",
    "commander": "黄永胜（司令员）、段苏权（司令员）",
+   "commanders": [
+    {
+     "name": "黄永胜",
+     "role": "司令员",
+     "from": "1947-08",
+     "to": "1948-05"
+    },
+    {
+     "name": "段苏权",
+     "role": "司令员",
+     "from": "1948-05",
+     "to": "1948-11"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1947-08-10",
@@ -13968,7 +14350,15 @@
     }
    ],
    "registryId": "roc-zb25s",
-   "commander": "黄百韬（师长）"
+   "commander": "黄百韬（师长）",
+   "commanders": [
+    {
+     "name": "黄百韬",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1948-09"
+    }
+   ]
   },
   {
    "id": "pla-hbjq-1bt",
@@ -14141,6 +14531,12 @@
    ],
    "registryId": "pla-hbjq-1bt",
    "commander": "徐向前（司令员兼政治委员）",
+   "commanders": [
+    {
+     "name": "徐向前",
+     "role": "司令员兼政治委员"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1947-07-01",
@@ -14348,7 +14744,15 @@
     }
    ],
    "registryId": "pla-nena-11z",
-   "commander": "贺晋年（司令员）"
+   "commander": "贺晋年（司令员）",
+   "commanders": [
+    {
+     "name": "贺晋年",
+     "role": "司令员",
+     "from": "1948-03",
+     "to": "1948-11"
+    }
+   ]
   },
   {
    "id": "pla-nena-12z",
@@ -14508,7 +14912,15 @@
     }
    ],
    "registryId": "pla-nena-12z",
-   "commander": "钟伟（司令员）"
+   "commander": "钟伟（司令员）",
+   "commanders": [
+    {
+     "name": "钟伟",
+     "role": "司令员",
+     "from": "1948-03",
+     "to": "1948-11"
+    }
+   ]
   },
   {
    "id": "pla-zy-2z",
@@ -14716,7 +15128,15 @@
     }
    ],
    "registryId": "pla-zy-2z",
-   "commander": "陈再道（司令员）"
+   "commander": "陈再道（司令员）",
+   "commanders": [
+    {
+     "name": "陈再道",
+     "role": "司令员",
+     "from": "1945-10",
+     "to": "1948-05"
+    }
+   ]
   },
   {
    "id": "roc-hh-2bt",
@@ -14929,6 +15349,12 @@
    ],
    "registryId": "roc-hh-2bt",
    "commander": "邱清泉（司令官）",
+   "commanders": [
+    {
+     "name": "邱清泉",
+     "role": "司令官"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1947-03-01",
@@ -15149,7 +15575,15 @@
     }
    ],
    "registryId": "roc-zb11s",
-   "commander": "胡琏（师长）"
+   "commander": "胡琏（师长）",
+   "commanders": [
+    {
+     "name": "胡琏",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1948-09"
+    }
+   ]
   },
   {
    "id": "roc-zb1s",
@@ -15349,7 +15783,15 @@
     }
    ],
    "registryId": "roc-zb1s",
-   "commander": "罗列（师长）"
+   "commander": "罗列（师长）",
+   "commanders": [
+    {
+     "name": "罗列",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1948-09"
+    }
+   ]
   },
   {
    "id": "pla-grp-wjbt",
@@ -15526,6 +15968,14 @@
    ],
    "registryId": "pla-grp-wjbt",
    "commander": "韦国清（司令员）",
+   "commanders": [
+    {
+     "name": "韦国清",
+     "role": "司令员",
+     "from": "1948-03",
+     "to": "1949-02"
+    }
+   ],
    "origin": {
     "date": "1948-02-01",
     "type": "created",
@@ -15885,7 +16335,15 @@
     }
    ],
    "registryId": "pla-zy-1z",
-   "commander": "杨勇（司令员）"
+   "commander": "杨勇（司令员）",
+   "commanders": [
+    {
+     "name": "杨勇",
+     "role": "司令员",
+     "from": "1945-10",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-grp-xtbt",
@@ -16049,7 +16507,15 @@
     }
    ],
    "registryId": "pla-grp-xtbt",
-   "commander": "许世友（司令员）"
+   "commander": "许世友（司令员）",
+   "commanders": [
+    {
+     "name": "许世友",
+     "role": "司令员",
+     "from": "1947-08",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-nena-9z",
@@ -16221,7 +16687,15 @@
     }
    ],
    "registryId": "pla-nena-9z",
-   "commander": "詹才芳（司令员）"
+   "commander": "詹才芳（司令员）",
+   "commanders": [
+    {
+     "name": "詹才芳",
+     "role": "司令员",
+     "from": "1947-08",
+     "to": "1948-11"
+    }
+   ]
   },
   {
    "id": "pla-zy-3z",
@@ -16409,7 +16883,13 @@
     }
    ],
    "registryId": "pla-zy-3z",
-   "commander": "陈锡联（司令员）"
+   "commander": "陈锡联（司令员）",
+   "commanders": [
+    {
+     "name": "陈锡联",
+     "role": "司令员"
+    }
+   ]
   },
   {
    "id": "pla-jq-jiaod",
@@ -16891,7 +17371,15 @@
     }
    ],
    "registryId": "pla-nena-2z",
-   "commander": "刘震（司令员）"
+   "commander": "刘震（司令员）",
+   "commanders": [
+    {
+     "name": "刘震",
+     "role": "司令员",
+     "from": "1946-09",
+     "to": "1948-11"
+    }
+   ]
   },
   {
    "id": "roc-hh-13bt",
@@ -17036,6 +17524,12 @@
    ],
    "registryId": "roc-hh-13bt",
    "commander": "李弥（司令官）",
+   "commanders": [
+    {
+     "name": "李弥",
+     "role": "司令官"
+    }
+   ],
    "fate": {
     "date": "1949-01-10",
     "type": "destroyed",
@@ -17184,7 +17678,15 @@
     }
    ],
    "registryId": "roc-top-hzjc",
-   "commander": "白崇禧（主任/总司令）"
+   "commander": "白崇禧（主任/总司令）",
+   "commanders": [
+    {
+     "name": "白崇禧",
+     "role": "主任/总司令",
+     "from": "1946-03",
+     "to": "1949-12"
+    }
+   ]
   },
   {
    "id": "pla-hd-subei-bt",
@@ -17313,6 +17815,14 @@
    ],
    "registryId": "pla-hd-subei-bt",
    "commander": "韦国清（司令员）",
+   "commanders": [
+    {
+     "name": "韦国清",
+     "role": "司令员",
+     "from": "1948-01",
+     "to": "1949-02"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1948-03-01",
@@ -17462,6 +17972,14 @@
    ],
    "registryId": "pla-hd-spc",
    "commander": "陈锐霆（司令员）",
+   "commanders": [
+    {
+     "name": "陈锐霆",
+     "role": "司令员",
+     "from": "1947-03",
+     "to": "1949-02"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1947-01-01",
@@ -17892,6 +18410,14 @@
    ],
    "registryId": "pla-nena-5z",
    "commander": "万毅（司令员）",
+   "commanders": [
+    {
+     "name": "万毅",
+     "role": "司令员",
+     "from": "1948-03",
+     "to": "1948-11"
+    }
+   ],
    "origin": {
     "date": "1948-03-13",
     "type": "created",
@@ -18028,7 +18554,15 @@
     }
    ],
    "registryId": "pla-nena-7z",
-   "commander": "邓华（司令员）"
+   "commander": "邓华（司令员）",
+   "commanders": [
+    {
+     "name": "邓华",
+     "role": "司令员",
+     "from": "1947-08",
+     "to": "1948-11"
+    }
+   ]
   },
   {
    "id": "roc-zb66s",
@@ -18137,6 +18671,14 @@
    ],
    "registryId": "roc-zb66s",
    "commander": "宋瑞珂（师长）",
+   "commanders": [
+    {
+     "name": "宋瑞珂",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1947-07"
+    }
+   ],
    "fate": {
     "date": {
      "earliest": "1947-04-17",
@@ -18383,7 +18925,15 @@
     }
    ],
    "registryId": "pla-xb-2z",
-   "commander": "王震（司令员）"
+   "commander": "王震（司令员）",
+   "commanders": [
+    {
+     "name": "王震",
+     "role": "司令员",
+     "from": "1947-03",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "roc-hh-6bt",
@@ -18508,6 +19058,12 @@
    ],
    "registryId": "roc-hh-6bt",
    "commander": "李延年（司令官）",
+   "commanders": [
+    {
+     "name": "李延年",
+     "role": "司令官"
+    }
+   ],
    "origin": {
     "date": "1948-11-11",
     "type": "created",
@@ -18601,6 +19157,12 @@
    ],
    "registryId": "roc-hh-8bt",
    "commander": "刘汝明（司令官）",
+   "commanders": [
+    {
+     "name": "刘汝明",
+     "role": "司令官"
+    }
+   ],
    "origin": {
     "date": "1948-11-11",
     "type": "created",
@@ -18726,6 +19288,14 @@
    ],
    "registryId": "roc-top-tsb",
    "commander": "蒋介石（最高统帅）",
+   "commanders": [
+    {
+     "name": "蒋介石",
+     "role": "最高统帅",
+     "from": "1946-05",
+     "to": "1949-12"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1946-05-01",
@@ -18850,6 +19420,20 @@
    ],
    "registryId": "roc-x1j",
    "commander": "孙立人（军长）、潘裕昆（军长）",
+   "commanders": [
+    {
+     "name": "孙立人",
+     "role": "军长",
+     "from": "1943-01",
+     "to": "1947-04"
+    },
+    {
+     "name": "潘裕昆",
+     "role": "军长",
+     "from": "1947-04",
+     "to": "1948-10"
+    }
+   ],
    "fate": {
     "date": "1948-11-01",
     "type": "defected",
@@ -18979,6 +19563,14 @@
    ],
    "registryId": "roc-zb64s",
    "commander": "黄国梁（师长）",
+   "commanders": [
+    {
+     "name": "黄国梁",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1948-09"
+    }
+   ],
    "fate": {
     "date": "1948-09-24",
     "type": "destroyed",
@@ -19075,7 +19667,21 @@
     }
    ],
    "registryId": "pla-xb-4z",
-   "commander": "王世泰（司令员）、张仲良（政治委员）"
+   "commander": "王世泰（司令员）、张仲良（政治委员）",
+   "commanders": [
+    {
+     "name": "王世泰",
+     "role": "司令员",
+     "from": "1947-09",
+     "to": "1949-02"
+    },
+    {
+     "name": "张仲良",
+     "role": "政治委员",
+     "from": "1947-09",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "roc-zb83s",
@@ -19179,7 +19785,15 @@
     }
    ],
    "registryId": "roc-zb83s",
-   "commander": "李天霞（师长）"
+   "commander": "李天霞（师长）",
+   "commanders": [
+    {
+     "name": "李天霞",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1947-05"
+    }
+   ]
   },
   {
    "id": "pla-jq-xb",
@@ -19281,6 +19895,14 @@
    ],
    "registryId": "pla-jq-xb",
    "commander": "贺龙（司令员）",
+   "commanders": [
+    {
+     "name": "贺龙",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": "1949-10"
+    }
+   ],
    "origin": {
     "date": "1946-08-27",
     "type": "created",
@@ -19365,7 +19987,21 @@
     }
    ],
    "registryId": "pla-xb-1z",
-   "commander": "张宗逊（司令员）、廖汉生（政治委员）"
+   "commander": "张宗逊（司令员）、廖汉生（政治委员）",
+   "commanders": [
+    {
+     "name": "张宗逊",
+     "role": "司令员",
+     "from": "1947-03",
+     "to": "1949-02"
+    },
+    {
+     "name": "廖汉生",
+     "role": "政治委员",
+     "from": "1947-03",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-zy-11col",
@@ -19461,7 +20097,15 @@
     }
    ],
    "registryId": "pla-zy-11col",
-   "commander": "王秉璋（司令员）"
+   "commander": "王秉璋（司令员）",
+   "commanders": [
+    {
+     "name": "王秉璋",
+     "role": "司令员",
+     "from": "1947-07",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-zy-9col",
@@ -19549,7 +20193,15 @@
     }
    ],
    "registryId": "pla-zy-9col",
-   "commander": "秦基伟（司令员）"
+   "commander": "秦基伟（司令员）",
+   "commanders": [
+    {
+     "name": "秦基伟",
+     "role": "司令员",
+     "from": "1947-08",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "roc-zb5j",
@@ -19650,6 +20302,14 @@
    ],
    "registryId": "roc-zb5j",
    "commander": "邱清泉（军长）",
+   "commanders": [
+    {
+     "name": "邱清泉",
+     "role": "军长",
+     "from": "1947-05",
+     "to": "1948-09"
+    }
+   ],
    "fate": {
     "date": "1948-09-15",
     "type": "disbanded",
@@ -19719,6 +20379,14 @@
    ],
    "registryId": "roc-zb69s",
    "commander": "戴之奇（师长）",
+   "commanders": [
+    {
+     "name": "戴之奇",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1946-12"
+    }
+   ],
    "fate": {
     "date": {
      "earliest": "1947-06-30",
@@ -19814,7 +20482,15 @@
     }
    ],
    "registryId": "pla-grp-ctbt",
-   "commander": "陈士榘（司令员）"
+   "commander": "陈士榘（司令员）",
+   "commanders": [
+    {
+     "name": "陈士榘",
+     "role": "司令员",
+     "from": "1947-08",
+     "to": "1949-02"
+    }
+   ]
   },
   {
    "id": "pla-hd-shandong-bt",
@@ -19883,6 +20559,14 @@
    ],
    "registryId": "pla-hd-shandong-bt",
    "commander": "许世友（司令员）",
+   "commanders": [
+    {
+     "name": "许世友",
+     "role": "司令员",
+     "from": "1947-08",
+     "to": "1949-02"
+    }
+   ],
    "origin": {
     "date": {
      "earliest": "1948-02-01",
@@ -20055,6 +20739,26 @@
    ],
    "registryId": "roc-ne-hq",
    "commander": "杜聿明（保安司令长官）、陈诚（行辕主任）、卫立煌（剿总总司令）",
+   "commanders": [
+    {
+     "name": "杜聿明",
+     "role": "保安司令长官",
+     "from": "1945-10",
+     "to": "1947-08"
+    },
+    {
+     "name": "陈诚",
+     "role": "行辕主任",
+     "from": "1947-08",
+     "to": "1948-01"
+    },
+    {
+     "name": "卫立煌",
+     "role": "剿总总司令",
+     "from": "1948-01",
+     "to": "1948-11"
+    }
+   ],
    "origin": {
     "date": "1947-08-04",
     "type": "created",
@@ -20144,7 +20848,15 @@
     }
    ],
    "registryId": "roc-zb5s",
-   "commander": "邱清泉（师长）"
+   "commander": "邱清泉（师长）",
+   "commanders": [
+    {
+     "name": "邱清泉",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1948-09"
+    }
+   ]
   },
   {
    "id": "roc-zb85s",
@@ -20224,7 +20936,15 @@
     }
    ],
    "registryId": "roc-zb85s",
-   "commander": "吴绍周（师长）"
+   "commander": "吴绍周（师长）",
+   "commanders": [
+    {
+     "name": "吴绍周",
+     "role": "师长",
+     "from": "1946-05",
+     "to": "1948-09"
+    }
+   ]
   }
  ],
  "events": [

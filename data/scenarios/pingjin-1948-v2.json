@@ -195,7 +195,15 @@
     }
    ],
    "registryId": "pla-jq-hb",
-   "commander": "聂荣臻（司令员）"
+   "commander": "聂荣臻（司令员）",
+   "commanders": [
+    {
+     "name": "聂荣臻",
+     "role": "司令员",
+     "from": "1948-05",
+     "to": "1955-02"
+    }
+   ]
   },
   {
    "id": "pla-hbjq-2bt",
@@ -295,7 +303,21 @@
     }
    ],
    "registryId": "pla-hbjq-2bt",
-   "commander": "杨得志（司令员）、罗瑞卿（第一政治委员）、杨成武（第二政治委员）"
+   "commander": "杨得志（司令员）、罗瑞卿（第一政治委员）、杨成武（第二政治委员）",
+   "commanders": [
+    {
+     "name": "杨得志",
+     "role": "司令员"
+    },
+    {
+     "name": "罗瑞卿",
+     "role": "第一政治委员"
+    },
+    {
+     "name": "杨成武",
+     "role": "第二政治委员"
+    }
+   ]
   },
   {
    "id": "pla-nena-4z",
@@ -407,7 +429,16 @@
     }
    ],
    "registryId": "pla-nena-4z",
-   "commander": "吴克华（司令员）"
+   "commander": "吴克华（司令员）",
+   "commanders": [
+    {
+     "name": "吴克华",
+     "role": "司令员",
+     "from": "1948-08",
+     "to": "1948-11",
+     "note": "胡奇才1948年3-8月代理"
+    }
+   ]
   },
   {
    "id": "r-国民党第35军",
@@ -585,7 +616,21 @@
     }
    ],
    "registryId": "pla-nena-hq",
-   "commander": "林彪（司令员）、罗荣桓（政委）"
+   "commander": "林彪（司令员）、罗荣桓（政委）",
+   "commanders": [
+    {
+     "name": "林彪",
+     "role": "司令员",
+     "from": "1945-10",
+     "to": "1949-03"
+    },
+    {
+     "name": "罗荣桓",
+     "role": "政委",
+     "from": "1946-06",
+     "to": "1949-03"
+    }
+   ]
   },
   {
    "id": "pla-nena-11z",
@@ -657,7 +702,15 @@
     }
    ],
    "registryId": "pla-nena-11z",
-   "commander": "贺晋年（司令员）"
+   "commander": "贺晋年（司令员）",
+   "commanders": [
+    {
+     "name": "贺晋年",
+     "role": "司令员",
+     "from": "1948-03",
+     "to": "1948-11"
+    }
+   ]
   },
   {
    "id": "r-国民党第104军",
@@ -759,7 +812,15 @@
     }
    ],
    "registryId": "pla-nena-3z",
-   "commander": "韩先楚（司令员）"
+   "commander": "韩先楚（司令员）",
+   "commanders": [
+    {
+     "name": "韩先楚",
+     "role": "司令员",
+     "from": "1947-09",
+     "to": "1948-11"
+    }
+   ]
   }
  ],
  "events": [

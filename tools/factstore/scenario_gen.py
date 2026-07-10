@@ -214,6 +214,11 @@ def main():
             cmd = commander_for(regu, (lo, hi))
             if cmd:
                 u["commander"] = cmd
+            staff = [c for c in regu.get("commanders", [])
+                     if not (c.get("from") and c["from"][:7] > hi[:7])
+                     and not (c.get("to") and c["to"][:7] < lo[:7])][:8]
+            if staff:
+                u["commanders"] = staff
         if origin:
             u["origin"] = origin
         if not fate and regu:

@@ -81,8 +81,11 @@ async function init() {
     sel.appendChild(opt);
   }
   sel.onchange = () => loadScenario(sel.value);
+  state.scenarioList = list;
   const wanted = new URLSearchParams(location.search).get("scenario");
-  const first = wanted === ALL ? { id: ALL } : list.find((s) => s.id === wanted) || list[0];
+  // war view first: the nationwide scenario is the default lens on the war
+  const first = wanted === ALL ? { id: ALL }
+    : list.find((s) => s.id === wanted) || list.find((s) => s.id.startsWith("quanguo")) || list[0];
   if (!first) return;
   sel.value = first.id;
   await loadScenario(first.id);
@@ -115,7 +118,10 @@ function mergeScenarios(list) {
   };
 }
 
+let loadSeq = 0;
+
 async function loadScenario(id) {
+  const seq = ++loadSeq;  // stale async loads must never clobber a newer one
   stopPlayback();
   for (const u of state.units) { u.marker?.remove(); u.trail?.remove(); }
   for (const e of state.events) e.marker?.remove();
@@ -131,23 +137,33 @@ async function loadScenario(id) {
   else {
     sc = await (await fetch(`api/scenarios/${id}`)).json();
   }
+  if (seq !== loadSeq) return;  // a newer load superseded this one
   state.scenario = sc;
   const t0 = Date.parse(sc.period.start + "T00:00:00Z");
   state.totalDays = parseDay(sc.period.end, t0);
   state.t = 0;
 
-  state.units = sc.units.map((u) => ({
-    ...u,
-    keyframes: u.track.map((k) => ({ ...k, ...dayOf(k.date, t0) })),
-    fateDay: u.fate ? dayOf(u.fate.date, t0).d : Infinity,
-    sideColor: sc.sides.find((s) => s.id === u.side)?.color || "#666",
-    marker: null, trail: null, iconKey: "",
-  }));
+  state.units = sc.units.map((u) => {
+    // files order keyframes by window start; rendering interpolates at window
+    // midpoints, which can disorder (a month-wide Jan window's midpoint lands
+    // after a precise late-Dec date) and make units bounce — sort by midpoint
+    // and drop non-advancing frames
+    const kfs = u.track.map((k) => ({ ...k, ...dayOf(k.date, t0) })).sort((a, b) => a.d - b.d);
+    const mono = [];
+    for (const k of kfs) if (!mono.length || k.d > mono[mono.length - 1].d + 0.01) mono.push(k);
+    return {
+      ...u,
+      keyframes: mono,
+      fateDay: u.fate ? dayOf(u.fate.date, t0).d : Infinity,
+      sideColor: sc.sides.find((s) => s.id === u.side)?.color || "#666",
+      marker: null, trail: null, iconKey: "",
+    };
+  });
   state.commands = (sc.commands || []).map((c) => ({ ...c, ...dayOf(c.date, t0) }));
   for (const pl of state.places || []) pl.marker?.remove();
   state.places = (sc.places || []).map((pl) => ({
     ...pl,
-    control: pl.control.map((c) => ({ ...c, ...dayOf(c.date, t0) })),
+    control: pl.control.map((c) => ({ ...c, ...dayOf(c.date, t0) })).sort((a, b) => a.d - b.d),
     marker: null, curSide: null,
   }));
   state.events = sc.events.map((e) => ({
@@ -183,6 +199,15 @@ function renderLegend(sc) {
         <span>${side.name.split("（")[0]}（${n} 个单位）</span></div>`;
     })
     .join("");
+  // campaign lenses: in the war view, campaigns are focus jumps, not separate data
+  const isWarView = sc.id === ALL || sc.id.startsWith("quanguo");
+  const lenses = (state.scenarioList || []).filter(
+    (s) => s.map && !s.id.startsWith("quanguo") && s.id !== sc.id);
+  if (isWarView && lenses.length) {
+    html += `<div class="legend-title">战役聚焦</div><div class="lens-row">` + lenses
+      .map((s) => `<button class="lens-btn" data-lens="${s.id}">${s.title}</button>`)
+      .join("") + `</div>`;
+  }
   if (sc.subScenarios) {
     html += `<div class="legend-title">史料图层</div>` + sc.subScenarios
       .map((s) => `<label class="legend-row src-toggle">
@@ -197,6 +222,17 @@ function renderLegend(sc) {
     box.onchange = () => {
       box.checked ? state.enabledSrcs.add(box.dataset.src) : state.enabledSrcs.delete(box.dataset.src);
       renderEventList();
+      render();
+    };
+  }
+  for (const btn of $("legend").querySelectorAll(".lens-btn")) {
+    btn.onclick = () => {
+      const s = state.scenarioList.find((x) => x.id === btn.dataset.lens);
+      if (!s) return;
+      stopPlayback();
+      const t0 = Date.parse(state.scenario.period.start + "T00:00:00Z");
+      state.t = Math.max(0, Math.min(parseDay(s.period.start, t0), state.totalDays));
+      map.setView(s.map.center, s.map.zoom);
       render();
     };
   }
@@ -265,9 +301,23 @@ function unitIconHtml(u, snap) {
   </div>`;
 }
 
+function tenureActive(c, t) {
+  const t0 = Date.parse(state.scenario.period.start + "T00:00:00Z");
+  const from = c.from ? parseDay(c.from.length === 7 ? c.from + "-01" : c.from, t0) : -Infinity;
+  const to = c.to ? parseDay(c.to.length === 7 ? c.to + "-28" : c.to, t0) : Infinity;
+  return from <= t && t <= to;
+}
+
 function unitPopupHtml(u, snap) {
   const rows = [];
-  if (u.commander) rows.push(`指挥员：${u.commander}`);
+  if (u.commanders && u.commanders.length) {
+    // PLA-style multi-role command staff, tenure-filtered to the current date
+    const now = u.commanders.filter((c) => tenureActive(c, state.t));
+    const shown = now.length ? now : u.commanders;
+    rows.push((now.length ? "指挥序列：" : "指挥序列（任期跨窗口）：") + shown.slice(0, 6)
+      .map((c) => `${c.role || ""} ${c.name}${c.from ? `<span class="pop-tenure">（${c.from}${c.to ? "~" + c.to : "起"}）</span>` : ""}`)
+      .join("；"));
+  } else if (u.commander) rows.push(`指挥员：${u.commander}`);
   if (u.strength) rows.push(`兵力：约 ${(u.strength / 10000).toFixed(u.strength % 10000 ? 1 : 0)} 万人`);
   rows.push(`状态：${snap.eliminated ? FATE_LABELS[u.fate.type] : (STATUS_LABELS[snap.status] || snap.status)}`);
   if (snap.eliminated && u.fate.note) rows.push(`<span class="pop-fate">${u.fate.note}</span>`);
@@ -275,16 +325,21 @@ function unitPopupHtml(u, snap) {
   if (snap.inferred) rows.push(`<span class="pop-note">⚠ 当前位置为推测</span>`);
   else if (snap.stale) rows.push(`<span class="pop-note">⚠ 史料空白期，驻止于最后已知位置</span>`);
   if (snap.approx) rows.push(`<span class="pop-note">（关键帧日期为约数）</span>`);
-  const cmds = (state.commands || []).filter((c) =>
-    Math.abs(c.d - state.t) <= 15 &&
-    ((c.recipients || []).includes(u.id.split(":").pop()) || c.issuer === u.name)
-  ).slice(0, 3);
-  if (cmds.length) {
-    rows.push(`<span class="pop-cmd-head">相关命令（±15天）</span>`);
-    for (const c of cmds) {
+  const bare = u.id.split(":").pop();
+  const all = (state.commands || []).filter((c) =>
+    (c.recipients || []).includes(bare) || c.issuer === u.name);
+  const near = all.filter((c) => Math.abs(c.d - state.t) <= 15)
+    .sort((a, b) => Math.abs(a.d - state.t) - Math.abs(b.d - state.t)).slice(0, 4);
+  if (near.length) {
+    rows.push(`<span class="pop-cmd-head">相关命令 ±15天（共关联 ${all.length} 条）</span>`);
+    for (const c of near.sort((a, b) => a.d - b.d)) {
       const dt = typeof c.date === "string" ? c.date : `约${c.date.earliest}`;
-      rows.push(`<span class="pop-cmd">${dt} ${c.issuer}${c.title ? `《${c.title}》` : ""}：${c.claim}</span>`);
+      const dir = c.issuer === u.name ? "发" : "收";
+      rows.push(`<span class="pop-cmd"><b>${dt}</b> [${dir}] ${c.issuer}${c.title ? `《${c.title}》` : ""}：${c.claim}` +
+        (c.source ? `<span class="pop-tenure">（${c.source.doc} p${c.source.page ?? "?"}）</span>` : "") + `</span>`);
     }
+  } else if (all.length) {
+    rows.push(`<span class="pop-cmd-head">相关命令：当前日期±15天无，全程共 ${all.length} 条</span>`);
   }
   if (u.srcTitle) rows.push(`<span class="pop-note">史料：${u.srcTitle}</span>`);
   return `<h3>${u.name}</h3>${rows.join("<br>")}`;
@@ -298,8 +353,15 @@ function eventPopupHtml(e) {
     ${e.result ? `<div class="pop-fate" style="margin-top:4px">${e.result}</div>` : ""}`;
 }
 
+let lastRenderT = -Infinity;
+
 function render() {
   const t = state.t;
+  if (state.playing && t < lastRenderT - 0.5) {
+    console.warn(`[warplay] time regressed during playback: ${lastRenderT.toFixed(1)} -> ${t.toFixed(1)}`,
+      new Error().stack);
+  }
+  lastRenderT = t;
 
   for (const u of state.units) {
     const snap = srcHidden(u) ? null : unitAt(u, t);
@@ -438,6 +500,7 @@ function stopPlayback() {
 }
 
 function startPlayback() {
+  if (state.timer) return;  // never stack a second interval
   if (state.t >= state.totalDays) state.t = 0;
   state.playing = true;
   $("play-btn").textContent = "⏸";
@@ -449,7 +512,11 @@ function startPlayback() {
 }
 
 $("play-btn").onclick = () => (state.playing ? stopPlayback() : startPlayback());
-$("time-slider").oninput = (ev) => { state.t = Number(ev.target.value); render(); };
+$("time-slider").oninput = (ev) => {
+  stopPlayback();  // scrubbing while playing lets the timer yank the thumb back
+  state.t = Number(ev.target.value);
+  render();
+};
 $("event-search").oninput = renderEventList;
 
 init();

@@ -126,6 +126,44 @@ def main():
             print(f"[battle] {bt['name']} place={bt['place']} pos={bt['pos']} 应在{aname}附近")
             flagged[("place", bt["place"])] = (bt, apos)
 
+    # pass 4: campaign-membership consistency — a unit fighting in 淮海 has no
+    # business appearing in Sichuan that same week. Far-outside-bbox facts for
+    # campaign members are ATTRIBUTION suspects (namesake units), reported for
+    # registry review rather than auto-fixed.
+    import importlib.util as _ilu
+    spec = _ilu.spec_from_file_location("sg", Path(__file__).parent / "scenario_gen.py")
+    sg = _ilu.module_from_spec(spec)
+    spec.loader.exec_module(sg)
+    facts = [json.loads(l) for l in (REPO / "data" / "facts" / "facts.jsonl")
+             .read_text(encoding="utf-8").splitlines() if l.strip()]
+    n_attr = 0
+    for cname, cfg in sg.CONFIGS.items():
+        if cfg.get("registry_only"):  # nationwide config carries no membership meaning
+            continue
+        lo, hi = cfg["period"]
+        cb = cfg["bbox"]
+        sf = REPO / "data" / "scenarios" / f"{cfg['id']}.json"
+        if not sf.exists():
+            continue
+        members = {u.get("registryId") or "raw:" + u["name"]
+                   for u in json.loads(sf.read_text(encoding="utf-8"))["units"]}
+        center = [(cb[0] + cb[1]) / 2, (cb[2] + cb[3]) / 2]
+        for f in facts:
+            if f["unitId"] not in members or f["type"] == "command":
+                continue
+            if f["date"]["latest"] < lo or f["date"]["earliest"] > hi:
+                continue
+            p = f["place"].get("pos")
+            if not p:
+                continue
+            inside = cb[0] - 2 <= p[0] <= cb[1] + 2 and cb[2] - 2 <= p[1] <= cb[3] + 2
+            if not inside and geo_km(p, center) > 700:
+                n_attr += 1
+                print(f"[attribution] {cname}成员 {f['unitId']} @{f['date']['earliest']} "
+                      f"在 {f['place'].get('name')} {p} — 疑似同名部队误归并 ({f['fid']})")
+    if n_attr:
+        print(f"-- {n_attr} attribution suspects（需 registry 别名审查，不自动修）")
+
     if not fix:
         print(f"\n{len(flagged)} flags. Run with --fix to disambiguate via Nominatim.")
         return
