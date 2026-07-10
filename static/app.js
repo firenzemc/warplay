@@ -293,10 +293,11 @@ function unitAt(u, t) {
 function unitIconHtml(u, snap) {
   const cls = `unit-symbol status-${snap.status}${snap.eliminated ? " eliminated" : ""}` +
     (snap.inferred || snap.stale ? " inferred" : "");
-  const tag = u.kind === "hq" ? "指挥部" : (ECHELON_LABELS[u.echelon] ?? "");
+  const tag = u.typeCode ? (u.hull || u.typeCode)
+    : u.kind === "hq" ? "指挥部" : (ECHELON_LABELS[u.echelon] ?? "");
   return `<div class="${cls}">
     <div class="unit-echelon">${tag}</div>
-    <div class="unit-frame kind-${u.kind}" style="border-color:${u.sideColor};color:${u.sideColor}"></div>
+    <div class="unit-frame kind-${u.kind}" style="border-color:${u.sideColor};color:${u.sideColor}">${u.kind === "naval" ? `<span class="ship-code">${u.typeCode || "•"}</span>` : ""}</div>
     <div class="unit-label">${u.shortName || u.name}</div>
   </div>`;
 }
@@ -310,6 +311,8 @@ function tenureActive(c, t) {
 
 function unitPopupHtml(u, snap) {
   const rows = [];
+  if (u.nameZh) rows.push(`中文：${u.nameZh}`);
+  if (u.shipClass) rows.push(`舰级：${u.shipClass}${u.hull ? `（${u.hull}）` : ""}`);
   if (u.commanders && u.commanders.length) {
     // PLA-style multi-role command staff, tenure-filtered to the current date
     const now = u.commanders.filter((c) => tenureActive(c, state.t));

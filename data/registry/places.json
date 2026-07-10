@@ -5,6 +5,272 @@
  "places": {
   "331.5高地": null,
   "7条铁路沿线": null,
+  "Aleutians": {
+   "pos": [
+    52.5,
+    185.0
+   ],
+   "source": "manual-naval"
+  },
+  "Attu": {
+   "pos": [
+    52.85,
+    173.18
+   ],
+   "source": "manual-naval"
+  },
+  "Davao": {
+   "pos": [
+    7.07,
+    125.6
+   ],
+   "source": "manual-naval"
+  },
+  "Dutch Harbor": {
+   "pos": [
+    53.89,
+    193.46
+   ],
+   "source": "manual-naval"
+  },
+  "French Frigate Shoals": {
+   "pos": [
+    23.87,
+    193.71
+   ],
+   "source": "manual-naval"
+  },
+  "Guadalcanal": {
+   "pos": [
+    -9.45,
+    160.05
+   ],
+   "source": "manual-naval"
+  },
+  "Guam": {
+   "pos": [
+    13.45,
+    144.75
+   ],
+   "source": "manual-naval"
+  },
+  "Hashirajima": {
+   "pos": [
+    33.72,
+    132.4
+   ],
+   "source": "manual-naval"
+  },
+  "Hiroshima Bay": {
+   "pos": [
+    34.2,
+    132.4
+   ],
+   "source": "manual-naval"
+  },
+  "Inland Sea": {
+   "pos": [
+    34.1,
+    133.3
+   ],
+   "source": "manual-naval"
+  },
+  "Kido Butai launch point": {
+   "pos": [
+    30.5,
+    180.5
+   ],
+   "source": "manual-naval"
+  },
+  "Kiska": {
+   "pos": [
+    51.97,
+    177.5
+   ],
+   "source": "manual-naval"
+  },
+  "Kobe": {
+   "pos": [
+    34.69,
+    135.2
+   ],
+   "source": "manual-naval"
+  },
+  "Kure": {
+   "pos": [
+    34.23,
+    132.55
+   ],
+   "source": "manual-naval"
+  },
+  "Kwajalein": {
+   "pos": [
+    8.72,
+    167.73
+   ],
+   "source": "manual-naval"
+  },
+  "Maizuru": {
+   "pos": [
+    35.47,
+    135.39
+   ],
+   "source": "manual-naval"
+  },
+  "Midway": {
+   "pos": [
+    28.21,
+    182.63
+   ],
+   "source": "manual-naval"
+  },
+  "Midway Atoll": {
+   "pos": [
+    28.21,
+    182.63
+   ],
+   "source": "manual-naval"
+  },
+  "Oahu": {
+   "pos": [
+    21.47,
+    202.0
+   ],
+   "source": "manual-naval"
+  },
+  "Ominato": {
+   "pos": [
+    41.24,
+    141.13
+   ],
+   "source": "manual-naval"
+  },
+  "Osaka": {
+   "pos": [
+    34.65,
+    135.43
+   ],
+   "source": "manual-naval"
+  },
+  "Palau": {
+   "pos": [
+    7.35,
+    134.47
+   ],
+   "source": "manual-naval"
+  },
+  "Pearl Harbor": {
+   "pos": [
+    21.35,
+    202.03
+   ],
+   "source": "manual-naval"
+  },
+  "Point Luck": {
+   "pos": [
+    32.0,
+    187.0
+   ],
+   "source": "manual-naval"
+  },
+  "Rabaul": {
+   "pos": [
+    -4.2,
+    152.18
+   ],
+   "source": "manual-naval"
+  },
+  "Saipan": {
+   "pos": [
+    15.18,
+    145.75
+   ],
+   "source": "manual-naval"
+  },
+  "Sasebo": {
+   "pos": [
+    33.16,
+    129.72
+   ],
+   "source": "manual-naval"
+  },
+  "Singapore": {
+   "pos": [
+    1.29,
+    103.85
+   ],
+   "source": "manual-naval"
+  },
+  "Tokyo": {
+   "pos": [
+    35.68,
+    139.77
+   ],
+   "source": "manual-naval"
+  },
+  "Truk": {
+   "pos": [
+    7.42,
+    151.78
+   ],
+   "source": "manual-naval"
+  },
+  "Wake": {
+   "pos": [
+    19.28,
+    166.65
+   ],
+   "source": "manual-naval"
+  },
+  "Wake Island": {
+   "pos": [
+    19.28,
+    166.65
+   ],
+   "source": "manual-naval"
+  },
+  "Yokosuka": {
+   "pos": [
+    35.28,
+    139.67
+   ],
+   "source": "manual-naval"
+  },
+  "ガダルカナル": {
+   "pos": [
+    -9.45,
+    160.05
+   ],
+   "source": "manual-naval"
+  },
+  "サイパン": {
+   "pos": [
+    15.18,
+    145.75
+   ],
+   "source": "manual-naval"
+  },
+  "トラック": {
+   "pos": [
+    7.42,
+    151.78
+   ],
+   "source": "manual-naval"
+  },
+  "ミッドウェー": {
+   "pos": [
+    28.21,
+    182.63
+   ],
+   "source": "manual-naval"
+  },
+  "ラバウル": {
+   "pos": [
+    -4.2,
+    152.18
+   ],
+   "source": "manual-naval"
+  },
   "丁大庄(亳州)": {
    "pos": [
     24.658,
@@ -2101,6 +2367,13 @@
     116.533
    ],
    "source": "nominatim"
+  },
+  "佐世保": {
+   "pos": [
+    33.16,
+    129.72
+   ],
+   "source": "manual-naval"
   },
   "余姚": {
    "pos": [
@@ -5156,6 +5429,13 @@
    ],
    "source": "nominatim"
   },
+  "呉": {
+   "pos": [
+    34.23,
+    132.55
+   ],
+   "source": "manual-naval"
+  },
   "周口": {
    "pos": [
     33.808,
@@ -6529,6 +6809,13 @@
     116.404
    ],
    "source": "nominatim"
+  },
+  "大湊": {
+   "pos": [
+    41.24,
+    141.13
+   ],
+   "source": "manual-naval"
   },
   "大王集": {
    "pos": [
@@ -14200,6 +14487,13 @@
   },
   "柘城、太康、鹿邑、杞县、亳县": null,
   "柘城／太康／睢县／杞县／宁陵": null,
+  "柱島": {
+   "pos": [
+    33.72,
+    132.4
+   ],
+   "source": "manual-naval"
+  },
   "柳家集": {
    "pos": [
     30.593,
@@ -14745,6 +15039,13 @@
    "source": "nominatim"
   },
   "横水、新安、渑池、铁门、宜阳、洛宁(河南)": null,
+  "横須賀": {
+   "pos": [
+    35.28,
+    139.67
+   ],
+   "source": "manual-naval"
+  },
   "歙县": {
    "pos": [
     29.855,
@@ -19709,6 +20010,13 @@
    ],
    "source": "nominatim"
   },
+  "瀬戸内海": {
+   "pos": [
+    34.1,
+    133.3
+   ],
+   "source": "manual-naval"
+  },
   "灵丘县": {
    "pos": [
     39.352,
@@ -20999,6 +21307,13 @@
    ],
    "source": "nominatim"
   },
+  "真珠湾": {
+   "pos": [
+    21.35,
+    202.03
+   ],
+   "source": "manual-naval"
+  },
   "睢县": {
    "pos": [
     34.399,
@@ -22106,6 +22421,7 @@
    "source": "nominatim"
   },
   "绥远": null,
+  "绥远(归绥)": null,
   "绥远、察南": {
    "pos": [
     34.791,
@@ -22567,6 +22883,13 @@
    ],
    "source": "nominatim"
   },
+  "舞鶴": {
+   "pos": [
+    35.47,
+    135.39
+   ],
+   "source": "manual-naval"
+  },
   "舟山": {
    "pos": [
     29.987,
@@ -22703,6 +23026,7 @@
    ],
    "source": "nominatim"
   },
+  "苏中（南通、如皋、海安、泰州、邵伯一带）": null,
   "苏北": {
    "pos": [
     31.658,
@@ -29677,7 +30001,13 @@
    ],
    "source": "nominatim"
   },
-  "苏中（南通、如皋、海安、泰州、邵伯一带）": null,
-  "绥远(归绥)": null
+  "Hiroshima Wan": {
+   "pos": [
+    34.2,
+    132.4
+   ],
+   "source": "manual-naval"
+  },
+  "Eastern Pacific": null
  }
 }

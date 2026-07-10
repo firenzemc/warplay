@@ -14,7 +14,7 @@ SCENARIO_DIR = Path(__file__).resolve().parent.parent / "data" / "scenarios"
 SCENARIO_FILES = sorted(SCENARIO_DIR.glob("*.json"))
 
 ECHELONS = {"front", "army-group", "corps", "division", "other"}
-KINDS = {"infantry", "armor", "artillery", "hq", "militia", "other"}
+KINDS = {"infantry", "armor", "artillery", "hq", "militia", "naval", "air", "other"}
 STATUSES = {"idle", "moving", "attacking", "defending", "encircled", "routed"}
 FATES = {"destroyed", "surrendered", "defected", "withdrawn", "merged", "disbanded"}
 EVENT_TYPES = {"battle", "defection", "movement", "decision", "other"}
@@ -38,7 +38,7 @@ def drange(d) -> tuple[date, date]:
 def valid_pos(pos) -> bool:
     return (
         isinstance(pos, list) and len(pos) == 2
-        and -90 <= pos[0] <= 90 and -180 <= pos[1] <= 180
+        and -90 <= pos[0] <= 90 and -180 <= pos[1] <= 360  # >180 = dateline-continuous (Pacific)
     )
 
 

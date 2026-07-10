@@ -5195,6 +5195,6345 @@
      "to": "1948-11"
     }
    ]
+  },
+  {
+   "id": "ijn-combined-fleet",
+   "domain": "naval",
+   "names": [
+    "連合艦隊",
+    "Combined Fleet",
+    "IJN Combined Fleet"
+   ],
+   "nameZh": "联合舰队",
+   "side": "ijn",
+   "echelon": "front",
+   "subordination": [],
+   "commanders": [
+    {
+     "name": "山本五十六",
+     "role": "司令长官",
+     "from": "1941-08",
+     "to": "1943-04"
+    }
+   ]
+  },
+  {
+   "id": "ijn-main-body",
+   "domain": "naval",
+   "names": [
+    "主力部隊",
+    "Main Body",
+    "First Fleet"
+   ],
+   "nameZh": "主力部队",
+   "side": "ijn",
+   "echelon": "army-group",
+   "subordination": [
+    {
+     "parent": "ijn-combined-fleet",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "山本五十六",
+     "role": "指揮官"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bb-yamato",
+   "domain": "naval",
+   "names": [
+    "大和",
+    "Yamato",
+    "BB Yamato"
+   ],
+   "nameZh": "大和号战列舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "BB",
+    "class": "大和型",
+    "hull": null,
+    "displacement_t": 72809
+   },
+   "subordination": [
+    {
+     "parent": "ijn-main-body",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "高柳儀八",
+     "role": "艦長",
+     "from": "1941-12",
+     "to": "1942-12"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bb-nagato",
+   "domain": "naval",
+   "names": [
+    "長門",
+    "Nagato",
+    "BB Nagato"
+   ],
+   "nameZh": "长门号战列舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "BB",
+    "class": "長門型",
+    "hull": null,
+    "displacement_t": 42850
+   },
+   "subordination": [
+    {
+     "parent": "ijn-main-body",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "矢野英雄",
+     "role": "艦長",
+     "from": "1941-09",
+     "to": "1942-12"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bb-mutsu",
+   "domain": "naval",
+   "names": [
+    "陸奥",
+    "Mutsu",
+    "BB Mutsu"
+   ],
+   "nameZh": "陆奥号战列舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "BB",
+    "class": "長門型",
+    "hull": null,
+    "displacement_t": 42850
+   },
+   "subordination": [
+    {
+     "parent": "ijn-main-body",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "山住貞次郎",
+     "role": "艦長",
+     "from": "1941-09",
+     "to": "1942-12"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cvl-hosho",
+   "domain": "naval",
+   "names": [
+    "鳳翔",
+    "Hosho",
+    "CVL Hosho"
+   ],
+   "nameZh": "凤翔号轻型航空母舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CVL",
+    "class": "鳳翔型",
+    "hull": null,
+    "displacement_t": 10600
+   },
+   "subordination": [
+    {
+     "parent": "ijn-main-body",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "梅谷薫",
+     "role": "艦長",
+     "from": "1941-11",
+     "to": "1942-11"
+    }
+   ]
+  },
+  {
+   "id": "ijn-tf-kidobutai",
+   "domain": "naval",
+   "names": [
+    "機動部隊",
+    "Kidō Butai",
+    "1st Carrier Striking Force"
+   ],
+   "nameZh": "第一机动部队",
+   "side": "ijn",
+   "echelon": "army-group",
+   "subordination": [
+    {
+     "parent": "ijn-combined-fleet",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "南雲忠一",
+     "role": "司令长官",
+     "from": "1941-04",
+     "to": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cv-akagi",
+   "domain": "naval",
+   "names": [
+    "赤城",
+    "Akagi",
+    "IJN Akagi"
+   ],
+   "nameZh": "赤城号航空母舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CV",
+    "class": "赤城型",
+    "hull": null,
+    "displacement_t": 41300
+   },
+   "subordination": [
+    {
+     "parent": "ijn-tf-kidobutai",
+     "from": "1941-11",
+     "to": "1942-06-05"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1942-06-05",
+     "event": "destroyed",
+     "note": "ミッドウェー海戦で被弾、自沈処分"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "青木泰二郎",
+     "role": "艦長",
+     "from": "1942-04",
+     "to": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cv-kaga",
+   "domain": "naval",
+   "names": [
+    "加賀",
+    "Kaga",
+    "IJN Kaga"
+   ],
+   "nameZh": "加贺号航空母舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CV",
+    "class": "加賀型",
+    "hull": null,
+    "displacement_t": 38200
+   },
+   "subordination": [
+    {
+     "parent": "ijn-tf-kidobutai",
+     "from": "1941-11",
+     "to": "1942-06-04"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1942-06-04",
+     "event": "destroyed",
+     "note": "ミッドウェー海戦で被弾、沈没"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "岡田次作",
+     "role": "艦長",
+     "from": "1942-03",
+     "to": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cv-soryu",
+   "domain": "naval",
+   "names": [
+    "蒼龍",
+    "Soryu",
+    "IJN Soryu"
+   ],
+   "nameZh": "苍龙号航空母舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CV",
+    "class": "蒼龍型",
+    "hull": null,
+    "displacement_t": 20250
+   },
+   "subordination": [
+    {
+     "parent": "ijn-tf-kidobutai",
+     "from": "1942-05",
+     "to": "1942-06-04"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1942-06-04",
+     "event": "destroyed",
+     "note": "ミッドウェー海戦で被弾、沈没"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "柳本柳作",
+     "role": "艦長",
+     "from": "1942-02",
+     "to": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cv-hiryu",
+   "domain": "naval",
+   "names": [
+    "飛龍",
+    "Hiryu",
+    "IJN Hiryu"
+   ],
+   "nameZh": "飞龙号航空母舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CV",
+    "class": "飛龍型",
+    "hull": null,
+    "displacement_t": 21900
+   },
+   "subordination": [
+    {
+     "parent": "ijn-tf-kidobutai",
+     "from": "1942-05",
+     "to": "1942-06-05"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1942-06-05",
+     "event": "destroyed",
+     "note": "ミッドウェー海戦で被弾、自沈処分"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "加賀藤衛",
+     "role": "艦長",
+     "from": "1942-04",
+     "to": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ca-tone",
+   "domain": "naval",
+   "names": [
+    "利根",
+    "Tone",
+    "CA Tone"
+   ],
+   "nameZh": "利根号重巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CA",
+    "class": "利根型",
+    "hull": null,
+    "displacement_t": 15200
+   },
+   "subordination": [
+    {
+     "parent": "ijn-tf-kidobutai",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "岡田為次",
+     "role": "艦長",
+     "from": "1941-09",
+     "to": "1942-11"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ca-chikuma",
+   "domain": "naval",
+   "names": [
+    "筑摩",
+    "Chikuma",
+    "CA Chikuma"
+   ],
+   "nameZh": "筑摩号重巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CA",
+    "class": "利根型",
+    "hull": null,
+    "displacement_t": 15200
+   },
+   "subordination": [
+    {
+     "parent": "ijn-tf-kidobutai",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "古村啓蔵",
+     "role": "艦長",
+     "from": "1941-12",
+     "to": "1942-08"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cl-nagara",
+   "domain": "naval",
+   "names": [
+    "長良",
+    "Nagara",
+    "CL Nagara"
+   ],
+   "nameZh": "长良号轻巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CL",
+    "class": "長良型",
+    "hull": null,
+    "displacement_t": 7100
+   },
+   "subordination": [
+    {
+     "parent": "ijn-tf-kidobutai",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "直井俊夫",
+     "role": "艦長",
+     "from": "1941-09",
+     "to": "1942-10"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bc-haruna",
+   "domain": "naval",
+   "names": [
+    "榛名",
+    "Haruna",
+    "BB Haruna"
+   ],
+   "nameZh": "榛名号战列舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "BB",
+    "class": "金剛型",
+    "hull": null,
+    "displacement_t": 36601
+   },
+   "subordination": [
+    {
+     "parent": "ijn-tf-kidobutai",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "高間完",
+     "role": "艦長",
+     "from": "1941-09",
+     "to": "1942-12"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bc-kirishima",
+   "domain": "naval",
+   "names": [
+    "霧島",
+    "Kirishima",
+    "BB Kirishima"
+   ],
+   "nameZh": "雾岛号战列舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "BB",
+    "class": "金剛型",
+    "hull": null,
+    "displacement_t": 36601
+   },
+   "subordination": [
+    {
+     "parent": "ijn-tf-kidobutai",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "岩淵三次",
+     "role": "艦長",
+     "from": "1941-12",
+     "to": "1942-11"
+    }
+   ]
+  },
+  {
+   "id": "ijn-car-div-1",
+   "domain": "naval",
+   "names": [
+    "第一航空戦隊",
+    "Carrier Division 1",
+    "1st CarDiv"
+   ],
+   "nameZh": "第一航空战队",
+   "side": "ijn",
+   "echelon": "army-group",
+   "subordination": [
+    {
+     "parent": "ijn-tf-kidobutai",
+     "from": "1941-11",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "南雲忠一",
+     "role": "司令官",
+     "from": "1941-04",
+     "to": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-car-div-2",
+   "domain": "naval",
+   "names": [
+    "第二航空戦隊",
+    "Carrier Division 2",
+    "2nd CarDiv"
+   ],
+   "nameZh": "第二航空战队",
+   "side": "ijn",
+   "echelon": "army-group",
+   "subordination": [
+    {
+     "parent": "ijn-tf-kidobutai",
+     "from": "1942-04",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "山口多聞",
+     "role": "司令官",
+     "from": "1941-12",
+     "to": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-invasion-force",
+   "domain": "naval",
+   "names": [
+    "ミッドウェー攻略部隊",
+    "Midway Invasion Force"
+   ],
+   "nameZh": "中途岛攻略部队",
+   "side": "ijn",
+   "echelon": "army-group",
+   "subordination": [
+    {
+     "parent": "ijn-combined-fleet",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "近藤信竹",
+     "role": "司令长官",
+     "from": "1941-09",
+     "to": "1942-10"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ca-kumano",
+   "domain": "naval",
+   "names": [
+    "熊野",
+    "Kumano",
+    "CA Kumano"
+   ],
+   "nameZh": "熊野号重巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CA",
+    "class": "最上型",
+    "hull": null,
+    "displacement_t": 13440
+   },
+   "subordination": [
+    {
+     "parent": "ijn-invasion-force",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "田中菊松",
+     "role": "艦長",
+     "from": "1941-12",
+     "to": "1942-12"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ca-mikuma",
+   "domain": "naval",
+   "names": [
+    "三隈",
+    "Mikuma",
+    "CA Mikuma"
+   ],
+   "nameZh": "三隈号重巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CA",
+    "class": "最上型",
+    "hull": null,
+    "displacement_t": 13440
+   },
+   "subordination": [
+    {
+     "parent": "ijn-invasion-force",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1942-06-06",
+     "event": "destroyed",
+     "note": "ミッドウェー海戦で被弾、沈没"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "崎山多美",
+     "role": "艦長",
+     "from": "1942-03",
+     "to": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ca-suzuya",
+   "domain": "naval",
+   "names": [
+    "鈴谷",
+    "Suzuya",
+    "CA Suzuya"
+   ],
+   "nameZh": "铃谷号重巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CA",
+    "class": "最上型",
+    "hull": null,
+    "displacement_t": 13440
+   },
+   "subordination": [
+    {
+     "parent": "ijn-invasion-force",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "木村昌福",
+     "role": "艦長",
+     "from": "1941-09",
+     "to": "1942-12"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ca-mogami",
+   "domain": "naval",
+   "names": [
+    "最上",
+    "Mogami",
+    "CA Mogami"
+   ],
+   "nameZh": "最上号重巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CA",
+    "class": "最上型",
+    "hull": null,
+    "displacement_t": 13440
+   },
+   "subordination": [
+    {
+     "parent": "ijn-invasion-force",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "曽爾章",
+     "role": "艦長",
+     "from": "1942-01",
+     "to": "1942-09"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cvl-zuihou",
+   "domain": "naval",
+   "names": [
+    "瑞鳳",
+    "Zuihō",
+    "CVL Zuiho"
+   ],
+   "nameZh": "瑞凤号轻型航空母舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CVL",
+    "class": "瑞鳳型",
+    "hull": null,
+    "displacement_t": 14200
+   },
+   "subordination": [
+    {
+     "parent": "ijn-invasion-force",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "大林末雄",
+     "role": "艦長",
+     "from": "1942-04",
+     "to": "1942-07"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ss-i168",
+   "domain": "naval",
+   "names": [
+    "伊168",
+    "I-168",
+    "SS I-168"
+   ],
+   "nameZh": "伊168号潜艇",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "class": "伊168型",
+    "hull": null,
+    "displacement_t": 1630
+   },
+   "subordination": [
+    {
+     "parent": "ijn-sub-force",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "田辺弥八",
+     "role": "艦長",
+     "from": "1942-03",
+     "to": "1942-12"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-force",
+   "domain": "naval",
+   "names": [
+    "第六艦隊",
+    "6th Fleet",
+    "Advanced Submarine Force"
+   ],
+   "nameZh": "第六舰队（潜艇部队）",
+   "side": "ijn",
+   "echelon": "army-group",
+   "subordination": [
+    {
+     "parent": "ijn-combined-fleet",
+     "from": "1942-05",
+     "to": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "小松輝久",
+     "role": "司令长官",
+     "from": "1942-04",
+     "to": "1943-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sup-grp",
+   "domain": "naval",
+   "names": [
+    "支援隊",
+    "Support Group"
+   ],
+   "nameZh": "支援队",
+   "side": "ijn",
+   "echelon": "army-group",
+   "attributes": {},
+   "subordination": [
+    {
+     "parent": "ijn-tf-kidobutai"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": [
+    {
+     "name": "阿部弘毅",
+     "role": "司令官"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cru-div-8",
+   "domain": "naval",
+   "names": [
+    "第八戦隊",
+    "8th Cruiser Division",
+    "CruDiv8"
+   ],
+   "nameZh": "第八战队",
+   "side": "ijn",
+   "echelon": "army-group",
+   "attributes": {},
+   "subordination": [
+    {
+     "parent": "ijn-sup-grp"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": [
+    {
+     "name": "阿部弘毅",
+     "role": "司令官"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bat-div-3-2",
+   "domain": "naval",
+   "names": [
+    "第三戦隊第二小隊",
+    "Battle Division 3 Section 2"
+   ],
+   "nameZh": "第三战队第二小队",
+   "side": "ijn",
+   "echelon": "army-group",
+   "attributes": {},
+   "subordination": [
+    {
+     "parent": "ijn-sup-grp"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": []
+  },
+  {
+   "id": "ijn-desron-10",
+   "domain": "naval",
+   "names": [
+    "第十駆逐隊",
+    "Destroyer Squadron 10",
+    "DesRon10"
+   ],
+   "nameZh": "第十驱逐战队",
+   "side": "ijn",
+   "echelon": "army-group",
+   "attributes": {},
+   "subordination": [
+    {
+     "parent": "ijn-tf-kidobutai"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": [
+    {
+     "name": "木村進",
+     "role": "司令官"
+    }
+   ]
+  },
+  {
+   "id": "ijn-desdiv-4",
+   "domain": "naval",
+   "names": [
+    "第四駆逐隊",
+    "Destroyer Division 4",
+    "DesDiv4"
+   ],
+   "nameZh": "第四驱逐队",
+   "side": "ijn",
+   "echelon": "army-group",
+   "attributes": {},
+   "subordination": [
+    {
+     "parent": "ijn-desron-10"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": [
+    {
+     "name": "有賀幸作",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-desdiv-10",
+   "domain": "naval",
+   "names": [
+    "第十駆逐隊",
+    "Destroyer Division 10",
+    "DesDiv10"
+   ],
+   "nameZh": "第十驱逐队",
+   "side": "ijn",
+   "echelon": "army-group",
+   "attributes": {},
+   "subordination": [
+    {
+     "parent": "ijn-desron-10"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": [
+    {
+     "name": "阿部俊雄",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-desdiv-17",
+   "domain": "naval",
+   "names": [
+    "第十七駆逐隊",
+    "Destroyer Division 17",
+    "DesDiv17"
+   ],
+   "nameZh": "第十七驱逐队",
+   "side": "ijn",
+   "echelon": "army-group",
+   "attributes": {},
+   "subordination": [
+    {
+     "parent": "ijn-desron-10"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": [
+    {
+     "name": "北村昌幸",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-nowaki",
+   "domain": "naval",
+   "names": [
+    "野分",
+    "Nowaki",
+    "IJN Nowaki"
+   ],
+   "nameZh": "野分号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD"
+   },
+   "subordination": [
+    {
+     "parent": "ijn-desdiv-4"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": [
+    {
+     "name": "吉田正義",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-arashi",
+   "domain": "naval",
+   "names": [
+    "嵐",
+    "Arashi",
+    "IJN Arashi"
+   ],
+   "nameZh": "岚号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD"
+   },
+   "subordination": [
+    {
+     "parent": "ijn-desdiv-4"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": []
+  },
+  {
+   "id": "ijn-dd-hagikaze",
+   "domain": "naval",
+   "names": [
+    "萩風",
+    "Hagikaze",
+    "IJN Hagikaze"
+   ],
+   "nameZh": "荻风号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD"
+   },
+   "subordination": [
+    {
+     "parent": "ijn-desdiv-4"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": []
+  },
+  {
+   "id": "ijn-dd-maikaze",
+   "domain": "naval",
+   "names": [
+    "舞風",
+    "Maikaze",
+    "IJN Maikaze"
+   ],
+   "nameZh": "舞风号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD"
+   },
+   "subordination": [
+    {
+     "parent": "ijn-desdiv-4"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": []
+  },
+  {
+   "id": "ijn-dd-kazagumo",
+   "domain": "naval",
+   "names": [
+    "風雲",
+    "Kazagumo",
+    "IJN Kazagumo"
+   ],
+   "nameZh": "风云号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD"
+   },
+   "subordination": [
+    {
+     "parent": "ijn-desdiv-10"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": [
+    {
+     "name": "吉田正義",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-yugumo",
+   "domain": "naval",
+   "names": [
+    "夕雲",
+    "Yugumo",
+    "IJN Yugumo"
+   ],
+   "nameZh": "夕云号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD"
+   },
+   "subordination": [
+    {
+     "parent": "ijn-desdiv-10"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": []
+  },
+  {
+   "id": "ijn-dd-makigumo",
+   "domain": "naval",
+   "names": [
+    "巻雲",
+    "Makigumo",
+    "IJN Makigumo"
+   ],
+   "nameZh": "卷云号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD"
+   },
+   "subordination": [
+    {
+     "parent": "ijn-desdiv-10"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": []
+  },
+  {
+   "id": "ijn-dd-urakaze",
+   "domain": "naval",
+   "names": [
+    "浦風",
+    "Urakaze",
+    "IJN Urakaze"
+   ],
+   "nameZh": "浦风号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD"
+   },
+   "subordination": [
+    {
+     "parent": "ijn-desdiv-17"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": []
+  },
+  {
+   "id": "ijn-dd-isokaze",
+   "domain": "naval",
+   "names": [
+    "磯風",
+    "Isokaze",
+    "IJN Isokaze"
+   ],
+   "nameZh": "矶风号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD"
+   },
+   "subordination": [
+    {
+     "parent": "ijn-desdiv-17"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": []
+  },
+  {
+   "id": "ijn-dd-tanikaze",
+   "domain": "naval",
+   "names": [
+    "谷風",
+    "Tanikaze",
+    "IJN Tanikaze"
+   ],
+   "nameZh": "谷风号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD"
+   },
+   "subordination": [
+    {
+     "parent": "ijn-desdiv-17"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": []
+  },
+  {
+   "id": "ijn-dd-hamakaze",
+   "domain": "naval",
+   "names": [
+    "浜風",
+    "Hamakaze",
+    "IJN Hamakaze"
+   ],
+   "nameZh": "滨风号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD"
+   },
+   "subordination": [
+    {
+     "parent": "ijn-desdiv-17"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": []
+  },
+  {
+   "id": "ijn-dd-akigumo",
+   "domain": "naval",
+   "names": [
+    "秋雲",
+    "Akigumo",
+    "IJN Akigumo"
+   ],
+   "nameZh": "秋云号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD"
+   },
+   "subordination": [
+    {
+     "parent": "ijn-tf-kidobutai"
+    }
+   ],
+   "lifecycle": [],
+   "commanders": [
+    {
+     "name": "相馬正平",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-batdiv-1",
+   "domain": "naval",
+   "names": [
+    "第1戦隊",
+    "Battleship Division 1",
+    "IJN BatDiv 1"
+   ],
+   "nameZh": "第一战队",
+   "side": "ijn",
+   "echelon": "other",
+   "attributes": {
+    "type": "Division"
+   },
+   "subordination": [
+    {
+     "parent": "ijn-main-body",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": []
+  },
+  {
+   "id": "ijn-carrier-group-main",
+   "domain": "naval",
+   "names": [
+    "空母部隊",
+    "Carrier Group",
+    "IJN Carrier Group (Main Body)"
+   ],
+   "nameZh": "航母部队（主力）",
+   "side": "ijn",
+   "echelon": "other",
+   "attributes": {
+    "type": "Group"
+   },
+   "subordination": [
+    {
+     "parent": "ijn-main-body",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": []
+  },
+  {
+   "id": "ijn-dd-yukaze",
+   "domain": "naval",
+   "names": [
+    "夕風",
+    "Yukaze",
+    "IJN Yukaze"
+   ],
+   "nameZh": "夕风号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "神風型",
+    "hull": null,
+    "displacement_t": 1270
+   },
+   "subordination": [
+    {
+     "parent": "ijn-carrier-group-main",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "梶本静",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-special-force",
+   "domain": "naval",
+   "names": [
+    "特殊部隊",
+    "Special Force",
+    "IJN Special Force"
+   ],
+   "nameZh": "特殊部队（袖珍潜艇搭载）",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-main-body",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": []
+  },
+  {
+   "id": "ijn-av-chiyoda",
+   "domain": "naval",
+   "names": [
+    "千代田",
+    "Chiyoda",
+    "IJN Chiyoda"
+   ],
+   "nameZh": "千代田号水上飞机母舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "AV",
+    "class": "千歳型",
+    "hull": null,
+    "displacement_t": 11400
+   },
+   "subordination": [
+    {
+     "parent": "ijn-special-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "原田覚",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-av-nisshin",
+   "domain": "naval",
+   "names": [
+    "日進",
+    "Nisshin",
+    "IJN Nisshin"
+   ],
+   "nameZh": "日进号水上飞机母舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "AV",
+    "class": "日進型",
+    "hull": null,
+    "displacement_t": 11800
+   },
+   "subordination": [
+    {
+     "parent": "ijn-special-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "駒沢克己",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-desron-3",
+   "domain": "naval",
+   "names": [
+    "第3水雷戦隊",
+    "Destroyer Squadron 3",
+    "IJN DesRon 3"
+   ],
+   "nameZh": "第三水雷战队",
+   "side": "ijn",
+   "echelon": "other",
+   "attributes": {
+    "type": "Squadron"
+   },
+   "subordination": [
+    {
+     "parent": "ijn-main-body",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "橋本信太郎",
+     "role": "司令官"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cl-sendai",
+   "domain": "naval",
+   "names": [
+    "川内",
+    "Sendai",
+    "IJN Sendai"
+   ],
+   "nameZh": "川内号轻巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CL",
+    "class": "川内型",
+    "hull": null,
+    "displacement_t": 5570
+   },
+   "subordination": [
+    {
+     "parent": "ijn-desron-3",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "森下信衛",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-destdiv-11",
+   "domain": "naval",
+   "names": [
+    "第11駆逐隊",
+    "Destroyer Division 11",
+    "IJN DesDiv 11"
+   ],
+   "nameZh": "第十一驱逐队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-desron-3",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "庄司喜一郎",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-fubuki",
+   "domain": "naval",
+   "names": [
+    "吹雪",
+    "Fubuki",
+    "IJN Fubuki"
+   ],
+   "nameZh": "吹雪号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "吹雪型",
+    "hull": null,
+    "displacement_t": 2090
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-11",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "山下志津夫",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-shirayuki",
+   "domain": "naval",
+   "names": [
+    "白雪",
+    "Shirayuki",
+    "IJN Shirayuki"
+   ],
+   "nameZh": "白雪号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "吹雪型",
+    "hull": null,
+    "displacement_t": 2090
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-11",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "菅原太郎",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-murakumo",
+   "domain": "naval",
+   "names": [
+    "叢雲",
+    "Murakumo",
+    "IJN Murakumo"
+   ],
+   "nameZh": "丛云号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "吹雪型",
+    "hull": null,
+    "displacement_t": 2090
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-11",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "東日出夫",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-hatsuyuki",
+   "domain": "naval",
+   "names": [
+    "初雪",
+    "Hatsuyuki",
+    "IJN Hatsuyuki"
+   ],
+   "nameZh": "初雪号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "吹雪型",
+    "hull": null,
+    "displacement_t": 2090
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-11",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "上浦純成",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-destdiv-19",
+   "domain": "naval",
+   "names": [
+    "第19駆逐隊",
+    "Destroyer Division 19",
+    "IJN DesDiv 19"
+   ],
+   "nameZh": "第十九驱逐队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-desron-3",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "大江覧治",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-isonami",
+   "domain": "naval",
+   "names": [
+    "磯波",
+    "Isonami",
+    "IJN Isonami"
+   ],
+   "nameZh": "矶波号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "吹雪型",
+    "hull": null,
+    "displacement_t": 2090
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-19",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "菅間良吉",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-uranami",
+   "domain": "naval",
+   "names": [
+    "浦波",
+    "Uranami",
+    "IJN Uranami"
+   ],
+   "nameZh": "浦波号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "吹雪型",
+    "hull": null,
+    "displacement_t": 2090
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-19",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "萩尾勉",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-shikinami",
+   "domain": "naval",
+   "names": [
+    "敷波",
+    "Shikinami",
+    "IJN Shikinami"
+   ],
+   "nameZh": "敷波号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "吹雪型",
+    "hull": null,
+    "displacement_t": 2090
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-19",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "河橋明夫",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-ayanami",
+   "domain": "naval",
+   "names": [
+    "綾波",
+    "Ayanami",
+    "IJN Ayanami"
+   ],
+   "nameZh": "绫波号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "吹雪型",
+    "hull": null,
+    "displacement_t": 2090
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-19",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "佐久間英司",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-supply-unit-1",
+   "domain": "naval",
+   "names": [
+    "第1補給部隊",
+    "1st Supply Unit",
+    "IJN 1st Supply Unit"
+   ],
+   "nameZh": "第一补给部队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-main-body",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "西岡茂泰",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ao-naruto",
+   "domain": "naval",
+   "names": [
+    "鳴戸",
+    "Naruto",
+    "IJN Naruto"
+   ],
+   "nameZh": "鸣户号给油舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "AO",
+    "class": "特設",
+    "hull": null,
+    "displacement_t": 10000
+   },
+   "subordination": [
+    {
+     "parent": "ijn-supply-unit-1",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "西岡茂泰",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ao-toei-maru",
+   "domain": "naval",
+   "names": [
+    "東栄丸",
+    "Toei Maru",
+    "IJN Toei Maru"
+   ],
+   "nameZh": "东荣丸给油舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "AO",
+    "class": "特設",
+    "hull": null,
+    "displacement_t": 10023
+   },
+   "subordination": [
+    {
+     "parent": "ijn-supply-unit-1",
+     "from": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-guard-force",
+   "domain": "naval",
+   "names": [
+    "警戒部隊",
+    "Guard Force",
+    "IJN Guard Force"
+   ],
+   "nameZh": "警戒部队（阿留申警戒）",
+   "side": "ijn",
+   "echelon": "army-group",
+   "subordination": [
+    {
+     "parent": "ijn-combined-fleet",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "高須四郎",
+     "role": "司令長官"
+    },
+    {
+     "name": "小林謙五",
+     "role": "参謀長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-batdiv-1-al",
+   "domain": "naval",
+   "names": [
+    "第1戦隊",
+    "Battleship Division 1 (Guard)",
+    "IJN BatDiv 1 (Guard)"
+   ],
+   "nameZh": "第一战队（警戒）",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-guard-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": []
+  },
+  {
+   "id": "ijn-bb-hyuga",
+   "domain": "naval",
+   "names": [
+    "日向",
+    "Hyuga",
+    "IJN Hyuga"
+   ],
+   "nameZh": "日向号战列舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "BB",
+    "class": "伊勢型",
+    "hull": null,
+    "displacement_t": 35350
+   },
+   "subordination": [
+    {
+     "parent": "ijn-batdiv-1-al",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "松田千秋",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bb-ise",
+   "domain": "naval",
+   "names": [
+    "伊勢",
+    "Ise",
+    "IJN Ise"
+   ],
+   "nameZh": "伊势号战列舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "BB",
+    "class": "伊勢型",
+    "hull": null,
+    "displacement_t": 35350
+   },
+   "subordination": [
+    {
+     "parent": "ijn-batdiv-1-al",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "武田勇",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bb-fuso",
+   "domain": "naval",
+   "names": [
+    "扶桑",
+    "Fuso",
+    "IJN Fuso"
+   ],
+   "nameZh": "扶桑号战列舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "BB",
+    "class": "扶桑型",
+    "hull": null,
+    "displacement_t": 34700
+   },
+   "subordination": [
+    {
+     "parent": "ijn-batdiv-1-al",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "木下光雄",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bb-yamashiro",
+   "domain": "naval",
+   "names": [
+    "山城",
+    "Yamashiro",
+    "IJN Yamashiro"
+   ],
+   "nameZh": "山城号战列舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "BB",
+    "class": "扶桑型",
+    "hull": null,
+    "displacement_t": 34700
+   },
+   "subordination": [
+    {
+     "parent": "ijn-batdiv-1-al",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "小倉薫治",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-crdiv-9",
+   "domain": "naval",
+   "names": [
+    "第9戦隊",
+    "Cruiser Division 9",
+    "IJN CruDiv 9"
+   ],
+   "nameZh": "第九战队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-guard-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "岸福治",
+     "role": "司令官"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cl-kitakami",
+   "domain": "naval",
+   "names": [
+    "北上",
+    "Kitakami",
+    "IJN Kitakami"
+   ],
+   "nameZh": "北上号轻巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CL",
+    "class": "球磨型",
+    "hull": null,
+    "displacement_t": 5570
+   },
+   "subordination": [
+    {
+     "parent": "ijn-crdiv-9",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "則満宰次",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cl-oi",
+   "domain": "naval",
+   "names": [
+    "大井",
+    "Oi",
+    "IJN Oi"
+   ],
+   "nameZh": "大井号轻巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CL",
+    "class": "球磨型",
+    "hull": null,
+    "displacement_t": 5570
+   },
+   "subordination": [
+    {
+     "parent": "ijn-crdiv-9",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "成田茂",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-destdiv-20",
+   "domain": "naval",
+   "names": [
+    "第20駆逐隊",
+    "Destroyer Division 20",
+    "IJN DesDiv 20"
+   ],
+   "nameZh": "第二十驱逐队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-guard-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "山田雄二",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-asagiri",
+   "domain": "naval",
+   "names": [
+    "朝霧",
+    "Asagiri",
+    "IJN Asagiri"
+   ],
+   "nameZh": "朝雾号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "吹雪型",
+    "hull": null,
+    "displacement_t": 2090
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-20",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "前川二三郎",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-yugiri",
+   "domain": "naval",
+   "names": [
+    "夕霧",
+    "Yugiri",
+    "IJN Yugiri"
+   ],
+   "nameZh": "夕雾号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "吹雪型",
+    "hull": null,
+    "displacement_t": 2090
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-20",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "本倉正義",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-shirakumo",
+   "domain": "naval",
+   "names": [
+    "白雲",
+    "Shirakumo",
+    "IJN Shirakumo"
+   ],
+   "nameZh": "白云号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "吹雪型",
+    "hull": null,
+    "displacement_t": 2090
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-20",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "人見豊治",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-amagiri",
+   "domain": "naval",
+   "names": [
+    "天霧",
+    "Amagiri",
+    "IJN Amagiri"
+   ],
+   "nameZh": "天雾号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "吹雪型",
+    "hull": null,
+    "displacement_t": 2090
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-20",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "芦田弘一",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-destdiv-24",
+   "domain": "naval",
+   "names": [
+    "第24駆逐隊",
+    "Destroyer Division 24",
+    "IJN DesDiv 24"
+   ],
+   "nameZh": "第二十四驱逐队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-guard-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "平井泰次",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-umikaze",
+   "domain": "naval",
+   "names": [
+    "海風",
+    "Umikaze",
+    "IJN Umikaze"
+   ],
+   "nameZh": "海风号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "白露型",
+    "hull": null,
+    "displacement_t": 1685
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-24",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "杉谷永秀",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-yamakaze",
+   "domain": "naval",
+   "names": [
+    "山風",
+    "Yamakaze",
+    "IJN Yamakaze"
+   ],
+   "nameZh": "山风号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "白露型",
+    "hull": null,
+    "displacement_t": 1685
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-24",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "浜中修一",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-kawakaze",
+   "domain": "naval",
+   "names": [
+    "江風",
+    "Kawakaze",
+    "IJN Kawakaze"
+   ],
+   "nameZh": "江风号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "白露型",
+    "hull": null,
+    "displacement_t": 1685
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-24",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "若林一雄",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-suzukaze",
+   "domain": "naval",
+   "names": [
+    "涼風",
+    "Suzukaze",
+    "IJN Suzukaze"
+   ],
+   "nameZh": "凉风号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "白露型",
+    "hull": null,
+    "displacement_t": 1685
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-24",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "柴山一雄",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-destdiv-27",
+   "domain": "naval",
+   "names": [
+    "第27駆逐隊",
+    "Destroyer Division 27",
+    "IJN DesDiv 27"
+   ],
+   "nameZh": "第二十七驱逐队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-guard-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "吉村真武",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-ariake",
+   "domain": "naval",
+   "names": [
+    "有明",
+    "Ariake",
+    "IJN Ariake"
+   ],
+   "nameZh": "有明号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "初春型",
+    "hull": null,
+    "displacement_t": 1580
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-27",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "吉田正一",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-yugure",
+   "domain": "naval",
+   "names": [
+    "夕暮",
+    "Yugure",
+    "IJN Yugure"
+   ],
+   "nameZh": "夕暮号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "初春型",
+    "hull": null,
+    "displacement_t": 1580
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-27",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "加茂清",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-shigure",
+   "domain": "naval",
+   "names": [
+    "時雨",
+    "Shigure",
+    "IJN Shigure"
+   ],
+   "nameZh": "时雨号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "白露型",
+    "hull": null,
+    "displacement_t": 1685
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-27",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "瀬尾昇",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-shiratsuyu",
+   "domain": "naval",
+   "names": [
+    "白露",
+    "Shiratsuyu",
+    "IJN Shiratsuyu"
+   ],
+   "nameZh": "白露号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "白露型",
+    "hull": null,
+    "displacement_t": 1685
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-27",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "橋本金松",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-supply-unit-2",
+   "domain": "naval",
+   "names": [
+    "第2補給部隊",
+    "2nd Supply Unit",
+    "IJN 2nd Supply Unit"
+   ],
+   "nameZh": "第二补给部队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-guard-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "江口松郎",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ao-san-clemente-maru",
+   "domain": "naval",
+   "names": [
+    "さんくれめんて丸",
+    "San Clemente Maru",
+    "IJN San Clemente Maru"
+   ],
+   "nameZh": "圣克利门蒂丸给油舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "AO",
+    "class": "特設",
+    "hull": null,
+    "displacement_t": 7335
+   },
+   "subordination": [
+    {
+     "parent": "ijn-supply-unit-2",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "江口松郎",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ao-toa-maru",
+   "domain": "naval",
+   "names": [
+    "東亜丸",
+    "Toa Maru",
+    "IJN Toa Maru"
+   ],
+   "nameZh": "东亚丸给油舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "AO",
+    "class": "特設",
+    "hull": null,
+    "displacement_t": 10052
+   },
+   "subordination": [
+    {
+     "parent": "ijn-supply-unit-2",
+     "from": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-crdiv-4-1",
+   "domain": "naval",
+   "names": [
+    "第4戦隊第1小隊",
+    "Cruiser Division 4, Section 1",
+    "IJN CruDiv 4 Sec1"
+   ],
+   "nameZh": "第四战队第一小队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-invasion-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": []
+  },
+  {
+   "id": "ijn-ca-atago",
+   "domain": "naval",
+   "names": [
+    "愛宕",
+    "Atago",
+    "IJN Atago"
+   ],
+   "nameZh": "爱宕号重巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CA",
+    "class": "高雄型",
+    "hull": null,
+    "displacement_t": 13400
+   },
+   "subordination": [
+    {
+     "parent": "ijn-crdiv-4-1",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "伊集院松治",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ca-chokai",
+   "domain": "naval",
+   "names": [
+    "鳥海",
+    "Chokai",
+    "IJN Chokai"
+   ],
+   "nameZh": "鸟海号重巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CA",
+    "class": "高雄型",
+    "hull": null,
+    "displacement_t": 13400
+   },
+   "subordination": [
+    {
+     "parent": "ijn-crdiv-4-1",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "早川幹夫",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-crdiv-5",
+   "domain": "naval",
+   "names": [
+    "第5戦隊",
+    "Cruiser Division 5",
+    "IJN CruDiv 5"
+   ],
+   "nameZh": "第五战队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-invasion-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "高木武雄",
+     "role": "司令官"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ca-myoko",
+   "domain": "naval",
+   "names": [
+    "妙高",
+    "Myoko",
+    "IJN Myoko"
+   ],
+   "nameZh": "妙高号重巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CA",
+    "class": "妙高型",
+    "hull": null,
+    "displacement_t": 13000
+   },
+   "subordination": [
+    {
+     "parent": "ijn-crdiv-5",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "三好輝彦",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ca-haguro",
+   "domain": "naval",
+   "names": [
+    "羽黒",
+    "Haguro",
+    "IJN Haguro"
+   ],
+   "nameZh": "羽黑号重巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CA",
+    "class": "妙高型",
+    "hull": null,
+    "displacement_t": 13000
+   },
+   "subordination": [
+    {
+     "parent": "ijn-crdiv-5",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "森友一",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-batdiv-3-1",
+   "domain": "naval",
+   "names": [
+    "第3戦隊第1小隊",
+    "Battle Division 3, Section 1",
+    "IJN BatDiv 3 Sec1"
+   ],
+   "nameZh": "第三战队第一小队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-invasion-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "三川軍一",
+     "role": "司令官"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bc-kongo",
+   "domain": "naval",
+   "names": [
+    "金剛",
+    "Kongo",
+    "IJN Kongo"
+   ],
+   "nameZh": "金刚号战列巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "BC",
+    "class": "金剛型",
+    "hull": null,
+    "displacement_t": 36600
+   },
+   "subordination": [
+    {
+     "parent": "ijn-batdiv-3-1",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "小柳富次",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bc-hiei",
+   "domain": "naval",
+   "names": [
+    "比叡",
+    "Hiei",
+    "IJN Hiei"
+   ],
+   "nameZh": "比叡号战列巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "BC",
+    "class": "金剛型",
+    "hull": null,
+    "displacement_t": 36600
+   },
+   "subordination": [
+    {
+     "parent": "ijn-batdiv-3-1",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "西田正雄",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-desron-4",
+   "domain": "naval",
+   "names": [
+    "第4水雷戦隊",
+    "Destroyer Squadron 4",
+    "IJN DesRon 4"
+   ],
+   "nameZh": "第四水雷战队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-invasion-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "西村祥治",
+     "role": "司令官"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cl-yura",
+   "domain": "naval",
+   "names": [
+    "由良",
+    "Yura",
+    "IJN Yura"
+   ],
+   "nameZh": "由良号轻巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CL",
+    "class": "長良型",
+    "hull": null,
+    "displacement_t": 5570
+   },
+   "subordination": [
+    {
+     "parent": "ijn-desron-4",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "佐藤四郎",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-destdiv-3",
+   "domain": "naval",
+   "names": [
+    "第3駆逐隊",
+    "Destroyer Division 3",
+    "IJN DesDiv 3"
+   ],
+   "nameZh": "第三驱逐队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-desron-4",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "橘正雄",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-murasame",
+   "domain": "naval",
+   "names": [
+    "村雨",
+    "Murasame",
+    "IJN Murasame"
+   ],
+   "nameZh": "村雨号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "白露型",
+    "hull": null,
+    "displacement_t": 1685
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-3",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "末永直二",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-samidare",
+   "domain": "naval",
+   "names": [
+    "五月雨",
+    "Samidare",
+    "IJN Samidare"
+   ],
+   "nameZh": "五月雨号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "白露型",
+    "hull": null,
+    "displacement_t": 1685
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-3",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "松原瀧三郎",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-harusame",
+   "domain": "naval",
+   "names": [
+    "春雨",
+    "Harusame",
+    "IJN Harusame"
+   ],
+   "nameZh": "春雨号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "白露型",
+    "hull": null,
+    "displacement_t": 1685
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-3",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "神山昌雄",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-yudachi",
+   "domain": "naval",
+   "names": [
+    "夕立",
+    "Yudachi",
+    "IJN Yudachi"
+   ],
+   "nameZh": "夕立号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "白露型",
+    "hull": null,
+    "displacement_t": 1685
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-3",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "吉川潔",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-destdiv-9",
+   "domain": "naval",
+   "names": [
+    "第9駆逐隊",
+    "Destroyer Division 9",
+    "IJN DesDiv 9"
+   ],
+   "nameZh": "第九驱逐队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-desron-4",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "佐藤康夫",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-asagumo",
+   "domain": "naval",
+   "names": [
+    "朝雲",
+    "Asagumo",
+    "IJN Asagumo"
+   ],
+   "nameZh": "朝云号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "朝潮型",
+    "hull": null,
+    "displacement_t": 2480
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-9",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "岩橋透",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-minegumo",
+   "domain": "naval",
+   "names": [
+    "峯雲",
+    "Minegumo",
+    "IJN Minegumo"
+   ],
+   "nameZh": "峰云号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "朝潮型",
+    "hull": null,
+    "displacement_t": 2480
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-9",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "鈴木保厚",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-natsugumo",
+   "domain": "naval",
+   "names": [
+    "夏雲",
+    "Natsugumo",
+    "IJN Natsugumo"
+   ],
+   "nameZh": "夏云号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "朝潮型",
+    "hull": null,
+    "displacement_t": 2480
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-9",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "塚本守太郎",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-carrier-group-invasion",
+   "domain": "naval",
+   "names": [
+    "空母部隊",
+    "Carrier Group (Invasion)",
+    "IJN Carrier Group (Invasion)"
+   ],
+   "nameZh": "航母部队（攻略）",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-invasion-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "大林末雄",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cvl-zuiho",
+   "domain": "naval",
+   "names": [
+    "瑞鳳",
+    "Zuiho",
+    "IJN Zuiho"
+   ],
+   "nameZh": "瑞凤号轻型航母",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CVL",
+    "class": "瑞鳳型",
+    "hull": null,
+    "displacement_t": 11200
+   },
+   "subordination": [
+    {
+     "parent": "ijn-carrier-group-invasion",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "大林末雄",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-mikazuki",
+   "domain": "naval",
+   "names": [
+    "三日月",
+    "Mikazuki",
+    "IJN Mikazuki"
+   ],
+   "nameZh": "三日月号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "睦月型",
+    "hull": null,
+    "displacement_t": 1315
+   },
+   "subordination": [
+    {
+     "parent": "ijn-carrier-group-invasion",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "前田実",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-supply-group-invasion",
+   "domain": "naval",
+   "names": [
+    "補給部隊",
+    "Supply Group (Invasion)",
+    "IJN Supply Group (Invasion)"
+   ],
+   "nameZh": "补给部队（攻略）",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-invasion-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "村尾二郎",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ao-sata",
+   "domain": "naval",
+   "names": [
+    "佐多",
+    "Sata",
+    "IJN Sata"
+   ],
+   "nameZh": "佐多号给油舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "AO",
+    "class": "特設",
+    "hull": null,
+    "displacement_t": 14050
+   },
+   "subordination": [
+    {
+     "parent": "ijn-supply-group-invasion",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "村尾二郎",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ao-tsurumi",
+   "domain": "naval",
+   "names": [
+    "鶴見",
+    "Tsurumi",
+    "IJN Tsurumi"
+   ],
+   "nameZh": "鹤见号给油舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "AO",
+    "class": "特設",
+    "hull": null,
+    "displacement_t": 14050
+   },
+   "subordination": [
+    {
+     "parent": "ijn-supply-group-invasion",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "藤田敏三",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ao-genyo-maru",
+   "domain": "naval",
+   "names": [
+    "玄洋丸",
+    "Genyo Maru",
+    "IJN Genyo Maru"
+   ],
+   "nameZh": "玄洋丸给油舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "AO",
+    "class": "特設",
+    "hull": null,
+    "displacement_t": 10019
+   },
+   "subordination": [
+    {
+     "parent": "ijn-supply-group-invasion",
+     "from": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ao-kenyo-maru",
+   "domain": "naval",
+   "names": [
+    "建洋丸",
+    "Kenyo Maru",
+    "IJN Kenyo Maru"
+   ],
+   "nameZh": "建洋丸给油舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "AO",
+    "class": "特設",
+    "hull": null,
+    "displacement_t": 10024
+   },
+   "subordination": [
+    {
+     "parent": "ijn-supply-group-invasion",
+     "from": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-rs-akashi",
+   "domain": "naval",
+   "names": [
+    "明石",
+    "Akashi",
+    "IJN Akashi"
+   ],
+   "nameZh": "明石号工作舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "AR",
+    "class": "明石型",
+    "hull": null,
+    "displacement_t": 10000
+   },
+   "subordination": [
+    {
+     "parent": "ijn-supply-group-invasion",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "福沢常吉",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-close-support-group",
+   "domain": "naval",
+   "names": [
+    "近接支援部隊",
+    "Close Support Group",
+    "IJN Close Support Group"
+   ],
+   "nameZh": "近距离支援部队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-invasion-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "栗田健男",
+     "role": "司令官"
+    }
+   ]
+  },
+  {
+   "id": "ijn-crdiv-7",
+   "domain": "naval",
+   "names": [
+    "第7戦隊",
+    "Cruiser Division 7",
+    "IJN CruDiv 7"
+   ],
+   "nameZh": "第七战队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-close-support-group",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "栗田健男",
+     "role": "司令官"
+    }
+   ]
+  },
+  {
+   "id": "ijn-destdiv-8",
+   "domain": "naval",
+   "names": [
+    "第8駆逐隊",
+    "Destroyer Division 8",
+    "IJN DesDiv 8"
+   ],
+   "nameZh": "第八驱逐队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-close-support-group",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "小川延喜",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-asashio",
+   "domain": "naval",
+   "names": [
+    "朝潮",
+    "Asashio",
+    "IJN Asashio"
+   ],
+   "nameZh": "朝潮号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "朝潮型",
+    "hull": null,
+    "displacement_t": 2480
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-8",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "吉井五郎",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-arashio",
+   "domain": "naval",
+   "names": [
+    "荒潮",
+    "Arashio",
+    "IJN Arashio"
+   ],
+   "nameZh": "荒潮号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "朝潮型",
+    "hull": null,
+    "displacement_t": 2480
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-8",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "久保木英雄",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ao-nichiei-maru",
+   "domain": "naval",
+   "names": [
+    "日栄丸",
+    "Nichiei Maru",
+    "IJN Nichiei Maru"
+   ],
+   "nameZh": "日荣丸给油舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "AO",
+    "class": "特設",
+    "hull": null,
+    "displacement_t": 10020
+   },
+   "subordination": [
+    {
+     "parent": "ijn-close-support-group",
+     "from": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-transport-group",
+   "domain": "naval",
+   "names": [
+    "輸送船団",
+    "Transport Group",
+    "IJN Transport Group"
+   ],
+   "nameZh": "运输船团",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-invasion-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "田中頼三",
+     "role": "司令官"
+    }
+   ]
+  },
+  {
+   "id": "ijn-desron-2",
+   "domain": "naval",
+   "names": [
+    "第2水雷戦隊",
+    "Destroyer Squadron 2",
+    "IJN DesRon 2"
+   ],
+   "nameZh": "第二水雷战队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-transport-group",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "田中頼三",
+     "role": "司令官"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cl-jintsu",
+   "domain": "naval",
+   "names": [
+    "神通",
+    "Jintsu",
+    "IJN Jintsu"
+   ],
+   "nameZh": "神通号轻巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CL",
+    "class": "長良型",
+    "hull": null,
+    "displacement_t": 5570
+   },
+   "subordination": [
+    {
+     "parent": "ijn-desron-2",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "小西要三",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-destdiv-15",
+   "domain": "naval",
+   "names": [
+    "第15駆逐隊",
+    "Destroyer Division 15",
+    "IJN DesDiv 15"
+   ],
+   "nameZh": "第十五驱逐队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-desron-2",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "佐藤四郎",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-kuroshio",
+   "domain": "naval",
+   "names": [
+    "黒潮",
+    "Kuroshio",
+    "IJN Kuroshio"
+   ],
+   "nameZh": "黑潮号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "陽炎型",
+    "hull": null,
+    "displacement_t": 2560
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-15",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "宇垣武雄",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-oyashio",
+   "domain": "naval",
+   "names": [
+    "親潮",
+    "Oyashio",
+    "IJN Oyashio"
+   ],
+   "nameZh": "亲潮号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "陽炎型",
+    "hull": null,
+    "displacement_t": 2560
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-15",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "有馬時吉",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-destdiv-16",
+   "domain": "naval",
+   "names": [
+    "第16駆逐隊",
+    "Destroyer Division 16",
+    "IJN DesDiv 16"
+   ],
+   "nameZh": "第十六驱逐队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-desron-2",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "渋谷紫郎",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-yukikaze",
+   "domain": "naval",
+   "names": [
+    "雪風",
+    "Yukikaze",
+    "IJN Yukikaze"
+   ],
+   "nameZh": "雪风号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "陽炎型",
+    "hull": null,
+    "displacement_t": 2560
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-16",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "飛田健次郎",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-amatsukaze",
+   "domain": "naval",
+   "names": [
+    "天津風",
+    "Amatsukaze",
+    "IJN Amatsukaze"
+   ],
+   "nameZh": "天津风号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "陽炎型",
+    "hull": null,
+    "displacement_t": 2560
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-16",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "原為一",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-tokitsukaze",
+   "domain": "naval",
+   "names": [
+    "時津風",
+    "Tokitsukaze",
+    "IJN Tokitsukaze"
+   ],
+   "nameZh": "时津风号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "陽炎型",
+    "hull": null,
+    "displacement_t": 2560
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-16",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "中杉儀一郎",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-hatsukaze",
+   "domain": "naval",
+   "names": [
+    "初風",
+    "Hatsukaze",
+    "IJN Hatsukaze"
+   ],
+   "nameZh": "初风号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "陽炎型",
+    "hull": null,
+    "displacement_t": 2560
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-16",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "高橋亀四郎",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-destdiv-18",
+   "domain": "naval",
+   "names": [
+    "第18駆逐隊",
+    "Destroyer Division 18",
+    "IJN DesDiv 18"
+   ],
+   "nameZh": "第十八驱逐队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-desron-2",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "宮坂義人",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-shiranuhi",
+   "domain": "naval",
+   "names": [
+    "不知火",
+    "Shiranuhi",
+    "IJN Shiranuhi"
+   ],
+   "nameZh": "不知火号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "陽炎型",
+    "hull": null,
+    "displacement_t": 2560
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-18",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "赤沢次寿雄",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-kasumi",
+   "domain": "naval",
+   "names": [
+    "霞",
+    "Kasumi",
+    "IJN Kasumi"
+   ],
+   "nameZh": "霞号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "朝潮型",
+    "hull": null,
+    "displacement_t": 2480
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-18",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "戸村清",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-kagero",
+   "domain": "naval",
+   "names": [
+    "陽炎",
+    "Kagero",
+    "IJN Kagero"
+   ],
+   "nameZh": "阳炎号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "陽炎型",
+    "hull": null,
+    "displacement_t": 2560
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-18",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "横井稔",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-arare",
+   "domain": "naval",
+   "names": [
+    "霰",
+    "Arare",
+    "IJN Arare"
+   ],
+   "nameZh": "霰号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "朝潮型",
+    "hull": null,
+    "displacement_t": 2480
+   },
+   "subordination": [
+    {
+     "parent": "ijn-destdiv-18",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "緒方友兄",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-seaplane-tender-group",
+   "domain": "naval",
+   "names": [
+    "水上機母艦部隊",
+    "Seaplane Tender Group",
+    "IJN Seaplane Tender Group"
+   ],
+   "nameZh": "水上飞机母舰部队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-invasion-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "藤田類太郎",
+     "role": "司令官"
+    }
+   ]
+  },
+  {
+   "id": "ijn-av-chitose",
+   "domain": "naval",
+   "names": [
+    "千歳",
+    "Chitose",
+    "IJN Chitose"
+   ],
+   "nameZh": "千岁号水上飞机母舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "AV",
+    "class": "千歳型",
+    "hull": null,
+    "displacement_t": 11400
+   },
+   "subordination": [
+    {
+     "parent": "ijn-seaplane-tender-group",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "古川保",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-av-kamikawa-maru",
+   "domain": "naval",
+   "names": [
+    "神川丸",
+    "Kamikawa Maru",
+    "IJN Kamikawa Maru"
+   ],
+   "nameZh": "神川丸水上飞机母舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "AV",
+    "class": "特設",
+    "hull": null,
+    "displacement_t": 6853
+   },
+   "subordination": [
+    {
+     "parent": "ijn-seaplane-tender-group",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "篠田太郎八",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-hayashio",
+   "domain": "naval",
+   "names": [
+    "早潮",
+    "Hayashio",
+    "IJN Hayashio"
+   ],
+   "nameZh": "早潮号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "陽炎型",
+    "hull": null,
+    "displacement_t": 2560
+   },
+   "subordination": [
+    {
+     "parent": "ijn-seaplane-tender-group",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "金田清",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-minesweeper-group",
+   "domain": "naval",
+   "names": [
+    "掃海部隊",
+    "Minesweeper Group",
+    "IJN Minesweeper Group"
+   ],
+   "nameZh": "扫雷部队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-invasion-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "宮本定知",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ae-soya",
+   "domain": "naval",
+   "names": [
+    "宗谷",
+    "Soya",
+    "IJN Soya"
+   ],
+   "nameZh": "宗谷号弹药船",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "AE",
+    "class": "特設",
+    "hull": null,
+    "displacement_t": 10000
+   },
+   "subordination": [
+    {
+     "parent": "ijn-minesweeper-group",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "久保田敏",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-advance-submarine-force",
+   "domain": "naval",
+   "names": [
+    "先遣部隊",
+    "Advance (Submarine) Force",
+    "IJN 6th Fleet"
+   ],
+   "nameZh": "先遣潜艇部队（第六舰队）",
+   "side": "ijn",
+   "echelon": "army-group",
+   "subordination": [
+    {
+     "parent": "ijn-combined-fleet",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "小松輝久",
+     "role": "司令長官"
+    },
+    {
+     "name": "三戸寿",
+     "role": "参謀長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cl-katori",
+   "domain": "naval",
+   "names": [
+    "香取",
+    "Katori",
+    "IJN Katori"
+   ],
+   "nameZh": "香取号轻巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CL",
+    "class": "香取型",
+    "hull": null,
+    "displacement_t": 5890
+   },
+   "subordination": [
+    {
+     "parent": "ijn-advance-submarine-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "大和田昇",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-subron-3",
+   "domain": "naval",
+   "names": [
+    "第3潜水戦隊",
+    "Submarine Squadron 3",
+    "IJN SubRon 3"
+   ],
+   "nameZh": "第三潜水战队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-advance-submarine-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "河野千萬城",
+     "role": "司令官"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-169",
+   "domain": "naval",
+   "names": [
+    "伊号第169潜水艦",
+    "I-169",
+    "IJN I-169"
+   ],
+   "nameZh": "伊-169号潜艇",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "class": "伊十六型",
+    "hull": null,
+    "displacement_t": 1500
+   },
+   "subordination": [
+    {
+     "parent": "ijn-subron-3",
+     "from": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-171",
+   "domain": "naval",
+   "names": [
+    "伊号第171潜水艦",
+    "I-171",
+    "IJN I-171"
+   ],
+   "nameZh": "伊-171号潜艇",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "class": "伊十六型",
+    "hull": null,
+    "displacement_t": 1500
+   },
+   "subordination": [
+    {
+     "parent": "ijn-subron-3",
+     "from": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-174",
+   "domain": "naval",
+   "names": [
+    "伊号第174潜水艦",
+    "I-174",
+    "IJN I-174"
+   ],
+   "nameZh": "伊-174号潜艇",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "class": "伊十六型",
+    "hull": null,
+    "displacement_t": 1500
+   },
+   "subordination": [
+    {
+     "parent": "ijn-subron-3",
+     "from": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-175",
+   "domain": "naval",
+   "names": [
+    "伊号第175潜水艦",
+    "I-175",
+    "IJN I-175"
+   ],
+   "nameZh": "伊-175号潜艇",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "class": "伊十六型",
+    "hull": null,
+    "displacement_t": 1500
+   },
+   "subordination": [
+    {
+     "parent": "ijn-subron-3",
+     "from": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-subdiv-13",
+   "domain": "naval",
+   "names": [
+    "第13潜水隊",
+    "Submarine Division 13",
+    "IJN SubDiv 13"
+   ],
+   "nameZh": "第十三潜水队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-subron-3",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "宮崎武治",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i121",
+   "domain": "naval",
+   "names": [
+    "伊号第121潜水艦",
+    "I-121",
+    "IJN I-121"
+   ],
+   "nameZh": "伊-121号潜艇",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "class": "伊百二十一型",
+    "hull": null,
+    "displacement_t": 1200
+   },
+   "subordination": [
+    {
+     "parent": "ijn-subdiv-13",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "藤森康男",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i122",
+   "domain": "naval",
+   "names": [
+    "伊号第122潜水艦",
+    "I-122",
+    "IJN I-122"
+   ],
+   "nameZh": "伊-122号潜艇",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "class": "伊百二十一型",
+    "hull": null,
+    "displacement_t": 1200
+   },
+   "subordination": [
+    {
+     "parent": "ijn-subdiv-13",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "則田貞敏",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i123",
+   "domain": "naval",
+   "names": [
+    "伊号第123潜水艦",
+    "I-123",
+    "IJN I-123"
+   ],
+   "nameZh": "伊-123号潜艇",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "class": "伊百二十一型",
+    "hull": null,
+    "displacement_t": 1200
+   },
+   "subordination": [
+    {
+     "parent": "ijn-subdiv-13",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "上野利武",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-subron-5",
+   "domain": "naval",
+   "names": [
+    "第5潜水戦隊",
+    "Submarine Squadron 5",
+    "IJN SubRon 5"
+   ],
+   "nameZh": "第五潜水战队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-advance-submarine-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "醍醐忠重",
+     "role": "司令官"
+    }
+   ]
+  },
+  {
+   "id": "ijn-subdiv-19",
+   "domain": "naval",
+   "names": [
+    "第19潜水隊",
+    "Submarine Division 19",
+    "IJN SubDiv 19"
+   ],
+   "nameZh": "第十九潜水队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-subron-5",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "小野良二郎",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i156",
+   "domain": "naval",
+   "names": [
+    "伊号第156潜水艦",
+    "I-156",
+    "IJN I-156"
+   ],
+   "nameZh": "伊-156号潜艇",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "class": "伊百五十六型",
+    "hull": null,
+    "displacement_t": 1500
+   },
+   "subordination": [
+    {
+     "parent": "ijn-subdiv-19",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "大橋勝夫",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i157",
+   "domain": "naval",
+   "names": [
+    "伊号第157潜水艦",
+    "I-157",
+    "IJN I-157"
+   ],
+   "nameZh": "伊-157号潜艇",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "class": "伊百五十六型",
+    "hull": null,
+    "displacement_t": 1500
+   },
+   "subordination": [
+    {
+     "parent": "ijn-subdiv-19",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "中島栄",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i158",
+   "domain": "naval",
+   "names": [
+    "伊号第158潜水艦",
+    "I-158",
+    "IJN I-158"
+   ],
+   "nameZh": "伊-158号潜艇",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "class": "伊百五十六型",
+    "hull": null,
+    "displacement_t": 1500
+   },
+   "subordination": [
+    {
+     "parent": "ijn-subdiv-19",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "北村七市",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i159",
+   "domain": "naval",
+   "names": [
+    "伊号第159潜水艦",
+    "I-159",
+    "IJN I-159"
+   ],
+   "nameZh": "伊-159号潜艇",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "class": "伊百五十六型",
+    "hull": null,
+    "displacement_t": 1500
+   },
+   "subordination": [
+    {
+     "parent": "ijn-subdiv-19",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "吉松玉守",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-subdiv-30",
+   "domain": "naval",
+   "names": [
+    "第30潜水隊",
+    "Submarine Division 30",
+    "IJN SubDiv 30"
+   ],
+   "nameZh": "第三十潜水队",
+   "side": "ijn",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "ijn-subron-5",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "寺岡正雄",
+     "role": "司令"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i162",
+   "domain": "naval",
+   "names": [
+    "伊号第162潜水艦",
+    "I-162",
+    "IJN I-162"
+   ],
+   "nameZh": "伊-162号潜艇",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "class": "伊百五十六型",
+    "hull": null,
+    "displacement_t": 1500
+   },
+   "subordination": [
+    {
+     "parent": "ijn-subdiv-30",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "木梨鷹一",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i165",
+   "domain": "naval",
+   "names": [
+    "伊号第165潜水艦",
+    "I-165",
+    "IJN I-165"
+   ],
+   "nameZh": "伊-165号潜艇",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "class": "伊百五十六型",
+    "hull": null,
+    "displacement_t": 1500
+   },
+   "subordination": [
+    {
+     "parent": "ijn-subdiv-30",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "原田高衛",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i166",
+   "domain": "naval",
+   "names": [
+    "伊号第166潜水艦",
+    "I-166",
+    "IJN I-166"
+   ],
+   "nameZh": "伊-166号潜艇",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "class": "伊百五十六型",
+    "hull": null,
+    "displacement_t": 1500
+   },
+   "subordination": [
+    {
+     "parent": "ijn-subdiv-30",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "田中牧夫",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i168",
+   "domain": "naval",
+   "names": [
+    "伊号第168潜水艦",
+    "I-168",
+    "IJN I-168"
+   ],
+   "nameZh": "伊-168号潜艇",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "class": "伊百五十六型",
+    "hull": null,
+    "displacement_t": 1500
+   },
+   "subordination": [
+    {
+     "parent": "ijn-subdiv-30",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "田辺弥八",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-shore-air-force",
+   "domain": "naval",
+   "names": [
+    "基地航空部隊",
+    "Shore-Based Air Force",
+    "IJN 11th Air Fleet"
+   ],
+   "nameZh": "岸基航空部队（第十一航空舰队）",
+   "side": "ijn",
+   "echelon": "army-group",
+   "subordination": [
+    {
+     "parent": "ijn-combined-fleet",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "塚原二四三",
+     "role": "司令長官"
+    },
+    {
+     "name": "酒巻宗孝",
+     "role": "参謀長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-aleutians-force",
+   "domain": "naval",
+   "names": [
+    "北方部隊",
+    "Aleutians Force",
+    "IJN Aleutians Force"
+   ],
+   "nameZh": "阿留申部队",
+   "side": "ijn",
+   "echelon": "army-group",
+   "subordination": [
+    {
+     "parent": "ijn-combined-fleet",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "細萱戍子郎",
+     "role": "司令長官"
+    },
+    {
+     "name": "中沢宅",
+     "role": "参謀長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ca-nachi",
+   "domain": "naval",
+   "names": [
+    "那智",
+    "Nachi",
+    "IJN Nachi"
+   ],
+   "nameZh": "那智号重巡洋舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CA",
+    "class": "妙高型",
+    "hull": null,
+    "displacement_t": 13000
+   },
+   "subordination": [
+    {
+     "parent": "ijn-aleutians-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "清田鷹彦",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-inazuma",
+   "domain": "naval",
+   "names": [
+    "電",
+    "Inazuma",
+    "IJN Inazuma"
+   ],
+   "nameZh": "电号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "吹雪型",
+    "hull": null,
+    "displacement_t": 2090
+   },
+   "subordination": [
+    {
+     "parent": "ijn-aleutians-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "竹内肇",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-dd-ikazuchi",
+   "domain": "naval",
+   "names": [
+    "雷",
+    "Ikazuchi",
+    "IJN Ikazuchi"
+   ],
+   "nameZh": "雷号驱逐舰",
+   "side": "ijn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "class": "吹雪型",
+    "hull": null,
+    "displacement_t": 2090
+   },
+   "subordination": [
+    {
+     "parent": "ijn-aleutians-force",
+     "from": "1942-06"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "工藤俊作",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "usn-pacflt",
+   "domain": "naval",
+   "names": [
+    "United States Pacific Fleet",
+    "US Pacific Fleet"
+   ],
+   "nameZh": "美国太平洋舰队",
+   "side": "usn",
+   "echelon": "front",
+   "attributes": null,
+   "subordination": null,
+   "lifecycle": null,
+   "commanders": [
+    {
+     "name": "Chester W. Nimitz",
+     "role": "Commander-in-Chief",
+     "from": "1942-06",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "usn-tf-16",
+   "domain": "naval",
+   "names": [
+    "Task Force 16",
+    "TF-16"
+   ],
+   "nameZh": "第16特混舰队",
+   "side": "usn",
+   "echelon": "army-group",
+   "attributes": null,
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": [
+    {
+     "name": "Raymond A. Spruance",
+     "role": "Commander",
+     "from": "1942-06",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "usn-tf-17",
+   "domain": "naval",
+   "names": [
+    "Task Force 17",
+    "TF-17"
+   ],
+   "nameZh": "第17特混舰队",
+   "side": "usn",
+   "echelon": "army-group",
+   "attributes": null,
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": [
+    {
+     "name": "Frank J. Fletcher",
+     "role": "Commander",
+     "from": "1942-06",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "usn-submarine-force",
+   "domain": "naval",
+   "names": [
+    "Submarine Force, Pacific Fleet",
+    "SubFor"
+   ],
+   "nameZh": "太平洋舰队潜艇部队",
+   "side": "usn",
+   "echelon": "army-group",
+   "attributes": null,
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-midway-base",
+   "domain": "naval",
+   "names": [
+    "Naval Air Station Midway",
+    "Midway Base"
+   ],
+   "nameZh": "中途岛海军航空站",
+   "side": "usn",
+   "echelon": "other",
+   "attributes": {
+    "type": "base"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-cv-enterprise",
+   "domain": "naval",
+   "names": [
+    "USS Enterprise",
+    "CV-6",
+    "Enterprise"
+   ],
+   "nameZh": "企业号航空母舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CV",
+    "hull": "CV-6"
+   },
+   "subordination": [
+    {
+     "parent": "usn-tf-16",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-cv-hornet",
+   "domain": "naval",
+   "names": [
+    "USS Hornet",
+    "CV-8",
+    "Hornet"
+   ],
+   "nameZh": "大黄蜂号航空母舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CV",
+    "hull": "CV-8"
+   },
+   "subordination": [
+    {
+     "parent": "usn-tf-16",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-cv-yorktown",
+   "domain": "naval",
+   "names": [
+    "USS Yorktown",
+    "CV-5",
+    "Yorktown"
+   ],
+   "nameZh": "约克城号航空母舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CV",
+    "hull": "CV-5"
+   },
+   "subordination": [
+    {
+     "parent": "usn-tf-17",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1942-06-07",
+     "event": "destroyed",
+     "note": "Sunk during Battle of Midway"
+    }
+   ],
+   "commanders": null
+  },
+  {
+   "id": "usn-ca-astoria",
+   "domain": "naval",
+   "names": [
+    "USS Astoria",
+    "CA-34",
+    "Astoria"
+   ],
+   "nameZh": "阿斯托里亚号重巡洋舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CA",
+    "hull": "CA-34"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ca-minneapolis",
+   "domain": "naval",
+   "names": [
+    "USS Minneapolis",
+    "CA-36",
+    "Minneapolis"
+   ],
+   "nameZh": "明尼阿波利斯号重巡洋舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CA",
+    "hull": "CA-36"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ca-new-orleans",
+   "domain": "naval",
+   "names": [
+    "USS New Orleans",
+    "CA-32",
+    "New Orleans"
+   ],
+   "nameZh": "新奥尔良号重巡洋舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CA",
+    "hull": "CA-32"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ca-northampton",
+   "domain": "naval",
+   "names": [
+    "USS Northampton",
+    "CA-26",
+    "Northampton"
+   ],
+   "nameZh": "北安普敦号重巡洋舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CA",
+    "hull": "CA-26"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ca-pensacola",
+   "domain": "naval",
+   "names": [
+    "USS Pensacola",
+    "CA-24",
+    "Pensacola"
+   ],
+   "nameZh": "彭萨科拉号重巡洋舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CA",
+    "hull": "CA-24"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ca-portland",
+   "domain": "naval",
+   "names": [
+    "USS Portland",
+    "CA-33",
+    "Portland"
+   ],
+   "nameZh": "波特兰号重巡洋舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CA",
+    "hull": "CA-33"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ca-vincennes",
+   "domain": "naval",
+   "names": [
+    "USS Vincennes",
+    "CA-44",
+    "Vincennes"
+   ],
+   "nameZh": "文森斯号重巡洋舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CA",
+    "hull": "CA-44"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-cl-atlanta",
+   "domain": "naval",
+   "names": [
+    "USS Atlanta",
+    "CL-51",
+    "Atlanta"
+   ],
+   "nameZh": "亚特兰大号轻巡洋舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "CL",
+    "hull": "CL-51"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-aylwin",
+   "domain": "naval",
+   "names": [
+    "USS Aylwin",
+    "DD-355",
+    "Aylwin"
+   ],
+   "nameZh": "艾尔温号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-355"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-anderson",
+   "domain": "naval",
+   "names": [
+    "USS Anderson",
+    "DD-411",
+    "Anderson"
+   ],
+   "nameZh": "安德森号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-411"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-balch",
+   "domain": "naval",
+   "names": [
+    "USS Balch",
+    "DD-363",
+    "Balch"
+   ],
+   "nameZh": "鲍尔奇号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-363"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-benham",
+   "domain": "naval",
+   "names": [
+    "USS Benham",
+    "DD-397",
+    "Benham"
+   ],
+   "nameZh": "本哈姆号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-397"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-blue",
+   "domain": "naval",
+   "names": [
+    "USS Blue",
+    "DD-387",
+    "Blue"
+   ],
+   "nameZh": "布鲁号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-387"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-clark",
+   "domain": "naval",
+   "names": [
+    "USS Clark",
+    "DD-361",
+    "Clark"
+   ],
+   "nameZh": "克拉克号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-361"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-conyngham",
+   "domain": "naval",
+   "names": [
+    "USS Conyngham",
+    "DD-371",
+    "Conyngham"
+   ],
+   "nameZh": "康宁汉号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-371"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-dewey",
+   "domain": "naval",
+   "names": [
+    "USS Dewey",
+    "DD-349",
+    "Dewey"
+   ],
+   "nameZh": "杜威号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-349"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-ellet",
+   "domain": "naval",
+   "names": [
+    "USS Ellet",
+    "DD-398",
+    "Ellet"
+   ],
+   "nameZh": "埃利特号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-398"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-gwin",
+   "domain": "naval",
+   "names": [
+    "USS Gwin",
+    "DD-433",
+    "Gwin"
+   ],
+   "nameZh": "格温号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-433"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-hammann",
+   "domain": "naval",
+   "names": [
+    "USS Hammann",
+    "DD-412",
+    "Hammann"
+   ],
+   "nameZh": "哈曼号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-412"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1942-06-07",
+     "event": "destroyed",
+     "note": "Sunk alongside USS Yorktown"
+    }
+   ],
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-hughes",
+   "domain": "naval",
+   "names": [
+    "USS Hughes",
+    "DD-410",
+    "Hughes"
+   ],
+   "nameZh": "休斯号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-410"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-maury",
+   "domain": "naval",
+   "names": [
+    "USS Maury",
+    "DD-401",
+    "Maury"
+   ],
+   "nameZh": "莫里号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-401"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-monaghan",
+   "domain": "naval",
+   "names": [
+    "USS Monaghan",
+    "DD-354",
+    "Monaghan"
+   ],
+   "nameZh": "莫纳汉号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-354"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-monssen",
+   "domain": "naval",
+   "names": [
+    "USS Monssen",
+    "DD-436",
+    "Monssen"
+   ],
+   "nameZh": "蒙森号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-436"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-morris",
+   "domain": "naval",
+   "names": [
+    "USS Morris",
+    "DD-417",
+    "Morris"
+   ],
+   "nameZh": "莫里斯号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-417"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-phelps",
+   "domain": "naval",
+   "names": [
+    "USS Phelps",
+    "DD-360",
+    "Phelps"
+   ],
+   "nameZh": "费尔普斯号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-360"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-russell",
+   "domain": "naval",
+   "names": [
+    "USS Russell",
+    "DD-414",
+    "Russell"
+   ],
+   "nameZh": "拉塞尔号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-414"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-ralph-talbot",
+   "domain": "naval",
+   "names": [
+    "USS Ralph Talbot",
+    "DD-390",
+    "Ralph Talbot"
+   ],
+   "nameZh": "拉尔夫·塔尔博特号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-390"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-dd-worden",
+   "domain": "naval",
+   "names": [
+    "USS Worden",
+    "DD-352",
+    "Worden"
+   ],
+   "nameZh": "沃登号驱逐舰",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "DD",
+    "hull": "DD-352"
+   },
+   "subordination": [
+    {
+     "parent": "usn-pacflt",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-cachalot",
+   "domain": "naval",
+   "names": [
+    "USS Cachalot",
+    "SS-170",
+    "Cachalot"
+   ],
+   "nameZh": "卡查洛特号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-170"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-cuttlefish",
+   "domain": "naval",
+   "names": [
+    "USS Cuttlefish",
+    "SS-171",
+    "Cuttlefish"
+   ],
+   "nameZh": "乌贼号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-171"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-dolphin",
+   "domain": "naval",
+   "names": [
+    "USS Dolphin",
+    "SS-169",
+    "Dolphin"
+   ],
+   "nameZh": "海豚号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-169"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-finback",
+   "domain": "naval",
+   "names": [
+    "USS Finback",
+    "SS-230",
+    "Finback"
+   ],
+   "nameZh": "长须鲸号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-230"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-flying-fish",
+   "domain": "naval",
+   "names": [
+    "USS Flying Fish",
+    "SS-229",
+    "Flying Fish"
+   ],
+   "nameZh": "飞鱼号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-229"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-gato",
+   "domain": "naval",
+   "names": [
+    "USS Gato",
+    "SS-212",
+    "Gato"
+   ],
+   "nameZh": "加托号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-212"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-grayling",
+   "domain": "naval",
+   "names": [
+    "USS Grayling",
+    "SS-209",
+    "Grayling"
+   ],
+   "nameZh": "灰鲭号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-209"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-grenadier",
+   "domain": "naval",
+   "names": [
+    "USS Grenadier",
+    "SS-210",
+    "Grenadier"
+   ],
+   "nameZh": "掷弹兵号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-210"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-grouper",
+   "domain": "naval",
+   "names": [
+    "USS Grouper",
+    "SS-214",
+    "Grouper"
+   ],
+   "nameZh": "石斑鱼号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-214"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-growler",
+   "domain": "naval",
+   "names": [
+    "USS Growler",
+    "SS-215",
+    "Growler"
+   ],
+   "nameZh": "咆哮者号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-215"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-gudgeon",
+   "domain": "naval",
+   "names": [
+    "USS Gudgeon",
+    "SS-211",
+    "Gudgeon"
+   ],
+   "nameZh": "泥鱼号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-211"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-narwhal",
+   "domain": "naval",
+   "names": [
+    "USS Narwhal",
+    "SS-167",
+    "Narwhal"
+   ],
+   "nameZh": "独角鲸号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-167"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-nautilus",
+   "domain": "naval",
+   "names": [
+    "USS Nautilus",
+    "SS-168",
+    "Nautilus"
+   ],
+   "nameZh": "鹦鹉螺号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-168"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-pike",
+   "domain": "naval",
+   "names": [
+    "USS Pike",
+    "SS-173",
+    "Pike"
+   ],
+   "nameZh": "梭鱼号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-173"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-plunger",
+   "domain": "naval",
+   "names": [
+    "USS Plunger",
+    "SS-179",
+    "Plunger"
+   ],
+   "nameZh": "潜水者号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-179"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-tambor",
+   "domain": "naval",
+   "names": [
+    "USS Tambor",
+    "SS-198",
+    "Tambor"
+   ],
+   "nameZh": "坦伯号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-198"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-tarpon",
+   "domain": "naval",
+   "names": [
+    "USS Tarpon",
+    "SS-175",
+    "Tarpon"
+   ],
+   "nameZh": "大海鲢号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-175"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-trigger",
+   "domain": "naval",
+   "names": [
+    "USS Trigger",
+    "SS-237",
+    "Trigger"
+   ],
+   "nameZh": "扳机鱼号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-237"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
+  },
+  {
+   "id": "usn-ss-trout",
+   "domain": "naval",
+   "names": [
+    "USS Trout",
+    "SS-202",
+    "Trout"
+   ],
+   "nameZh": "鳟鱼号潜艇",
+   "side": "usn",
+   "echelon": "corps",
+   "attributes": {
+    "type": "SS",
+    "hull": "SS-202"
+   },
+   "subordination": [
+    {
+     "parent": "usn-submarine-force",
+     "from": "1942-06",
+     "to": null
+    }
+   ],
+   "lifecycle": null,
+   "commanders": null
   }
  ]
 }

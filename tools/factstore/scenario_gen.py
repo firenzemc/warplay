@@ -77,6 +77,30 @@ CONFIGS = {
         "summary": "全国五大战场的解放战争全程势态，由事实库生成：野战军/纵队级部队调动、"
                    "非作战期部署（编制/整训/控制区），以及全国战斗索引。数据横跨上党战役至海南岛战役。",
     },
+    "midway": {
+        "id": "midway-1942",
+        "title": "ミッドウェー海戦 / Battle of Midway",
+        "titleEn": "Battle of Midway",
+        "period": ("1942-05-20", "1942-06-15"),
+        "bbox": (0.0, 60.0, 125.0, 215.0),
+        "map": {"center": [30.0, 180.0], "zoom": 4},
+        "donor_events": None,
+        "registry_only": True,
+        "unit_min_facts": 2,
+        "track_min": 2,
+        "cmd_keywords": None,
+        "sides": [
+            {"id": "ijn", "name": "大日本帝国海軍（日本海军）", "color": "#C8362B"},
+            {"id": "usn", "name": "United States Navy（美国海军）", "color": "#2B5DA8"},
+        ],
+        "phases": [
+            {"name": "出撃・展開", "start": "1942-05-20", "end": "1942-06-03"},
+            {"name": "海戦（6月4-7日）", "start": "1942-06-04", "end": "1942-06-07"},
+            {"name": "撤退・追撃", "start": "1942-06-08", "end": "1942-06-15"},
+        ],
+        "summary": "中途岛海战：由 combinedfleet TROM 逐日记录与战役 OOB 生成的双方舰队运动与交战。"
+                   "图注为原始语言舰名（日文汉字/英文），点击查看中文译名、舰级与指挥官。",
+    },
 }
 
 STATUS = {"进至": "moving", "渡海": "moving", "撤退": "moving", "追击": "moving",
@@ -130,7 +154,7 @@ def display_name(regu, window_start):
 
 def commander_for(regu, window):
     names = []
-    for c in regu.get("commanders", []):
+    for c in (regu.get("commanders") or []):
         if c.get("from") and c["from"][:7] > window[1][:7]:
             continue
         if c.get("to") and c["to"][:7] < window[0][:7]:
@@ -170,8 +194,9 @@ def main():
         regu = registry.get(uid)
         raw = uid.startswith("raw:")
         name = (display_name(regu, lo) if regu else uid[4:])
-        side = (regu["side"] if regu else (Counter(f.get("side") for f in fs).most_common(1)[0][0] or "pla"))
-        if side not in ("pla", "roc"):
+        allowed = {s["id"] for s in cfg.get("sides", [])} or {"pla", "roc"}
+        side = (regu["side"] if regu else (Counter(f.get("side") for f in fs).most_common(1)[0][0] or ""))
+        if side not in allowed:
             continue
         ech = regu["echelon"] if regu else (
             "army-group" if "兵团" in name else
@@ -198,7 +223,7 @@ def main():
             if f["date"]["latest"] > f["date"]["earliest"]:
                 kf["inferred"] = False  # date imprecise but position sourced
             track.append(kf)
-        if len(track) < 3:
+        if len(track) < cfg.get("track_min", 3):
             continue
         # march-speed sanity（八路军极限约120km/日）：超速且非铁运/海运的关键帧标记存疑
         from datetime import date as _date
@@ -216,18 +241,31 @@ def main():
         if len(track) > 28:  # thin dense tracks, keep first/last
             step = len(track) / 28
             track = [track[int(i * step)] for i in range(27)] + [track[-1]]
+        short = (name.replace("华东野战军", "华野").replace("中原野战军", "中野")
+                     .replace("东北野战军", "东野"))
+        if regu and regu.get("domain") == "naval":
+            short = name.replace("USS ", "")  # 图注：原始语言舰名，译名进弹窗
         u = {"id": sid, "side": side, "name": name,
-             "shortName": name.replace("华东野战军", "华野").replace("中原野战军", "中野")
-                              .replace("东北野战军", "东野")[:8],
+             "shortName": short[:14],
              "echelon": ech if ech in ("front", "army-group", "corps", "division", "other") else "other",
-             "kind": "hq" if (regu and regu.get("echelon") == "front") else "infantry",
+             "kind": ("naval" if (regu and regu.get("domain") == "naval")
+                      else "hq" if (regu and regu.get("echelon") == "front") else "infantry"),
              "track": track}
         if regu:
             u["registryId"] = uid
+            if regu.get("nameZh"):
+                u["nameZh"] = regu["nameZh"]
+            attrs = regu.get("attributes") or {}
+            if attrs.get("type"):
+                u["typeCode"] = attrs["type"]
+            if attrs.get("hull"):
+                u["hull"] = attrs["hull"]
+            if attrs.get("class"):
+                u["shipClass"] = attrs["class"]
             cmd = commander_for(regu, (lo, hi))
             if cmd:
                 u["commander"] = cmd
-            staff = [c for c in regu.get("commanders", [])
+            staff = [c for c in (regu.get("commanders") or [])
                      if not (c.get("from") and c["from"][:7] > hi[:7])
                      and not (c.get("to") and c["to"][:7] < lo[:7])][:8]
             if staff:
@@ -378,8 +416,9 @@ def main():
         "summary": cfg["summary"],
         "sources": [f"事实库自动生成（数据源：{', '.join(docs)}；事件叙述沿用手工版）"],
         "symbology": "app6-simplified",
-        "sides": [{"id": "pla", "name": "中国人民解放军", "color": "#C8362B"},
-                  {"id": "roc", "name": "国民党军（国民革命军）", "color": "#2B5DA8"}],
+        "sides": cfg.get("sides") or [
+            {"id": "pla", "name": "中国人民解放军", "color": "#C8362B"},
+            {"id": "roc", "name": "国民党军（国民革命军）", "color": "#2B5DA8"}],
         "units": units, "events": events, "commands": commands, "places": places,
         "phases": cfg.get("phases") or ([p for p in donor.get("phases", []) if p["start"] >= lo] if donor else []),
     }

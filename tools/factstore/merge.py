@@ -22,6 +22,9 @@ PLACE_KM = 40  # same-happening radius
 # stores (e.g. pla-zhanshi-1 turned out to be the 1927-37 volume) but
 # excluded from this war's fact table.
 SCOPE = ("1945-07-01", "1950-06-30")
+# per-war scopes by doc prefix; default = liberation war
+PACIFIC_DOCS = ("cf-trom", "wiki-midway", "janac", "navweaps", "ow-ww2", "midway")
+PACIFIC_SCOPE = ("1941-11-01", "1945-09-30")
 
 
 def load_registry():
@@ -30,6 +33,8 @@ def load_registry():
     for u in reg["units"]:
         for n in u["names"]:
             name_to_id[n] = u["id"]
+            if n.isascii():
+                name_to_id[n.lower()] = u["id"]
     return name_to_id
 
 
@@ -38,7 +43,11 @@ def resolve_unit(name, name_to_id: dict) -> str | None:
         return None
     if name in name_to_id:
         return name_to_id[name]
+    if name.isascii() and name.lower() in name_to_id:
+        return name_to_id[name.lower()]
     for n, uid in sorted(name_to_id.items(), key=lambda x: -len(x[0])):
+        if n.isascii():
+            continue  # latin substrings are treacherous (ise ⊂ enterprise)
         if len(n) >= 2 and n in name:
             return uid
     return None
@@ -81,9 +90,13 @@ def main():
             if not (isinstance(d, dict) and d.get("earliest") and d.get("latest")):
                 out_of_scope += 1  # undated records can't join the timeline
                 continue
-            if d["latest"] < SCOPE[0] or d["earliest"] > SCOPE[1]:
+            doc = (r.get("source") or {}).get("doc", "")
+            lo_s, hi_s = (PACIFIC_SCOPE if doc.startswith(PACIFIC_DOCS) else SCOPE)
+            if d["latest"] < lo_s or d["earliest"] > hi_s:
                 out_of_scope += 1
                 continue
+            if r.get("pos") and doc.startswith(PACIFIC_DOCS) and r["pos"][1] < 0:
+                r["pos"] = [r["pos"][0], r["pos"][1] + 360]  # dateline-continuous
             records.append(r)
 
     # bucket by (unitId, type); then cluster by date-overlap + place proximity
@@ -94,7 +107,7 @@ def main():
         if uid is None:
             unmatched_units[r.get("unit", "")] += 1
         r["_uid"] = uid or f"raw:{r.get('unit', '')}"
-        r["_pos"] = (places.get(r.get("place", "")) or {}).get("pos")
+        r["_pos"] = r.get("pos") or (places.get(r.get("place", "")) or {}).get("pos")
         buckets[(r["_uid"], r.get("type", "movement"))].append(r)
 
     facts, n_conflict = [], 0

@@ -39,7 +39,9 @@ historical sources can produce a valid file without reading the engine code.
 
 Time resolution is the **day**. All dates are `YYYY-MM-DD` strings within
 `period`. Coordinates are `[lat, lng]` decimal degrees (WGS84), suitable for
-modern base maps — historical positions are placed at the modern location of
+modern base maps. Theaters crossing the antimeridian store longitudes
+dateline-continuously (western hemisphere as `lng + 360`, e.g. Midway at
+182.63) so tracks render unbroken — historical positions are placed at the modern location of
 the named place.
 
 ## Sides

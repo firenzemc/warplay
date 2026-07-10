@@ -1,0 +1,2771 @@
+{
+ "format": "warplay-scenario",
+ "version": 2,
+ "id": "midway-1942",
+ "title": "ミッドウェー海戦 / Battle of Midway",
+ "titleEn": "Battle of Midway",
+ "period": {
+  "start": "1942-05-20",
+  "end": "1942-06-15"
+ },
+ "map": {
+  "center": [
+   30.0,
+   180.0
+  ],
+  "zoom": 4
+ },
+ "summary": "中途岛海战：由 combinedfleet TROM 逐日记录与战役 OOB 生成的双方舰队运动与交战。图注为原始语言舰名（日文汉字/英文），点击查看中文译名、舰级与指挥官。",
+ "sources": [
+  "事实库自动生成（数据源：cf-trom, wiki-midway；事件叙述沿用手工版）"
+ ],
+ "symbology": "app6-simplified",
+ "sides": [
+  {
+   "id": "ijn",
+   "name": "大日本帝国海軍（日本海军）",
+   "color": "#C8362B"
+  },
+  {
+   "id": "usn",
+   "name": "United States Navy（美国海军）",
+   "color": "#2B5DA8"
+  }
+ ],
+ "units": [
+  {
+   "id": "ijn-av-chitose",
+   "side": "ijn",
+   "name": "千歳",
+   "shortName": "千歳",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-21",
+     "pos": [
+      34.23,
+      132.55
+     ],
+     "status": "moving",
+     "note": "离开吴港前往塞班",
+     "factRefs": [
+      "f-000003"
+     ]
+    },
+    {
+     "date": "1942-05-28",
+     "pos": [
+      15.18,
+      145.75
+     ],
+     "status": "moving",
+     "note": "作为第11水上飞机母舰战队，从中途岛入侵部队出发",
+     "factRefs": [
+      "f-000004"
+     ],
+     "inferred": true
+    },
+    {
+     "date": "1942-06-03",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "遭遇B-17轰炸，未受损",
+     "factRefs": [
+      "f-000001"
+     ],
+     "inferred": true
+    },
+    {
+     "date": "1942-06-04",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "起飞水上战斗机拦截并击落PBY巡逻机",
+     "factRefs": [
+      "f-000002"
+     ]
+    },
+    {
+     "date": "1942-06-07",
+     "pos": [
+      19.28,
+      166.65
+     ],
+     "status": "moving",
+     "note": "离开编队前往威克岛",
+     "factRefs": [
+      "f-000005"
+     ],
+     "inferred": true
+    }
+   ],
+   "registryId": "ijn-av-chitose",
+   "nameZh": "千岁号水上飞机母舰",
+   "typeCode": "AV",
+   "shipClass": "千歳型",
+   "commander": "古川保（艦長）",
+   "commanders": [
+    {
+     "name": "古川保",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bc-haruna",
+   "side": "ijn",
+   "name": "榛名",
+   "shortName": "榛名",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-23",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "返回柱岛",
+     "factRefs": [
+      "f-000035"
+     ]
+    },
+    {
+     "date": "1942-05-29",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "作为支援部队，随第一机动部队出击中途岛",
+     "factRefs": [
+      "f-000036"
+     ]
+    },
+    {
+     "date": "1942-06-04",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "发射侦察机，随后被SBD攻击，两枚近失弹",
+     "factRefs": [
+      "f-000033"
+     ],
+     "inferred": true
+    },
+    {
+     "date": "1942-06-05",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "被SBD攻击，后部炮塔近失弹爆炸",
+     "factRefs": [
+      "f-000034"
+     ]
+    },
+    {
+     "date": "1942-06-14",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "返回柱岛",
+     "factRefs": [
+      "f-000037"
+     ],
+     "inferred": true
+    }
+   ],
+   "registryId": "ijn-bc-haruna",
+   "nameZh": "榛名号战列舰",
+   "typeCode": "BB",
+   "shipClass": "金剛型",
+   "commander": "高間完（艦長）",
+   "commanders": [
+    {
+     "name": "高間完",
+     "role": "艦長",
+     "from": "1941-09",
+     "to": "1942-12"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bc-kirishima",
+   "side": "ijn",
+   "name": "霧島",
+   "shortName": "霧島",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-21",
+     "pos": [
+      33.16,
+      129.72
+     ],
+     "status": "moving",
+     "note": "Kirishima离开佐世保。",
+     "factRefs": [
+      "f-000043"
+     ]
+    },
+    {
+     "date": "1942-05-23",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "Kirishima到达柱岛并进行战斗训练。",
+     "factRefs": [
+      "f-000044"
+     ],
+     "inferred": true
+    },
+    {
+     "date": "1942-05-27",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "Kirishima随第一机动部队从柱岛出发参加中途岛战役。",
+     "factRefs": [
+      "f-000045"
+     ]
+    },
+    {
+     "date": "1942-06-04",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "Kirishima在航母打击群中防空，用主炮击落两架B-26。",
+     "factRefs": [
+      "f-000042"
+     ],
+     "inferred": true
+    },
+    {
+     "date": "1942-06-14",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "Kirishima返回柱岛。",
+     "factRefs": [
+      "f-000047"
+     ],
+     "inferred": true
+    }
+   ],
+   "registryId": "ijn-bc-kirishima",
+   "nameZh": "雾岛号战列舰",
+   "typeCode": "BB",
+   "shipClass": "金剛型",
+   "commander": "岩淵三次（艦長）",
+   "commanders": [
+    {
+     "name": "岩淵三次",
+     "role": "艦長",
+     "from": "1941-12",
+     "to": "1942-11"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cl-jintsu",
+   "side": "ijn",
+   "name": "神通",
+   "shortName": "神通",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-21",
+     "pos": [
+      34.23,
+      132.55
+     ],
+     "status": "moving",
+     "note": "Departs Kure with DesDiv 15, 16, 18 and temporary destroyer-transports.",
+     "factRefs": [
+      "f-000091"
+     ]
+    },
+    {
+     "date": "1942-05-25",
+     "pos": [
+      15.18,
+      145.75
+     ],
+     "status": "moving",
+     "note": "Arrives at Saipan.",
+     "factRefs": [
+      "f-000092"
+     ],
+     "inferred": true
+    },
+    {
+     "date": "1942-05-28",
+     "pos": [
+      15.18,
+      145.75
+     ],
+     "status": "moving",
+     "note": "Departs Saipan escorting the Transport Group for Midway Invasion.",
+     "factRefs": [
+      "f-000093"
+     ]
+    },
+    {
+     "date": "1942-06-13",
+     "pos": [
+      7.42,
+      151.78
+     ],
+     "status": "moving",
+     "note": "Arrives at Truk.",
+     "factRefs": [
+      "f-000094"
+     ]
+    },
+    {
+     "date": "1942-06-15",
+     "pos": [
+      7.42,
+      151.78
+     ],
+     "status": "moving",
+     "note": "Departs Truk.",
+     "factRefs": [
+      "f-000095"
+     ]
+    }
+   ],
+   "registryId": "ijn-cl-jintsu",
+   "nameZh": "神通号轻巡洋舰",
+   "typeCode": "CL",
+   "shipClass": "長良型",
+   "commander": "小西要三（艦長）",
+   "commanders": [
+    {
+     "name": "小西要三",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cv-akagi",
+   "side": "ijn",
+   "name": "赤城",
+   "shortName": "赤城",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-26",
+     "pos": [
+      34.2,
+      132.4
+     ],
+     "status": "moving",
+     "note": "Supply Group departs Hiroshima Wan with oilers KYOKUTO, KOKUYO, TOHO, NIPPON and SHINKOKU MARUs esco",
+     "factRefs": [
+      "f-000104"
+     ]
+    },
+    {
+     "date": "1942-05-27",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "AKAGI departs Hashirajima as flagship of CarDiv 1 of Vice Admiral Nagumo's First Mobile Force for th",
+     "factRefs": [
+      "f-000105"
+     ]
+    },
+    {
+     "date": "1942-06-05",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "Launches air strike against Midway Island with 18 D3A1 'Val' and 9 A6M2 'Zeke'.",
+     "factRefs": [
+      "f-000101"
+     ],
+     "inferred": true
+    }
+   ],
+   "registryId": "ijn-cv-akagi",
+   "nameZh": "赤城号航空母舰",
+   "typeCode": "CV",
+   "shipClass": "赤城型",
+   "commander": "青木泰二郎（艦長）",
+   "commanders": [
+    {
+     "name": "青木泰二郎",
+     "role": "艦長",
+     "from": "1942-04",
+     "to": "1942-06"
+    }
+   ],
+   "fate": {
+    "date": "1942-06-05",
+    "type": "destroyed",
+    "note": "ミッドウェー海戦で被弾、自沈処分"
+   }
+  },
+  {
+   "id": "ijn-bb-yamato",
+   "side": "ijn",
+   "name": "大和",
+   "shortName": "大和",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-23",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "返回柱岛",
+     "factRefs": [
+      "f-000028"
+     ]
+    },
+    {
+     "date": "1942-05-27",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "被认为具备作战能力",
+     "factRefs": [
+      "f-000032"
+     ]
+    },
+    {
+     "date": "1942-05-29",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "从柱岛出发，随第一舰队主力参加MI作战",
+     "factRefs": [
+      "f-000029"
+     ]
+    },
+    {
+     "date": "1942-06-14",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "返回柱岛",
+     "factRefs": [
+      "f-000031"
+     ]
+    }
+   ],
+   "registryId": "ijn-bb-yamato",
+   "nameZh": "大和号战列舰",
+   "typeCode": "BB",
+   "shipClass": "大和型",
+   "commander": "高柳儀八（艦長）",
+   "commanders": [
+    {
+     "name": "高柳儀八",
+     "role": "艦長",
+     "from": "1941-12",
+     "to": "1942-12"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ca-atago",
+   "side": "ijn",
+   "name": "愛宕",
+   "shortName": "愛宕",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-24",
+     "pos": [
+      35.28,
+      139.67
+     ],
+     "status": "moving",
+     "note": "离开横须贺前往柱岛",
+     "factRefs": [
+      "f-000053"
+     ]
+    },
+    {
+     "date": "1942-05-25",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "到达柱岛",
+     "factRefs": [
+      "f-000054"
+     ],
+     "inferred": true
+    },
+    {
+     "date": "1942-05-27",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "作为近藤第二舰队主力，出击中途岛",
+     "factRefs": [
+      "f-000055"
+     ]
+    },
+    {
+     "date": "1942-06-14",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "返回柱岛",
+     "factRefs": [
+      "f-000056"
+     ]
+    }
+   ],
+   "registryId": "ijn-ca-atago",
+   "nameZh": "爱宕号重巡洋舰",
+   "typeCode": "CA",
+   "shipClass": "高雄型",
+   "commander": "伊集院松治（艦長）",
+   "commanders": [
+    {
+     "name": "伊集院松治",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ca-chokai",
+   "side": "ijn",
+   "name": "鳥海",
+   "shortName": "鳥海",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-21",
+     "pos": [
+      35.28,
+      139.67
+     ],
+     "status": "moving",
+     "note": "离开横须贺前往柱岛",
+     "factRefs": [
+      "f-000060"
+     ]
+    },
+    {
+     "date": "1942-05-23",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "到达柱岛",
+     "factRefs": [
+      "f-000061"
+     ],
+     "inferred": true
+    },
+    {
+     "date": "1942-05-27",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "作为近藤第二舰队主力，出击中途岛",
+     "factRefs": [
+      "f-000062"
+     ]
+    },
+    {
+     "date": "1942-06-14",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "返回柱岛-吴港",
+     "factRefs": [
+      "f-000063"
+     ]
+    }
+   ],
+   "registryId": "ijn-ca-chokai",
+   "nameZh": "鸟海号重巡洋舰",
+   "typeCode": "CA",
+   "shipClass": "高雄型",
+   "commander": "早川幹夫（艦長）",
+   "commanders": [
+    {
+     "name": "早川幹夫",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ca-kumano",
+   "side": "ijn",
+   "name": "熊野",
+   "shortName": "熊野",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-22",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "第七战队夜间出航",
+     "factRefs": [
+      "f-000067"
+     ]
+    },
+    {
+     "date": "1942-05-26",
+     "pos": [
+      13.45,
+      144.75
+     ],
+     "status": "moving",
+     "note": "抵达关岛，与运输船团会合并加油",
+     "factRefs": [
+      "f-000068"
+     ]
+    },
+    {
+     "date": "1942-05-28",
+     "pos": [
+      13.45,
+      144.75
+     ],
+     "status": "moving",
+     "note": "随近接支援群出航",
+     "factRefs": [
+      "f-000069"
+     ]
+    },
+    {
+     "date": "1942-06-13",
+     "pos": [
+      7.42,
+      151.78
+     ],
+     "status": "moving",
+     "note": "抵达特鲁克",
+     "factRefs": [
+      "f-000070"
+     ]
+    }
+   ],
+   "registryId": "ijn-ca-kumano",
+   "nameZh": "熊野号重巡洋舰",
+   "typeCode": "CA",
+   "shipClass": "最上型",
+   "commander": "田中菊松（艦長）",
+   "commanders": [
+    {
+     "name": "田中菊松",
+     "role": "艦長",
+     "from": "1941-12",
+     "to": "1942-12"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cv-kaga",
+   "side": "ijn",
+   "name": "加賀",
+   "shortName": "加賀",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-26",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "Arrives at Hashirajima.",
+     "factRefs": [
+      "f-000114"
+     ]
+    },
+    {
+     "date": "1942-05-27",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "Departs Hashirajima for MI Operation with Carrier Strike Force.",
+     "factRefs": [
+      "f-000115"
+     ]
+    },
+    {
+     "date": "1942-06-04",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "Contributed 18 D3A1 Val and 9 A6M2 Zeke to the first strike against Midway.",
+     "factRefs": [
+      "f-000110"
+     ],
+     "inferred": true
+    }
+   ],
+   "registryId": "ijn-cv-kaga",
+   "nameZh": "加贺号航空母舰",
+   "typeCode": "CV",
+   "shipClass": "加賀型",
+   "commander": "岡田次作（艦長）",
+   "commanders": [
+    {
+     "name": "岡田次作",
+     "role": "艦長",
+     "from": "1942-03",
+     "to": "1942-06"
+    }
+   ],
+   "fate": {
+    "date": "1942-06-04",
+    "type": "destroyed",
+    "note": "ミッドウェー海戦で被弾、沈没"
+   }
+  },
+  {
+   "id": "ijn-sub-i168",
+   "side": "ijn",
+   "name": "伊号第168潜水艦",
+   "shortName": "伊号第168潜水艦",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-23",
+     "pos": [
+      34.23,
+      132.55
+     ],
+     "status": "moving",
+     "note": "离开吴港开始第二次战争巡逻，侦察库雷环礁和中途岛",
+     "factRefs": [
+      "f-000173"
+     ]
+    },
+    {
+     "date": "1942-06-02",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "拂晓到达中途岛西北，首次潜望镜侦察沙岛，报告起飞频繁",
+     "factRefs": [
+      "f-000175"
+     ],
+     "inferred": true
+    },
+    {
+     "date": "1942-06-05",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "0124浮出水面炮击中途岛，发射6发炮弹，未造成损伤，被海岸炮火逼退",
+     "factRefs": [
+      "f-000170"
+     ]
+    },
+    {
+     "date": "1942-06-06",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "接近并攻击受损的约克城号航母，最终使其于6月7日沉没",
+     "factRefs": [
+      "f-000171"
+     ]
+    }
+   ],
+   "registryId": "ijn-sub-i168",
+   "nameZh": "伊-168号潜艇",
+   "typeCode": "SS",
+   "shipClass": "伊百五十六型",
+   "commander": "田辺弥八（艦長）",
+   "commanders": [
+    {
+     "name": "田辺弥八",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bc-hiei",
+   "side": "ijn",
+   "name": "比叡",
+   "shortName": "比叡",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-23",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "返回柱岛",
+     "factRefs": [
+      "f-000039"
+     ]
+    },
+    {
+     "date": "1942-05-27",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "作为近藤主力部队，出击中途岛",
+     "factRefs": [
+      "f-000040"
+     ]
+    },
+    {
+     "date": "1942-06-06",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "奉令脱离第二舰队，北上前往阿留申",
+     "factRefs": [
+      "f-000041"
+     ],
+     "inferred": true
+    }
+   ],
+   "registryId": "ijn-bc-hiei",
+   "nameZh": "比叡号战列巡洋舰",
+   "typeCode": "BC",
+   "shipClass": "金剛型",
+   "commander": "西田正雄（艦長）",
+   "commanders": [
+    {
+     "name": "西田正雄",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bc-kongo",
+   "side": "ijn",
+   "name": "金剛",
+   "shortName": "金剛",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-21",
+     "pos": [
+      33.16,
+      129.72
+     ],
+     "status": "moving",
+     "note": "从佐世保出发前往柱岛",
+     "factRefs": [
+      "f-000050"
+     ]
+    },
+    {
+     "date": "1942-05-27",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "随第二舰队主力部队出击，参与中途岛作战",
+     "factRefs": [
+      "f-000051"
+     ]
+    },
+    {
+     "date": "1942-06-04",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "被美军潜艇GUDGEON发现，因日机迫降未遭攻击",
+     "factRefs": [
+      "f-000048"
+     ],
+     "inferred": true
+    }
+   ],
+   "registryId": "ijn-bc-kongo",
+   "nameZh": "金刚号战列巡洋舰",
+   "typeCode": "BC",
+   "shipClass": "金剛型",
+   "commander": "小柳富次（艦長）",
+   "commanders": [
+    {
+     "name": "小柳富次",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ca-chikuma",
+   "side": "ijn",
+   "name": "筑摩",
+   "shortName": "筑摩",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-27",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "作为第八战队随机动部队出击中途岛",
+     "factRefs": [
+      "f-000059"
+     ]
+    },
+    {
+     "date": "1942-06-04",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "发射侦察机发现约克城号，引导舰载机攻击",
+     "factRefs": [
+      "f-000057"
+     ],
+     "inferred": true
+    },
+    {
+     "date": "1942-06-06",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "浮机发现受损约克城号，引导I-168将其击沉",
+     "factRefs": [
+      "f-000058"
+     ]
+    }
+   ],
+   "registryId": "ijn-ca-chikuma",
+   "nameZh": "筑摩号重巡洋舰",
+   "typeCode": "CA",
+   "shipClass": "利根型",
+   "commander": "古村啓蔵（艦長）",
+   "commanders": [
+    {
+     "name": "古村啓蔵",
+     "role": "艦長",
+     "from": "1941-12",
+     "to": "1942-08"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ca-mikuma",
+   "side": "ijn",
+   "name": "三隈",
+   "shortName": "三隈",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-22",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "第七战队夜间出航，驱逐舰护航",
+     "factRefs": [
+      "f-000076"
+     ]
+    },
+    {
+     "date": "1942-05-26",
+     "pos": [
+      13.45,
+      144.75
+     ],
+     "status": "moving",
+     "note": "抵达关岛，与运输船团会合",
+     "factRefs": [
+      "f-000077"
+     ]
+    },
+    {
+     "date": "1942-06-05",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "遭中途岛陆基飞机近失弹攻击",
+     "factRefs": [
+      "f-000072"
+     ]
+    }
+   ],
+   "registryId": "ijn-ca-mikuma",
+   "nameZh": "三隈号重巡洋舰",
+   "typeCode": "CA",
+   "shipClass": "最上型",
+   "commander": "崎山多美（艦長）",
+   "commanders": [
+    {
+     "name": "崎山多美",
+     "role": "艦長",
+     "from": "1942-03",
+     "to": "1942-06"
+    }
+   ],
+   "fate": {
+    "date": "1942-06-06",
+    "type": "destroyed",
+    "note": "ミッドウェー海戦で被弾、沈没"
+   }
+  },
+  {
+   "id": "ijn-ca-mogami",
+   "side": "ijn",
+   "name": "最上",
+   "shortName": "最上",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-22",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "第七战队夜间出航",
+     "factRefs": [
+      "f-000083"
+     ]
+    },
+    {
+     "date": "1942-05-26",
+     "pos": [
+      13.45,
+      144.75
+     ],
+     "status": "moving",
+     "note": "抵达关岛，与运输船团会合",
+     "factRefs": [
+      "f-000084"
+     ]
+    },
+    {
+     "date": "1942-06-05",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "遭陆基飞机近失弹攻击，2人死亡",
+     "factRefs": [
+      "f-000079"
+     ]
+    }
+   ],
+   "registryId": "ijn-ca-mogami",
+   "nameZh": "最上号重巡洋舰",
+   "typeCode": "CA",
+   "shipClass": "最上型",
+   "commander": "曽爾章（艦長）",
+   "commanders": [
+    {
+     "name": "曽爾章",
+     "role": "艦長",
+     "from": "1942-01",
+     "to": "1942-09"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i156",
+   "side": "ijn",
+   "name": "伊号第156潜水艦",
+   "shortName": "伊号第156潜水艦",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-24",
+     "pos": [
+      8.72,
+      167.73
+     ],
+     "status": "moving",
+     "note": "I-156到达夸贾林环礁。",
+     "factRefs": [
+      "f-000154"
+     ]
+    },
+    {
+     "date": "1942-05-26",
+     "pos": [
+      8.72,
+      167.73
+     ],
+     "status": "moving",
+     "note": "I-156从夸贾林出发执行第五次战争巡逻，部署于28-20N, 162-20W至26-00N, 165W。",
+     "factRefs": [
+      "f-000155"
+     ]
+    },
+    {
+     "date": "1942-06-04",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "中途岛海战：第六舰队司令命令巡逻线西移，I-156向西北移动。",
+     "factRefs": [
+      "f-000156"
+     ],
+     "inferred": true
+    }
+   ],
+   "registryId": "ijn-sub-i156",
+   "nameZh": "伊-156号潜艇",
+   "typeCode": "SS",
+   "shipClass": "伊百五十六型",
+   "commander": "大橋勝夫（艦長）",
+   "commanders": [
+    {
+     "name": "大橋勝夫",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "usn-cv-yorktown",
+   "side": "usn",
+   "name": "USS Yorktown",
+   "shortName": "Yorktown",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-06-04",
+     "pos": [
+      30,
+      182
+     ],
+     "status": "moving",
+     "note": "约克城号出动35架飞机",
+     "factRefs": [
+      "f-010795"
+     ]
+    },
+    {
+     "date": "1942-06-07",
+     "pos": [
+      30,
+      182
+     ],
+     "status": "moving",
+     "note": "约克城号沉没",
+     "factRefs": [
+      "f-010797"
+     ]
+    }
+   ],
+   "registryId": "usn-cv-yorktown",
+   "nameZh": "约克城号航空母舰",
+   "typeCode": "CV",
+   "hull": "CV-5"
+  },
+  {
+   "id": "ijn-av-nisshin",
+   "side": "ijn",
+   "name": "日進",
+   "shortName": "日進",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-29",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "Nisshin作为主力部队一部分从柱岛出发，携带袖珍潜艇。",
+     "factRefs": [
+      "f-000006"
+     ]
+    },
+    {
+     "date": "1942-06-07",
+     "pos": [
+      31.2833,
+      168.95
+     ],
+     "status": "moving",
+     "note": "Nisshin位于31°17'N, 168°57'E，准备放飞水上飞机攻击TF16但被取消。",
+     "factRefs": [
+      "f-000008"
+     ],
+     "inferred": true
+    }
+   ],
+   "registryId": "ijn-av-nisshin",
+   "nameZh": "日进号水上飞机母舰",
+   "typeCode": "AV",
+   "shipClass": "日進型",
+   "commander": "駒沢克己（艦長）",
+   "commanders": [
+    {
+     "name": "駒沢克己",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bb-fuso",
+   "side": "ijn",
+   "name": "扶桑",
+   "shortName": "扶桑",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-23",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "Returns to Hashirajima.",
+     "factRefs": [
+      "f-000010"
+     ]
+    },
+    {
+     "date": "1942-05-29",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "Sorties with Main Body for Operation MI.",
+     "factRefs": [
+      "f-000011"
+     ]
+    }
+   ],
+   "registryId": "ijn-bb-fuso",
+   "nameZh": "扶桑号战列舰",
+   "typeCode": "BB",
+   "shipClass": "扶桑型",
+   "commander": "木下光雄（艦長）",
+   "commanders": [
+    {
+     "name": "木下光雄",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bb-mutsu",
+   "side": "ijn",
+   "name": "陸奥",
+   "shortName": "陸奥",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-29",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "Mutsu作为主力部队从柱岛出发。",
+     "factRefs": [
+      "f-000016"
+     ]
+    },
+    {
+     "date": "1942-06-14",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "Mutsu返回柱岛。",
+     "factRefs": [
+      "f-000018"
+     ]
+    }
+   ],
+   "registryId": "ijn-bb-mutsu",
+   "nameZh": "陆奥号战列舰",
+   "typeCode": "BB",
+   "shipClass": "長門型",
+   "commander": "山住貞次郎（艦長）",
+   "commanders": [
+    {
+     "name": "山住貞次郎",
+     "role": "艦長",
+     "from": "1941-09",
+     "to": "1942-12"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bb-nagato",
+   "side": "ijn",
+   "name": "長門",
+   "shortName": "長門",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-29",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "随第一舰队主力部队出击",
+     "factRefs": [
+      "f-000019"
+     ]
+    },
+    {
+     "date": "1942-06-14",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "主力部队返回柱岛",
+     "factRefs": [
+      "f-000020"
+     ]
+    }
+   ],
+   "registryId": "ijn-bb-nagato",
+   "nameZh": "长门号战列舰",
+   "typeCode": "BB",
+   "shipClass": "長門型",
+   "commander": "矢野英雄（艦長）",
+   "commanders": [
+    {
+     "name": "矢野英雄",
+     "role": "艦長",
+     "from": "1941-09",
+     "to": "1942-12"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bb-yamashiro",
+   "side": "ijn",
+   "name": "山城",
+   "shortName": "山城",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-23",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "返回柱岛",
+     "factRefs": [
+      "f-000021"
+     ]
+    },
+    {
+     "date": "1942-06-06",
+     "pos": [
+      52.5,
+      185.0
+     ],
+     "status": "moving",
+     "note": "MI作战取消后，第2战队北调支援阿留申作战",
+     "factRefs": [
+      "f-000024"
+     ],
+     "inferred": true
+    }
+   ],
+   "registryId": "ijn-bb-yamashiro",
+   "nameZh": "山城号战列舰",
+   "typeCode": "BB",
+   "shipClass": "扶桑型",
+   "commander": "小倉薫治（艦長）",
+   "commanders": [
+    {
+     "name": "小倉薫治",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ca-haguro",
+   "side": "ijn",
+   "name": "羽黒",
+   "shortName": "羽黒",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-22",
+     "pos": [
+      34.23,
+      132.55
+     ],
+     "status": "moving",
+     "note": "到达吴港",
+     "factRefs": [
+      "f-000064"
+     ]
+    },
+    {
+     "date": "1942-05-27",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "作为第五战队，随第二舰队出击中途岛",
+     "factRefs": [
+      "f-000065"
+     ]
+    }
+   ],
+   "registryId": "ijn-ca-haguro",
+   "nameZh": "羽黑号重巡洋舰",
+   "typeCode": "CA",
+   "shipClass": "妙高型",
+   "commander": "森友一（艦長）",
+   "commanders": [
+    {
+     "name": "森友一",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-ca-nachi",
+   "side": "ijn",
+   "name": "那智",
+   "shortName": "那智",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-26",
+     "pos": [
+      41.24,
+      141.13
+     ],
+     "status": "moving",
+     "note": "作为旗舰随北方部队主力出航",
+     "factRefs": [
+      "f-000088"
+     ]
+    },
+    {
+     "date": "1942-06-03",
+     "pos": [
+      53.89,
+      193.46
+     ],
+     "status": "moving",
+     "note": "机动部队脱离并发动空袭",
+     "factRefs": [
+      "f-000087"
+     ],
+     "inferred": true
+    }
+   ],
+   "registryId": "ijn-ca-nachi",
+   "nameZh": "那智号重巡洋舰",
+   "typeCode": "CA",
+   "shipClass": "妙高型",
+   "commander": "清田鷹彦（艦長）",
+   "commanders": [
+    {
+     "name": "清田鷹彦",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cv-hiryu",
+   "side": "ijn",
+   "name": "飛龍",
+   "shortName": "飛龍",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-27",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "Departed Hashirajima for the Midway Operation with VADM Nagumo's Carrier Striking Force.",
+     "factRefs": [
+      "f-000109"
+     ]
+    },
+    {
+     "date": "1942-06-04",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "Launched two strikes at 1050 and 1245 against USS YORKTOWN.",
+     "factRefs": [
+      "f-000108"
+     ],
+     "inferred": true
+    }
+   ],
+   "registryId": "ijn-cv-hiryu",
+   "nameZh": "飞龙号航空母舰",
+   "typeCode": "CV",
+   "shipClass": "飛龍型",
+   "commander": "加賀藤衛（艦長）",
+   "commanders": [
+    {
+     "name": "加賀藤衛",
+     "role": "艦長",
+     "from": "1942-04",
+     "to": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cv-soryu",
+   "side": "ijn",
+   "name": "蒼龍",
+   "shortName": "蒼龍",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-27",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "从柱岛出击，参加中途岛作战",
+     "factRefs": [
+      "f-000119"
+     ]
+    },
+    {
+     "date": "1942-06-04",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "中途岛海战，上午发起攻击，下午被美机攻击沉没",
+     "factRefs": [
+      "f-000118"
+     ],
+     "inferred": true
+    }
+   ],
+   "registryId": "ijn-cv-soryu",
+   "nameZh": "苍龙号航空母舰",
+   "typeCode": "CV",
+   "shipClass": "蒼龍型",
+   "commander": "柳本柳作（艦長）",
+   "commanders": [
+    {
+     "name": "柳本柳作",
+     "role": "艦長",
+     "from": "1942-02",
+     "to": "1942-06"
+    }
+   ]
+  },
+  {
+   "id": "ijn-cvl-hosho",
+   "side": "ijn",
+   "name": "鳳翔",
+   "shortName": "鳳翔",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-29",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "Sorties with Main Body for Operation MI.",
+     "factRefs": [
+      "f-000123"
+     ]
+    },
+    {
+     "date": "1942-06-14",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "Main Body returns to Hashirajima; HOSHO anchors off Iwakuni.",
+     "factRefs": [
+      "f-000125"
+     ]
+    }
+   ],
+   "registryId": "ijn-cvl-hosho",
+   "nameZh": "凤翔号轻型航空母舰",
+   "typeCode": "CVL",
+   "shipClass": "鳳翔型",
+   "commander": "梅谷薫（艦長）",
+   "commanders": [
+    {
+     "name": "梅谷薫",
+     "role": "艦長",
+     "from": "1941-11",
+     "to": "1942-11"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-169",
+   "side": "ijn",
+   "name": "伊号第169潜水艦",
+   "shortName": "伊号第169潜水艦",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-24",
+     "pos": [
+      8.72,
+      167.73
+     ],
+     "status": "moving",
+     "note": "离开夸贾林，随第3潜艇战队部署于中途岛和夏威夷之间",
+     "factRefs": [
+      "f-000135"
+     ]
+    },
+    {
+     "date": "1942-05-31",
+     "pos": [
+      28.21,
+      182.63
+     ],
+     "status": "moving",
+     "note": "到达指定巡逻区域",
+     "factRefs": [
+      "f-000136"
+     ],
+     "inferred": true
+    }
+   ],
+   "registryId": "ijn-sub-169",
+   "nameZh": "伊-169号潜艇",
+   "typeCode": "SS",
+   "shipClass": "伊十六型"
+  },
+  {
+   "id": "ijn-sub-174",
+   "side": "ijn",
+   "name": "伊号第174潜水艦",
+   "shortName": "伊号第174潜水艦",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-20",
+     "pos": [
+      8.72,
+      167.73
+     ],
+     "status": "moving",
+     "note": "离开夸贾林参与K-2行动，空袭珍珠港",
+     "factRefs": [
+      "f-000138"
+     ]
+    },
+    {
+     "date": "1942-05-29",
+     "pos": [
+      21.47,
+      202.0
+     ],
+     "status": "moving",
+     "note": "到达瓦胡岛东南20海里，为飞艇空袭珍珠港担任救生任务",
+     "factRefs": [
+      "f-000139"
+     ],
+     "inferred": true
+    }
+   ],
+   "registryId": "ijn-sub-174",
+   "nameZh": "伊-174号潜艇",
+   "typeCode": "SS",
+   "shipClass": "伊十六型"
+  },
+  {
+   "id": "ijn-sub-i121",
+   "side": "ijn",
+   "name": "伊号第121潜水艦",
+   "shortName": "伊号第121潜水艦",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-21",
+     "pos": [
+      8.72,
+      167.73
+     ],
+     "status": "moving",
+     "note": "Departs Kwajalein for French Frigate Shoals for Operation K-2.",
+     "factRefs": [
+      "f-000145"
+     ]
+    },
+    {
+     "date": "1942-06-01",
+     "pos": [
+      23.87,
+      193.71
+     ],
+     "status": "moving",
+     "note": "Departs French Frigate Shoals and heads west.",
+     "factRefs": [
+      "f-000146"
+     ],
+     "inferred": true
+    }
+   ],
+   "registryId": "ijn-sub-i121",
+   "nameZh": "伊-121号潜艇",
+   "typeCode": "SS",
+   "shipClass": "伊百二十一型",
+   "commander": "藤森康男（艦長）",
+   "commanders": [
+    {
+     "name": "藤森康男",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i122",
+   "side": "ijn",
+   "name": "伊号第122潜水艦",
+   "shortName": "伊号第122潜水艦",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-23",
+     "pos": [
+      8.72,
+      167.73
+     ],
+     "status": "moving",
+     "note": "Arrives at Kwajalein.",
+     "factRefs": [
+      "f-000147"
+     ]
+    },
+    {
+     "date": "1942-05-28",
+     "pos": [
+      35.47,
+      135.39
+     ],
+     "status": "moving",
+     "note": "Drydocked at Maizuru.",
+     "factRefs": [
+      "f-000148"
+     ],
+     "inferred": true
+    }
+   ],
+   "registryId": "ijn-sub-i122",
+   "nameZh": "伊-122号潜艇",
+   "typeCode": "SS",
+   "shipClass": "伊百二十一型",
+   "commander": "則田貞敏（艦長）",
+   "commanders": [
+    {
+     "name": "則田貞敏",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i157",
+   "side": "ijn",
+   "name": "伊号第157潜水艦",
+   "shortName": "伊号第157潜水艦",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-24",
+     "pos": [
+      8.72,
+      167.73
+     ],
+     "status": "moving",
+     "note": "I-157到达夸贾林。",
+     "factRefs": [
+      "f-000157"
+     ]
+    },
+    {
+     "date": "1942-05-26",
+     "pos": [
+      8.72,
+      167.73
+     ],
+     "status": "moving",
+     "note": "I-157离开夸贾林，部署于28-20N, 162-20W至26-00N, 165W。",
+     "factRefs": [
+      "f-000158"
+     ]
+    }
+   ],
+   "registryId": "ijn-sub-i157",
+   "nameZh": "伊-157号潜艇",
+   "typeCode": "SS",
+   "shipClass": "伊百五十六型",
+   "commander": "中島栄（艦長）",
+   "commanders": [
+    {
+     "name": "中島栄",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i158",
+   "side": "ijn",
+   "name": "伊号第158潜水艦",
+   "shortName": "伊号第158潜水艦",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-24",
+     "pos": [
+      8.72,
+      167.73
+     ],
+     "status": "moving",
+     "note": "I-158到达夸贾林。",
+     "factRefs": [
+      "f-000159"
+     ]
+    },
+    {
+     "date": "1942-05-26",
+     "pos": [
+      8.72,
+      167.73
+     ],
+     "status": "moving",
+     "note": "I-158作为第六舰队第5潜艇战队一员离开夸贾林，部署于28-20N, 162-20W至26-00N, 165W。",
+     "factRefs": [
+      "f-000160"
+     ]
+    }
+   ],
+   "registryId": "ijn-sub-i158",
+   "nameZh": "伊-158号潜艇",
+   "typeCode": "SS",
+   "shipClass": "伊百五十六型",
+   "commander": "北村七市（艦長）",
+   "commanders": [
+    {
+     "name": "北村七市",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i159",
+   "side": "ijn",
+   "name": "伊号第159潜水艦",
+   "shortName": "伊号第159潜水艦",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-26",
+     "pos": [
+      8.72,
+      167.73
+     ],
+     "status": "moving",
+     "note": "I-159到达夸贾林，编入第5潜艇战队。",
+     "factRefs": [
+      "f-000161"
+     ]
+    },
+    {
+     "date": "1942-05-30",
+     "pos": [
+      8.72,
+      167.73
+     ],
+     "status": "moving",
+     "note": "I-159从夸贾林出发执行第三次战争巡逻。",
+     "factRefs": [
+      "f-000162"
+     ]
+    }
+   ],
+   "registryId": "ijn-sub-i159",
+   "nameZh": "伊-159号潜艇",
+   "typeCode": "SS",
+   "shipClass": "伊百五十六型",
+   "commander": "吉松玉守（艦長）",
+   "commanders": [
+    {
+     "name": "吉松玉守",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i162",
+   "side": "ijn",
+   "name": "伊号第162潜水艦",
+   "shortName": "伊号第162潜水艦",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-24",
+     "pos": [
+      8.72,
+      167.73
+     ],
+     "status": "moving",
+     "note": "I-162到达夸贾林。",
+     "factRefs": [
+      "f-000163"
+     ]
+    },
+    {
+     "date": "1942-05-26",
+     "pos": [
+      8.72,
+      167.73
+     ],
+     "status": "moving",
+     "note": "I-162离开夸贾林执行第四次巡逻，编入第5潜艇战队。",
+     "factRefs": [
+      "f-000164"
+     ]
+    }
+   ],
+   "registryId": "ijn-sub-i162",
+   "nameZh": "伊-162号潜艇",
+   "typeCode": "SS",
+   "shipClass": "伊百五十六型",
+   "commander": "木梨鷹一（艦長）",
+   "commanders": [
+    {
+     "name": "木梨鷹一",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i165",
+   "side": "ijn",
+   "name": "伊号第165潜水艦",
+   "shortName": "伊号第165潜水艦",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-24",
+     "pos": [
+      8.72,
+      167.73
+     ],
+     "status": "moving",
+     "note": "到达夸贾林环礁",
+     "factRefs": [
+      "f-000165"
+     ]
+    },
+    {
+     "date": "1942-05-26",
+     "pos": [
+      8.72,
+      167.73
+     ],
+     "status": "moving",
+     "note": "离开夸贾林开始第四次战争巡逻，参与中途岛海战",
+     "factRefs": [
+      "f-000166"
+     ]
+    }
+   ],
+   "registryId": "ijn-sub-i165",
+   "nameZh": "伊-165号潜艇",
+   "typeCode": "SS",
+   "shipClass": "伊百五十六型",
+   "commander": "原田高衛（艦長）",
+   "commanders": [
+    {
+     "name": "原田高衛",
+     "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-sub-i166",
+   "side": "ijn",
+   "name": "伊号第166潜水艦",
+   "shortName": "伊号第166潜水艦",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-24",
+     "pos": [
+      8.72,
+      167.73
+     ],
+     "status": "moving",
+     "note": "到达夸贾林环礁",
+     "factRefs": [
+      "f-000168"
+     ]
+    },
+    {
+     "date": "1942-05-26",
+     "pos": [
+      8.72,
+      167.73
+     ],
+     "status": "moving",
+     "note": "离开夸贾林开始第四次战争巡逻",
+     "factRefs": [
+      "f-000169"
+     ]
+    }
+   ],
+   "registryId": "ijn-sub-i166",
+   "nameZh": "伊-166号潜艇",
+   "typeCode": "SS",
+   "shipClass": "伊百五十六型",
+   "commander": "田中牧夫（艦長）",
+   "commanders": [
+    {
+     "name": "田中牧夫",
+     "role": "艦長"
+    }
+   ]
+  }
+ ],
+ "events": [],
+ "commands": [
+  {
+   "date": "1942-05-20",
+   "issuer": "Hosho",
+   "recipients": [],
+   "claim": "Assigned to Main Body Air Force, attached to 1st Fleet.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:Akagi..I-123",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-20",
+   "issuer": "I-25",
+   "recipients": [],
+   "claim": "Reassigned to Northern Force.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-180..I-29",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-20",
+   "issuer": "I-26",
+   "recipients": [],
+   "claim": "Reassigned to Northern Force.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-180..I-29",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-20",
+   "issuer": "I-3",
+   "recipients": [],
+   "claim": "LtCdr Togami Ichiro 接任舰长",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-3",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-20",
+   "issuer": "I-34",
+   "recipients": [],
+   "claim": "Cdr Tonozuka Kinzo 被任命为装备军官",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-34",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-20",
+   "issuer": "JUNYO",
+   "recipients": [],
+   "claim": "Assigned to the Second Carrier Striking Force, Northern Force for MI/AL Operation.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:junyo",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-23",
+   "issuer": "MYOKO",
+   "recipients": [],
+   "claim": "三好辉彦大佐就任舰长",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:myoko_t",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-23",
+   "issuer": "I-35",
+   "recipients": [],
+   "claim": "LtCdr Yamamoto Hideo 被任命为装备军官",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-35",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-23",
+   "issuer": "RO-61",
+   "recipients": [],
+   "claim": "Lt Tokutomi Toshisada被任命为舰长",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:RO-61",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-23",
+   "issuer": "RO-62",
+   "recipients": [],
+   "claim": "Lt Shimada Takeo被任命为舰长",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:RO-62",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-23",
+   "issuer": "RO-68",
+   "recipients": [],
+   "claim": "Lt Manabe Masateru被任命为舰长",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:RO-68",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-24",
+   "issuer": "I-29",
+   "recipients": [],
+   "claim": "Vice Admiral Komatsu orders Eastern Advanced Detachment to attack Sydney.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-180..I-29",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-25",
+   "issuer": "Akitsush",
+   "recipients": [],
+   "claim": "Assigned to Base Air Force, #1 Special Duty Unit of 5th Air Attack Force of 11th Air Fleet.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:Akagi..I-123",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-25",
+   "issuer": "KIKUZUKI",
+   "recipients": [],
+   "claim": "Removed from Navy List.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:kikuzu_t",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-25",
+   "issuer": "shokaku",
+   "recipients": [],
+   "claim": "舰长更替，城岛少将离任，有马正海军大佐接任",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:shokaku",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-29",
+   "issuer": "I-29",
+   "recipients": [],
+   "claim": "Komatsu and Sasaki send messages of encouragement to submarine crews.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-180..I-29",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-30",
+   "issuer": "yamato",
+   "recipients": [],
+   "claim": "截获美军潜艇报告，但未转发给第一航空舰队",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:taiyo..yura_t",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-30",
+   "issuer": "I-121",
+   "recipients": [],
+   "claim": "Receives I-123's message about American vessels sighted.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:Akagi..I-123",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-30",
+   "issuer": "I-18",
+   "recipients": [],
+   "claim": "微型潜艇因发动机故障未能发射",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-165..I-18",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-30",
+   "issuer": "I-31",
+   "recipients": [],
+   "claim": "完工并隶属于吴镇守府，分配给第六舰队第15潜艇分队第1潜艇战队，舰长井上则兼",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-31",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-30",
+   "issuer": "I-32",
+   "recipients": [],
+   "claim": "分配给第六舰队第15潜艇分队第1潜艇战队",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-32",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-30",
+   "issuer": "RO-67",
+   "recipients": [],
+   "claim": "Lt Yamaguchi Kazuo被任命为舰长",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:RO-67",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-31",
+   "issuer": "I-121",
+   "recipients": [],
+   "claim": "Ordered to continue patrol in vicinity of Shoals.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:Akagi..I-123",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-31",
+   "issuer": "I-123",
+   "recipients": [],
+   "claim": "Reports more vessels; Operation K-2 canceled; ordered to continue patrol.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:Akagi..I-123",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-05-31",
+   "issuer": "I-29",
+   "recipients": [],
+   "claim": "Captain Sasaki orders I-22, I-24 and I-27 to launch midget submarines into Sydney harbor.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-180..I-29",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-01",
+   "issuer": "I-36",
+   "recipients": [],
+   "claim": "Cdr Inaba Michimune 被任命为装备军官",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-36",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-01",
+   "issuer": "nokaze_t",
+   "recipients": [],
+   "claim": "鱼雷长及轮机长晋升",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:nokaze_t",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-01",
+   "issuer": "yugumo_t",
+   "recipients": [],
+   "claim": "轮机长大沼少尉晋升中尉",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:taiyo..yura_t",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-03",
+   "issuer": "KAGA",
+   "recipients": [],
+   "claim": "Supply Group detached; speed increased to 24 knots.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:kaga",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-03",
+   "issuer": "I-22",
+   "recipients": [],
+   "claim": "Switches to commerce warfare after abandoning midget recovery.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-180..I-29",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-03",
+   "issuer": "I-24",
+   "recipients": [],
+   "claim": "Switches to commerce warfare after abandoning midget recovery.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-180..I-29",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-03",
+   "issuer": "I-27",
+   "recipients": [],
+   "claim": "Assigned to patrol in Bass Strait area off Melbourne.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-180..I-29",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-04",
+   "issuer": "Fuso",
+   "recipients": [],
+   "claim": "Detached from Main Body to support Northern Force.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:Akagi..I-123",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-04",
+   "issuer": "Hosho",
+   "recipients": [],
+   "claim": "Separates with YUKAZE and DesRon 2 to act as support for Southern Force.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:Akagi..I-123",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-04",
+   "issuer": "I-121",
+   "recipients": [],
+   "claim": "Receives order to proceed westward.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:Akagi..I-123",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-04",
+   "issuer": "I-123",
+   "recipients": [],
+   "claim": "Begins patrolling off Hawaiian Islands with I-121 and I-122.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:Akagi..I-123",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-04",
+   "issuer": "Fletcher",
+   "recipients": [],
+   "claim": "将旗舰从约克城号转移至阿斯托里亚号",
+   "source": {
+    "page": 0,
+    "ref": "wiki-midway:part1",
+    "doc": "wiki-midway"
+   }
+  },
+  {
+   "date": "1942-06-04",
+   "issuer": "Nagumo",
+   "recipients": [],
+   "claim": "10:46将旗舰从赤城号转移至长良号",
+   "source": {
+    "page": 0,
+    "ref": "wiki-midway:part1",
+    "doc": "wiki-midway"
+   }
+  },
+  {
+   "date": "1942-06-04",
+   "issuer": "Spruance",
+   "recipients": [],
+   "claim": "弗莱彻放弃指挥后，斯普鲁恩斯接替全面指挥",
+   "source": {
+    "page": 0,
+    "ref": "wiki-midway:part1",
+    "doc": "wiki-midway"
+   }
+  },
+  {
+   "date": "1942-06-05",
+   "issuer": "yamato",
+   "recipients": [],
+   "claim": "山本五十六下令取消夜战，随后取消MI作战",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:taiyo..yura_t",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-05",
+   "issuer": "Chiyoda_t",
+   "recipients": [],
+   "claim": "Receives signal cancelling invasion of Midway; orders course westward.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:Akagi..I-123",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-05",
+   "issuer": "RO-33",
+   "recipients": [],
+   "claim": "LtCdr Kuriyama Shigeyuki被任命为舰长",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:RO-33",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-05",
+   "issuer": "RO-34",
+   "recipients": [],
+   "claim": "Lt Morinaga Masahiko被任命为舰长",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:RO-34",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-05",
+   "issuer": "Zuikak",
+   "recipients": [],
+   "claim": "Captain Yokokawa被Captain Nomoto Tameki接替",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:Zuikak",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-05",
+   "issuer": "tenryu_t",
+   "recipients": [],
+   "claim": "浅野信平大佐被任命为舰长",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:taiyo..yura_t",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-06",
+   "issuer": "tone_t",
+   "recipients": [],
+   "claim": "奉命支援阿留申群岛作战，加入第二机动部队",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:taiyo..yura_t",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-09",
+   "issuer": "HIEI",
+   "recipients": [],
+   "claim": "编入北方部队支援群",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:hiei2",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-09",
+   "issuer": "KONGO",
+   "recipients": [],
+   "claim": "转隶北方部队支援群",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:kongo",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-10",
+   "issuer": "I-1",
+   "recipients": [],
+   "claim": "Reassigned to Northern Unit with I-2 and I-3.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:Akagi..I-123",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-10",
+   "issuer": "I-2",
+   "recipients": [],
+   "claim": "Reassigned to Northern Unit with I-1 and I-3; refueled by TEIYO MARU.",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-180..I-29",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-10",
+   "issuer": "I-3",
+   "recipients": [],
+   "claim": "重新分配到北方部队，与 I-1、I-2 一起",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-3",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-10",
+   "issuer": "I-33",
+   "recipients": [],
+   "claim": "完工，注册于吴镇守府，隶属于第15潜艇分队第1潜艇战队，舰长小川",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-33",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-10",
+   "issuer": "I-4",
+   "recipients": [],
+   "claim": "重新分配到北方部队，与 I-1、I-2、I-3、I-5、I-6、I-7 一起",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-4",
+    "doc": "cf-trom"
+   }
+  },
+  {
+   "date": "1942-06-10",
+   "issuer": "I-5",
+   "recipients": [],
+   "claim": "重新分配到北方部队，与 I-1、I-2、I-3、I-4、I-6、I-7 一起",
+   "source": {
+    "page": 0,
+    "ref": "cf-trom:I-5",
+    "doc": "cf-trom"
+   }
+  }
+ ],
+ "places": [],
+ "phases": [
+  {
+   "name": "出撃・展開",
+   "start": "1942-05-20",
+   "end": "1942-06-03"
+  },
+  {
+   "name": "海戦（6月4-7日）",
+   "start": "1942-06-04",
+   "end": "1942-06-07"
+  },
+  {
+   "name": "撤退・追撃",
+   "start": "1942-06-08",
+   "end": "1942-06-15"
+  }
+ ]
+}
