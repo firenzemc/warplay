@@ -1870,8 +1870,7 @@
   {
    "id": "pla-3fa-7ag",
    "names": [
-    "第三野战军第7兵团",
-    "第7兵团"
+    "第三野战军第7兵团"
    ],
    "side": "pla",
    "echelon": "other",
@@ -1902,8 +1901,7 @@
   {
    "id": "pla-3fa-8ag",
    "names": [
-    "第三野战军第8兵团",
-    "第8兵团"
+    "第三野战军第8兵团"
    ],
    "side": "pla",
    "echelon": "other",
@@ -1934,8 +1932,7 @@
   {
    "id": "pla-3fa-9ag",
    "names": [
-    "第三野战军第9兵团",
-    "第9兵团"
+    "第三野战军第9兵团"
    ],
    "side": "pla",
    "echelon": "other",
@@ -1966,8 +1963,7 @@
   {
    "id": "pla-3fa-10ag",
    "names": [
-    "第三野战军第10兵团",
-    "第10兵团"
+    "第三野战军第10兵团"
    ],
    "side": "pla",
    "echelon": "other",
@@ -3158,8 +3154,7 @@
    "id": "pla-zy-3ag",
    "names": [
     "第二野战军第3兵团",
-    "二野第3兵团",
-    "第3兵团"
+    "二野第3兵团"
    ],
    "side": "pla",
    "echelon": "other",
@@ -3184,8 +3179,7 @@
    "id": "pla-zy-4ag",
    "names": [
     "第二野战军第4兵团",
-    "二野第4兵团",
-    "第4兵团"
+    "二野第4兵团"
    ],
    "side": "pla",
    "echelon": "other",
@@ -3210,8 +3204,7 @@
    "id": "pla-zy-5ag",
    "names": [
     "第二野战军第5兵团",
-    "二野第5兵团",
-    "第5兵团"
+    "二野第5兵团"
    ],
    "side": "pla",
    "echelon": "other",
@@ -3521,6 +3514,168 @@
      "name": "张国华",
      "role": "司令员",
      "from": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "roc-hh-7bt",
+   "names": [
+    "国民党军第7兵团（黄百韬）",
+    "第7兵团（黄百韬）",
+    "黄百韬兵团",
+    "黄百韬第7兵团",
+    "国民党第7兵团"
+   ],
+   "side": "roc",
+   "echelon": "army-group",
+   "commanders": [
+    {
+     "name": "黄百韬",
+     "role": "司令官"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1948-11-22",
+     "event": "destroyed",
+     "note": "碾庄圩被全歼，黄百韬阵亡"
+    }
+   ]
+  },
+  {
+   "id": "roc-hh-2bt",
+   "names": [
+    "国民党军第2兵团（邱清泉）",
+    "第2兵团（邱清泉）",
+    "邱清泉兵团",
+    "邱清泉第2兵团",
+    "国民党第2兵团"
+   ],
+   "side": "roc",
+   "echelon": "army-group",
+   "commanders": [
+    {
+     "name": "邱清泉",
+     "role": "司令官"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-01-10",
+     "event": "destroyed",
+     "note": "陈官庄覆灭，邱清泉毙命"
+    }
+   ]
+  },
+  {
+   "id": "roc-hh-12bt",
+   "names": [
+    "国民党军第12兵团（黄维）",
+    "第12兵团（黄维）",
+    "黄维兵团",
+    "黄维第12兵团",
+    "国民党第12兵团",
+    "国民党第十二兵团"
+   ],
+   "side": "roc",
+   "echelon": "army-group",
+   "commanders": [
+    {
+     "name": "黄维",
+     "role": "司令官"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1948-12-15",
+     "event": "destroyed",
+     "note": "双堆集覆灭，黄维被俘"
+    }
+   ]
+  },
+  {
+   "id": "roc-hh-13bt",
+   "names": [
+    "国民党军第13兵团（李弥）",
+    "第13兵团（李弥）",
+    "李弥兵团",
+    "李弥第13兵团",
+    "国民党第13兵团"
+   ],
+   "side": "roc",
+   "echelon": "army-group",
+   "commanders": [
+    {
+     "name": "李弥",
+     "role": "司令官"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-01-10",
+     "event": "destroyed",
+     "note": "陈官庄覆灭，李弥潜逃"
+    }
+   ]
+  },
+  {
+   "id": "roc-hh-16bt",
+   "names": [
+    "国民党军第16兵团（孙元良）",
+    "第16兵团（孙元良）",
+    "孙元良兵团",
+    "孙元良第16兵团",
+    "国民党第16兵团"
+   ],
+   "side": "roc",
+   "echelon": "army-group",
+   "commanders": [
+    {
+     "name": "孙元良",
+     "role": "司令官"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1948-12-06",
+     "event": "destroyed",
+     "note": "突围被歼，孙元良只身逃脱"
+    }
+   ]
+  },
+  {
+   "id": "roc-hh-6bt",
+   "names": [
+    "国民党军第6兵团（李延年）",
+    "第6兵团（李延年）",
+    "李延年兵团",
+    "李延年第6兵团",
+    "国民党第6兵团"
+   ],
+   "side": "roc",
+   "echelon": "army-group",
+   "commanders": [
+    {
+     "name": "李延年",
+     "role": "司令官"
+    }
+   ]
+  },
+  {
+   "id": "roc-hh-8bt",
+   "names": [
+    "国民党军第8兵团（刘汝明）",
+    "第8兵团（刘汝明）",
+    "刘汝明兵团",
+    "刘汝明第8兵团",
+    "国民党第8兵团"
+   ],
+   "side": "roc",
+   "echelon": "army-group",
+   "commanders": [
+    {
+     "name": "刘汝明",
+     "role": "司令官"
     }
    ]
   }

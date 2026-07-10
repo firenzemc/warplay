@@ -100,6 +100,13 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 }
 .unit-symbol.status-encircled .unit-frame { border-style: dashed; }
 .unit-symbol.eliminated { opacity: 0.45; filter: grayscale(0.8); }
+.unit-symbol.inferred { opacity: 0.55; }
+.unit-symbol.inferred .unit-frame { border-style: dotted; }
+.leaflet-popup-content .pop-cmd-head { color: #7a5f9e; font-weight: 700; font-size: 11px; }
+.leaflet-popup-content .pop-cmd {
+  display: block; margin: 2px 0; padding: 3px 6px; font-size: 11.5px;
+  background: #f4f1fa; border-left: 2px solid #7a5f9e; border-radius: 3px;
+}
 .unit-symbol.eliminated .unit-frame::after {
   content: "✕"; position: absolute; inset: 0; display: flex; align-items: center;
   justify-content: center; font-size: 15px; font-weight: 700; color: #444; background: none;

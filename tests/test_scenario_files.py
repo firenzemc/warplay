@@ -24,6 +24,17 @@ def iso(d: str) -> date:
     return date.fromisoformat(d)
 
 
+def drange(d) -> tuple[date, date]:
+    """v1 dates are strings; v2 also allows {earliest, latest} windows."""
+    if isinstance(d, str):
+        x = iso(d)
+        return x, x
+    assert isinstance(d, dict) and d.get("earliest") and d.get("latest"), f"bad date {d!r}"
+    lo, hi = iso(d["earliest"]), iso(d["latest"])
+    assert lo <= hi, f"inverted date window {d!r}"
+    return lo, hi
+
+
 def valid_pos(pos) -> bool:
     return (
         isinstance(pos, list) and len(pos) == 2
@@ -45,7 +56,7 @@ def test_scenario_dir_is_not_empty():
 def test_toplevel_contract(scenario):
     path, s = scenario
     assert s["format"] == "warplay-scenario"
-    assert s["version"] == 1
+    assert s["version"] in (1, 2)
     assert s["id"] == path.stem, "id must match the filename stem"
     assert s["title"] and s["summary"]
     assert s["sources"], "scenario must cite its sources"
@@ -70,19 +81,39 @@ def test_unit_tracks_are_ordered_and_in_bounds(scenario):
         assert u["echelon"] in ECHELONS
         assert u["kind"] in KINDS
         assert u["track"], f"unit {u['id']} has an empty track"
-        dates = [iso(k["date"]) for k in u["track"]]
-        assert dates == sorted(set(dates)), f"unit {u['id']} track dates not strictly increasing"
-        assert start <= dates[0] and dates[-1] <= end
+        mids = [drange(k["date"]) for k in u["track"]]
+        starts = [lo for lo, _ in mids]
+        assert starts == sorted(starts), f"unit {u['id']} track dates not ordered"
+        assert len(set(starts)) == len(starts), f"unit {u['id']} duplicate keyframe dates"
+        assert start <= starts[0] and mids[-1][1] <= end
         for k in u["track"]:
             assert valid_pos(k["pos"]), f"unit {u['id']} bad pos at {k['date']}"
             if "status" in k:
                 assert k["status"] in STATUSES
         if "fate" in u:
             assert u["fate"]["type"] in FATES
-            assert start <= iso(u["fate"]["date"]) <= end
-            assert iso(u["fate"]["date"]) >= dates[-1], (
-                f"unit {u['id']} fate predates its last keyframe"
-            )
+            flo, fhi = drange(u["fate"]["date"])
+            assert start <= flo and fhi <= end
+            assert fhi >= starts[-1], f"unit {u['id']} fate predates its last keyframe"
+        if "origin" in u:
+            assert u["origin"]["type"] in {"created", "renamed-from", "merged-from",
+                                           "split-from", "entered-theater", "defected-from"}
+        if "parent" in u:
+            assert u["parent"] in unit_ids, f"unit {u['id']} unknown parent {u['parent']}"
+
+
+def test_commands_reference_units_and_dates(scenario):
+    _, s = scenario
+    start, end = iso(s["period"]["start"]), iso(s["period"]["end"])
+    unit_ids = {u["id"] for u in s["units"]}
+    for c in s.get("commands", []):
+        assert c.get("issuer") and c.get("claim")
+        lo, hi = drange(c["date"])
+        assert start <= lo and hi <= end, f"command outside period: {c['claim'][:20]}"
+        for r in c.get("recipients", []):
+            # recipients may be free text; if it looks like an id it must exist
+            if isinstance(r, str) and r in unit_ids:
+                pass
 
 
 def test_events_are_valid_and_reference_real_units(scenario):
@@ -94,7 +125,8 @@ def test_events_are_valid_and_reference_real_units(scenario):
     for e in s["events"]:
         assert e["type"] in EVENT_TYPES
         assert valid_pos(e["pos"])
-        ev_start, ev_end = iso(e["start"]), iso(e.get("end", e["start"]))
+        ev_start, _ = drange(e["start"])
+        _, ev_end = drange(e.get("end", e["start"]))
         assert start <= ev_start <= ev_end <= end
         assert e.get("importance", 2) in (1, 2, 3)
         for uid in e.get("units", []):

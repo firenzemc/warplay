@@ -50,6 +50,13 @@ function parseDay(dateStr, t0) {
   return (Date.parse(dateStr + "T00:00:00Z") - t0) / DAY_MS;
 }
 
+/* v2 dates may be {earliest, latest} windows — render at the midpoint, flag as approximate */
+function dayOf(d, t0) {
+  if (typeof d === "string") return { d: parseDay(d, t0), approx: false };
+  const lo = parseDay(d.earliest, t0), hi = parseDay(d.latest, t0);
+  return { d: (lo + hi) / 2, approx: hi - lo >= 1 };
+}
+
 function fmtDate(t) {
   const d = new Date(Date.parse(state.scenario.period.start + "T00:00:00Z") + Math.floor(t) * DAY_MS);
   return `${d.getUTCFullYear()}年${d.getUTCMonth() + 1}月${d.getUTCDate()}日`;
@@ -128,11 +135,12 @@ async function loadScenario(id) {
 
   state.units = sc.units.map((u) => ({
     ...u,
-    keyframes: u.track.map((k) => ({ ...k, d: parseDay(k.date, t0) })),
-    fateDay: u.fate ? parseDay(u.fate.date, t0) : Infinity,
+    keyframes: u.track.map((k) => ({ ...k, ...dayOf(k.date, t0) })),
+    fateDay: u.fate ? dayOf(u.fate.date, t0).d : Infinity,
     sideColor: sc.sides.find((s) => s.id === u.side)?.color || "#666",
     marker: null, trail: null, iconKey: "",
   }));
+  state.commands = (sc.commands || []).map((c) => ({ ...c, ...dayOf(c.date, t0) }));
   state.events = sc.events.map((e) => ({
     ...e,
     startD: parseDay(e.start, t0),
@@ -214,24 +222,32 @@ function unitAt(u, t) {
 
   let i = kf.length - 1;
   while (i > 0 && kf[i].d > t) i--;
-  let pos;
+  const GAP_DAYS = 30; // beyond this, interpolating fabricates a march that never happened
+  let pos, stale = false;
   if (i === kf.length - 1 || eliminated) {
     pos = kf[Math.min(i, kf.length - 1)].pos;
     if (eliminated) pos = kf[kf.length - 1].pos;
   } else {
     const a = kf[i], b = kf[i + 1];
-    const f = (t - a.d) / (b.d - a.d);
-    pos = [a.pos[0] + (b.pos[0] - a.pos[0]) * f, a.pos[1] + (b.pos[1] - a.pos[1]) * f];
+    if (b.d - a.d > GAP_DAYS) {
+      pos = a.pos;
+      stale = t - a.d > GAP_DAYS / 2;
+    } else {
+      const f = (t - a.d) / (b.d - a.d);
+      pos = [a.pos[0] + (b.pos[0] - a.pos[0]) * f, a.pos[1] + (b.pos[1] - a.pos[1]) * f];
+    }
   }
   let note = "";
   for (let j = i; j >= 0; j--) if (kf[j].note) { note = kf[j].note; break; }
-  return { pos, status: kf[i].status || "idle", note, eliminated, kfIndex: i };
+  return { pos, status: kf[i].status || "idle", note, eliminated, kfIndex: i,
+           inferred: !!kf[i].inferred, approx: !!kf[i].approx, stale };
 }
 
 /* ---------- rendering ---------- */
 
 function unitIconHtml(u, snap) {
-  const cls = `unit-symbol status-${snap.status}${snap.eliminated ? " eliminated" : ""}`;
+  const cls = `unit-symbol status-${snap.status}${snap.eliminated ? " eliminated" : ""}` +
+    (snap.inferred || snap.stale ? " inferred" : "");
   const tag = u.kind === "hq" ? "指挥部" : (ECHELON_LABELS[u.echelon] ?? "");
   return `<div class="${cls}">
     <div class="unit-echelon">${tag}</div>
@@ -247,6 +263,20 @@ function unitPopupHtml(u, snap) {
   rows.push(`状态：${snap.eliminated ? FATE_LABELS[u.fate.type] : (STATUS_LABELS[snap.status] || snap.status)}`);
   if (snap.eliminated && u.fate.note) rows.push(`<span class="pop-fate">${u.fate.note}</span>`);
   else if (snap.note) rows.push(`<span class="pop-note">${snap.note}</span>`);
+  if (snap.inferred) rows.push(`<span class="pop-note">⚠ 当前位置为推测</span>`);
+  else if (snap.stale) rows.push(`<span class="pop-note">⚠ 史料空白期，驻止于最后已知位置</span>`);
+  if (snap.approx) rows.push(`<span class="pop-note">（关键帧日期为约数）</span>`);
+  const cmds = (state.commands || []).filter((c) =>
+    Math.abs(c.d - state.t) <= 15 &&
+    ((c.recipients || []).includes(u.id.split(":").pop()) || c.issuer === u.name)
+  ).slice(0, 3);
+  if (cmds.length) {
+    rows.push(`<span class="pop-cmd-head">相关命令（±15天）</span>`);
+    for (const c of cmds) {
+      const dt = typeof c.date === "string" ? c.date : `约${c.date.earliest}`;
+      rows.push(`<span class="pop-cmd">${dt} ${c.issuer}${c.title ? `《${c.title}》` : ""}：${c.claim}</span>`);
+    }
+  }
   if (u.srcTitle) rows.push(`<span class="pop-note">史料：${u.srcTitle}</span>`);
   return `<h3>${u.name}</h3>${rows.join("<br>")}`;
 }

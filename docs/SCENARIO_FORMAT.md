@@ -218,6 +218,25 @@ subordination (师调隶) lives in the registry (`subordination` list), not in
 scenario files — a scenario spans a period short enough to pin one parent;
 when it doesn't, split the unit entry at the transfer date.
 
+## Commands — the motivation layer
+
+Scenario-level array attaching decision documents to units:
+
+```jsonc
+"commands": [
+  { "date": "1948-11-07",                  // or {earliest, latest}
+    "issuer": "中央军委",
+    "recipients": ["hy", "zy"],            // scenario unit ids (or free text)
+    "title": "《关于淮海战役的作战方针》",
+    "claim": "第一阶段集中兵力歼灭黄百韬兵团，完成中间突破",
+    "source": { "doc": "jfzs4", "page": 312 } }
+]
+```
+
+The engine shows a unit's received/issued commands near the current date in
+its popup — the "why it moves" beside the "how it moves". Optional in both
+versions; generated scenarios fill it from `type: "command"` facts.
+
 ## Registry linkage (pipeline-generated scenarios)
 
 ```jsonc

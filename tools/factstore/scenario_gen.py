@@ -1,0 +1,227 @@
+"""Generate a v2 scenario from the fact layer.
+
+Selection: facts inside a time window + bbox → units (tracks with factRefs,
+date windows, origins/fates) + commands (motivation layer). Events and phases
+are seeded from a curated donor scenario when given — narrative curation
+stays human; everything positional/temporal comes from facts.
+
+Usage: python3 scenario_gen.py huaihai   (configs are declared below)
+"""
+
+import json
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent.parent
+
+CONFIGS = {
+    "huaihai": {
+        "id": "huaihai-1948-v2",
+        "title": "淮海战役（事实层生成）",
+        "titleEn": "Huaihai Campaign (fact-layer build)",
+        "period": ("1948-10-25", "1949-01-10"),
+        "bbox": (32.5, 35.6, 114.5, 119.5),
+        "map": {"center": [33.95, 117.1], "zoom": 8},
+        "donor_events": "huaihai-1948",
+        "cmd_keywords": ["淮海", "徐州", "碾庄", "双堆集", "陈官庄", "黄百韬", "黄维",
+                          "杜聿明", "宿县", "蚌埠", "徐蚌", "华东野战军", "中原野战军"],
+        "summary": "由事实库自动生成的淮海战役势态：每个关键帧回链到史料页码（factRefs），"
+                   "附作战命令动机层。与手工版《淮海战役》可对照观看。",
+    },
+}
+
+STATUS = {"进至": "moving", "渡海": "moving", "撤退": "moving", "追击": "moving",
+          "攻占": "attacking", "作战": "attacking", "围歼": "attacking",
+          "阻击": "defending", "防御": "defending", "组建": "idle", "改称": "idle",
+          "整训": "idle", "被歼": "attacking", "起义": "idle"}
+FATE_ACTION = {"被歼": "destroyed", "起义": "defected"}
+
+
+def load_facts():
+    return [json.loads(l) for l in
+            (REPO / "data" / "facts" / "facts.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+
+
+def load_registry():
+    reg = json.loads((REPO / "data" / "registry" / "units.json").read_text(encoding="utf-8"))
+    return {u["id"]: u for u in reg["units"]}
+
+
+def date_key(d):
+    return d["earliest"]
+
+
+def as_scenario_date(d, lo=None, hi=None):
+    e, l = d["earliest"], d["latest"]
+    if lo:
+        e, l = max(e, lo), min(l, hi)
+        if e > l:
+            e = l
+    return e if e == l else {"earliest": e, "latest": l}
+
+
+def commander_for(regu, window):
+    names = []
+    for c in regu.get("commanders", []):
+        if c.get("from") and c["from"][:7] > window[1][:7]:
+            continue
+        if c.get("to") and c["to"][:7] < window[0][:7]:
+            continue
+        names.append(c["name"] + (f"（{c.get('role','')}）" if c.get("role") else ""))
+    return "、".join(names[:3]) or None
+
+
+def main():
+    cfg = CONFIGS[sys.argv[1]]
+    lo, hi = cfg["period"]
+    b = cfg["bbox"]
+    facts = load_facts()
+    registry = load_registry()
+
+    def in_window(f):
+        return not (f["date"]["latest"] < lo or f["date"]["earliest"] > hi)
+
+    def in_bbox(f):
+        p = f["place"].get("pos")
+        return p and b[0] <= p[0] <= b[1] and b[2] <= p[1] <= b[3]
+
+    buckets = defaultdict(list)
+    for f in facts:
+        if f["type"] == "command" or not in_window(f) or not in_bbox(f):
+            continue
+        buckets[f["unitId"]].append(f)
+
+    units, unit_names = [], {}
+    for uid, fs in sorted(buckets.items(), key=lambda kv: -len(kv[1])):
+        if len(fs) < 3 or uid.startswith("raw:国民党军") or uid == "raw:":
+            continue
+        fs.sort(key=lambda f: date_key(f["date"]))
+        regu = registry.get(uid)
+        raw = uid.startswith("raw:")
+        name = (regu["names"][0] if regu else uid[4:])
+        side = (regu["side"] if regu else (Counter(f.get("side") for f in fs).most_common(1)[0][0] or "pla"))
+        if side not in ("pla", "roc"):
+            continue
+        ech = regu["echelon"] if regu else (
+            "army-group" if "兵团" in name else
+            "corps" if ("纵队" in name or "军" in name) else "other")
+        sid = uid.replace("raw:", "r-")[:40].replace(":", "-")
+        track, fate, origin = [], None, None
+        used_days = set()
+        for f in fs:
+            sd = as_scenario_date(f["date"], lo, hi)
+            day = sd if isinstance(sd, str) else sd["earliest"]
+            if day in used_days:
+                continue
+            used_days.add(day)
+            if f["type"] == "dissolution" or f.get("action") in FATE_ACTION:
+                fate = {"date": as_scenario_date(f["date"], lo, hi),
+                        "type": FATE_ACTION.get(f.get("action"), "destroyed"),
+                        "note": f["claim"][:80]}
+                break
+            if f["type"] == "formation" and not track:
+                origin = {"date": as_scenario_date(f["date"], lo, hi), "type": "created", "note": f["claim"][:80]}
+            kf = {"date": as_scenario_date(f["date"], lo, hi), "pos": f["place"]["pos"],
+                  "status": STATUS.get(f.get("action"), "moving"),
+                  "note": f["claim"][:100], "factRefs": [f["fid"]]}
+            if f["date"]["latest"] > f["date"]["earliest"]:
+                kf["inferred"] = False  # date imprecise but position sourced
+            track.append(kf)
+        if len(track) < 3:
+            continue
+        if len(track) > 28:  # thin dense tracks, keep first/last
+            step = len(track) / 28
+            track = [track[int(i * step)] for i in range(27)] + [track[-1]]
+        u = {"id": sid, "side": side, "name": name,
+             "shortName": name.replace("华东野战军", "华野").replace("中原野战军", "中野")
+                              .replace("东北野战军", "东野")[:8],
+             "echelon": ech if ech in ("front", "army-group", "corps", "division", "other") else "other",
+             "kind": "hq" if (regu and regu.get("echelon") == "front") else "infantry",
+             "track": track}
+        if regu:
+            u["registryId"] = uid
+            cmd = commander_for(regu, (lo, hi))
+            if cmd:
+                u["commander"] = cmd
+        if origin:
+            u["origin"] = origin
+        if not fate and regu:
+            for lc in regu.get("lifecycle", []):
+                if lc.get("event") in ("destroyed", "side-changed", "disbanded") and lo <= lc.get("date", "") <= hi:
+                    fate = {"date": lc["date"],
+                            "type": {"destroyed": "destroyed", "side-changed": "defected",
+                                     "disbanded": "disbanded"}[lc["event"]],
+                            "note": (lc.get("note") or "")[:80]}
+        if fate:
+            u["fate"] = fate
+        units.append(u)
+        unit_names[sid] = name
+
+    # commands: motivation layer
+    commands = []
+    for f in facts:
+        if f["type"] != "command" or not in_window(f):
+            continue
+        txt = f.get("claim", "") + " ".join(f.get("recipients", []) or []) + (f.get("docTitle") or "")
+        if not any(k in txt for k in cfg["cmd_keywords"]):
+            continue
+        CMD_ALIAS = {"刘邓": "晋冀鲁豫野战军指挥部", "刘伯承": "晋冀鲁豫野战军指挥部",
+                     "邓小平": "晋冀鲁豫野战军指挥部", "陈邓": "晋冀鲁豫野战军指挥部",
+                     "粟裕": "华东野战军总部", "粟张": "华东野战军总部", "粟陈张": "华东野战军总部",
+                     "谭震林": "华东野战军总部", "陈毅": "华东野战军总部", "华野": "华东野战军总部",
+                     "中野": "晋冀鲁豫野战军指挥部", "总前委": "晋冀鲁豫野战军指挥部",
+                     "杜聿明": "徐州剿匪总司令部", "刘峙": "徐州剿匪总司令部"}
+        recipients = []
+        for r in (f.get("recipients") or []):
+            hit = None
+            for sid, name in unit_names.items():
+                if name in r or r in name:
+                    hit = sid
+                    break
+            if not hit:
+                for alias, target in CMD_ALIAS.items():
+                    if alias in r:
+                        hit = next((sid for sid, nm in unit_names.items() if nm == target), None)
+                        break
+            if hit and hit not in recipients:
+                recipients.append(hit)
+        commands.append({"date": as_scenario_date(f["date"], lo, hi),
+                         "issuer": f.get("issuer") or f.get("unitRaw") or "",
+                         "recipients": recipients or (f.get("recipients") or [])[:3],
+                         **({"title": f["docTitle"]} if f.get("docTitle") else {}),
+                         "claim": f["claim"][:120],
+                         "source": f["sources"][0]})
+    commands.sort(key=lambda c: c["date"] if isinstance(c["date"], str) else c["date"]["earliest"])
+
+    donor = json.loads((REPO / "data" / "scenarios" / f"{cfg['donor_events']}.json").read_text(encoding="utf-8"))
+    events = []
+    for e in donor["events"]:
+        if lo <= e["start"] <= hi:
+            events.append({**e, "units": []})  # unit ids differ in this scenario
+
+    docs = sorted({s["doc"] for f in facts if in_window(f) and (in_bbox(f) or f["type"] == "command")
+                   for s in f["sources"]})
+    scenario = {
+        "format": "warplay-scenario", "version": 2, "id": cfg["id"],
+        "title": cfg["title"], "titleEn": cfg["titleEn"],
+        "period": {"start": lo, "end": hi},
+        "map": cfg["map"],
+        "summary": cfg["summary"],
+        "sources": [f"事实库自动生成（数据源：{', '.join(docs)}；事件叙述沿用手工版）"],
+        "symbology": "app6-simplified",
+        "sides": [{"id": "pla", "name": "中国人民解放军", "color": "#C8362B"},
+                  {"id": "roc", "name": "国民党军（国民革命军）", "color": "#2B5DA8"}],
+        "units": units, "events": events, "commands": commands,
+        "phases": [p for p in donor.get("phases", []) if p["start"] >= lo],
+    }
+    out = REPO / "data" / "scenarios" / f"{cfg['id']}.json"
+    out.write_text(json.dumps(scenario, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{out.name}: units={len(units)} keyframes={sum(len(u['track']) for u in units)} "
+          f"commands={len(commands)} events={len(events)}")
+    for u in units[:20]:
+        print(f"  {len(u['track']):2d}kf {u['side']} {u['name']}")
+
+
+if __name__ == "__main__":
+    main()

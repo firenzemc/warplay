@@ -127,8 +127,11 @@ def main():
                 "date": {"earliest": earliest, "latest": latest},
                 "unitId": uid,
                 "unitRaw": primary.get("unit"),
+                "side": primary.get("side"),
+                "action": primary.get("action"),
                 "place": {"name": primary.get("place"), "pos": primary.get("_pos")},
                 "claim": primary.get("claim", ""),
+                **{k: primary[k] for k in ("issuer", "recipients", "docTitle", "numbers") if primary.get(k)},
                 "sources": [x["source"] for x in c],
                 "status": ("resolved" if conflicted and authority
                            else "conflicted" if conflicted
