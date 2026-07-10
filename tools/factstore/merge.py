@@ -32,7 +32,9 @@ def load_registry():
     return name_to_id
 
 
-def resolve_unit(name: str, name_to_id: dict) -> str | None:
+def resolve_unit(name, name_to_id: dict) -> str | None:
+    if not name:
+        return None
     if name in name_to_id:
         return name_to_id[name]
     for n, uid in sorted(name_to_id.items(), key=lambda x: -len(x[0])):
@@ -74,7 +76,7 @@ def main():
     buckets = defaultdict(list)
     unmatched_units = defaultdict(int)
     for r in records:
-        uid = resolve_unit(r.get("unit", ""), name_to_id)
+        uid = resolve_unit(r.get("unit") or r.get("issuer") or "", name_to_id)
         if uid is None:
             unmatched_units[r.get("unit", "")] += 1
         r["_uid"] = uid or f"raw:{r.get('unit', '')}"

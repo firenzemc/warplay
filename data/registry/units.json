@@ -10,7 +10,12 @@
     "东北民主联军总部",
     "东北军区",
     "东北野战军总部",
-    "东野总部"
+    "东野总部",
+    "东北野战军",
+    "东北民主联军",
+    "东北人民自治军",
+    "东北人民解放军",
+    "第四野战军"
    ],
    "side": "pla",
    "echelon": "front",
@@ -809,6 +814,2713 @@
      "role": "军长",
      "from": "1945-02",
      "to": "1948-12"
+    }
+   ]
+  },
+  {
+   "id": "org-cmc",
+   "names": [
+    "中国共产党中央军事委员会",
+    "中央军委",
+    "中共中央",
+    "中央军委和毛泽东",
+    "军委"
+   ],
+   "side": "pla",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1945-08-15",
+     "event": "created",
+     "note": "日期约，1945年8月23日中央政治局扩大会议决定组成新的中央军事委员会"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "毛泽东",
+     "role": "主席",
+     "from": "1945-08"
+    },
+    {
+     "name": "周恩来",
+     "role": "副主席",
+     "from": "1945-08"
+    },
+    {
+     "name": "朱德",
+     "role": "总司令",
+     "from": "1945-08"
+    }
+   ]
+  },
+  {
+   "id": "org-mnd",
+   "names": [
+    "中华民国国防部",
+    "国民政府国防部",
+    "国民政府军事委员会"
+   ],
+   "side": "roc",
+   "echelon": "front",
+   "lifecycle": [
+    {
+     "date": "1946-06-01",
+     "event": "created",
+     "from": [
+      "国民政府军事委员会"
+     ],
+     "note": "由军事委员会改组而成"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "蒋介石",
+     "role": "最高统帅",
+     "from": "1946-06"
+    }
+   ]
+  },
+  {
+   "id": "roc-xz-hq",
+   "names": [
+    "徐州剿匪总司令部",
+    "徐州剿总"
+   ],
+   "side": "roc",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "org-mnd",
+     "from": "1948-06-09",
+     "to": "1949-01-15"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1948-06-09",
+     "event": "created"
+    },
+    {
+     "date": "1949-01-15",
+     "event": "dissolved",
+     "note": "日期约，淮海战役失败后瓦解"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "刘峙",
+     "role": "总司令",
+     "from": "1948-06",
+     "to": "1949-01"
+    }
+   ]
+  },
+  {
+   "id": "roc-hb-hq",
+   "names": [
+    "华北剿匪总司令部",
+    "华北剿总"
+   ],
+   "side": "roc",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "org-mnd",
+     "from": "1947-12-02",
+     "to": "1949-01-22"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1947-12-02",
+     "event": "created"
+    },
+    {
+     "date": "1949-01-22",
+     "event": "dissolved",
+     "note": "北平和平解放，傅作义部接受改编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "傅作义",
+     "role": "总司令",
+     "from": "1947-12",
+     "to": "1949-01"
+    }
+   ]
+  },
+  {
+   "id": "roc-hz-hq",
+   "names": [
+    "华中剿匪总司令部",
+    "华中剿总"
+   ],
+   "side": "roc",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "org-mnd",
+     "from": "1948-06-28",
+     "to": "1949-04-15"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1948-06-28",
+     "event": "created"
+    },
+    {
+     "date": "1949-04-15",
+     "event": "dissolved",
+     "note": "日期约，后改编为华中军政长官公署"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "白崇禧",
+     "role": "总司令",
+     "from": "1948-06",
+     "to": "1949-04"
+    }
+   ]
+  },
+  {
+   "id": "pla-hbjq-hq",
+   "names": [
+    "华北军区",
+    "华北军区野战部队"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "lifecycle": [
+    {
+     "date": "1948-05-21",
+     "event": "created",
+     "from": [
+      "晋察冀军区",
+      "晋冀鲁豫军区"
+     ],
+     "note": ""
+    }
+   ],
+   "commanders": [
+    {
+     "name": "聂荣臻",
+     "role": "司令员"
+    },
+    {
+     "name": "薄一波",
+     "role": "政治委员"
+    },
+    {
+     "name": "徐向前",
+     "role": "第一副司令员"
+    },
+    {
+     "name": "滕代远",
+     "role": "第二副司令员"
+    },
+    {
+     "name": "萧克",
+     "role": "第三副司令员"
+    }
+   ]
+  },
+  {
+   "id": "pla-hbjq-1bt",
+   "names": [
+    "华北军区第1兵团",
+    "华北第1兵团"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "pla-hbjq-hq",
+     "from": "1948-05-21"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "徐向前",
+     "role": "司令员兼政治委员"
+    }
+   ]
+  },
+  {
+   "id": "pla-hbjq-2bt",
+   "names": [
+    "华北军区第2兵团",
+    "华北第2兵团"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "pla-hbjq-hq",
+     "from": "1948-05-21"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "杨得志",
+     "role": "司令员"
+    },
+    {
+     "name": "罗瑞卿",
+     "role": "第一政治委员"
+    },
+    {
+     "name": "杨成武",
+     "role": "第二政治委员"
+    }
+   ]
+  },
+  {
+   "id": "pla-hbjq-8z",
+   "names": [
+    "华北军区第8纵队",
+    "华北第8纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hbjq-1bt",
+     "from": "1948-05-21"
+    }
+   ]
+  },
+  {
+   "id": "pla-hbjq-13z",
+   "names": [
+    "华北军区第13纵队",
+    "华北第13纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hbjq-1bt",
+     "from": "1948-05-21"
+    }
+   ]
+  },
+  {
+   "id": "pla-hbjq-15z",
+   "names": [
+    "华北军区第15纵队",
+    "华北第15纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hbjq-1bt",
+     "from": "1948-05-21"
+    }
+   ]
+  },
+  {
+   "id": "pla-hbjq-2z",
+   "names": [
+    "华北军区第2纵队",
+    "华北第2纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hbjq-2bt",
+     "from": "1948-05-21"
+    }
+   ]
+  },
+  {
+   "id": "pla-hbjq-3z",
+   "names": [
+    "华北军区第3纵队",
+    "华北第3纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hbjq-2bt",
+     "from": "1948-05-21"
+    }
+   ]
+  },
+  {
+   "id": "pla-hbjq-4z",
+   "names": [
+    "华北军区第4纵队",
+    "华北第4纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hbjq-2bt",
+     "from": "1948-05-21"
+    }
+   ]
+  },
+  {
+   "id": "pla-hbjq-6z",
+   "names": [
+    "华北军区第6纵队",
+    "华北第6纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hbjq-2bt",
+     "from": "1948-05-21"
+    }
+   ]
+  },
+  {
+   "id": "pla-hbjq-1z",
+   "names": [
+    "华北军区第1纵队",
+    "华北第1纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hbjq-hq",
+     "from": "1948-05-21"
+    }
+   ]
+  },
+  {
+   "id": "pla-hbjq-7z",
+   "names": [
+    "华北军区第7纵队",
+    "华北第7纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hbjq-hq",
+     "from": "1948-05-21"
+    }
+   ]
+  },
+  {
+   "id": "pla-hbjq-11z",
+   "names": [
+    "华北军区第11纵队",
+    "华北第11纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hbjq-hq",
+     "from": "1948-05-21"
+    }
+   ]
+  },
+  {
+   "id": "pla-hbjq-14z",
+   "names": [
+    "华北军区第14纵队",
+    "华北第14纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hbjq-hq",
+     "from": "1948-05-21"
+    }
+   ]
+  },
+  {
+   "id": "pla-hd-hq",
+   "names": [
+    "华东野战军总部",
+    "华野总部",
+    "第三野战军",
+    "华东野战军",
+    "华野"
+   ],
+   "side": "pla",
+   "echelon": "front",
+   "subordination": [],
+   "lifecycle": [
+    {
+     "date": "1947-03-01",
+     "event": "created",
+     "from": [
+      "山东野战军",
+      "华中野战军"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1949-02-09",
+     "event": "renamed",
+     "to": "中国人民解放军第三野战军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陈毅",
+     "role": "司令员",
+     "from": "1947-03",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-hd-shandong-bt",
+   "names": [
+    "山东兵团",
+    "华东野战军山东兵团"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1947-08-01",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1947-08-01",
+     "event": "created",
+     "from": [
+      "华东野战军内线兵团"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1949-02-09",
+     "event": "disbanded"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "许世友",
+     "role": "司令员",
+     "from": "1947-08",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-hd-subei-bt",
+   "names": [
+    "苏北兵团",
+    "华东野战军苏北兵团"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1948-01-30",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1948-01-30",
+     "event": "created",
+     "from": [
+      "华东野战军第2纵队",
+      "华东野战军第11纵队",
+      "华东野战军第12纵队"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1949-02-09",
+     "event": "disbanded"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "韦国清",
+     "role": "司令员",
+     "from": "1948-01",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-hd-1z",
+   "names": [
+    "华东野战军第1纵队",
+    "华野1纵",
+    "第三野战军第20军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1947-01-01",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1947-01-01",
+     "event": "created",
+     "from": [
+      "山东野战军第1纵队"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1949-02-09",
+     "event": "renamed",
+     "to": "中国人民解放军第20军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "叶飞",
+     "role": "司令员",
+     "from": "1947-01",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-hd-2z",
+   "names": [
+    "华东野战军第2纵队",
+    "华野2纵",
+    "第三野战军第21军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1947-01-01",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1947-01-01",
+     "event": "created",
+     "from": [
+      "山东野战军第2纵队",
+      "华中野战军第9纵队"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1949-02-09",
+     "event": "renamed",
+     "to": "中国人民解放军第21军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "韦国清",
+     "role": "司令员",
+     "from": "1947-01",
+     "to": "1948-01"
+    },
+    {
+     "name": "滕海清",
+     "role": "司令员",
+     "from": "1948-01",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-hd-3z",
+   "names": [
+    "华东野战军第3纵队",
+    "华野3纵",
+    "第三野战军第22军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1947-01-01",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1947-01-01",
+     "event": "created",
+     "from": [
+      "山东野战军第8师",
+      "鲁南军区",
+      "滨海军区"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1949-02-09",
+     "event": "renamed",
+     "to": "中国人民解放军第22军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "何以祥",
+     "role": "司令员",
+     "from": "1947-01",
+     "to": "1948-03"
+    },
+    {
+     "name": "孙继先",
+     "role": "司令员",
+     "from": "1948-03",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-hd-4z",
+   "names": [
+    "华东野战军第4纵队",
+    "华野4纵",
+    "第三野战军第23军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1947-01-01",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1947-01-01",
+     "event": "created",
+     "from": [
+      "华中野战军第1师"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1949-02-09",
+     "event": "renamed",
+     "to": "中国人民解放军第23军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陶勇",
+     "role": "司令员",
+     "from": "1947-01",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-hd-6z",
+   "names": [
+    "华东野战军第6纵队",
+    "华野6纵",
+    "第三野战军第24军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1947-01-01",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1947-01-01",
+     "event": "created",
+     "from": [
+      "华中野战军第6师"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1949-02-09",
+     "event": "renamed",
+     "to": "中国人民解放军第24军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "王必成",
+     "role": "司令员",
+     "from": "1947-01",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-hd-7z",
+   "names": [
+    "华东野战军第7纵队",
+    "华野7纵",
+    "第三野战军第25军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1947-01-01",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1947-01-01",
+     "event": "created",
+     "from": [
+      "山东野战军第7师之第19旅",
+      "淮南军区第5旅"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1949-02-09",
+     "event": "renamed",
+     "to": "中国人民解放军第25军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "成钧",
+     "role": "司令员",
+     "from": "1947-01",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-hd-8z",
+   "names": [
+    "华东野战军第8纵队",
+    "第8纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1947-02-01",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1947-02-01",
+     "event": "created",
+     "from": [],
+     "note": ""
+    },
+    {
+     "date": "1949-02-09",
+     "event": "renamed",
+     "to": "pla-3fa-26c"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "王建安",
+     "role": "司令员",
+     "from": "1947-02",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-hd-9z",
+   "names": [
+    "华东野战军第9纵队",
+    "第9纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1947-02-01",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1947-02-01",
+     "event": "created",
+     "from": [],
+     "note": ""
+    },
+    {
+     "date": "1949-02-09",
+     "event": "renamed",
+     "to": "pla-3fa-27c"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "许世友",
+     "role": "司令员",
+     "from": "1947-02",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-hd-10z",
+   "names": [
+    "华东野战军第10纵队",
+    "第10纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1947-02-01",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1947-02-01",
+     "event": "created",
+     "from": [],
+     "note": ""
+    },
+    {
+     "date": "1949-02-09",
+     "event": "renamed",
+     "to": "pla-3fa-28c"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "宋时轮",
+     "role": "司令员",
+     "from": "1947-02",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-hd-11z",
+   "names": [
+    "华东野战军第11纵队",
+    "第11纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1947-02-01",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1947-02-01",
+     "event": "created",
+     "from": [],
+     "note": ""
+    },
+    {
+     "date": "1949-02-09",
+     "event": "renamed",
+     "to": "pla-3fa-29c"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "管文蔚",
+     "role": "司令员",
+     "from": "1947-02",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-hd-12z",
+   "names": [
+    "华东野战军第12纵队",
+    "第12纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1947-02-01",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1947-02-01",
+     "event": "created",
+     "from": [],
+     "note": ""
+    },
+    {
+     "date": "1949-02-09",
+     "event": "renamed",
+     "to": "pla-3fa-30c"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陈庆先",
+     "role": "司令员",
+     "from": "1947-02",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-hd-13z",
+   "names": [
+    "华东野战军第13纵队",
+    "第13纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1947-02-01",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1947-02-01",
+     "event": "created",
+     "from": [],
+     "note": ""
+    },
+    {
+     "date": "1949-02-09",
+     "event": "renamed",
+     "to": "pla-3fa-31c"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "周志坚",
+     "role": "司令员",
+     "from": "1947-02",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-hd-spc",
+   "names": [
+    "华东野战军特种兵纵队",
+    "特种兵纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1947-03-01",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1947-03-01",
+     "event": "created",
+     "from": [],
+     "note": ""
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陈锐霆",
+     "role": "司令员",
+     "from": "1947-03",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-7ag",
+   "names": [
+    "第三野战军第7兵团",
+    "第7兵团"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [],
+     "note": ""
+    }
+   ],
+   "commanders": [
+    {
+     "name": "王建安",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-8ag",
+   "names": [
+    "第三野战军第8兵团",
+    "第8兵团"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [],
+     "note": ""
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陈士榘",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-9ag",
+   "names": [
+    "第三野战军第9兵团",
+    "第9兵团"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [],
+     "note": ""
+    }
+   ],
+   "commanders": [
+    {
+     "name": "宋时轮",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-10ag",
+   "names": [
+    "第三野战军第10兵团",
+    "第10兵团"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [],
+     "note": ""
+    }
+   ],
+   "commanders": [
+    {
+     "name": "叶飞",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-20c",
+   "names": [
+    "中国人民解放军第20军",
+    "第20军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-3fa-9ag",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [],
+     "note": "由华东野战军第1纵队改编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "刘飞",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-21c",
+   "names": [
+    "中国人民解放军第21军",
+    "第21军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-3fa-7ag",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [],
+     "note": "由华东野战军第2纵队改编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "滕海清",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-22c",
+   "names": [
+    "中国人民解放军第22军",
+    "第22军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-3fa-7ag",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [],
+     "note": "由华东野战军第3纵队改编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "孙继先",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-23c",
+   "names": [
+    "中国人民解放军第23军",
+    "第23军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-3fa-7ag",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [],
+     "note": "由华东野战军第4纵队改编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陶勇",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-24c",
+   "names": [
+    "中国人民解放军第24军",
+    "第24军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-3fa-7ag",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [],
+     "note": "由华东野战军第6纵队改编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "王必成",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-25c",
+   "names": [
+    "中国人民解放军第25军",
+    "第25军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-3fa-8ag",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [],
+     "note": "由华东野战军第7纵队改编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "成钧",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-26c",
+   "names": [
+    "中国人民解放军第26军",
+    "第26军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-3fa-8ag",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [
+      "pla-hd-8c"
+     ],
+     "note": ""
+    }
+   ],
+   "commanders": [
+    {
+     "name": "张仁初",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-27c",
+   "names": [
+    "中国人民解放军第27军",
+    "第27军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-3fa-9ag",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [
+      "pla-hd-9c"
+     ],
+     "note": ""
+    }
+   ],
+   "commanders": [
+    {
+     "name": "聂凤智",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-28c",
+   "names": [
+    "中国人民解放军第28军",
+    "第28军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-3fa-10ag",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [
+      "pla-hd-10c"
+     ],
+     "note": ""
+    }
+   ],
+   "commanders": [
+    {
+     "name": "朱绍清",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-29c",
+   "names": [
+    "中国人民解放军第29军",
+    "第29军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-3fa-10ag",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [
+      "pla-hd-11c"
+     ],
+     "note": ""
+    }
+   ],
+   "commanders": [
+    {
+     "name": "胡炳云",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-30c",
+   "names": [
+    "中国人民解放军第30军",
+    "第30军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-3fa-9ag",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [
+      "pla-hd-12c"
+     ],
+     "note": ""
+    }
+   ],
+   "commanders": [
+    {
+     "name": "谢振华",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-31c",
+   "names": [
+    "中国人民解放军第31军",
+    "第31军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-3fa-10ag",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [
+      "pla-hd-13c"
+     ],
+     "note": ""
+    }
+   ],
+   "commanders": [
+    {
+     "name": "周志坚",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-32c",
+   "names": [
+    "中国人民解放军第32军",
+    "第32军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-hd-hq",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [],
+     "note": "由胶东军区部队改编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "谭希林",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-33c",
+   "names": [
+    "中国人民解放军第33军",
+    "第33军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-3fa-9ag",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [],
+     "note": "由渤海纵队与起义部队合编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "张克侠",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-34c",
+   "names": [
+    "中国人民解放军第34军",
+    "第34军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-3fa-8ag",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [],
+     "note": "由江淮军区部队与起义部队合编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "何基沣",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-3fa-35c",
+   "names": [
+    "中国人民解放军第35军",
+    "第35军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-3fa-7ag",
+     "from": "1949-02-09",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-09",
+     "event": "created",
+     "from": [],
+     "note": "由济南战役起义部队改编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "吴化文",
+     "role": "司令员",
+     "from": "1949-02",
+     "to": ""
+    }
+   ]
+  },
+  {
+   "id": "pla-xb-hq",
+   "names": [
+    "西北野战兵团",
+    "西北人民解放军野战军",
+    "西北野战军",
+    "第一野战军"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "lifecycle": [
+    {
+     "date": "1947-03-17",
+     "event": "created",
+     "from": [
+      "第一纵队",
+      "第二纵队",
+      "新编第四旅",
+      "教导旅"
+     ],
+     "note": "以陕甘宁解放区第一纵队、晋绥解放区第二纵队及新4旅、教导旅等组成西北野战兵团"
+    },
+    {
+     "date": "1947-07-31",
+     "event": "renamed",
+     "to": "西北人民解放军野战军",
+     "note": "中共中央小河会议决定正式定名"
+    },
+    {
+     "date": "1949-02-15",
+     "event": "renamed",
+     "to": "第一野战军",
+     "note": "按中央军委统一番号改编，日期约"
+    },
+    {
+     "date": "1950-04-15",
+     "event": "disbanded",
+     "note": "番号撤销，所属部队归西北军区建制，日期约"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "彭德怀",
+     "role": "司令员兼政治委员",
+     "from": "1947-03",
+     "to": "1950-04"
+    },
+    {
+     "name": "张宗逊",
+     "role": "副司令员",
+     "from": "1947-03",
+     "to": "1950-04"
+    },
+    {
+     "name": "赵寿山",
+     "role": "副司令员",
+     "from": "1947-07",
+     "to": "1950-04"
+    }
+   ]
+  },
+  {
+   "id": "pla-xb-1z",
+   "names": [
+    "西北野战军第1纵队",
+    "第一野战军第1军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-xb-hq",
+     "from": "1947-03-17",
+     "to": "1949-02-15"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1946-11-15",
+     "event": "created",
+     "from": [
+      "晋绥军区部队"
+     ],
+     "note": "日期约，1946年11月由晋绥野战军部队整编为第一纵队"
+    },
+    {
+     "date": "1949-02-15",
+     "event": "renamed",
+     "to": "第一野战军第1军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "张宗逊",
+     "role": "司令员",
+     "from": "1947-03",
+     "to": "1949-02"
+    },
+    {
+     "name": "廖汉生",
+     "role": "政治委员",
+     "from": "1947-03",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-xb-2z",
+   "names": [
+    "西北野战军第2纵队",
+    "第一野战军第2军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-xb-hq",
+     "from": "1947-03-17",
+     "to": "1949-02-15"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1946-11-15",
+     "event": "created",
+     "from": [
+      "晋绥军区部队"
+     ],
+     "note": "日期约，1946年11月由晋绥野战军部队整编为第二纵队"
+    },
+    {
+     "date": "1949-02-15",
+     "event": "renamed",
+     "to": "第一野战军第2军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "王震",
+     "role": "司令员",
+     "from": "1947-03",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-xb-3z",
+   "names": [
+    "西北野战军第3纵队",
+    "第一野战军第3军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-xb-hq",
+     "from": "1947-08-01",
+     "to": "1949-02-15"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1946-11-15",
+     "event": "created",
+     "from": [
+      "晋绥军区部队"
+     ],
+     "note": "日期约，1946年11月由晋绥野战军部队整编为第三纵队"
+    },
+    {
+     "date": "1947-08-01",
+     "event": "subordinated",
+     "note": "西渡黄河到陕北，归西北野战军建制"
+    },
+    {
+     "date": "1949-02-15",
+     "event": "renamed",
+     "to": "第一野战军第3军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "许光达",
+     "role": "司令员",
+     "from": "1947-08",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-xb-4z",
+   "names": [
+    "西北野战军第4纵队",
+    "第一野战军第4军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-xb-hq",
+     "from": "1947-09-17",
+     "to": "1949-02-15"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1947-09-17",
+     "event": "created",
+     "from": [
+      "陕甘宁晋绥联防军警备第一、第三旅",
+      "骑兵第六师"
+     ],
+     "note": ""
+    },
+    {
+     "date": "1949-02-15",
+     "event": "renamed",
+     "to": "第一野战军第4军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "王世泰",
+     "role": "司令员",
+     "from": "1947-09",
+     "to": "1949-02"
+    },
+    {
+     "name": "张仲良",
+     "role": "政治委员",
+     "from": "1947-09",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-xb-6z",
+   "names": [
+    "西北野战军第6纵队",
+    "第一野战军第6军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-xb-hq",
+     "from": "1947-09-20",
+     "to": "1949-02-15"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1947-09-20",
+     "event": "created",
+     "from": [
+      "教导旅",
+      "新编第四旅"
+     ],
+     "note": "1947年9月20日决定组建"
+    },
+    {
+     "date": "1949-02-15",
+     "event": "renamed",
+     "to": "第一野战军第6军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "罗元发",
+     "role": "司令员",
+     "from": "1947-09",
+     "to": "1949-02"
+    },
+    {
+     "name": "徐立清",
+     "role": "政治委员",
+     "from": "1947-09",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-xb-7z",
+   "names": [
+    "西北野战军第7纵队",
+    "第一野战军第7军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-xb-hq",
+     "from": "1948-07-15",
+     "to": "1949-02-15"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1948-07-15",
+     "event": "created",
+     "from": [
+      "晋绥军区独立第十旅",
+      "晋绥军区独立第十二旅"
+     ],
+     "note": "日期约，组建时间不确，1949年2月前已列入西北野战军序列"
+    },
+    {
+     "date": "1949-02-15",
+     "event": "renamed",
+     "to": "第一野战军第7军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "彭绍辉",
+     "role": "司令员",
+     "from": "1948-07",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-xb-8z",
+   "names": [
+    "西北野战军第8纵队",
+    "第一野战军第8军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-xb-hq",
+     "from": "1948-07-15",
+     "to": "1949-02-15"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1948-07-15",
+     "event": "created",
+     "from": [
+      "晋绥军区独立第十一旅",
+      "晋绥军区独立第十四旅"
+     ],
+     "note": "日期约，组建时间不确，1949年2月前已列入西北野战军序列"
+    },
+    {
+     "date": "1949-02-15",
+     "event": "renamed",
+     "to": "第一野战军第8军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "姚喆",
+     "role": "司令员",
+     "from": "1948-07",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-hq",
+   "names": [
+    "晋冀鲁豫野战军指挥部",
+    "中原野战军总部",
+    "第二野战军总部",
+    "中原野战军",
+    "晋冀鲁豫野战军",
+    "第二野战军",
+    "中野",
+    "刘邓大军"
+   ],
+   "side": "pla",
+   "echelon": "front",
+   "commanders": [
+    {
+     "name": "刘伯承",
+     "role": "司令员"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-1z",
+   "names": [
+    "晋冀鲁豫野战军第1纵队",
+    "中原野战军第1纵队",
+    "第二野战军第16军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-zy-hq",
+     "from": "1947-06-10",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1945-10",
+     "event": "created",
+     "from": [
+      "冀鲁豫军区部队"
+     ]
+    },
+    {
+     "date": "1949-02-09",
+     "event": "renamed",
+     "to": "中国人民解放军第16军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "杨勇",
+     "role": "司令员",
+     "from": "1945-10",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-2z",
+   "names": [
+    "晋冀鲁豫野战军第2纵队",
+    "中原野战军第2纵队",
+    "第二野战军第10军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-zy-hq",
+     "from": "1947-06-10",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1945-10",
+     "event": "created",
+     "from": [
+      "冀南军区部队"
+     ]
+    },
+    {
+     "date": "1949-02-09",
+     "event": "renamed",
+     "to": "中国人民解放军第10军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陈再道",
+     "role": "司令员",
+     "from": "1945-10",
+     "to": "1948-05"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-3z",
+   "names": [
+    "晋冀鲁豫野战军第3纵队",
+    "中原野战军第3纵队",
+    "第二野战军第11军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-zy-hq",
+     "from": "1947-06-10",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1945-10",
+     "event": "created",
+     "from": [
+      "太行军区部队"
+     ]
+    },
+    {
+     "date": "1949-02-09",
+     "event": "renamed",
+     "to": "中国人民解放军第11军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陈锡联",
+     "role": "司令员"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-4z",
+   "names": [
+    "晋冀鲁豫野战军第4纵队",
+    "中原野战军第4纵队",
+    "第二野战军第13军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-zy-hq",
+     "from": "1947-07-27",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1945-10",
+     "event": "created",
+     "from": [
+      "太岳军区部队"
+     ]
+    },
+    {
+     "date": "1949-02-09",
+     "event": "renamed",
+     "to": "中国人民解放军第13军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陈赓",
+     "role": "司令员"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-6z",
+   "names": [
+    "晋冀鲁豫野战军第6纵队",
+    "中原野战军第6纵队",
+    "第二野战军第12军"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [
+    {
+     "parent": "pla-zy-hq",
+     "from": "1947-06-10",
+     "to": "1949-02-09"
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1945-10",
+     "event": "created",
+     "from": [
+      "太行军区部队"
+     ]
+    },
+    {
+     "date": "1949-02-09",
+     "event": "renamed",
+     "to": "中国人民解放军第12军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "王近山",
+     "role": "司令员"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-9col",
+   "names": [
+    "中原野战军第9纵队",
+    "中野第9纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [],
+   "lifecycle": [
+    {
+     "date": "1947-08-01",
+     "event": "created",
+     "from": [],
+     "note": ""
+    },
+    {
+     "date": "1949-02-15",
+     "event": "renamed",
+     "to": "第二野战军第15军",
+     "note": "改编为中国人民解放军第15军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "秦基伟",
+     "role": "司令员",
+     "from": "1947-08",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-11col",
+   "names": [
+    "中原野战军第11纵队",
+    "中野第11纵队"
+   ],
+   "side": "pla",
+   "echelon": "corps",
+   "subordination": [],
+   "lifecycle": [
+    {
+     "date": "1947-07-01",
+     "event": "created",
+     "from": [],
+     "note": ""
+    },
+    {
+     "date": "1949-02-15",
+     "event": "renamed",
+     "to": "第二野战军第17军",
+     "note": "改编为中国人民解放军第17军"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "王秉璋",
+     "role": "司令员",
+     "from": "1947-07",
+     "to": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-3ag",
+   "names": [
+    "第二野战军第3兵团",
+    "二野第3兵团",
+    "第3兵团"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [],
+   "lifecycle": [
+    {
+     "date": "1949-02-15",
+     "event": "created",
+     "from": [],
+     "note": ""
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陈锡联",
+     "role": "司令员",
+     "from": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-4ag",
+   "names": [
+    "第二野战军第4兵团",
+    "二野第4兵团",
+    "第4兵团"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [],
+   "lifecycle": [
+    {
+     "date": "1949-02-15",
+     "event": "created",
+     "from": [],
+     "note": ""
+    }
+   ],
+   "commanders": [
+    {
+     "name": "陈赓",
+     "role": "司令员",
+     "from": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-5ag",
+   "names": [
+    "第二野战军第5兵团",
+    "二野第5兵团",
+    "第5兵团"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [],
+   "lifecycle": [
+    {
+     "date": "1949-02-15",
+     "event": "created",
+     "from": [],
+     "note": ""
+    }
+   ],
+   "commanders": [
+    {
+     "name": "杨勇",
+     "role": "司令员",
+     "from": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-10a",
+   "names": [
+    "第二野战军第10军",
+    "二野第10军",
+    "中国人民解放军第10军"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "pla-zy-3ag",
+     "from": "1949-02-15",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-15",
+     "event": "created",
+     "from": [],
+     "note": "由中原野战军第2纵队改编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "杜义德",
+     "role": "司令员",
+     "from": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-11a",
+   "names": [
+    "第二野战军第11军",
+    "二野第11军",
+    "中国人民解放军第11军"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "pla-zy-3ag",
+     "from": "1949-02-15",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-15",
+     "event": "created",
+     "from": [],
+     "note": "由中原野战军第3纵队改编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "曾绍山",
+     "role": "司令员",
+     "from": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-12a",
+   "names": [
+    "第二野战军第12军",
+    "二野第12军",
+    "中国人民解放军第12军"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "pla-zy-3ag",
+     "from": "1949-02-15",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-15",
+     "event": "created",
+     "from": [],
+     "note": "由中原野战军第6纵队改编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "王近山",
+     "role": "司令员",
+     "from": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-13a",
+   "names": [
+    "第二野战军第13军",
+    "二野第13军",
+    "中国人民解放军第13军"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "pla-zy-4ag",
+     "from": "1949-02-15",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-15",
+     "event": "created",
+     "from": [],
+     "note": "由中原野战军第4纵队一部改编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "周希汉",
+     "role": "司令员",
+     "from": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-14a",
+   "names": [
+    "第二野战军第14军",
+    "二野第14军",
+    "中国人民解放军第14军"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "pla-zy-4ag",
+     "from": "1949-02-15",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-15",
+     "event": "created",
+     "from": [],
+     "note": "由中原野战军第4纵队一部改编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "李成芳",
+     "role": "司令员",
+     "from": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-15a",
+   "names": [
+    "第二野战军第15军",
+    "二野第15军",
+    "中国人民解放军第15军"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "pla-zy-4ag",
+     "from": "1949-02-15",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-15",
+     "event": "created",
+     "from": [
+      "中原野战军第9纵队"
+     ],
+     "note": "由中原野战军第9纵队改编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "秦基伟",
+     "role": "司令员",
+     "from": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-16a",
+   "names": [
+    "第二野战军第16军",
+    "二野第16军",
+    "中国人民解放军第16军"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "pla-zy-5ag",
+     "from": "1949-02-15",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-15",
+     "event": "created",
+     "from": [],
+     "note": "由中原野战军第1纵队主力改编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "尹先炳",
+     "role": "司令员",
+     "from": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-17a",
+   "names": [
+    "第二野战军第17军",
+    "二野第17军",
+    "中国人民解放军第17军"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "pla-zy-5ag",
+     "from": "1949-02-15",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-15",
+     "event": "created",
+     "from": [
+      "中原野战军第11纵队"
+     ],
+     "note": "由中原野战军第11纵队改编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "王秉璋",
+     "role": "司令员",
+     "from": "1949-02"
+    }
+   ]
+  },
+  {
+   "id": "pla-zy-18a",
+   "names": [
+    "第二野战军第18军",
+    "二野第18军",
+    "中国人民解放军第18军"
+   ],
+   "side": "pla",
+   "echelon": "other",
+   "subordination": [
+    {
+     "parent": "pla-zy-5ag",
+     "from": "1949-02-15",
+     "to": ""
+    }
+   ],
+   "lifecycle": [
+    {
+     "date": "1949-02-15",
+     "event": "created",
+     "from": [],
+     "note": "由中原野战军第1纵队第20旅及豫皖苏军区部队改编"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "张国华",
+     "role": "司令员",
+     "from": "1949-02"
     }
    ]
   }
