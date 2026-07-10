@@ -55,6 +55,28 @@ CONFIGS = {
         "summary": "由事实库自动生成的平津战役势态：关键帧回链史料页码（factRefs），"
                    "附作战命令动机层。与手工版《平津战役》可对照观看。",
     },
+    "quanguo": {
+        "id": "quanguo-1945",
+        "title": "全国解放战争",
+        "titleEn": "Chinese Civil War 1945-1950",
+        "period": ("1945-08-09", "1950-05-01"),
+        "bbox": (18.0, 53.5, 97.0, 135.0),
+        "map": {"center": [35.5, 114.0], "zoom": 5},
+        "donor_events": None,
+        "events_from_battles": True,
+        "registry_only": True,
+        "unit_min_facts": 5,
+        "cmd_keywords": None,  # all commands
+        "phases": [
+            {"name": "接收与争夺（重庆谈判至全面内战）", "start": "1945-08-09", "end": "1946-06-25"},
+            {"name": "战略防御", "start": "1946-06-26", "end": "1947-06-29"},
+            {"name": "战略进攻（跃进中原、三军配合）", "start": "1947-06-30", "end": "1948-09-11"},
+            {"name": "战略决战（辽沈、淮海、平津）", "start": "1948-09-12", "end": "1949-01-31"},
+            {"name": "渡江与战略追歼", "start": "1949-02-01", "end": "1950-05-01"},
+        ],
+        "summary": "全国五大战场的解放战争全程势态，由事实库生成：野战军/纵队级部队调动、"
+                   "非作战期部署（编制/整训/控制区），以及全国战斗索引。数据横跨上党战役至海南岛战役。",
+    },
 }
 
 STATUS = {"进至": "moving", "渡海": "moving", "撤退": "moving", "追击": "moving",
@@ -138,8 +160,11 @@ def main():
         buckets[f["unitId"]].append(f)
 
     units, unit_names = [], {}
+    min_facts = cfg.get("unit_min_facts", 3)
     for uid, fs in sorted(buckets.items(), key=lambda kv: -len(kv[1])):
-        if len(fs) < 3 or uid.startswith("raw:国民党军") or uid == "raw:":
+        if len(fs) < min_facts or uid.startswith("raw:国民党军") or uid == "raw:":
+            continue
+        if cfg.get("registry_only") and uid.startswith("raw:"):
             continue
         fs.sort(key=lambda f: date_key(f["date"]))
         regu = registry.get(uid)
@@ -209,7 +234,7 @@ def main():
         if f["type"] != "command" or not in_window(f):
             continue
         txt = f.get("claim", "") + " ".join(f.get("recipients", []) or []) + (f.get("docTitle") or "")
-        if not any(k in txt for k in cfg["cmd_keywords"]):
+        if cfg.get("cmd_keywords") and not any(k in txt for k in cfg["cmd_keywords"]):
             continue
         CMD_ALIAS = {"刘邓": "晋冀鲁豫野战军指挥部", "刘伯承": "晋冀鲁豫野战军指挥部",
                      "邓小平": "晋冀鲁豫野战军指挥部", "陈邓": "晋冀鲁豫野战军指挥部",
@@ -239,14 +264,39 @@ def main():
                          "source": f["sources"][0]})
     commands.sort(key=lambda c: c["date"] if isinstance(c["date"], str) else c["date"]["earliest"])
 
-    donor_path = REPO / "data" / "scenarios" / "archive" / f"{cfg['donor_events']}.json"
-    if not donor_path.exists():
-        donor_path = REPO / "data" / "scenarios" / f"{cfg['donor_events']}.json"
-    donor = json.loads(donor_path.read_text(encoding="utf-8"))
-    events = []
-    for e in donor["events"]:
-        if lo <= e["start"] <= hi:
-            events.append({**e, "units": []})  # unit ids differ in this scenario
+    events, donor = [], None
+    if cfg.get("donor_events"):
+        donor_path = REPO / "data" / "scenarios" / "archive" / f"{cfg['donor_events']}.json"
+        if not donor_path.exists():
+            donor_path = REPO / "data" / "scenarios" / f"{cfg['donor_events']}.json"
+        donor = json.loads(donor_path.read_text(encoding="utf-8"))
+        for e in donor["events"]:
+            if lo <= e["start"] <= hi:
+                events.append({**e, "units": []})  # unit ids differ in this scenario
+    if cfg.get("events_from_battles"):
+        seen_ev = set()
+        for line in (REPO / "data" / "facts" / "battles.jsonl").read_text(encoding="utf-8").splitlines():
+            bt = json.loads(line)
+            if not bt.get("pos") or not (lo <= bt["start"] <= hi):
+                continue
+            if bt["importance"] > 2 and len(bt["docs"]) < 2:
+                continue  # minor single-source skirmishes stay in the index only
+            if not (b[0] <= bt["pos"][0] <= b[1] and b[2] <= bt["pos"][1] <= b[3]):
+                continue
+            key = bt["name"]
+            if key in seen_ev:
+                continue
+            seen_ev.add(key)
+            events.append({"id": f"bt-{len(events)+1:03d}", "name": bt["name"], "type": "battle",
+                           "start": bt["start"], "end": min(bt["end"], hi), "pos": bt["pos"],
+                           "importance": bt["importance"], "units": [],
+                           "description": "", "result": bt.get("result", "")[:80]})
+        for e in events:
+            if not e.get("description"):
+                e.pop("description", None)
+            if e.get("end") == e["start"]:
+                e.pop("end", None)
+        events.sort(key=lambda e: e["start"])
 
     docs = sorted({s["doc"] for f in facts if in_window(f) and (in_bbox(f) or f["type"] == "command")
                    for s in f["sources"]})
@@ -261,7 +311,7 @@ def main():
         "sides": [{"id": "pla", "name": "中国人民解放军", "color": "#C8362B"},
                   {"id": "roc", "name": "国民党军（国民革命军）", "color": "#2B5DA8"}],
         "units": units, "events": events, "commands": commands,
-        "phases": [p for p in donor.get("phases", []) if p["start"] >= lo],
+        "phases": cfg.get("phases") or ([p for p in donor.get("phases", []) if p["start"] >= lo] if donor else []),
     }
     out = REPO / "data" / "scenarios" / f"{cfg['id']}.json"
     out.write_text(json.dumps(scenario, ensure_ascii=False, indent=1), encoding="utf-8")

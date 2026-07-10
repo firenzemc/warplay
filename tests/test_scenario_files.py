@@ -16,7 +16,7 @@ SCENARIO_FILES = sorted(SCENARIO_DIR.glob("*.json"))
 ECHELONS = {"front", "army-group", "corps", "division", "other"}
 KINDS = {"infantry", "armor", "artillery", "hq", "militia", "other"}
 STATUSES = {"idle", "moving", "attacking", "defending", "encircled", "routed"}
-FATES = {"destroyed", "surrendered", "defected", "withdrawn", "merged"}
+FATES = {"destroyed", "surrendered", "defected", "withdrawn", "merged", "disbanded"}
 EVENT_TYPES = {"battle", "defection", "movement", "decision", "other"}
 
 
