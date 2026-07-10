@@ -224,7 +224,15 @@ def main():
                                      "disbanded": "disbanded"}[lc["event"]],
                             "note": (lc.get("note") or "")[:80]}
         if fate:
-            u["fate"] = fate
+            fd = fate["date"] if isinstance(fate["date"], str) else fate["date"]["latest"]
+            # rebuilt namesakes (e.g. 胡琏1949年重建12兵团) otherwise haunt the dead unit
+            u["track"] = [k for k in u["track"]
+                          if (k["date"] if isinstance(k["date"], str) else k["date"]["earliest"]) <= fd]
+            if len(u["track"]) < 3:
+                fate = None
+                u["track"] = track
+            else:
+                u["fate"] = fate
         units.append(u)
         unit_names[sid] = name
 
