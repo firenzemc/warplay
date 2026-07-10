@@ -18,8 +18,8 @@ REPO = Path(__file__).resolve().parent.parent.parent
 CONFIGS = {
     "huaihai": {
         "id": "huaihai-1948-v2",
-        "title": "淮海战役（事实层生成）",
-        "titleEn": "Huaihai Campaign (fact-layer build)",
+        "title": "淮海战役",
+        "titleEn": "Huaihai Campaign",
         "period": ("1948-10-25", "1949-01-10"),
         "bbox": (32.5, 35.6, 114.5, 119.5),
         "map": {"center": [33.95, 117.1], "zoom": 8},
@@ -31,8 +31,8 @@ CONFIGS = {
     },
     "liaoshen": {
         "id": "liaoshen-1948-v2",
-        "title": "辽沈战役（事实层生成）",
-        "titleEn": "Liaoshen Campaign (fact-layer build)",
+        "title": "辽沈战役",
+        "titleEn": "Liaoshen Campaign",
         "period": ("1948-09-01", "1948-11-02"),
         "bbox": (38.5, 46.5, 119.0, 127.5),
         "map": {"center": [41.5, 122.2], "zoom": 7},
@@ -44,8 +44,8 @@ CONFIGS = {
     },
     "pingjin": {
         "id": "pingjin-1948-v2",
-        "title": "平津战役（事实层生成）",
-        "titleEn": "Pingjin Campaign (fact-layer build)",
+        "title": "平津战役",
+        "titleEn": "Pingjin Campaign",
         "period": ("1948-11-23", "1949-01-31"),
         "bbox": (37.5, 42.0, 113.5, 119.5),
         "map": {"center": [40.0, 116.4], "zoom": 7},
@@ -239,7 +239,10 @@ def main():
                          "source": f["sources"][0]})
     commands.sort(key=lambda c: c["date"] if isinstance(c["date"], str) else c["date"]["earliest"])
 
-    donor = json.loads((REPO / "data" / "scenarios" / f"{cfg['donor_events']}.json").read_text(encoding="utf-8"))
+    donor_path = REPO / "data" / "scenarios" / "archive" / f"{cfg['donor_events']}.json"
+    if not donor_path.exists():
+        donor_path = REPO / "data" / "scenarios" / f"{cfg['donor_events']}.json"
+    donor = json.loads(donor_path.read_text(encoding="utf-8"))
     events = []
     for e in donor["events"]:
         if lo <= e["start"] <= hi:

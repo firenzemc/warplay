@@ -2,8 +2,8 @@
  "format": "warplay-scenario",
  "version": 2,
  "id": "pingjin-1948-v2",
- "title": "平津战役（事实层生成）",
- "titleEn": "Pingjin Campaign (fact-layer build)",
+ "title": "平津战役",
+ "titleEn": "Pingjin Campaign",
  "period": {
   "start": "1948-11-23",
   "end": "1949-01-31"

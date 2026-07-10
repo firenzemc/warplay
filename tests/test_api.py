@@ -15,11 +15,11 @@ def test_scenario_list_includes_huaihai():
     r = client.get("/api/scenarios")
     assert r.status_code == 200
     ids = [s["id"] for s in r.json()]
-    assert "huaihai-1948" in ids
+    assert "huaihai-1948-v2" in ids
 
 
 def test_get_scenario_returns_full_document():
-    r = client.get("/api/scenarios/huaihai-1948")
+    r = client.get("/api/scenarios/huaihai-1948-v2")
     assert r.status_code == 200
     data = r.json()
     assert data["format"] == "warplay-scenario"
@@ -38,7 +38,7 @@ def test_search_finds_battle_by_name():
 
 
 def test_search_finds_unit_by_commander():
-    r = client.get("/api/search", params={"q": "粟裕"})
+    r = client.get("/api/search", params={"q": "刘伯承"})
     results = r.json()["results"]
     assert any(h["kind"] == "unit" for h in results)
 

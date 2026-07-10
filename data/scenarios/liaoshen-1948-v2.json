@@ -2,8 +2,8 @@
  "format": "warplay-scenario",
  "version": 2,
  "id": "liaoshen-1948-v2",
- "title": "辽沈战役（事实层生成）",
- "titleEn": "Liaoshen Campaign (fact-layer build)",
+ "title": "辽沈战役",
+ "titleEn": "Liaoshen Campaign",
  "period": {
   "start": "1948-09-01",
   "end": "1948-11-02"
