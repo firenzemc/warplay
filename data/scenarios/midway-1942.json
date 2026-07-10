@@ -63,27 +63,25 @@
      "note": "作为第11水上飞机母舰战队，从中途岛入侵部队出发",
      "factRefs": [
       "f-000004"
-     ],
-     "inferred": true
+     ]
     },
     {
      "date": "1942-06-03",
      "pos": [
-      28.21,
-      182.63
+      22.327,
+      114.164
      ],
      "status": "moving",
      "note": "遭遇B-17轰炸，未受损",
      "factRefs": [
       "f-000001"
-     ],
-     "inferred": true
+     ]
     },
     {
      "date": "1942-06-04",
      "pos": [
-      28.21,
-      182.63
+      22.327,
+      114.164
      ],
      "status": "moving",
      "note": "起飞水上战斗机拦截并击落PBY巡逻机",
@@ -94,15 +92,14 @@
     {
      "date": "1942-06-07",
      "pos": [
-      19.28,
-      166.65
+      27.911,
+      101.332
      ],
      "status": "moving",
      "note": "离开编队前往威克岛",
      "factRefs": [
       "f-000005"
-     ],
-     "inferred": true
+     ]
     }
    ],
    "registryId": "ijn-av-chitose",
@@ -152,21 +149,20 @@
     {
      "date": "1942-06-04",
      "pos": [
-      28.21,
-      182.63
+      22.327,
+      114.164
      ],
      "status": "moving",
      "note": "发射侦察机，随后被SBD攻击，两枚近失弹",
      "factRefs": [
       "f-000033"
-     ],
-     "inferred": true
+     ]
     },
     {
      "date": "1942-06-05",
      "pos": [
-      28.21,
-      182.63
+      22.327,
+      114.164
      ],
      "status": "moving",
      "note": "被SBD攻击，后部炮塔近失弹爆炸",
@@ -184,8 +180,7 @@
      "note": "返回柱岛",
      "factRefs": [
       "f-000037"
-     ],
-     "inferred": true
+     ]
     }
    ],
    "registryId": "ijn-bc-haruna",
@@ -232,8 +227,7 @@
      "note": "Kirishima到达柱岛并进行战斗训练。",
      "factRefs": [
       "f-000044"
-     ],
-     "inferred": true
+     ]
     },
     {
      "date": "1942-05-27",
@@ -250,15 +244,14 @@
     {
      "date": "1942-06-04",
      "pos": [
-      28.21,
-      182.63
+      22.327,
+      114.164
      ],
      "status": "moving",
      "note": "Kirishima在航母打击群中防空，用主炮击落两架B-26。",
      "factRefs": [
       "f-000042"
-     ],
-     "inferred": true
+     ]
     },
     {
      "date": "1942-06-14",
@@ -270,8 +263,7 @@
      "note": "Kirishima返回柱岛。",
      "factRefs": [
       "f-000047"
-     ],
-     "inferred": true
+     ]
     }
    ],
    "registryId": "ijn-bc-kirishima",
@@ -318,8 +310,7 @@
      "note": "Arrives at Saipan.",
      "factRefs": [
       "f-000092"
-     ],
-     "inferred": true
+     ]
     },
     {
      "date": "1942-05-28",
@@ -405,15 +396,14 @@
     {
      "date": "1942-06-05",
      "pos": [
-      28.21,
-      182.63
+      22.327,
+      114.164
      ],
      "status": "moving",
      "note": "Launches air strike against Midway Island with 18 D3A1 'Val' and 9 A6M2 'Zeke'.",
      "factRefs": [
       "f-000101"
-     ],
-     "inferred": true
+     ]
     }
    ],
    "registryId": "ijn-cv-akagi",
@@ -536,8 +526,7 @@
      "note": "到达柱岛",
      "factRefs": [
       "f-000054"
-     ],
-     "inferred": true
+     ]
     },
     {
      "date": "1942-05-27",
@@ -606,8 +595,7 @@
      "note": "到达柱岛",
      "factRefs": [
       "f-000061"
-     ],
-     "inferred": true
+     ]
     },
     {
      "date": "1942-05-27",
@@ -752,15 +740,14 @@
     {
      "date": "1942-06-04",
      "pos": [
-      28.21,
-      182.63
+      22.327,
+      114.164
      ],
      "status": "moving",
      "note": "Contributed 18 D3A1 Val and 9 A6M2 Zeke to the first strike against Midway.",
      "factRefs": [
       "f-000110"
-     ],
-     "inferred": true
+     ]
     }
    ],
    "registryId": "ijn-cv-kaga",
@@ -805,21 +792,20 @@
     {
      "date": "1942-06-02",
      "pos": [
-      28.21,
-      182.63
+      22.327,
+      114.164
      ],
      "status": "moving",
      "note": "拂晓到达中途岛西北，首次潜望镜侦察沙岛，报告起飞频繁",
      "factRefs": [
       "f-000175"
-     ],
-     "inferred": true
+     ]
     },
     {
      "date": "1942-06-05",
      "pos": [
-      28.21,
-      182.63
+      22.327,
+      114.164
      ],
      "status": "moving",
      "note": "0124浮出水面炮击中途岛，发射6发炮弹，未造成损伤，被海岸炮火逼退",
@@ -830,8 +816,8 @@
     {
      "date": "1942-06-06",
      "pos": [
-      28.21,
-      182.63
+      22.327,
+      114.164
      ],
      "status": "moving",
      "note": "接近并攻击受损的约克城号航母，最终使其于6月7日沉没",
@@ -887,15 +873,14 @@
     {
      "date": "1942-06-06",
      "pos": [
-      28.21,
-      182.63
+      22.327,
+      114.164
      ],
      "status": "moving",
      "note": "奉令脱离第二舰队，北上前往阿留申",
      "factRefs": [
       "f-000041"
-     ],
-     "inferred": true
+     ]
     }
    ],
    "registryId": "ijn-bc-hiei",
@@ -945,15 +930,14 @@
     {
      "date": "1942-06-04",
      "pos": [
-      28.21,
-      182.63
+      22.327,
+      114.164
      ],
      "status": "moving",
      "note": "被美军潜艇GUDGEON发现，因日机迫降未遭攻击",
      "factRefs": [
       "f-000048"
-     ],
-     "inferred": true
+     ]
     }
    ],
    "registryId": "ijn-bc-kongo",
@@ -991,21 +975,20 @@
     {
      "date": "1942-06-04",
      "pos": [
-      28.21,
-      182.63
+      22.327,
+      114.164
      ],
      "status": "moving",
      "note": "发射侦察机发现约克城号，引导舰载机攻击",
      "factRefs": [
       "f-000057"
-     ],
-     "inferred": true
+     ]
     },
     {
      "date": "1942-06-06",
      "pos": [
-      28.21,
-      182.63
+      22.327,
+      114.164
      ],
      "status": "moving",
      "note": "浮机发现受损约克城号，引导I-168将其击沉",
@@ -1063,8 +1046,8 @@
     {
      "date": "1942-06-05",
      "pos": [
-      28.21,
-      182.63
+      22.327,
+      114.164
      ],
      "status": "moving",
      "note": "遭中途岛陆基飞机近失弹攻击",
@@ -1127,8 +1110,8 @@
     {
      "date": "1942-06-05",
      "pos": [
-      28.21,
-      182.63
+      22.327,
+      114.164
      ],
      "status": "moving",
      "note": "遭陆基飞机近失弹攻击，2人死亡",
@@ -1193,8 +1176,7 @@
      "note": "中途岛海战：第六舰队司令命令巡逻线西移，I-156向西北移动。",
      "factRefs": [
       "f-000156"
-     ],
-     "inferred": true
+     ]
     }
    ],
    "registryId": "ijn-sub-i156",
@@ -1277,8 +1259,7 @@
      "note": "Nisshin位于31°17'N, 168°57'E，准备放飞水上飞机攻击TF16但被取消。",
      "factRefs": [
       "f-000008"
-     ],
-     "inferred": true
+     ]
     }
    ],
    "registryId": "ijn-av-nisshin",
@@ -1462,8 +1443,7 @@
      "note": "MI作战取消后，第2战队北调支援阿留申作战",
      "factRefs": [
       "f-000024"
-     ],
-     "inferred": true
+     ]
     }
    ],
    "registryId": "ijn-bb-yamashiro",
@@ -1553,8 +1533,7 @@
      "note": "机动部队脱离并发动空袭",
      "factRefs": [
       "f-000087"
-     ],
-     "inferred": true
+     ]
     }
    ],
    "registryId": "ijn-ca-nachi",
@@ -1592,15 +1571,14 @@
     {
      "date": "1942-06-04",
      "pos": [
-      28.21,
-      182.63
+      22.327,
+      114.164
      ],
      "status": "moving",
      "note": "Launched two strikes at 1050 and 1245 against USS YORKTOWN.",
      "factRefs": [
       "f-000108"
-     ],
-     "inferred": true
+     ]
     }
    ],
    "registryId": "ijn-cv-hiryu",
@@ -1640,15 +1618,14 @@
     {
      "date": "1942-06-04",
      "pos": [
-      28.21,
-      182.63
+      22.327,
+      114.164
      ],
      "status": "moving",
      "note": "中途岛海战，上午发起攻击，下午被美机攻击沉没",
      "factRefs": [
       "f-000118"
-     ],
-     "inferred": true
+     ]
     }
    ],
    "registryId": "ijn-cv-soryu",
@@ -1742,8 +1719,7 @@
      "note": "到达指定巡逻区域",
      "factRefs": [
       "f-000136"
-     ],
-     "inferred": true
+     ]
     }
    ],
    "registryId": "ijn-sub-169",
@@ -1781,8 +1757,7 @@
      "note": "到达瓦胡岛东南20海里，为飞艇空袭珍珠港担任救生任务",
      "factRefs": [
       "f-000139"
-     ],
-     "inferred": true
+     ]
     }
    ],
    "registryId": "ijn-sub-174",
@@ -1820,8 +1795,7 @@
      "note": "Departs French Frigate Shoals and heads west.",
      "factRefs": [
       "f-000146"
-     ],
-     "inferred": true
+     ]
     }
    ],
    "registryId": "ijn-sub-i121",
@@ -1866,8 +1840,7 @@
      "note": "Drydocked at Maizuru.",
      "factRefs": [
       "f-000148"
-     ],
-     "inferred": true
+     ]
     }
    ],
    "registryId": "ijn-sub-i122",

@@ -133,6 +133,32 @@ def as_scenario_date(d, lo=None, hi=None):
     return e if e == l else {"earliest": e, "latest": l}
 
 
+REGION_PRIORS = {
+    "晋冀鲁豫": [36.0, 114.0], "晋察冀": [39.5, 114.5], "陕甘宁": [36.5, 109.0],
+    "冀鲁豫": [35.8, 115.3], "冀南": [36.8, 114.8], "冀中": [38.5, 115.8],
+    "冀东": [39.8, 118.5], "太行": [36.5, 113.5], "太岳": [36.2, 112.2],
+    "胶东": [37.0, 120.5], "渤海": [37.5, 117.5], "鲁中": [36.2, 118.0],
+    "鲁南": [35.0, 117.5], "苏中": [32.5, 120.2], "苏北": [33.8, 119.5],
+    "晋绥": [38.5, 111.5], "华东": [34.5, 118.0], "中原": [33.5, 113.5],
+    "东北": [43.5, 124.5], "西北": [36.0, 106.0], "华北": [39.0, 115.5],
+    "山东": [36.3, 118.0], "华中": [32.5, 119.0],
+}
+
+
+def home_anchor(name):
+    for k, v in sorted(REGION_PRIORS.items(), key=lambda x: -len(x[0])):
+        if k in name:
+            return v
+    return None
+
+
+def geo_km(a, b):
+    import math
+    dlat = (a[0] - b[0]) * 111
+    dlng = (a[1] - b[1]) * 111 * math.cos(math.radians((a[0] + b[0]) / 2))
+    return math.hypot(dlat, dlng)
+
+
 ERA_MARKERS = [  # (marker in name, valid-from) — pick the era-correct designation
     ("东北人民自治军", "1945-10"), ("东北民主联军", "1946-01"),
     ("东北人民解放军", "1948-01"), ("东北野战军", "1948-08"),
@@ -161,6 +187,9 @@ def commander_for(regu, window):
             continue
         names.append(c["name"] + (f"（{c.get('role','')}）" if c.get("role") else ""))
     return "、".join(names[:3]) or None
+
+
+REVIEW_QUEUE = []
 
 
 def main():
@@ -202,8 +231,31 @@ def main():
             "army-group" if "兵团" in name else
             "corps" if ("纵队" in name or "军" in name) else "other")
         sid = uid.replace("raw:", "r-")[:40].replace(":", "-")
+        # 位置解析层：多候选 + 行军物理约束（120km/日，海军1400；铁运/海运豁免）
+        places_reg = getattr(main, "_places", None)
+        if places_reg is None:
+            places_reg = json.loads((REPO / "data" / "registry" / "places.json").read_text(encoding="utf-8"))["places"]
+            main._places = places_reg
+        TRANSPORT_KW = ("海运", "船运", "空运", "铁运", "车运", "输送", "乘车", "乘船", "入关", "登陆", "空投")
+        is_naval = bool(regu and regu.get("domain") == "naval")
+        kmpd = 1400 if is_naval else 120
+        anchor = None if is_naval else home_anchor(name)
+        dropped = 0
+
+        def cands_of(f):
+            out = []
+            if f["place"].get("pos"):
+                out.append(f["place"]["pos"])
+            entry = places_reg.get((f["place"].get("name") or "").strip()) or {}
+            for c in (entry.get("candidates") or []):
+                if c not in out:
+                    out.append(c)
+            return out
+
         track, fate, origin = [], None, None
         used_days = set()
+        prev_pos, prev_ord = None, None
+        from datetime import date as _d
         for f in fs:
             sd = as_scenario_date(f["date"], lo, hi)
             day = sd if isinstance(sd, str) else sd["earliest"]
@@ -217,27 +269,42 @@ def main():
                 break
             if f["type"] == "formation" and not track:
                 origin = {"date": as_scenario_date(f["date"], lo, hi), "type": "created", "note": f["claim"][:80]}
-            kf = {"date": as_scenario_date(f["date"], lo, hi), "pos": f["place"]["pos"],
+            cands = cands_of(f)
+            if not cands:
+                continue
+            cur_ord = _d.fromisoformat(f["date"]["latest"]).toordinal()
+            slack = 5.0 if any(w in f.get("claim", "") for w in TRANSPORT_KW) else 1.5
+            if prev_pos is None:
+                pos = min(cands, key=lambda c: geo_km(c, anchor)) if anchor else cands[0]
+                if anchor and geo_km(pos, anchor) > 600:
+                    dropped += 1
+                    REVIEW_QUEUE.append({"reason": "anchor-mismatch", "unit": name, "unitId": uid,
+                                         "date": f["date"]["earliest"], "place": f["place"].get("name"),
+                                         "cands": cands[:3], "anchor": anchor,
+                                         "claim": f["claim"][:60], "factRefs": [f["fid"]]})
+                    continue  # 军区部队不会出生在600km外——宁缺勿错
+            else:
+                days = max(1, cur_ord - prev_ord)
+                # 战区禁闭：长空窗不等于无限可达
+                reach = min(days * kmpd, 600 if not is_naval else 5000) * slack
+                reachable = [c for c in cands if geo_km(c, prev_pos) <= reach]
+                if not reachable:
+                    dropped += 1
+                    REVIEW_QUEUE.append({"reason": "unreachable", "unit": name, "unitId": uid,
+                                         "date": f["date"]["earliest"], "place": f["place"].get("name"),
+                                         "cands": cands[:3], "prev": prev_pos, "days": days,
+                                         "claim": f["claim"][:60], "factRefs": [f["fid"]]})
+                    continue  # 物理不可达，丢弃该帧
+                pos = min(reachable, key=lambda c: geo_km(c, prev_pos))
+            kf = {"date": as_scenario_date(f["date"], lo, hi), "pos": pos,
                   "status": STATUS.get(f.get("action"), "moving"),
                   "note": f["claim"][:100], "factRefs": [f["fid"]]}
-            if f["date"]["latest"] > f["date"]["earliest"]:
-                kf["inferred"] = False  # date imprecise but position sourced
             track.append(kf)
+            prev_pos, prev_ord = pos, _d.fromisoformat(f["date"]["earliest"]).toordinal()
         if len(track) < cfg.get("track_min", 3):
             continue
-        # march-speed sanity（八路军极限约120km/日）：超速且非铁运/海运的关键帧标记存疑
-        from datetime import date as _date
-        TRANSPORT = ("海运", "船运", "船", "空运", "铁路", "铁道", "车运", "汽车", "入关", "登陆", "空投")
-        if ech != "front":
-            for i in range(1, len(track)):
-                d0 = track[i - 1]["date"]; d1 = track[i]["date"]
-                e0 = d0 if isinstance(d0, str) else d0["earliest"]
-                l1 = d1 if isinstance(d1, str) else d1["latest"]
-                days = max(1, _date.fromisoformat(l1).toordinal() - _date.fromisoformat(e0).toordinal())
-                p0, p1 = track[i - 1]["pos"], track[i]["pos"]
-                dist = (((p0[0] - p1[0]) * 111) ** 2 + ((p0[1] - p1[1]) * 95) ** 2) ** 0.5
-                if dist / days > 120 and not any(w in track[i]["note"] + track[i - 1]["note"] for w in TRANSPORT):
-                    track[i]["inferred"] = True
+        if dropped:
+            print(f"    [物理约束] {name}: 丢弃 {dropped} 帧不可达位置")
         if len(track) > 28:  # thin dense tracks, keep first/last
             step = len(track) / 28
             track = [track[int(i * step)] for i in range(27)] + [track[-1]]
@@ -424,6 +491,13 @@ def main():
     }
     out = REPO / "data" / "scenarios" / f"{cfg['id']}.json"
     out.write_text(json.dumps(scenario, ensure_ascii=False, indent=1), encoding="utf-8")
+    if REVIEW_QUEUE:
+        rq = REPO / "data" / "facts" / "review_queue.jsonl"
+        with open(rq, "a", encoding="utf-8") as fh:
+            for item in REVIEW_QUEUE:
+                item["scenario"] = cfg["id"]
+                fh.write(json.dumps(item, ensure_ascii=False) + "\n")
+        print(f"    review queue +{len(REVIEW_QUEUE)}")
     print(f"{out.name}: units={len(units)} keyframes={sum(len(u['track']) for u in units)} "
           f"commands={len(commands)} events={len(events)}")
     for u in units[:20]:
