@@ -27,6 +27,9 @@ REPO = Path(__file__).resolve().parent.parent.parent
 OUTLIER_KM = 500
 NEIGHBOR_AGREE_KM = 250
 ANCHOR_KM = 500
+# 八路军历史极限约120公里/日（且非直线）。超过即存疑；铁路/海运豁免。
+MARCH_KMPD = 120
+TRANSPORT = ("海运", "船运", "船", "空运", "铁路", "铁道", "车运", "汽车", "入关", "登陆", "空投")
 
 ANCHORS = {
     "海南": [19.7, 109.8], "台湾": [23.7, 121.0], "新疆": [42.0, 87.0],
@@ -105,6 +108,32 @@ def main():
                     if geo_km(m, kf_pos(nb)) > OUTLIER_KM and geo_km(m, med) > OUTLIER_KM:
                         print(f"[endpoint] {sf.stem} {u['name']} @{tr[i]['date']} pos={m}")
                         flagged[("kf", sf.stem, u["id"], i)] = (tr[i], med)
+            # march-speed check: > MARCH_KMPD km/day is physically suspect
+            def kf_day(k):
+                d = k["date"]
+                if isinstance(d, str):
+                    return d, d
+                return d["earliest"], d["latest"]
+            from datetime import date as _date
+            def to_ord(s):
+                return _date.fromisoformat(s).toordinal()
+            is_aggregate = u.get("echelon") == "front" or u.get("kind") == "hq"
+            for i in range(1, len(tr)):
+                if is_aggregate:
+                    break  # 野战军/总部是聚合实体，代表分散兵力，不适用行军速度
+                p0, p1 = kf_pos(tr[i - 1]), kf_pos(tr[i])
+                e0, l0 = kf_day(tr[i - 1])
+                e1, l1 = kf_day(tr[i])
+                # most generous elapsed time the windows allow
+                days = max(1, to_ord(l1) - to_ord(e0))
+                speed = geo_km(p0, p1) / days
+                note = (tr[i].get("note", "") + tr[i - 1].get("note", ""))
+                if speed > MARCH_KMPD and not any(w in note for w in TRANSPORT):
+                    # report-only: could be wrong place OR wrong date precision —
+                    # poisoning the gazetteer here would nuke names that are
+                    # correct elsewhere. The generator marks these inferred.
+                    print(f"[speed] {sf.stem} {u['name']} {e0}->{e1} "
+                          f"{geo_km(p0, p1):.0f}km/{days}d = {speed:.0f}km/日 note={tr[i].get('note','')[:30]}")
             for i in range(1, len(tr) - 1):
                 a, m, c = kf_pos(tr[i - 1]), kf_pos(tr[i]), kf_pos(tr[i + 1])
                 if geo_km(a, c) < NEIGHBOR_AGREE_KM and min(geo_km(m, a), geo_km(m, c)) > OUTLIER_KM:

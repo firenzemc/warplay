@@ -200,6 +200,19 @@ def main():
             track.append(kf)
         if len(track) < 3:
             continue
+        # march-speed sanity（八路军极限约120km/日）：超速且非铁运/海运的关键帧标记存疑
+        from datetime import date as _date
+        TRANSPORT = ("海运", "船运", "船", "空运", "铁路", "铁道", "车运", "汽车", "入关", "登陆", "空投")
+        if ech != "front":
+            for i in range(1, len(track)):
+                d0 = track[i - 1]["date"]; d1 = track[i]["date"]
+                e0 = d0 if isinstance(d0, str) else d0["earliest"]
+                l1 = d1 if isinstance(d1, str) else d1["latest"]
+                days = max(1, _date.fromisoformat(l1).toordinal() - _date.fromisoformat(e0).toordinal())
+                p0, p1 = track[i - 1]["pos"], track[i]["pos"]
+                dist = (((p0[0] - p1[0]) * 111) ** 2 + ((p0[1] - p1[1]) * 95) ** 2) ** 0.5
+                if dist / days > 120 and not any(w in track[i]["note"] + track[i - 1]["note"] for w in TRANSPORT):
+                    track[i]["inferred"] = True
         if len(track) > 28:  # thin dense tracks, keep first/last
             step = len(track) / 28
             track = [track[int(i * step)] for i in range(27)] + [track[-1]]

@@ -577,7 +577,8 @@
      "note": "36师攻歼铁岭守军53军116师1个团，解放铁岭",
      "factRefs": [
       "f-002545"
-     ]
+     ],
+     "inferred": true
     },
     {
      "date": "1948-11-01",
@@ -733,7 +734,8 @@
      "note": "攻克昌黎",
      "factRefs": [
       "f-002531"
-     ]
+     ],
+     "inferred": true
     },
     {
      "date": "1948-09-17",
@@ -821,7 +823,8 @@
      "note": "第5纵队从大虎山南侧出击，攻歼国民党军万余人",
      "factRefs": [
       "f-002689"
-     ]
+     ],
+     "inferred": true
     }
    ],
    "registryId": "pla-nena-5z",
@@ -905,7 +908,8 @@
      "note": "27日第6纵队仅2个排即接受5个军9个师番号2000余人投降",
      "factRefs": [
       "f-002712"
-     ]
+     ],
+     "inferred": true
     }
    ],
    "registryId": "pla-nena-6z",
