@@ -29,6 +29,32 @@ CONFIGS = {
         "summary": "由事实库自动生成的淮海战役势态：每个关键帧回链到史料页码（factRefs），"
                    "附作战命令动机层。与手工版《淮海战役》可对照观看。",
     },
+    "liaoshen": {
+        "id": "liaoshen-1948-v2",
+        "title": "辽沈战役（事实层生成）",
+        "titleEn": "Liaoshen Campaign (fact-layer build)",
+        "period": ("1948-09-01", "1948-11-02"),
+        "bbox": (38.5, 46.5, 119.0, 127.5),
+        "map": {"center": [41.5, 122.2], "zoom": 7},
+        "donor_events": "liaoshen-1948",
+        "cmd_keywords": ["辽沈", "锦州", "塔山", "黑山", "长春", "沈阳", "营口", "义县",
+                          "廖耀湘", "范汉杰", "卫立煌", "东北野战军", "北宁", "锦西", "葫芦岛"],
+        "summary": "由事实库自动生成的辽沈战役势态：关键帧回链史料页码（factRefs），"
+                   "附作战命令动机层（含林彪文电）。与手工版《辽沈战役》可对照观看。",
+    },
+    "pingjin": {
+        "id": "pingjin-1948-v2",
+        "title": "平津战役（事实层生成）",
+        "titleEn": "Pingjin Campaign (fact-layer build)",
+        "period": ("1948-11-23", "1949-01-31"),
+        "bbox": (37.5, 42.0, 113.5, 119.5),
+        "map": {"center": [40.0, 116.4], "zoom": 7},
+        "donor_events": "pingjin-1948",
+        "cmd_keywords": ["平津", "北平", "天津", "张家口", "新保安", "塘沽", "傅作义",
+                          "陈长捷", "入关", "35军", "华北剿总"],
+        "summary": "由事实库自动生成的平津战役势态：关键帧回链史料页码（factRefs），"
+                   "附作战命令动机层。与手工版《平津战役》可对照观看。",
+    },
 }
 
 STATUS = {"进至": "moving", "渡海": "moving", "撤退": "moving", "追击": "moving",
@@ -59,6 +85,25 @@ def as_scenario_date(d, lo=None, hi=None):
         if e > l:
             e = l
     return e if e == l else {"earliest": e, "latest": l}
+
+
+ERA_MARKERS = [  # (marker in name, valid-from) — pick the era-correct designation
+    ("东北人民自治军", "1945-10"), ("东北民主联军", "1946-01"),
+    ("东北人民解放军", "1948-01"), ("东北野战军", "1948-08"),
+    ("晋冀鲁豫野战军", "1946-06"), ("中原野战军", "1948-05"), ("第二野战军", "1949-02"),
+    ("华东野战军", "1947-01"), ("第三野战军", "1949-02"),
+    ("西北野战", "1947-07"), ("第一野战军", "1949-02"), ("第四野战军", "1949-03"),
+]
+
+
+def display_name(regu, window_start):
+    """Choose the designation valid at the scenario window from names[]."""
+    best, best_from = regu["names"][0], ""
+    for n in regu["names"]:
+        for marker, frm in ERA_MARKERS:
+            if marker in n and frm <= window_start[:7] and frm > best_from and len(n) >= 6:
+                best, best_from = n, frm
+    return best
 
 
 def commander_for(regu, window):
@@ -99,7 +144,7 @@ def main():
         fs.sort(key=lambda f: date_key(f["date"]))
         regu = registry.get(uid)
         raw = uid.startswith("raw:")
-        name = (regu["names"][0] if regu else uid[4:])
+        name = (display_name(regu, lo) if regu else uid[4:])
         side = (regu["side"] if regu else (Counter(f.get("side") for f in fs).most_common(1)[0][0] or "pla"))
         if side not in ("pla", "roc"):
             continue

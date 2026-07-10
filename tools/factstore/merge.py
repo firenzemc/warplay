@@ -7,6 +7,7 @@ united). Inconsistent -> conflicted, resolved by authority ranking:
 against it (docs/DATA_ARCHITECTURE.md). No claim is deleted.
 """
 
+import hashlib
 import json
 import math
 from collections import defaultdict
@@ -53,8 +54,21 @@ def overlaps(d1, d2):
     return d1["earliest"] <= d2["latest"] and d2["earliest"] <= d1["latest"]
 
 
+def conflict_sig(claims):
+    return hashlib.sha1("|".join(sorted(set(claims))).encode()).hexdigest()[:12]
+
+
+def load_resolutions():
+    f = FACTS_DIR / "resolutions.jsonl"
+    if not f.exists():
+        return {}
+    return {r["sig"]: r for line in f.read_text(encoding="utf-8").splitlines()
+            if line.strip() for r in [json.loads(line)]}
+
+
 def main():
     name_to_id = load_registry()
+    resolutions = load_resolutions()
     places = json.loads((REPO / "data" / "registry" / "places.json").read_text(encoding="utf-8"))["places"]
 
     records, out_of_scope = [], 0
@@ -139,11 +153,24 @@ def main():
                            else "single-source"),
             }
             if conflicted:
-                n_conflict += 1
+                sig = conflict_sig(claims)
+                res = resolutions.get(sig)
                 fact["conflict"] = {
+                    "sig": sig,
                     "claims": [{"doc": x["source"]["doc"], "claim": x.get("claim", "")} for x in c],
                     "note": "authority=全国解放战争史" if authority else "待人工裁决",
                 }
+                if res:
+                    fact["status"] = "resolved"
+                    fact["conflict"]["note"] = f"人工裁决：{res.get('note', res['verdict'])}"
+                    if res["verdict"].startswith("pick:"):
+                        want = res["verdict"][5:]
+                        picked = next((x for x in c if x["source"]["doc"] == want), None)
+                        if picked:
+                            fact["claim"] = picked.get("claim", "")
+                    # verdict "complementary": keep primary claim, all sources stand
+                elif not authority:
+                    n_conflict += 1
             facts.append(fact)
 
     out = FACTS_DIR / "facts.jsonl"
