@@ -61,7 +61,11 @@ def main():
             if not line.strip():
                 continue
             r = json.loads(line)
-            if r["date"]["latest"] < SCOPE[0] or r["date"]["earliest"] > SCOPE[1]:
+            d = r.get("date")
+            if not (isinstance(d, dict) and d.get("earliest") and d.get("latest")):
+                out_of_scope += 1  # undated records can't join the timeline
+                continue
+            if d["latest"] < SCOPE[0] or d["earliest"] > SCOPE[1]:
                 out_of_scope += 1
                 continue
             records.append(r)
