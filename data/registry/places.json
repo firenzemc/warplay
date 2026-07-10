@@ -391,13 +391,7 @@
    ],
    "source": "nominatim"
   },
-  "东北": {
-   "pos": [
-    44.343,
-    126.573
-   ],
-   "source": "nominatim"
-  },
+  "东北": null,
   "东北(中朝边境地区)": null,
   "东北(自广州)": {
    "pos": [
@@ -599,10 +593,10 @@
   },
   "东江": {
    "pos": [
-    23.782,
-    114.742
+    37.578,
+    121.482
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "东河桥、风县": {
    "pos": [
@@ -677,7 +671,7 @@
     30.874,
     110.166
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "东阿县城": {
    "pos": [
@@ -1025,10 +1019,10 @@
   "临县": null,
   "临城": {
    "pos": [
-    37.469,
-    114.606
+    45.96,
+    128.054
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "临城、滕县、邹县、兖州": null,
   "临城以东(四里石、洪家咀、薛家庄)": null,
@@ -2927,13 +2921,7 @@
    "source": "nominatim"
   },
   "冀察热辽": null,
-  "冀晋": {
-   "pos": [
-    30.704,
-    104.891
-   ],
-   "source": "nominatim"
-  },
+  "冀晋": null,
   "冀晋三、四分区（正定高平村、曲阳等）": null,
   "冀晋区": {
    "pos": [
@@ -3642,15 +3630,15 @@
   },
   "华东解放区": {
    "pos": [
-    41.165,
-    126.27
+    36.597,
+    119.122
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "华中": {
    "pos": [
-    38.375,
-    117.342
+    29.919,
+    107.34
    ],
    "source": "disambiguated"
   },
@@ -3985,13 +3973,7 @@
    "source": "nominatim"
   },
   "南坪头、干家坟、石咀子": null,
-  "南坪集": {
-   "pos": [
-    26.969,
-    109.247
-   ],
-   "source": "nominatim"
-  },
+  "南坪集": null,
   "南坪集以北": {
    "pos": [
     39.121,
@@ -5032,13 +5014,7 @@
    "source": "nominatim"
   },
   "同蒲路/白晋路(山西)": null,
-  "同蒲铁路": {
-   "pos": [
-    23.297,
-    116.154
-   ],
-   "source": "nominatim"
-  },
+  "同蒲铁路": null,
   "后大留(满城)": {
    "pos": [
     36.86,
@@ -5501,7 +5477,7 @@
     29.863,
     118.405
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "商邱": {
    "pos": [
@@ -6014,10 +5990,10 @@
   },
   "垣曲／辉县／翼城／灵石": {
    "pos": [
-    31.812,
-    117.322
+    31.849,
+    117.226
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "城口": {
    "pos": [
@@ -6061,13 +6037,7 @@
    ],
    "source": "nominatim"
   },
-  "埠口/赊旗镇": {
-   "pos": [
-    21.589,
-    108.467
-   ],
-   "source": "nominatim"
-  },
+  "埠口/赊旗镇": null,
   "堂邑": {
    "pos": [
     36.496,
@@ -6395,10 +6365,10 @@
   },
   "大壕营": {
    "pos": [
-    40.24,
-    111.36
+    32.887,
+    115.699
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "大宁": {
    "pos": [
@@ -6774,13 +6744,7 @@
    ],
    "source": "nominatim"
   },
-  "天津": {
-   "pos": [
-    39.303,
-    117.416
-   ],
-   "source": "nominatim"
-  },
+  "天津": null,
   "天津、北平": {
    "pos": [
     40.136,
@@ -6911,13 +6875,7 @@
    "source": "nominatim"
   },
   "太和、沙河、柘城、鹿邑一带(河南、安徽)": null,
-  "太岳": {
-   "pos": [
-    22.712,
-    113.741
-   ],
-   "source": "nominatim"
-  },
+  "太岳": null,
   "太岳(山西)": {
    "pos": [
     36.829,
@@ -7450,10 +7408,10 @@
   },
   "孟集": {
    "pos": [
-    32.193,
-    116.408
+    34.858,
+    116.245
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "孤山": {
    "pos": [
@@ -10200,10 +10158,10 @@
   },
   "巨野县西南": {
    "pos": [
-    28.543,
-    115.862
+    39.647,
+    118.193
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "巨鹿(河北)": {
    "pos": [
@@ -10526,7 +10484,7 @@
     39.279,
     118.999
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "平汉铁路保定以南地区": null,
   "平汉铁路沿线": null,
@@ -10617,13 +10575,7 @@
    ],
    "source": "nominatim"
   },
-  "平遥县/介休市": {
-   "pos": [
-    24.124,
-    110.196
-   ],
-   "source": "nominatim"
-  },
+  "平遥县/介休市": null,
   "平遥至风陵渡": null,
   "平遥／介休／灵石／霍县／赵城": null,
   "平阳": {
@@ -11323,10 +11275,10 @@
   "开封(外围/四关)": null,
   "开封(大南门/西门)": {
    "pos": [
-    22.434,
-    112.739
+    34.777,
+    114.355
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "开封(宋门)": {
    "pos": [
@@ -11497,13 +11449,7 @@
    "source": "nominatim"
   },
   "归德堡、绥德": null,
-  "归绥": {
-   "pos": [
-    26.076,
-    107.648
-   ],
-   "source": "nominatim"
-  },
+  "归绥": null,
   "归绥城北": {
    "pos": [
     22.164,
@@ -12253,13 +12199,7 @@
    ],
    "source": "nominatim"
   },
-  "扶眉": {
-   "pos": [
-    22.339,
-    114.136
-   ],
-   "source": "nominatim"
-  },
+  "扶眉": null,
   "扶绥": {
    "pos": [
     22.517,
@@ -13268,7 +13208,7 @@
     30.07,
     116.821
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "晋冀鲁豫、晋察冀": {
    "pos": [
@@ -13975,13 +13915,7 @@
    ],
    "source": "nominatim"
   },
-  "来龙庵": {
-   "pos": [
-    24.14,
-    108.961
-   ],
-   "source": "nominatim"
-  },
+  "来龙庵": null,
   "杨围子": {
    "pos": [
     32.542,
@@ -15356,10 +15290,10 @@
   },
   "永丰镇": {
    "pos": [
-    33.019,
-    120.174
+    35.0,
+    109.859
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "永丰镇、乌泥村": null,
   "永丰镇、韦庄、邓家庄、金粟山": null,
@@ -16108,13 +16042,7 @@
    ],
    "source": "nominatim"
   },
-  "汤阴以西": {
-   "pos": [
-    27.494,
-    116.304
-   ],
-   "source": "nominatim"
-  },
+  "汤阴以西": null,
   "汤阴县": {
    "pos": [
     35.916,
@@ -16352,13 +16280,7 @@
    ],
    "source": "nominatim"
   },
-  "沂南县苍子坡": {
-   "pos": [
-    25.38,
-    100.216
-   ],
-   "source": "nominatim"
-  },
+  "沂南县苍子坡": null,
   "沂水": {
    "pos": [
     35.791,
@@ -17225,7 +17147,7 @@
     32.168,
     120.017
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "泰县": {
    "pos": [
@@ -18095,13 +18017,7 @@
    ],
    "source": "nominatim"
   },
-  "浮山、翼城(山西)、博爱(河南)": {
-   "pos": [
-    31.606,
-    117.848
-   ],
-   "source": "nominatim"
-  },
+  "浮山、翼城(山西)、博爱(河南)": null,
   "浮山以南合鹿地区": {
    "pos": [
     22.748,
@@ -19267,7 +19183,7 @@
     28.696,
     113.428
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "滇东北": {
    "pos": [
@@ -19481,10 +19397,10 @@
   },
   "漯河市以南": {
    "pos": [
-    27.47,
-    99.267
+    33.522,
+    114.087
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "漳县": {
    "pos": [
@@ -19674,7 +19590,7 @@
     30.937,
     117.81
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "潼洛线、平汉道清线、同蒲线": null,
   "澄城": {
@@ -20860,10 +20776,10 @@
   "益店, 法门寺, 仪井, 绛帐, 乾县": null,
   "益林": {
    "pos": [
-    25.082,
-    118.358
+    31.724,
+    114.84
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "益林(东大圩)": {
    "pos": [
@@ -21292,10 +21208,10 @@
   },
   "石门": {
    "pos": [
-    29.804,
-    111.123
+    39.724,
+    118.849
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "石阡": {
    "pos": [
@@ -21438,10 +21354,10 @@
   "磁县峰峰煤矿": null,
   "磐石": {
    "pos": [
-    43.07,
-    126.148
+    34.828,
+    115.541
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "礼州": {
    "pos": [
@@ -21583,7 +21499,7 @@
     26.193,
     118.221
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "福建, 四川, 贵州, 广东, 广西, 兰州": null,
   "福建东山县": {
@@ -21739,10 +21655,10 @@
   "禹县、密县、襄城、镇平、泌阳、唐河、桐柏(河南)": null,
   "禹城": {
    "pos": [
-    34.369,
-    115.902
+    36.934,
+    116.633
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "禹居镇": {
    "pos": [
@@ -22066,10 +21982,10 @@
   },
   "红沙坝": {
    "pos": [
-    41.13,
-    111.914
+    40.761,
+    112.406
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "纳溪": {
    "pos": [
@@ -22085,13 +22001,7 @@
    ],
    "source": "nominatim"
   },
-  "经扶": {
-   "pos": [
-    24.343,
-    100.619
-   ],
-   "source": "nominatim"
-  },
+  "经扶": null,
   "经扶-麻城公路": {
    "pos": [
     39.744,
@@ -22108,13 +22018,7 @@
    ],
    "source": "nominatim"
   },
-  "绥东": {
-   "pos": [
-    23.085,
-    113.513
-   ],
-   "source": "nominatim"
-  },
+  "绥东": null,
   "绥中": {
    "pos": [
     40.319,
@@ -22431,10 +22335,10 @@
   "老河口市/谷城县": null,
   "老爷岭": {
    "pos": [
-    23.778,
-    116.908
+    36.411,
+    108.12
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "老营盘": {
    "pos": [
@@ -22564,13 +22468,7 @@
    ],
    "source": "nominatim"
   },
-  "胡海子(金乡)": {
-   "pos": [
-    29.864,
-    121.541
-   ],
-   "source": "nominatim"
-  },
+  "胡海子(金乡)": null,
   "胭脂山": {
    "pos": [
     31.657,
@@ -22615,10 +22513,10 @@
   },
   "胶济线": {
    "pos": [
-    22.332,
-    114.168
+    36.695,
+    117.221
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "胶济线、津浦线": {
    "pos": [
@@ -22725,13 +22623,7 @@
    ],
    "source": "nominatim"
   },
-  "芝兰": {
-   "pos": [
-    27.005,
-    118.147
-   ],
-   "source": "nominatim"
-  },
+  "芝兰": null,
   "芝川镇": {
    "pos": [
     35.377,
@@ -23180,7 +23072,7 @@
     40.675,
     122.236
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "营山": {
    "pos": [
@@ -23892,10 +23784,10 @@
   },
   "西北地区": {
    "pos": [
-    36.428,
-    116.898
+    39.941,
+    116.298
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "西北战场": {
    "pos": [
@@ -24466,10 +24358,10 @@
   },
   "豫北": {
    "pos": [
-    29.851,
-    106.787
+    32.066,
+    121.185
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "豫北/沁源/阳城/晋城": {
    "pos": [
@@ -24536,10 +24428,10 @@
   },
   "豫西": {
    "pos": [
-    32.037,
-    121.167
+    31.893,
+    118.088
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "豫西(河南)": {
    "pos": [
@@ -24588,10 +24480,10 @@
   },
   "豫陕鄂": {
    "pos": [
-    22.533,
-    113.896
+    31.99,
+    112.368
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "贞丰": {
    "pos": [
@@ -26288,13 +26180,7 @@
    "source": "nominatim"
   },
   "重庆/贵阳/成都/昆明/雅安/泸州/南充": null,
-  "重庆市": {
-   "pos": [
-    30.055,
-    107.875
-   ],
-   "source": "nominatim"
-  },
+  "重庆市": null,
   "重庆涪陵/南川/巴县": null,
   "野猪旺": {
    "pos": [
@@ -27367,10 +27253,10 @@
   },
   "阜平": {
    "pos": [
-    31.572,
-    118.493
+    38.848,
+    114.192
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "阜平县": {
    "pos": [
@@ -27898,13 +27784,7 @@
    ],
    "source": "nominatim"
   },
-  "陕甘宁": {
-   "pos": [
-    27.693,
-    117.129
-   ],
-   "source": "nominatim"
-  },
+  "陕甘宁": null,
   "陕甘宁、晋西北": null,
   "陕甘宁苏区": {
    "pos": [
@@ -28168,7 +28048,7 @@
     31.807,
     117.09
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "隆德": {
    "pos": [
@@ -28303,13 +28183,7 @@
    ],
    "source": "nominatim"
   },
-  "霸县": {
-   "pos": [
-    28.279,
-    103.473
-   ],
-   "source": "nominatim"
-  },
+  "霸县": null,
   "霸县五区": null,
   "霸州": {
    "pos": [
@@ -28391,13 +28265,7 @@
    ],
    "source": "nominatim"
   },
-  "青驼寺": {
-   "pos": [
-    35.158,
-    100.498
-   ],
-   "source": "nominatim"
-  },
+  "青驼寺": null,
   "青龙集": {
    "pos": [
     34.035,
@@ -29640,10 +29508,10 @@
   },
   "黑龙江": {
    "pos": [
-    33.912,
-    118.359
+    47.715,
+    131.238
    ],
-   "source": "nominatim"
+   "source": "disambiguated"
   },
   "黑龙江呼兰、巴彦、木兰、通河": {
    "pos": [
