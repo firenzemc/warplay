@@ -305,6 +305,11 @@ def main():
                           "河南", "河北", "陕北", "东北全境", "全国"}
         if name in GENERIC_PLACES:
             continue
+        # 控制点只到城市/区域级：高地、村落、桥梁等战术地物的"占领"是暂态，不上图
+        if _re.search(r"高地|阵地|据点|车站|渡口|机场|窝棚|桥|圩$|集$|庄$|村$|寨$|屯$|沟$|洼$|崮|坨|铺$|楼$", name):
+            continue
+        if len(name) >= 3 and _re.search(r"[山岭峰岗坡梁]$", name):
+            continue
         if f.get("action") != "攻占" and not CAPTURE.search(f.get("claim", "")[:30]):
             continue
         side = f.get("side")
