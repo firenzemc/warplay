@@ -401,7 +401,26 @@ def main():
                         break
             if hit and hit not in recipients:
                 recipients.append(hit)
-        commands.append({"date": as_scenario_date(f["date"], lo, hi),
+        # 指令向量：从命令要旨提取目标地点 → 受令部队的行动 vector
+        vector = None
+        places_all = getattr(main, "_places", None)
+        if places_all is None:
+            places_all = json.loads((REPO / "data" / "registry" / "places.json").read_text(encoding="utf-8"))["places"]
+            main._places = places_all
+        BAD_TARGETS = {"和平", "中央", "人民", "建国", "民主", "团结", "全国", "联合",
+                       "停战", "会师", "前线", "根据地", "解放区", "大军", "主力"}
+        sid_recips = [r for r in recipients if r in unit_names]
+        if sid_recips:
+            best = None
+            for nname, v in places_all.items():
+                if (v and v.get("pos") and 2 <= len(nname) <= 6 and nname not in BAD_TARGETS
+                        and nname in f.get("claim", "")):
+                    if best is None or len(nname) > len(best[0]):
+                        best = (nname, v["pos"])
+            if best:
+                vector = {"target": best[1], "targetName": best[0]}
+        commands.append({**({"vector": vector} if vector else {}),
+                         "date": as_scenario_date(f["date"], lo, hi),
                          "issuer": f.get("issuer") or f.get("unitRaw") or "",
                          "recipients": recipients or (f.get("recipients") or [])[:3],
                          **({"title": f["docTitle"]} if f.get("docTitle") else {}),

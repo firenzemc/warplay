@@ -3149,6 +3149,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     31.217,
+     121.471
+    ],
+    "targetName": "淮海"
+   },
    "date": "1948-10-31",
    "issuer": "粟裕",
    "recipients": [

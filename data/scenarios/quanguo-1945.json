@@ -25641,6 +25641,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     32.6,
+     117.0
+    ],
+    "targetName": "淮南"
+   },
    "date": "1946-06-27",
    "issuer": "粟裕",
    "recipients": [
@@ -26630,6 +26637,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     36.603,
+     109.487
+    ],
+    "targetName": "延安"
+   },
    "date": "1946-11-06",
    "issuer": "中央军委",
    "recipients": [
@@ -26685,6 +26699,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     37.686,
+     111.318
+    ],
+    "targetName": "吕梁"
+   },
    "date": "1946-11-10",
    "issuer": "中央军委",
    "recipients": [
@@ -26909,6 +26930,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     36.383,
+     120.379
+    ],
+    "targetName": "陇海路"
+   },
    "date": "1946-12-08",
    "issuer": "粟裕、谭震林",
    "recipients": [
@@ -27328,6 +27356,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     37.4,
+     114.5
+    ],
+    "targetName": "临城"
+   },
    "date": "1947-01-12",
    "issuer": "粟裕",
    "recipients": [
@@ -28136,6 +28171,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     38.026,
+     114.651
+    ],
+    "targetName": "太行"
+   },
    "date": "1947-03-06",
    "issuer": "中央军委",
    "recipients": [
@@ -28163,6 +28205,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     36.383,
+     120.379
+    ],
+    "targetName": "陇海路"
+   },
    "date": "1947-03-06",
    "issuer": "中央军委",
    "recipients": [
@@ -28307,6 +28356,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     36.603,
+     109.487
+    ],
+    "targetName": "延安"
+   },
    "date": "1947-03-11",
    "issuer": "中央军委",
    "recipients": [
@@ -28492,6 +28548,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     39.029,
+     100.489
+    ],
+    "targetName": "瓦窑堡"
+   },
    "date": "1947-03-23",
    "issuer": "彭德怀",
    "recipients": [
@@ -28518,6 +28581,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     35.782,
+     115.012
+    ],
+    "targetName": "晋察冀"
+   },
    "date": "1947-03-25",
    "issuer": "中共中央",
    "recipients": [
@@ -29334,6 +29404,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     34.0,
+     114.0
+    ],
+    "targetName": "中原"
+   },
    "date": "1947-05-04",
    "issuer": "中共中央",
    "recipients": [
@@ -29347,6 +29424,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     36.782,
+     109.639
+    ],
+    "targetName": "青化砭"
+   },
    "date": "1947-05-05",
    "issuer": "中央军委",
    "recipients": [
@@ -29530,6 +29614,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     31.768,
+     117.329
+    ],
+    "targetName": "黄河以北"
+   },
    "date": "1947-05-11",
    "issuer": "中央军委",
    "recipients": [
@@ -29586,6 +29677,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     37.867,
+     109.407
+    ],
+    "targetName": "横山"
+   },
    "date": "1947-05-12",
    "issuer": "中央军委",
    "recipients": [
@@ -29632,6 +29730,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     30.477,
+     102.704
+    ],
+    "targetName": "陇东"
+   },
    "date": "1947-05-14",
    "issuer": "毛泽东",
    "recipients": [
@@ -29789,6 +29894,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     28.322,
+     102.06
+    ],
+    "targetName": "波罗"
+   },
    "date": "1947-05-23",
    "issuer": "独立第五旅",
    "recipients": [
@@ -29825,6 +29937,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     32.038,
+     118.737
+    ],
+    "targetName": "军渡"
+   },
    "date": "1947-05-24",
    "issuer": "中央军委",
    "recipients": [
@@ -29918,6 +30037,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     38.551,
+     110.289
+    ],
+    "targetName": "高家堡"
+   },
    "date": "1947-05-29",
    "issuer": "独立第五旅",
    "recipients": [
@@ -30249,6 +30375,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     36.564,
+     107.077
+    ],
+    "targetName": "环县"
+   },
    "date": "1947-06-19",
    "issuer": "彭德怀、习仲勋",
    "recipients": [
@@ -31026,6 +31159,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     37.8,
+     110.2
+    ],
+    "targetName": "沙家店"
+   },
    "date": "1947-08-21",
    "issuer": "中共中央",
    "recipients": [
@@ -31800,6 +31940,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     39.744,
+     98.506
+    ],
+    "targetName": "西北"
+   },
    "date": "1947-09-29",
    "issuer": "中央军委",
    "recipients": [
@@ -31929,6 +32076,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     35.196,
+     110.085
+    ],
+    "targetName": "合阳"
+   },
    "date": "1947-10-03",
    "issuer": "中央军委",
    "recipients": [
@@ -33381,6 +33535,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     22.572,
+     112.997
+    ],
+    "targetName": "蒋管区"
+   },
    "date": {
     "earliest": "1948-01-01",
     "latest": "1948-12-31"
@@ -33495,6 +33656,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     33.0,
+     112.5
+    ],
+    "targetName": "南阳"
+   },
    "date": "1948-01-09",
    "issuer": "中央军委",
    "recipients": [
@@ -39061,6 +39229,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     31.217,
+     121.471
+    ],
+    "targetName": "淮海"
+   },
    "date": "1948-10-31",
    "issuer": "粟裕",
    "recipients": [
@@ -44048,6 +44223,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     31.231,
+     121.47
+    ],
+    "targetName": "上海"
+   },
    "date": "1949-04-07",
    "issuer": "中共中央",
    "recipients": [
@@ -44345,6 +44527,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     28.927,
+     109.161
+    ],
+    "targetName": "渡江"
+   },
    "date": "1949-04-21",
    "issuer": "粟裕、张震",
    "recipients": [
@@ -44381,6 +44570,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     31.418,
+     119.479
+    ],
+    "targetName": "溧阳"
+   },
    "date": "1949-04-22",
    "issuer": "粟裕、张震",
    "recipients": [
@@ -44452,6 +44648,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     26.942,
+     102.858
+    ],
+    "targetName": "吴兴"
+   },
    "date": "1949-04-24",
    "issuer": "粟裕、张震",
    "recipients": [
@@ -44533,6 +44736,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     34.489,
+     113.927
+    ],
+    "targetName": "杭州"
+   },
    "date": "1949-04-27",
    "issuer": "粟裕、张震",
    "recipients": [
@@ -44611,6 +44821,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     31.387,
+     120.976
+    ],
+    "targetName": "昆山"
+   },
    "date": "1949-04-29",
    "issuer": "粟裕、张震",
    "recipients": [
@@ -44844,6 +45061,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     31.378,
+     121.498
+    ],
+    "targetName": "吴淞"
+   },
    "date": "1949-05-07",
    "issuer": "粟裕、张震",
    "recipients": [
@@ -45024,6 +45248,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     34.637,
+     108.961
+    ],
+    "targetName": "三原"
+   },
    "date": "1949-05-14",
    "issuer": "张宗逊、赵寿山",
    "recipients": [
@@ -45047,6 +45278,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     31.189,
+     121.694
+    ],
+    "targetName": "川沙"
+   },
    "date": "1949-05-15",
    "issuer": "粟裕、张震",
    "recipients": [
@@ -45170,6 +45408,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     31.231,
+     121.47
+    ],
+    "targetName": "上海"
+   },
    "date": "1949-05-18",
    "issuer": "粟裕、张震",
    "recipients": [
@@ -45272,6 +45517,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     35.931,
+     119.18
+    ],
+    "targetName": "西安"
+   },
    "date": "1949-05-20",
    "issuer": "杨得志、葛晏春、耿飚",
    "recipients": [
@@ -45371,6 +45623,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     43.0,
+     125.0
+    ],
+    "targetName": "东北"
+   },
    "date": "1949-05-22",
    "issuer": "张宗逊、赵寿山、阎揆要",
    "recipients": [
@@ -45449,6 +45708,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     21.588,
+     110.551
+    ],
+    "targetName": "两广"
+   },
    "date": "1949-05-23",
    "issuer": "中央军委",
    "recipients": [
@@ -45634,6 +45900,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     34.56,
+     107.421
+    ],
+    "targetName": "凤翔"
+   },
    "date": "1949-05-28",
    "issuer": "中央军委",
    "recipients": [
@@ -46988,6 +47261,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     35.227,
+     106.496
+    ],
+    "targetName": "平凉"
+   },
    "date": "1949-07-27",
    "issuer": "彭德怀、张宗逊、阎揆要",
    "recipients": [
@@ -47059,6 +47339,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     35.227,
+     106.496
+    ],
+    "targetName": "平凉"
+   },
    "date": "1949-07-31",
    "issuer": "彭德怀、张宗逊、阎揆要",
    "recipients": [
@@ -47174,6 +47461,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     22.448,
+     114.004
+    ],
+    "targetName": "天水、隆德"
+   },
    "date": "1949-08-03",
    "issuer": "彭德怀、张宗逊、阎揆要",
    "recipients": [
@@ -47445,6 +47739,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     35.152,
+     104.145
+    ],
+    "targetName": "渭源"
+   },
    "date": "1949-08-12",
    "issuer": "彭德怀、张宗逊、阎揆要",
    "recipients": [
@@ -48495,6 +48796,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     32.879,
+     112.65
+    ],
+    "targetName": "汉中"
+   },
    "date": "1949-09-27",
    "issuer": "西北局",
    "recipients": [
@@ -49002,6 +49310,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     35.155,
+     117.567
+    ],
+    "targetName": "华东"
+   },
    "date": "1949-10-12",
    "issuer": "毛泽东",
    "recipients": [
@@ -49304,6 +49619,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     23.037,
+     113.113
+    ],
+    "targetName": "迪化"
+   },
    "date": "1949-10-18",
    "issuer": "彭德怀",
    "recipients": [
@@ -49672,6 +49994,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     21.588,
+     110.551
+    ],
+    "targetName": "两广"
+   },
    "date": "1949-10-31",
    "issuer": "毛泽东",
    "recipients": [
@@ -49685,6 +50014,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     30.5,
+     114.0
+    ],
+    "targetName": "华中"
+   },
    "date": "1949-10-31",
    "issuer": "毛泽东",
    "recipients": [
@@ -49783,6 +50119,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     31.98,
+     120.956
+    ],
+    "targetName": "定海"
+   },
    "date": "1949-11-04",
    "issuer": "军委",
    "recipients": [
@@ -49796,6 +50139,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     31.98,
+     120.956
+    ],
+    "targetName": "定海"
+   },
    "date": "1949-11-04",
    "issuer": "中央军委",
    "recipients": [
@@ -49895,6 +50245,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     32.535,
+     105.737
+    ],
+    "targetName": "川西北"
+   },
    "date": "1949-11-07",
    "issuer": "中央",
    "recipients": [
@@ -49996,6 +50353,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     24.0,
+     109.0
+    ],
+    "targetName": "广西"
+   },
    "date": "1949-11-11",
    "issuer": "毛泽东",
    "recipients": [
@@ -50088,6 +50452,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     31.98,
+     120.956
+    ],
+    "targetName": "定海"
+   },
    "date": "1949-11-14",
    "issuer": "毛泽东",
    "recipients": [
@@ -50311,6 +50682,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     39.744,
+     98.506
+    ],
+    "targetName": "西北"
+   },
    "date": "1949-11-23",
    "issuer": "毛泽东",
    "recipients": [
@@ -50526,6 +50904,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     30.055,
+     107.875
+    ],
+    "targetName": "重庆"
+   },
    "date": "1949-11-27",
    "issuer": "中央军委",
    "recipients": [
@@ -50539,6 +50924,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     30.055,
+     107.875
+    ],
+    "targetName": "重庆"
+   },
    "date": "1949-11-27",
    "issuer": "毛泽东",
    "recipients": [
@@ -50577,6 +50969,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     29.054,
+     100.68
+    ],
+    "targetName": "川康"
+   },
    "date": "1949-11-27",
    "issuer": "中央军委",
    "recipients": [
@@ -50590,6 +50989,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     43.894,
+     126.606
+    ],
+    "targetName": "江北"
+   },
    "date": "1949-11-28",
    "issuer": "毛泽东",
    "recipients": [
@@ -50822,6 +51228,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     30.237,
+     122.389
+    ],
+    "targetName": "舟山群岛"
+   },
    "date": "1949-12-05",
    "issuer": "毛泽东",
    "recipients": [
@@ -51183,6 +51596,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     23.701,
+     112.056
+    ],
+    "targetName": "苏联"
+   },
    "date": "1949-12-22",
    "issuer": "毛泽东",
    "recipients": [
@@ -51353,6 +51773,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     42.48,
+     85.463
+    ],
+    "targetName": "新疆"
+   },
    "date": "1949-12-30",
    "issuer": "彭德怀",
    "recipients": [
@@ -51428,6 +51855,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     28.0,
+     104.5
+    ],
+    "targetName": "西南"
+   },
    "date": "1950-01-01",
    "issuer": "毛泽东",
    "recipients": [
@@ -51608,6 +52042,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     29.856,
+     90.875
+    ],
+    "targetName": "西藏"
+   },
    "date": "1950-01-10",
    "issuer": "毛泽东",
    "recipients": [
@@ -51644,6 +52085,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     29.856,
+     90.875
+    ],
+    "targetName": "西藏"
+   },
    "date": "1950-01-10",
    "issuer": "毛泽东",
    "recipients": [
@@ -51658,6 +52106,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     30.237,
+     122.389
+    ],
+    "targetName": "舟山群岛"
+   },
    "date": "1950-01-11",
    "issuer": "毛泽东",
    "recipients": [
@@ -51954,6 +52409,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     22.225,
+     114.113
+    ],
+    "targetName": "台湾"
+   },
    "date": "1950-02-04",
    "issuer": "毛泽东",
    "recipients": [
@@ -52316,6 +52778,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     31.094,
+     99.16
+    ],
+    "targetName": "各地"
+   },
    "date": "1950-03-12",
    "issuer": "毛泽东",
    "recipients": [
@@ -52451,6 +52920,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     31.98,
+     120.956
+    ],
+    "targetName": "定海"
+   },
    "date": "1950-03-28",
    "issuer": "毛泽东",
    "recipients": [
@@ -52464,6 +52940,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     29.856,
+     90.875
+    ],
+    "targetName": "西藏"
+   },
    "date": "1950-03-29",
    "issuer": "毛泽东",
    "recipients": [
@@ -52671,6 +53154,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     35.584,
+     114.147
+    ],
+    "targetName": "西南、西北"
+   },
    "date": "1950-04-21",
    "issuer": "中央",
    "recipients": [
@@ -52722,6 +53212,13 @@
    }
   },
   {
+   "vector": {
+    "target": [
+     31.094,
+     99.16
+    ],
+    "targetName": "各地"
+   },
    "date": "1950-04-28",
    "issuer": "毛泽东",
    "recipients": [

@@ -399,6 +399,27 @@ function render() {
     }
   }
 
+  // command vectors: orders in effect (±3 days) draw as dashed arrows unit→target
+  for (const l of state._vecLayers || []) l.remove();
+  state._vecLayers = [];
+  for (const c of state.commands || []) {
+    if (!c.vector || Math.abs(c.d - t) > 3) continue;
+    for (const rid of c.recipients || []) {
+      const ru = state.units.find((x) => x.id === rid || x.id.endsWith(":" + rid));
+      if (!ru || srcHidden(ru)) continue;
+      const snap = unitAt(ru, t);
+      if (!snap) continue;
+      const line = L.polyline([snap.pos, c.vector.target], {
+        color: "#7a5f9e", weight: 2, opacity: 0.8, dashArray: "6 6",
+      }).addTo(map).bindTooltip(
+        `⟶ ${c.issuer} 令 ${ru.shortName || ru.name} → ${c.vector.targetName}：${c.claim.slice(0, 40)}`);
+      const tip = L.circleMarker(c.vector.target, {
+        radius: 3.5, color: "#7a5f9e", weight: 2, fillColor: "#fff", fillOpacity: 1,
+      }).addTo(map);
+      state._vecLayers.push(line, tip);
+    }
+  }
+
   for (const pl of state.places || []) {
     let cur = null;
     if (!srcHidden(pl)) for (const c of pl.control) if (c.d <= t) cur = c;
