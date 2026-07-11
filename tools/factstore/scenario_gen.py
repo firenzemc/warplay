@@ -310,9 +310,12 @@ def main():
                                          "claim": f["claim"][:60], "factRefs": [f["fid"]]})
                     continue  # 物理不可达，丢弃该帧
                 pos = min(reachable, key=lambda c: geo_km(c, prev_pos))
+                big_jump = geo_km(pos, prev_pos) > 200 and slack < 5 and not is_naval
             kf = {"date": as_scenario_date(f["date"], lo, hi), "pos": pos,
                   "status": STATUS.get(f.get("action"), "moving"),
                   "note": f["claim"][:100], "factRefs": [f["fid"]]}
+            if prev_pos is not None and locals().get("big_jump"):
+                kf["inferred"] = True  # 数百公里级跳变默认存疑，待核查
             track.append(kf)
             prev_pos, prev_ord = pos, _d.fromisoformat(f["date"]["earliest"]).toordinal()
         if len(track) < cfg.get("track_min", 3):
