@@ -236,6 +236,16 @@ def main():
         if places_reg is None:
             places_reg = json.loads((REPO / "data" / "registry" / "places.json").read_text(encoding="utf-8"))["places"]
             main._places = places_reg
+        overrides = getattr(main, "_overrides", None)
+        if overrides is None:
+            overrides = {}
+            op = REPO / "data" / "facts" / "position_overrides.jsonl"
+            if op.exists():
+                for line in op.read_text(encoding="utf-8").splitlines():
+                    if line.strip():
+                        o = json.loads(line)
+                        overrides[o["fid"]] = o["pos"]
+            main._overrides = overrides
         TRANSPORT_KW = ("海运", "船运", "空运", "铁运", "车运", "输送", "乘车", "乘船", "入关", "登陆", "空投")
         is_naval = bool(regu and regu.get("domain") == "naval")
         kmpd = 1400 if is_naval else 120
@@ -244,6 +254,9 @@ def main():
 
         def cands_of(f):
             out = []
+            ov = overrides.get(f["fid"])
+            if ov:
+                out.append(ov)  # 人工/裁决核定的位置优先
             if f["place"].get("pos"):
                 out.append(f["place"]["pos"])
             entry = places_reg.get((f["place"].get("name") or "").strip()) or {}
