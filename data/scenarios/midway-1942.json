@@ -426,77 +426,6 @@
    }
   },
   {
-   "id": "ijn-bb-yamato",
-   "side": "ijn",
-   "name": "大和",
-   "shortName": "大和",
-   "echelon": "corps",
-   "kind": "naval",
-   "track": [
-    {
-     "date": "1942-05-23",
-     "pos": [
-      33.72,
-      132.4
-     ],
-     "status": "moving",
-     "note": "返回柱岛",
-     "factRefs": [
-      "f-000028"
-     ]
-    },
-    {
-     "date": "1942-05-27",
-     "pos": [
-      33.72,
-      132.4
-     ],
-     "status": "moving",
-     "note": "被认为具备作战能力",
-     "factRefs": [
-      "f-000032"
-     ]
-    },
-    {
-     "date": "1942-05-29",
-     "pos": [
-      33.72,
-      132.4
-     ],
-     "status": "moving",
-     "note": "从柱岛出发，随第一舰队主力参加MI作战",
-     "factRefs": [
-      "f-000029"
-     ]
-    },
-    {
-     "date": "1942-06-14",
-     "pos": [
-      33.72,
-      132.4
-     ],
-     "status": "moving",
-     "note": "返回柱岛",
-     "factRefs": [
-      "f-000031"
-     ]
-    }
-   ],
-   "registryId": "ijn-bb-yamato",
-   "nameZh": "大和号战列舰",
-   "typeCode": "BB",
-   "shipClass": "大和型",
-   "commander": "高柳儀八（艦長）",
-   "commanders": [
-    {
-     "name": "高柳儀八",
-     "role": "艦長",
-     "from": "1941-12",
-     "to": "1942-12"
-    }
-   ]
-  },
-  {
    "id": "ijn-ca-atago",
    "side": "ijn",
    "name": "愛宕",
@@ -835,6 +764,65 @@
     {
      "name": "田辺弥八",
      "role": "艦長"
+    }
+   ]
+  },
+  {
+   "id": "ijn-bb-yamato",
+   "side": "ijn",
+   "name": "大和",
+   "shortName": "大和",
+   "echelon": "corps",
+   "kind": "naval",
+   "track": [
+    {
+     "date": "1942-05-23",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "返回柱岛",
+     "factRefs": [
+      "f-000028"
+     ]
+    },
+    {
+     "date": "1942-05-29",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "从柱岛出发，随第一舰队主力参加MI作战",
+     "factRefs": [
+      "f-000029"
+     ]
+    },
+    {
+     "date": "1942-06-14",
+     "pos": [
+      33.72,
+      132.4
+     ],
+     "status": "moving",
+     "note": "返回柱岛",
+     "factRefs": [
+      "f-000031"
+     ]
+    }
+   ],
+   "registryId": "ijn-bb-yamato",
+   "nameZh": "大和号战列舰",
+   "typeCode": "BB",
+   "shipClass": "大和型",
+   "commander": "高柳儀八（艦長）",
+   "commanders": [
+    {
+     "name": "高柳儀八",
+     "role": "艦長",
+     "from": "1941-12",
+     "to": "1942-12"
     }
    ]
   },

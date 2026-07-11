@@ -206,9 +206,10 @@ def main():
         p = f["place"].get("pos")
         return p and b[0] <= p[0] <= b[1] and b[2] <= p[1] <= b[3]
 
+    TRACK_TYPES = {"movement", "battle", "formation", "dissolution"}
     buckets = defaultdict(list)
     for f in facts:
-        if f["type"] == "command" or not in_window(f) or not in_bbox(f):
+        if f["type"] not in TRACK_TYPES or not in_window(f) or not in_bbox(f):
             continue
         buckets[f["unitId"]].append(f)
 
