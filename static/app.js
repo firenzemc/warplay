@@ -264,14 +264,18 @@ function unitAt(u, t) {
   if (t < kf[0].d) return null;                        // not on the board yet
   const eliminated = t >= u.fateDay;
   if (eliminated && u.fate.type !== "destroyed" && u.fate.type !== "surrendered") return null;
+  if (eliminated && t - u.fateDay > 120) return null; // wreck markers don't outlive the news
 
   let i = kf.length - 1;
   while (i > 0 && kf[i].d > t) i--;
   const GAP_DAYS = 30; // beyond this, interpolating fabricates a march that never happened
+  const SILENCE_DAYS = 120; // no evidence and no fate this long -> off the board (宁缺勿错)
   let pos, stale = false;
   if (i === kf.length - 1 || eliminated) {
+    if (!eliminated && !u.fateDay && t - kf[kf.length - 1].d > SILENCE_DAYS) return null;
     pos = kf[Math.min(i, kf.length - 1)].pos;
     if (eliminated) pos = kf[kf.length - 1].pos;
+    stale = !eliminated && t - kf[kf.length - 1].d > GAP_DAYS / 2;
   } else {
     const a = kf[i], b = kf[i + 1];
     if (b.d - a.d > GAP_DAYS) {

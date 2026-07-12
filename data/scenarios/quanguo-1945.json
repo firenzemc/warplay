@@ -12789,15 +12789,26 @@
     }
    ],
    "registryId": "roc-zb25s",
-   "commander": "黄百韬（师长）",
+   "commander": "黄百韬（师长）、陈士章（军长）",
    "commanders": [
     {
      "name": "黄百韬",
      "role": "师长",
      "from": "1946-05",
      "to": "1948-09"
+    },
+    {
+     "name": "陈士章",
+     "role": "军长",
+     "from": "1948-09",
+     "to": "1948-11"
     }
-   ]
+   ],
+   "fate": {
+    "date": "1948-11-22",
+    "type": "destroyed",
+    "note": "随黄百韬第7兵团在淮海战役碾庄圩地区被全歼，黄百韬阵亡"
+   }
   },
   {
    "id": "pla-grp-xtbt",
