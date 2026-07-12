@@ -141,7 +141,8 @@ REGION_PRIORS = {
     "鲁南": [35.0, 117.5], "苏中": [32.5, 120.2], "苏北": [33.8, 119.5],
     "晋绥": [38.5, 111.5], "华东": [34.5, 118.0], "中原": [33.5, 113.5],
     "东北": [43.5, 124.5], "西北": [36.0, 106.0], "华北": [39.0, 115.5],
-    "山东": [36.3, 118.0], "华中": [32.5, 119.0],
+    "山东": [36.3, 118.0], "华中": [32.5, 119.0], "西安": [34.3, 108.9],
+    "徐州": [34.26, 117.19], "华南": [23.5, 113.0], "琼崖": [19.5, 109.8],
 }
 
 
@@ -249,6 +250,10 @@ def main():
             main._overrides = overrides
         TRANSPORT_KW = ("海运", "船运", "空运", "铁运", "车运", "输送", "乘车", "乘船", "入关", "登陆", "空投")
         is_naval = bool(regu and regu.get("domain") == "naval")
+        # 层级定位规则：指挥机关的位置=指挥部驻地，不被下属部队的作战地点拖拽
+        import re as _re2
+        is_organ = (u_kind_hq := (regu and regu.get("echelon") == "front")) or                    _re2.search(r"总部|指挥部|绥靖公署|剿总|行辕|司令部", name)
+        HQ_SIGNAL = _re2.compile(r"驻|进驻|移驻|指挥所|指挥部|司令部|抵达|进至|到达|移至|迁")
         kmpd = 1400 if is_naval else 120
         anchor = None if is_naval else home_anchor(name)
         dropped = 0
@@ -283,6 +288,8 @@ def main():
                 break
             if f["type"] == "formation" and not track:
                 origin = {"date": as_scenario_date(f["date"], lo, hi), "type": "created", "note": f["claim"][:80]}
+            if is_organ and not HQ_SIGNAL.search(f.get("claim", "")):
+                continue  # 指挥机关：无驻地信号的（下属作战描写）不生成位置
             cands = cands_of(f)
             if not cands:
                 continue

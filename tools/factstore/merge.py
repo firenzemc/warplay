@@ -31,21 +31,26 @@ def load_registry():
     reg = json.loads((REPO / "data" / "registry" / "units.json").read_text(encoding="utf-8"))
     name_to_id = {}
     for u in reg["units"]:
+        side = u.get("side", "")
         for n in u["names"]:
             name_to_id[n] = u["id"]
+            name_to_id[(n, side)] = u["id"]   # side-scoped: 国共同号部队安全区分
             if n.isascii():
                 name_to_id[n.lower()] = u["id"]
     return name_to_id
 
 
-def resolve_unit(name, name_to_id: dict) -> str | None:
+def resolve_unit(name, name_to_id: dict, side=None) -> str | None:
     if not name:
         return None
+    if side and (name, side) in name_to_id:
+        return name_to_id[(name, side)]
     if name in name_to_id:
         return name_to_id[name]
     if name.isascii() and name.lower() in name_to_id:
         return name_to_id[name.lower()]
-    for n, uid in sorted(name_to_id.items(), key=lambda x: -len(x[0])):
+    for n, uid in sorted(((k, v) for k, v in name_to_id.items() if isinstance(k, str)),
+                         key=lambda x: -len(x[0])):
         if n.isascii():
             continue  # latin substrings are treacherous (ise ⊂ enterprise)
         if len(n) >= 2 and n in name:
@@ -103,7 +108,7 @@ def main():
     buckets = defaultdict(list)
     unmatched_units = defaultdict(int)
     for r in records:
-        uid = resolve_unit(r.get("unit") or r.get("issuer") or "", name_to_id)
+        uid = resolve_unit(r.get("unit") or r.get("issuer") or "", name_to_id, r.get("side"))
         if uid is None:
             unmatched_units[r.get("unit", "")] += 1
         r["_uid"] = uid or f"raw:{r.get('unit', '')}"

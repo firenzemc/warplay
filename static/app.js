@@ -423,20 +423,28 @@ function render() {
   for (const pl of state.places || []) {
     let cur = null;
     if (!srcHidden(pl)) for (const c of pl.control) if (c.d <= t) cur = c;
-    const side = cur ? cur.side : null;
+    let side = cur ? cur.side : null;
+    // 单侧记载偏差防线：一年无事实再确认的控制状态降级为"待考"
+    const stale = cur && (t - cur.d > 365);
+    if (stale) side = side + ":stale";
     if (side !== pl.curSide) {
       pl.marker?.remove(); pl.marker = null;
       if (side) {
-        const color = state.scenario.sides.find((s) => s.id === side)?.color || "#666";
+        const baseSide = side.replace(":stale", "");
+        const isStale = side.endsWith(":stale");
+        const color = state.scenario.sides.find((s) => s.id === baseSide)?.color || "#666";
         pl.marker = L.circleMarker(pl.pos, {
-          radius: 4.5, color: "#fff", weight: 1.2, fillColor: color, fillOpacity: 0.9,
+          radius: 4.5, color: isStale ? color : "#fff", weight: 1.2,
+          fillColor: color, fillOpacity: isStale ? 0.25 : 0.9, dashArray: isStale ? "2 3" : null,
         }).addTo(map).bindTooltip(pl.name).bindPopup(() => {
           const hist = pl.control.map((c) => {
             const d = typeof c.date === "string" ? c.date : `约${c.date.earliest}`;
             const sname = state.scenario.sides.find((s) => s.id === c.side)?.name.split("（")[0] || c.side;
             return `<span class="pop-note">${d} → ${sname}${c.note ? `：${c.note}` : ""}</span>`;
           }).join("<br>");
-          return `<h3>${pl.name} <span class="pop-note">占领点</span></h3>${hist}`;
+          const staleNote = side && side.endsWith(":stale")
+            ? `<br><span class="pop-note">⚠ 距最近记载已超一年，控制状态待考（史料单侧记载偏差）</span>` : "";
+          return `<h3>${pl.name} <span class="pop-note">占领点</span></h3>${hist}${staleNote}`;
         });
       }
       pl.curSide = side;
