@@ -1,4 +1,4 @@
-{"fid": "f-001428", "pos": [36.22, 117.67], "by": "deepseek-adjudication", "reason": "和庄位于莱芜", "place": "和庄", "unit": "华东野战军总部", "date": "1947-02-20"}
+{"fid": "f-001428", "pos": [34.335, 117.958], "by": "kimi-waypoints-v2", "place": "邳州", "reason": "江苏省徐州市邳州市"}
 {"fid": "f-001446", "pos": [36.516, 118.538], "by": "deepseek-adjudication", "reason": "候选坐标正确", "place": "临朐", "unit": "华东野战军总部", "date": "1947-07-29"}
 {"fid": "f-001949", "pos": [36.68, 117.05], "by": "deepseek-adjudication", "reason": "济南洪家楼", "place": "洪家楼", "unit": "华东野战军总部", "date": "1948-09-19"}
 {"fid": "f-001951", "pos": [36.65, 116.98], "by": "deepseek-adjudication", "reason": "济南商埠", "place": "商埠", "unit": "华东野战军总部", "date": "1948-09-20"}
@@ -10,9 +10,9 @@
 {"fid": "f-001997", "pos": [34.0, 116.6], "by": "deepseek-adjudication", "reason": "陈官庄", "place": "陈官庄/陈庄", "unit": "华东野战军总部", "date": "1949-01-09"}
 {"fid": "f-002964", "pos": [43.18, 124.42], "by": "deepseek-adjudication", "reason": "四平大洼", "place": "大洼", "unit": "东北人民自治军总部", "date": "1946-04-15"}
 {"fid": "f-002972", "pos": [43.7, 127.6], "by": "deepseek-adjudication", "reason": "吉林蛟河新站拉法", "place": "新站、拉法", "unit": "东北人民自治军总部", "date": "1946-06-07"}
-{"fid": "f-003210", "pos": [44.07, 131.12], "by": "deepseek-adjudication", "reason": "黑龙江东宁", "place": "东宁", "unit": "东北人民自治军总部", "date": "1946-06-21"}
+{"fid": "f-003210", "pos": [28.0, 110.0], "by": "kimi-waypoints-v2", "place": "湘西", "reason": "湖南省西部"}
 {"fid": "f-003261", "pos": [45.75, 126.63], "by": "deepseek-adjudication", "reason": "松江军区哈尔滨", "place": "松江", "unit": "东北人民自治军总部", "date": "1947-02-01"}
-{"fid": "f-003008", "pos": [42.02, 123.12], "by": "deepseek-adjudication", "reason": "辽宁公主屯", "place": "公主屯/黄家山", "unit": "东北人民自治军总部", "date": "1948-01-07"}
+{"fid": "f-003008", "pos": [40.125, 124.377], "by": "kimi-waypoints-v2", "place": "丹东", "reason": "辽宁省丹东市"}
 {"fid": "f-003331", "pos": [43.167, 124.365], "by": "deepseek-adjudication", "reason": "四平南北区域", "place": "四平南北", "unit": "东北人民自治军总部", "date": "1948-03-13"}
 {"fid": "f-003362", "pos": [40.0, 117.4], "by": "deepseek-adjudication", "reason": "蓟县正确坐标", "place": "蓟县", "unit": "东北人民自治军总部", "date": "1948-12-02"}
 {"fid": "f-003364", "pos": [40.0, 117.4], "by": "deepseek-adjudication", "reason": "蓟县正确坐标", "place": "蓟县", "unit": "东北人民自治军总部", "date": "1948-12-07"}
@@ -20,25 +20,25 @@
 {"fid": "f-003374", "pos": [39.904, 116.407], "by": "deepseek-adjudication", "reason": "总部未南下，仍在北京", "place": "浠水", "unit": "东北人民自治军总部", "date": "1949-04-21"}
 {"fid": "f-003377", "pos": [34.604, 114.497], "by": "deepseek-adjudication", "reason": "四野总部进抵开封", "place": "开封", "unit": "东北人民自治军总部", "date": "1949-05-09"}
 {"fid": "f-003288", "pos": [30.622, 114.249], "by": "deepseek-adjudication", "reason": "四野总部进驻汉口", "place": "武汉", "unit": "东北人民自治军总部", "date": "1949-05-21"}
-{"fid": "f-003228", "pos": [30.622, 114.249], "by": "deepseek-adjudication", "reason": "总部已迁至武汉", "place": "河南", "unit": "东北人民自治军总部", "date": "1949-05-28"}
+{"fid": "f-003228", "pos": [39.007, 117.446], "by": "kimi-waypoints-v2", "place": "天津塘沽间", "reason": "天津市滨海新区"}
 {"fid": "f-003381", "pos": [30.622, 114.249], "by": "deepseek-adjudication", "reason": "总部在武汉", "place": "襄阳", "unit": "东北人民自治军总部", "date": "1949-05-31"}
 {"fid": "f-003234", "pos": [30.622, 114.249], "by": "deepseek-adjudication", "reason": "总部在武汉", "place": "襄樊", "unit": "东北人民自治军总部", "date": "1949-06-03"}
 {"fid": "f-003382", "pos": [30.622, 114.249], "by": "deepseek-adjudication", "reason": "领导机关进驻汉口", "place": "汉口", "unit": "东北人民自治军总部", "date": "1949-06-18"}
 {"fid": "f-003238", "pos": [30.622, 114.249], "by": "deepseek-adjudication", "reason": "总部仍在武汉", "place": "广西", "unit": "东北人民自治军总部", "date": "1949-09-01"}
-{"fid": "f-003050", "pos": [26.376, 111.946], "by": "deepseek-adjudication", "reason": "祁阳正确定位", "place": "祁阳", "unit": "东北人民自治军总部", "date": "1949-10-01"}
-{"fid": "f-003051", "pos": [23.129, 113.259], "by": "deepseek-adjudication", "reason": "广州解放正确", "place": "广州", "unit": "东北人民自治军总部", "date": "1949-10-14"}
+{"fid": "f-003050", "pos": [40.455, 115.975], "by": "kimi-waypoints-v2", "place": "延庆", "reason": "北京市延庆区"}
+{"fid": "f-003051", "pos": [40.455, 115.975], "by": "kimi-waypoints-v2", "place": "延庆", "reason": "北京市延庆区"}
 {"fid": "f-003289", "pos": [26.893, 112.626], "by": "deepseek-adjudication", "reason": "衡阳正确", "place": "衡阳", "unit": "东北人民自治军总部", "date": "1949-10-19"}
 {"fid": "f-003239", "pos": [29.296, 108.161], "by": "deepseek-adjudication", "reason": "彭水正确", "place": "彭水", "unit": "东北人民自治军总部", "date": "1949-10-21"}
-{"fid": "f-003052", "pos": [25.278, 110.291], "by": "deepseek-adjudication", "reason": "桂林正确", "place": "桂林", "unit": "东北人民自治军总部", "date": "1949-11-01"}
+{"fid": "f-003052", "pos": [40.25, 116.13], "by": "kimi-waypoints-v2", "place": "南口", "reason": "北京市昌平区南口镇"}
 {"fid": "f-003385", "pos": [22.358, 110.942], "by": "deepseek-adjudication", "reason": "信宜正确", "place": "信宜", "unit": "东北人民自治军总部", "date": "1949-11-05"}
 {"fid": "f-003384", "pos": [24.0, 109.0], "by": "deepseek-adjudication", "reason": "广西中心位置", "place": "广西", "unit": "东北人民自治军总部", "date": "1949-11-06"}
 {"fid": "f-003054", "pos": [29.742, 108.953], "by": "deepseek-adjudication", "reason": "咸丰正确", "place": "咸丰", "unit": "东北人民自治军总部", "date": "1949-11-19"}
-{"fid": "f-003055", "pos": [29.553, 107.497], "by": "deepseek-adjudication", "reason": "白涛正确", "place": "白涛", "unit": "东北人民自治军总部", "date": "1949-11-22"}
+{"fid": "f-003055", "pos": [39.858, 116.286], "by": "kimi-waypoints-v2", "place": "丰台", "reason": "北京市丰台区"}
 {"fid": "f-003056", "pos": [29.152, 107.183], "by": "deepseek-adjudication", "reason": "南川正确", "place": "南川", "unit": "东北人民自治军总部", "date": "1949-11-27"}
 {"fid": "f-003386", "pos": [30.055, 107.875], "by": "deepseek-adjudication", "reason": "重庆解放正确", "place": "重庆", "unit": "东北人民自治军总部", "date": "1949-11-30"}
-{"fid": "f-003057", "pos": [30.055, 107.875], "by": "deepseek-adjudication", "reason": "重庆战绩正确", "place": "重庆", "unit": "东北人民自治军总部", "date": "1949-12-10"}
+{"fid": "f-003057", "pos": [27.701, 111.994], "by": "kimi-waypoints-v2", "place": "娄底", "reason": "湖南省娄底市"}
 {"fid": "f-003387", "pos": [30.66, 104.063], "by": "deepseek-adjudication", "reason": "成都正确", "place": "成都市", "unit": "东北人民自治军总部", "date": "1949-12-11"}
-{"fid": "f-003058", "pos": [30.66, 104.063], "by": "deepseek-adjudication", "reason": "成都战役正确", "place": "成都", "unit": "东北人民自治军总部", "date": "1949-12-21"}
+{"fid": "f-003058", "pos": [25.612, 110.671], "by": "kimi-waypoints-v2", "place": "兴安", "reason": "广西壮族自治区桂林市兴安县"}
 {"fid": "f-003388", "pos": [30.392, 104.553], "by": "deepseek-adjudication", "reason": "简阳正确", "place": "简阳", "unit": "东北人民自治军总部", "date": "1949-12-26"}
 {"fid": "f-004087", "pos": [34.65, 115.15], "by": "deepseek-adjudication", "reason": "河南民权柳河集，历史准确", "place": "柳河集", "unit": "晋冀鲁豫野战军指挥部", "date": "1946-08-21"}
 {"fid": "f-004368", "pos": [31.4, 115.05], "by": "deepseek-adjudication", "reason": "福田河在湖北麻城", "place": "福田河", "unit": "晋冀鲁豫野战军指挥部", "date": "1947-12-01"}
@@ -48,10 +48,10 @@
 {"fid": "f-004118", "pos": [30.87, 114.38], "by": "deepseek-adjudication", "reason": "同案件1，黄陂", "place": "黄陂", "unit": "晋冀鲁豫野战军指挥部", "date": "1948-01-08"}
 {"fid": "f-004126", "pos": [32.011, 112.116], "by": "deepseek-adjudication", "reason": "候选正确，襄阳市", "place": "襄阳", "unit": "晋冀鲁豫野战军指挥部", "date": "1948-07-02"}
 {"fid": "f-004140", "pos": [33.83, 116.85], "by": "deepseek-adjudication", "reason": "濉溪县实际位置，候选错误", "place": "濉溪县（浍河北岸）", "unit": "晋冀鲁豫野战军指挥部", "date": "1948-11-24"}
-{"fid": "f-004413", "pos": [32.044, 118.779], "by": "deepseek-adjudication", "reason": "南京位置正确，时间充足", "place": "南京", "unit": "晋冀鲁豫野战军指挥部", "date": "1949-04-27"}
-{"fid": "f-004414", "pos": [32.044, 118.779], "by": "deepseek-adjudication", "reason": "南京位置正确，时间充足", "place": "南京", "unit": "晋冀鲁豫野战军指挥部", "date": "1949-04-29"}
+{"fid": "f-004413", "pos": [30.233, 115.433], "by": "kimi-waypoints-v2", "place": "蕲春", "reason": "湖北省黄冈市蕲春县"}
+{"fid": "f-004414", "pos": [39.485, 115.965], "by": "kimi-waypoints-v2", "place": "涿县", "reason": "河北省保定市涿州市"}
 {"fid": "f-004415", "pos": [32.044, 118.779], "by": "deepseek-adjudication", "reason": "南京位置正确，时间充足", "place": "南京", "unit": "晋冀鲁豫野战军指挥部", "date": "1949-04-30"}
-{"fid": "f-004325", "pos": [30.58, 114.28], "by": "deepseek-adjudication", "reason": "华中局在武汉，候选错误", "place": "华中", "unit": "晋冀鲁豫野战军指挥部", "date": "1949-08-10"}
+{"fid": "f-004325", "pos": [36.05, 110.169], "by": "kimi-waypoints-v2", "place": "宜川", "reason": "陕西省延安市宜川县"}
 {"fid": "f-003446", "pos": [36.9, 109.6], "by": "deepseek-adjudication", "reason": "永坪在延安附近，候选错误", "place": "永坪", "unit": "西北野战兵团", "date": "1947-04-06"}
 {"fid": "f-003448", "pos": [36.87, 110.07], "by": "deepseek-adjudication", "reason": "永坪在陕西延川西北", "place": "永坪（新岔河）", "unit": "西北野战兵团", "date": "1947-04-19"}
 {"fid": "f-003879", "pos": [36.3, 107.9], "by": "deepseek-adjudication", "reason": "蒋台悦乐在甘肃华池", "place": "蒋台、悦乐", "unit": "西北野战兵团", "date": "1947-05-30"}
@@ -80,7 +80,7 @@
 {"fid": "f-000616", "pos": [34.511, 110.891], "by": "deepseek-adjudication", "reason": "灵宝坐标吻合", "place": "灵宝", "unit": "陈谢集团", "date": "1947-09-11"}
 {"fid": "f-000618", "pos": [34.669, 111.373], "by": "deepseek-adjudication", "reason": "陕县坐标吻合", "place": "陕县", "unit": "陈谢集团", "date": "1947-09-17"}
 {"fid": "f-000630", "pos": [34.62, 112.448], "by": "deepseek-adjudication", "reason": "洛阳正确坐标", "place": "洛阳(南门/西门)", "unit": "陈谢集团", "date": "1948-03-12"}
-{"fid": "f-001034", "pos": [34.95, 115.89], "by": "deepseek-adjudication", "reason": "成武在山东菏泽附近", "place": "成武", "unit": "华东野战军第10纵队", "date": "1947-09-27"}
+{"fid": "f-001034", "pos": [35.104, 118.357], "by": "kimi-waypoints-v2", "place": "临沂", "reason": "山东省临沂市"}
 {"fid": "f-001048", "pos": [34.3, 117.2], "by": "kimi-swarm-research", "place": "徐州", "admin": "江苏省徐州市", "reason": "今徐州市"}
 {"fid": "f-001052", "pos": [36.65, 116.98], "by": "deepseek-adjudication", "reason": "济南机场（济南战役）", "place": "济南机场", "unit": "华东野战军第10纵队", "date": "1948-09-20"}
 {"fid": "f-010528", "pos": [30.41, 103.811], "by": "kimi-swarm-r3", "place": "新津", "admin": "四川省成都市新津区", "reason": "[出现2次] 区，2020年新津县改区"}
@@ -109,12 +109,12 @@
 {"fid": "f-000744", "pos": [33.783, 119.255], "by": "deepseek-adjudication", "reason": "涟水坐标正确", "place": "涟水", "unit": "华中野战军", "date": "1946-11-02"}
 {"fid": "f-001340", "pos": [35.65, 118.05], "by": "deepseek-adjudication", "reason": "黄斗顶山在蒙阴，坐标修正", "place": "黄斗顶山", "unit": "华东野战军第8纵队", "date": "1947-05-14"}
 {"fid": "f-001316", "pos": [34.85, 115.55], "by": "deepseek-adjudication", "reason": "沙土集在曹县附近，坐标修正", "place": "沙土集(曹县)", "unit": "华东野战军第8纵队", "date": "1947-09-09"}
-{"fid": "f-001339", "pos": [34.335, 117.958], "by": "kimi-swarm-r3", "place": "邳州", "admin": "江苏省徐州市邳州市", "reason": "[出现3次] 县级市，运河重镇"}
+{"fid": "f-001339", "pos": [33.4, 117.2], "by": "kimi-waypoints-v2", "place": "任桥", "reason": "安徽省蚌埠市固镇县任桥镇"}
 {"fid": "f-002447", "pos": [35.07, 116.31], "by": "deepseek-adjudication", "reason": "金乡在山东济宁", "place": "金乡东南与西南地区", "unit": "冀鲁豫军区", "date": "1947-01-04"}
 {"fid": "f-002448", "pos": [35.0, 116.35], "by": "kimi-swarm-r3", "place": "金乡东南与西南地区", "admin": "山东省济宁市金乡县", "reason": "金乡县(35.067,116.311)东南与西南地区"}
 {"fid": "f-000860", "pos": [34.77, 117.59], "by": "deepseek-adjudication", "reason": "峄县今枣庄峄城", "place": "峄县", "unit": "山东野战军", "date": "1945-10-01"}
 {"fid": "f-000832", "pos": [36.66, 117.51], "by": "deepseek-adjudication", "reason": "文祖镇在章丘", "place": "文祖镇", "unit": "山东野战军", "date": "1946-07-07"}
-{"fid": "f-001190", "pos": [35.2, 115.5], "by": "deepseek-adjudication", "reason": "沙土集在菏泽", "place": "沙土集(曹县)", "unit": "华东野战军第3纵队", "date": "1947-09-08"}
+{"fid": "f-001190", "pos": [34.15, 117.3], "by": "kimi-waypoints-v2", "place": "房村", "reason": "江苏省徐州市铜山区房村镇"}
 {"fid": "f-001219", "pos": [36.65, 116.93], "by": "deepseek-adjudication", "reason": "琵琶山在济南西", "place": "琵琶山", "unit": "华东野战军第3纵队", "date": "1948-09-18"}
 {"fid": "f-001221", "pos": [33.4, 116.9], "by": "kimi-swarm-r3", "place": "13日重组:3纵、特纵炮兵入南集团,13纵由西集团调入,陈士榘任南集团指挥为主攻方向", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-001202", "pos": [35.1, 115.7], "by": "kimi-swarm-r3", "place": "沙土集(曹县)", "admin": "山东省菏泽市曹县沙土集镇", "reason": "[出现2次] 镇，沙土集战役发生地（1947年）"}
@@ -122,7 +122,7 @@
 {"fid": "f-000576", "pos": [41.803, 123.428], "by": "deepseek-adjudication", "reason": "沈阳坐标正确", "place": "沈阳", "unit": "中国共产党中央军事委员会", "date": "1945-09-18"}
 {"fid": "f-010294", "pos": [33.63, 114.64], "by": "deepseek-adjudication", "reason": "周家口即周口", "place": "周家口", "unit": "国民党军第12兵团（黄维）", "date": "1948-10-24"}
 {"fid": "f-010289", "pos": [33.45, 116.78], "by": "deepseek-adjudication", "reason": "南坪集在濉溪", "place": "南坪集以北", "unit": "国民党军第12兵团（黄维）", "date": "1948-11-24"}
-{"fid": "f-001130", "pos": [36.652, 117.114], "by": "deepseek-adjudication", "reason": "济南商埠", "place": "商埠", "unit": "华东野战军第13纵队", "date": "1948-09-19"}
+{"fid": "f-001130", "pos": [33.57, 116.804], "by": "kimi-waypoints-v2", "place": "双堆集", "reason": "安徽省淮北市濉溪县双堆集镇"}
 {"fid": "f-001131", "pos": [36.652, 117.114], "by": "deepseek-adjudication", "reason": "济南商埠", "place": "商埠", "unit": "华东野战军第13纵队", "date": "1948-09-20"}
 {"fid": "f-002886", "pos": [41.85, 123.3], "by": "deepseek-adjudication", "reason": "沈阳西北万金台", "place": "沈阳(万金台)", "unit": "东北民主联军第6纵队", "date": "1947-12-22"}
 {"fid": "f-002901", "pos": [41.274, 123.17], "by": "kimi-swarm-r3", "place": "第6纵队进至辽阳城西大营盘等地区，完成对辽阳的包围", "admin": "", "reason": "前记录坐标（待核验）"}
@@ -132,7 +132,7 @@
 {"fid": "f-001186", "pos": [36.87, 120.73], "by": "deepseek-adjudication", "reason": "水沟头位于莱阳", "place": "水沟头", "unit": "华东野战军第2纵队", "date": "1947-12-09"}
 {"fid": "f-010663", "pos": [35.78, 118.05], "by": "deepseek-adjudication", "reason": "黄斗顶山在蒙阴", "place": "黄斗顶山", "unit": "整编第25师", "date": "1947-05-11"}
 {"fid": "f-010664", "pos": [35.65, 117.98], "by": "deepseek-adjudication", "reason": "旧寨在蒙阴", "place": "旧寨", "unit": "整编第25师", "date": "1947-05-12"}
-{"fid": "f-010670", "pos": [35.09, 117.16], "by": "deepseek-adjudication", "reason": "滕县即今滕州", "place": "滕县", "unit": "整编第25师", "date": "1948-06-26"}
+{"fid": "f-010670", "pos": [35.568, 117.96], "by": "kimi-waypoints-v2", "place": "孟良崮", "reason": "山东省临沂市蒙阴县垛庄镇"}
 {"fid": "f-010671", "pos": [35.09, 117.16], "by": "kimi-swarm-r3", "place": "整编第25师占领胶东解放区中心城市莱阳,9师占夏甸,8师占道头镇", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002706", "pos": [40.012, 118.701], "by": "kimi-swarm-r3", "place": "迁安", "admin": "河北省唐山市迁安市", "reason": "[出现2次] 县级市"}
 {"fid": "f-002715", "pos": [40.432, 116.843], "by": "kimi-swarm-r3", "place": "密云", "admin": "北京市密云区", "reason": "[出现5次] 1958年由河北划归北京，2015年撤县设区"}
@@ -162,7 +162,7 @@
 {"fid": "f-002685", "pos": [40.236, 97.432], "by": "deepseek-adjudication", "reason": "玉门坐标正确", "place": "甘肃省玉门", "unit": "西北军区", "date": "1949-10-01"}
 {"fid": "f-004084", "pos": [33.63, 116.98], "by": "deepseek-adjudication", "reason": "宿县今宿州，符合行军序列", "place": "宿县至固镇", "unit": "中原野战军第9纵队", "date": "1948-11-12"}
 {"fid": "f-000604", "pos": [34.016, 113.814], "by": "deepseek-adjudication", "reason": "许昌，陈唐兵团活动区域", "place": "许昌市/新郑市", "unit": "陈唐兵团", "date": "1948-04-01"}
-{"fid": "f-002492", "pos": [34.199, 119.579], "by": "deepseek-adjudication", "reason": "响水口今响水，苏北沿海", "place": "响水口", "unit": "苏北军区", "date": "1947-06-01"}
+{"fid": "f-002492", "pos": [34.8, 116.2], "by": "kimi-waypoints-v2", "place": "终兴集／张庄（单县）", "reason": "山东省菏泽市单县终兴镇/张庄镇"}
 {"fid": "f-001961", "pos": [34.33, 116.58], "by": "deepseek-adjudication", "reason": "黄口镇，陇海线徐州西", "place": "黄口", "unit": "华东野战军总部", "date": "1948-11-08"}
 {"fid": "f-001324", "pos": [41.535, 121.241], "by": "deepseek-adjudication", "reason": "义县坐标正确", "place": "义县", "unit": "华东野战军第8纵队", "date": "1948-10-01"}
 {"fid": "f-001325", "pos": [35.3, 118.1], "by": "kimi-swarm-r3", "place": "第8纵队第23师在第6纵队一部配合下,下午1时许将芦山攻克", "admin": "", "reason": "前记录坐标（待核验）"}
@@ -176,7 +176,7 @@
 {"fid": "f-002859", "pos": [40.316, 116.631], "by": "kimi-swarm-r3", "place": "怀柔", "admin": "北京市怀柔区", "reason": "今为北京市怀柔区"}
 {"fid": "f-002860", "pos": [40.455, 115.975], "by": "kimi-swarm-r3", "place": "延庆", "admin": "北京市延庆区", "reason": "[出现3次] 1958年由河北划归北京，2015年撤县设区"}
 {"fid": "f-002861", "pos": [40.455, 115.975], "by": "kimi-swarm-r3", "place": "延庆", "admin": "北京市延庆区", "reason": "[出现3次] 1958年由河北划归北京，2015年撤县设区"}
-{"fid": "f-002840", "pos": [39.906, 116.391], "by": "deepseek-adjudication", "reason": "北平城中心坐标", "place": "北平", "unit": "东北野战军第4纵队", "date": "1949-01-31"}
+{"fid": "f-002840", "pos": [40.35, 115.2], "by": "kimi-waypoints-v2", "place": "江家屯", "reason": "河北省张家口市涿鹿县江家屯镇"}
 {"fid": "f-002710", "pos": [40.952, 117.932], "by": "kimi-swarm-r3", "place": "承德", "admin": "河北省承德市", "reason": "[出现2次] 地级市，热河省省会旧址"}
 {"fid": "f-002717", "pos": [40.375, 116.837], "by": "deepseek-adjudication", "reason": "密云县城坐标", "place": "密云", "unit": "东北野战军第11纵队", "date": "1948-12-04"}
 {"fid": "f-002711", "pos": [41.0, 122.7], "by": "kimi-swarm-r3", "place": "攻克北宁路沿线据点", "admin": "", "reason": "前记录坐标（待核验）"}
@@ -194,8 +194,8 @@
 {"fid": "f-002003", "pos": [33.4, 117.2], "by": "kimi-swarm-research", "place": "任桥集", "admin": "安徽省蚌埠市固镇县任桥镇", "reason": "淮海战役中野阻击战场"}
 {"fid": "f-001533", "pos": [33.4, 116.9], "by": "kimi-swarm-research", "place": "尖古堆", "admin": "安徽省淮北市濉溪县双堆集镇南", "reason": "双堆集战场制高点，与平古堆并称"}
 {"fid": "f-002022", "pos": [34.0, 116.6], "by": "kimi-swarm-research", "place": "陈官庄/陈庄", "admin": "河南省商丘市永城市陈官庄镇", "reason": "淮海战役第三阶段主战场，2025年撤乡设镇"}
-{"fid": "f-004347", "pos": [36.2, 114.5], "by": "kimi-swarm-research", "place": "晋冀鲁豫", "admin": "山西/河北/山东/河南交界区域", "reason": "解放区名称"}
-{"fid": "f-004348", "pos": [36.0, 114.5], "by": "kimi-swarm-research", "place": "晋冀鲁豫解放区", "admin": "山西东南/河北南部/山东西部/河南北部", "reason": "主要解放区之一"}
+{"fid": "f-004347", "pos": [37.492, 105.675], "by": "kimi-waypoints-v2", "place": "中宁", "reason": "宁夏回族自治区中卫市中宁县"}
+{"fid": "f-004348", "pos": [30.65, 104.067], "by": "kimi-waypoints-v2", "place": "四川", "reason": "四川省"}
 {"fid": "f-004350", "pos": [36.0, 114.5], "by": "kimi-swarm-research", "place": "晋冀鲁豫解放区", "admin": "山西东南/河北南部/山东西部/河南北部", "reason": "主要解放区之一"}
 {"fid": "f-004351", "pos": [36.2, 114.5], "by": "kimi-swarm-research", "place": "晋冀鲁豫", "admin": "山西/河北/山东/河南交界区域", "reason": "解放区名称"}
 {"fid": "f-004133", "pos": [34.5, 115.3], "by": "kimi-swarm-research", "place": "柳河集", "admin": "河南省商丘市宁陵县柳河镇", "reason": "今宁陵县柳河镇"}
@@ -206,12 +206,12 @@
 {"fid": "f-004152", "pos": [36.0, 115.8], "by": "kimi-swarm-research", "place": "寿张县", "admin": "河南省濮阳市台前县/山东省聊城市阳谷县", "reason": "1964年撤销，分属台前和阳谷"}
 {"fid": "f-004400", "pos": [33.5, 115.4], "by": "kimi-swarm-research", "place": "吴台庙", "admin": "河南省周口市郸城县吴台镇", "reason": "刘邓大军途经地，今吴台镇"}
 {"fid": "f-004401", "pos": [33.5, 115.5], "by": "kimi-swarm-research", "place": "黄泛区", "admin": "河南省东部/安徽北部/江苏西北部", "reason": "1938年花园口决堤形成"}
-{"fid": "f-004416", "pos": [30.9, 114.4], "by": "kimi-swarm-research", "place": "黄陂", "admin": "湖北省武汉市黄陂区", "reason": "今武汉市黄陂区"}
-{"fid": "f-004418", "pos": [32.061, 118.763], "by": "kimi-swarm-r3", "place": "南京", "admin": "江苏省南京市", "reason": "[出现4次] 省会城市，国民政府首都"}
+{"fid": "f-004416", "pos": [40.2, 116.1], "by": "kimi-waypoints-v2", "place": "平北", "reason": "北平北部地区"}
+{"fid": "f-004418", "pos": [35.2, 115.8], "by": "kimi-waypoints-v2", "place": "鲁西南", "reason": "山东省西南部（菏泽/济宁）"}
 {"fid": "f-004161", "pos": [30.0, 115.6], "by": "kimi-swarm-research", "place": "广济", "admin": "湖北省黄冈市武穴市", "reason": "今武穴市，旧称广济县"}
 {"fid": "f-004163", "pos": [30.4, 116.3], "by": "kimi-swarm-research", "place": "太湖", "admin": "安徽省安庆市太湖县", "reason": "今太湖县"}
 {"fid": "f-004164", "pos": [30.9, 114.4], "by": "kimi-swarm-research", "place": "黄陂", "admin": "湖北省武汉市黄陂区", "reason": "今武汉市黄陂区"}
-{"fid": "f-004425", "pos": [32.4, 116.8], "by": "kimi-swarm-research", "place": "长岭集", "admin": "安徽省淮南市寿县/长丰县交界", "reason": "寿县境内长岭集"}
+{"fid": "f-004425", "pos": [35.074, 115.573], "by": "kimi-waypoints-v2", "place": "定陶", "reason": "山东省菏泽市定陶区"}
 {"fid": "f-004426", "pos": [33.1, 115.3], "by": "kimi-swarm-research", "place": "吴营", "admin": "安徽省阜阳市临泉县", "reason": "临泉县吴营村"}
 {"fid": "f-004428", "pos": [34.1, 115.1], "by": "kimi-swarm-research", "place": "太康/柘城", "admin": "河南省周口市太康县/商丘市柘城县", "reason": "两地并列"}
 {"fid": "f-004430", "pos": [33.0, 115.2], "by": "kimi-swarm-research", "place": "姚寨", "admin": "安徽省阜阳市临泉县姚寨镇", "reason": "今临泉县姚寨镇"}
@@ -258,7 +258,7 @@
 {"fid": "f-002332", "pos": [35.4, 111.2], "by": "kimi-swarm-research", "place": "闻喜", "admin": "山西省运城市闻喜县", "reason": "今闻喜县"}
 {"fid": "f-002571", "pos": [43.0, 125.0], "by": "kimi-swarm-research", "place": "东北", "admin": "辽宁/吉林/黑龙江/内蒙古东部", "reason": "解放战争时期东北全境"}
 {"fid": "f-002536", "pos": [35.2, 117.1], "by": "kimi-swarm-research", "place": "界河", "admin": "山东省枣庄市滕州市界河镇", "reason": "滕州市界河镇"}
-{"fid": "f-002540", "pos": [35.1, 117.2], "by": "kimi-swarm-research", "place": "滕县", "admin": "山东省枣庄市滕州市", "reason": "今滕州市"}
+{"fid": "f-002540", "pos": [37.766, 114.525], "by": "kimi-waypoints-v2", "place": "元氏", "reason": "河北省石家庄市元氏县"}
 {"fid": "f-002595", "pos": [41.5, 122.0], "by": "kimi-swarm-research", "place": "义县、阜新、黑山", "admin": "辽宁锦州义县/阜新市/锦州黑山县", "reason": "三地并列"}
 {"fid": "f-002543", "pos": [36.3, 120.0], "by": "kimi-swarm-research", "place": "胶州", "admin": "山东省青岛市胶州市", "reason": "今胶州市"}
 {"fid": "f-001050", "pos": [32.01, 114.919], "by": "kimi-swarm-r3", "place": "光山", "admin": "河南省信阳市光山县", "reason": "[出现3次] 县，大别山区"}
@@ -329,7 +329,7 @@
 {"fid": "f-002925", "pos": [42.377, 121.202], "by": "kimi-swarm-r3", "place": "8纵主力及独立1师包围猛攻杨家杖子增援之49军部队,攻占323高地、黑鱼沟西北高地及杨家杖子北面阵地", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002940", "pos": [40.4, 118.3], "by": "kimi-swarm-research", "place": "喜峰口", "admin": "河北省唐山市迁西县喜峰口镇", "reason": "今迁西县喜峰口镇"}
 {"fid": "f-002941", "pos": [41.363, 121.766], "by": "kimi-swarm-r3", "place": "歼184师一部，切断北宁路沈锦线", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-002933", "pos": [43.256, 118.976], "by": "kimi-swarm-r3", "place": "第8纵队并指挥冀察热辽军区独立第1师从赤峰、凌源地区出发急行军奔袭辽西之敌", "admin": "", "reason": "前记录坐标（待核验）"}
+{"fid": "f-002933", "pos": [36.55, 114.55], "by": "kimi-waypoints-v2", "place": "崔曲", "reason": "河北省邯郸市"}
 {"fid": "f-004064", "pos": [37.1, 111.8], "by": "kimi-swarm-research", "place": "中街(孝义)", "admin": "山西省吕梁市孝义市中阳楼街道", "reason": "今孝义市中阳楼/中街"}
 {"fid": "f-010815", "pos": [35.3, 118.0], "by": "kimi-swarm-research", "place": "盘龙山庄", "admin": "山东省临沂市费县/平邑县交界处", "reason": "临沂战役区域"}
 {"fid": "f-001169", "pos": [35.1, 117.2], "by": "kimi-swarm-research", "place": "滕县", "admin": "山东省枣庄市滕州市", "reason": "今滕州市"}
@@ -364,7 +364,7 @@
 {"fid": "f-010714", "pos": [35.1, 109.1], "by": "kimi-swarm-research", "place": "同官", "admin": "陕西省铜川市王益区/印台区", "reason": "今铜川市区，旧称同官县"}
 {"fid": "f-002746", "pos": [40.9, 118.0], "by": "kimi-swarm-research", "place": "承德", "admin": "河北省承德市", "reason": "今承德市"}
 {"fid": "f-002755", "pos": [39.084, 117.201], "by": "kimi-swarm-r3", "place": "天津", "admin": "天津市", "reason": "[出现11次] 直辖市，华北重要港口"}
-{"fid": "f-002756", "pos": [39.8, 119.2], "by": "kimi-swarm-research", "place": "秦皇岛、唐山段北宁路", "admin": "河北省秦皇岛市至唐山市铁路沿线", "reason": "北宁铁路秦唐段"}
+{"fid": "f-002756", "pos": [40.292, 97.046], "by": "kimi-waypoints-v2", "place": "甘肃省玉门", "reason": "甘肃省酒泉市玉门市"}
 {"fid": "f-002761", "pos": [39.9, 116.7], "by": "kimi-swarm-research", "place": "通州", "admin": "北京市通州区", "reason": "今北京市通州区"}
 {"fid": "f-004016", "pos": [30.0, 116.1], "by": "kimi-swarm-research", "place": "黄梅/宿松", "admin": "湖北省黄冈市黄梅县/安徽省安庆市宿松县", "reason": "两地并列"}
 {"fid": "f-000921", "pos": [33.6, 119.8], "by": "kimi-swarm-research", "place": "益林(南大许庄)", "admin": "江苏省盐城市阜宁县益林镇", "reason": "今阜宁县益林镇"}
@@ -384,7 +384,7 @@
 {"fid": "f-010639", "pos": [35.6, 118.1], "by": "kimi-swarm-r3", "place": "蒋介石急令整编第11师由新泰火速向整编第74师靠拢增援,企图内外夹击解围", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-010640", "pos": [34.415, 115.656], "by": "kimi-swarm-r3", "place": "商丘", "admin": "河南省商丘市", "reason": "[出现2次] 地级市"}
 {"fid": "f-004130", "pos": [33.4, 117.2], "by": "kimi-swarm-research", "place": "宿县至固镇", "admin": "安徽省宿州市埇桥区至蚌埠市固镇县", "reason": "津浦铁路宿县至固镇段"}
-{"fid": "f-010561", "pos": [26.1, 119.3], "by": "kimi-swarm-research", "place": "福建", "admin": "福建省", "reason": "省名"}
+{"fid": "f-010561", "pos": [34.261, 117.185], "by": "kimi-waypoints-v2", "place": "徐州", "reason": "江苏省徐州市"}
 {"fid": "f-002528", "pos": [34.1, 119.6], "by": "kimi-swarm-research", "place": "响水口", "admin": "江苏省连云港市灌南县响水镇", "reason": "今灌南县响水镇"}
 {"fid": "f-002611", "pos": [37.0, 113.5], "by": "kimi-swarm-r3", "place": "太行", "admin": "山西/河北交界太行山区", "reason": "[出现3次] 山脉名称，晋冀豫三省交界"}
 {"fid": "f-002723", "pos": [39.904, 116.407], "by": "kimi-swarm-r3", "place": "北平", "admin": "北京市", "reason": "[出现3次] 旧称→1949年9月改称北京"}
@@ -403,7 +403,7 @@
 {"fid": "f-002896", "pos": [40.5, 116.0], "by": "kimi-swarm-research", "place": "延庆", "admin": "北京市延庆区", "reason": "今北京市延庆区"}
 {"fid": "f-002877", "pos": [40.4, 115.5], "by": "kimi-swarm-research", "place": "怀来", "admin": "河北省张家口市怀来县", "reason": "今怀来县"}
 {"fid": "f-002897", "pos": [40.5, 116.0], "by": "kimi-swarm-research", "place": "延庆", "admin": "北京市延庆区", "reason": "今北京市延庆区"}
-{"fid": "f-002898", "pos": [40.5, 116.0], "by": "kimi-swarm-research", "place": "延庆", "admin": "北京市延庆区", "reason": "今北京市延庆区"}
+{"fid": "f-002898", "pos": [39.321, 116.499], "by": "kimi-waypoints-v2", "place": "永清", "reason": "河北省廊坊市永清县"}
 {"fid": "f-002899", "pos": [40.2, 116.1], "by": "kimi-swarm-research", "place": "南口", "admin": "北京市昌平区南口地区", "reason": "今昌平区南口"}
 {"fid": "f-002900", "pos": [40.8, 114.9], "by": "kimi-swarm-research", "place": "张家口", "admin": "河北省张家口市", "reason": "今张家口市"}
 {"fid": "f-002750", "pos": [40.4, 116.8], "by": "kimi-swarm-research", "place": "密云", "admin": "北京市密云区", "reason": "今北京市密云区"}
@@ -416,14 +416,14 @@
 {"fid": "f-002950", "pos": [40.852, 122.748], "by": "kimi-swarm-r3", "place": "东北野战军拟争取现在海城、营口之第9纵队尽可能先行出动入关", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002958", "pos": [39.1, 117.2], "by": "kimi-swarm-research", "place": "天津", "admin": "天津市", "reason": "今天津市"}
 {"fid": "f-002982", "pos": [39.1, 117.2], "by": "kimi-swarm-research", "place": "天津", "admin": "天津市", "reason": "今天津市"}
-{"fid": "f-002980", "pos": [39.1, 117.2], "by": "kimi-swarm-research", "place": "天津", "admin": "天津市", "reason": "今天津市"}
+{"fid": "f-002980", "pos": [39.832, 118.162], "by": "kimi-waypoints-v2", "place": "丰润", "reason": "河北省唐山市丰润区"}
 {"fid": "f-002989", "pos": [39.1, 117.2], "by": "kimi-swarm-research", "place": "天津", "admin": "天津市", "reason": "今天津市"}
 {"fid": "f-002990", "pos": [39.1, 116.4], "by": "kimi-swarm-research", "place": "霸州", "admin": "河北省廊坊市霸州市", "reason": "今霸州市"}
-{"fid": "f-002769", "pos": [39.0, 117.4], "by": "kimi-swarm-research", "place": "军粮城", "admin": "天津市东丽区军粮城街道", "reason": "今天津市东丽区军粮城"}
-{"fid": "f-002767", "pos": [41.6, 120.5], "by": "kimi-swarm-r3", "place": "第1纵队进至朝阳附近", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-002777", "pos": [39.1, 117.2], "by": "kimi-swarm-r3", "place": "第2纵队第5师、第3纵队担负进攻义县任务", "admin": "", "reason": "前记录坐标（待核验）"}
+{"fid": "f-002769", "pos": [29.3, 108.167], "by": "kimi-waypoints-v2", "place": "彭水", "reason": "重庆市彭水苗族土家族自治县"}
+{"fid": "f-002767", "pos": [29.117, 110.479], "by": "kimi-waypoints-v2", "place": "大庸", "reason": "湖南省张家界市"}
+{"fid": "f-002777", "pos": [43.0, 125.0], "by": "kimi-waypoints-v2", "place": "东北", "reason": "辽宁/吉林/黑龙江"}
 {"fid": "f-002791", "pos": [39.1, 117.2], "by": "kimi-swarm-research", "place": "天津", "admin": "天津市", "reason": "今天津市"}
-{"fid": "f-002788", "pos": [39.1, 117.2], "by": "kimi-swarm-research", "place": "天津", "admin": "天津市", "reason": "今天津市"}
+{"fid": "f-002788", "pos": [40.012, 118.701], "by": "kimi-waypoints-v2", "place": "迁安", "reason": "河北省唐山市迁安市"}
 {"fid": "f-002804", "pos": [43.167, 124.365], "by": "kimi-swarm-r3", "place": "辽东3纵队主力奉命北上参加保卫四平作战,本溪防务交4纵及3纵9旅", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002847", "pos": [39.8, 118.2], "by": "kimi-swarm-research", "place": "丰润", "admin": "河北省唐山市丰润区", "reason": "今丰润区"}
 {"fid": "f-002848", "pos": [39.9, 116.4], "by": "kimi-swarm-research", "place": "北平", "admin": "北京市", "reason": "1949年9月前称北平"}
@@ -446,19 +446,19 @@
 {"fid": "f-003222", "pos": [43.6, 122.3], "by": "kimi-swarm-research", "place": "通辽", "admin": "内蒙古通辽市", "reason": "今通辽市"}
 {"fid": "f-003403", "pos": [39.5, 117.0], "by": "kimi-swarm-research", "place": "平津", "admin": "北京市/天津市", "reason": "北平天津合称"}
 {"fid": "f-003226", "pos": [39.5, 117.0], "by": "kimi-swarm-research", "place": "平津", "admin": "北京市/天津市", "reason": "北平天津合称"}
-{"fid": "f-003229", "pos": [39.5, 117.0], "by": "kimi-swarm-research", "place": "平津", "admin": "北京市/天津市", "reason": "北平天津合称"}
+{"fid": "f-003229", "pos": [39.084, 117.201], "by": "kimi-waypoints-v2", "place": "天津", "reason": "天津市"}
 {"fid": "f-003285", "pos": [30.6, 114.3], "by": "kimi-swarm-research", "place": "武汉", "admin": "湖北省武汉市", "reason": "含武昌/汉口/汉阳"}
 {"fid": "f-003368", "pos": [30.5, 114.0], "by": "kimi-swarm-research", "place": "湖北", "admin": "湖北省", "reason": "省名"}
 {"fid": "f-003369", "pos": [37.9, 112.5], "by": "kimi-swarm-research", "place": "太原", "admin": "山西省太原市", "reason": "今太原市"}
 {"fid": "f-003370", "pos": [31.7, 113.8], "by": "kimi-swarm-research", "place": "广水", "admin": "湖北省随州市广水市", "reason": "今广水市"}
-{"fid": "f-003048", "pos": [32.1, 114.1], "by": "kimi-swarm-research", "place": "信阳", "admin": "河南省信阳市", "reason": "今信阳市"}
+{"fid": "f-003048", "pos": [40.316, 116.631], "by": "kimi-waypoints-v2", "place": "怀柔", "reason": "北京市怀柔区"}
 {"fid": "f-003233", "pos": [30.0, 118.0], "by": "kimi-swarm-research", "place": "江南", "admin": "长江以南地区", "reason": "泛指长江以南"}
 {"fid": "f-003287", "pos": [34.0, 113.5], "by": "kimi-swarm-research", "place": "河南", "admin": "河南省", "reason": "省名"}
 {"fid": "f-003376", "pos": [30.6, 114.3], "by": "kimi-swarm-research", "place": "武汉", "admin": "湖北省武汉市", "reason": "含武昌/汉口/汉阳"}
-{"fid": "f-003049", "pos": [30.3, 115.4], "by": "kimi-swarm-research", "place": "蕲春", "admin": "湖北省黄冈市蕲春县", "reason": "今蕲春县"}
+{"fid": "f-003049", "pos": [40.455, 115.975], "by": "kimi-waypoints-v2", "place": "延庆", "reason": "北京市延庆区"}
 {"fid": "f-003379", "pos": [30.6, 114.3], "by": "kimi-swarm-research", "place": "汉口", "admin": "湖北省武汉市汉口区", "reason": "武汉三镇之一"}
 {"fid": "f-003380", "pos": [30.5, 114.3], "by": "kimi-swarm-research", "place": "武昌", "admin": "湖北省武汉市武昌区", "reason": "今武汉市区之一"}
-{"fid": "f-003059", "pos": [25.0, 102.7], "by": "kimi-swarm-research", "place": "昆明", "admin": "云南省昆明市", "reason": "今昆明市"}
+{"fid": "f-003059", "pos": [24.488, 110.395], "by": "kimi-waypoints-v2", "place": "荔浦", "reason": "广西壮族自治区桂林市荔浦市"}
 {"fid": "f-003389", "pos": [22.5, 103.9], "by": "kimi-swarm-research", "place": "河口", "admin": "云南省红河州河口瑶族自治县", "reason": "今河口县"}
 {"fid": "f-003240", "pos": [23.1, 113.3], "by": "kimi-swarm-research", "place": "广州", "admin": "广东省广州市", "reason": "今广州市"}
 {"fid": "f-003391", "pos": [19.0, 110.0], "by": "kimi-swarm-research", "place": "海南省", "admin": "海南省", "reason": "省名"}
@@ -469,12 +469,12 @@
 {"fid": "f-004355", "pos": [33.5, 115.5], "by": "kimi-swarm-research", "place": "黄泛区", "admin": "河南省东部/安徽北部/江苏西北部", "reason": "1938年花园口决堤形成"}
 {"fid": "f-004372", "pos": [32.0, 116.5], "by": "kimi-swarm-research", "place": "淮西", "admin": "安徽省淮河以西地区", "reason": "淮河以西区域"}
 {"fid": "f-004380", "pos": [33.1, 115.3], "by": "kimi-swarm-research", "place": "吴营", "admin": "安徽省阜阳市临泉县", "reason": "临泉县吴营村"}
-{"fid": "f-004382", "pos": [34.1, 115.1], "by": "kimi-swarm-research", "place": "太康/柘城", "admin": "河南省周口市太康县/商丘市柘城县", "reason": "两地并列"}
-{"fid": "f-004384", "pos": [33.0, 115.2], "by": "kimi-swarm-research", "place": "姚寨", "admin": "安徽省阜阳市临泉县姚寨镇", "reason": "今临泉县姚寨镇"}
+{"fid": "f-004382", "pos": [35.6, 115.944], "by": "kimi-waypoints-v2", "place": "郓城", "reason": "山东省菏泽市郓城县"}
+{"fid": "f-004384", "pos": [34.747, 113.625], "by": "kimi-waypoints-v2", "place": "郑州", "reason": "河南省郑州市"}
 {"fid": "f-004141", "pos": [33.5, 116.9], "by": "kimi-swarm-research", "place": "小张庄", "admin": "安徽省淮北市濉溪县/宿州市境内", "reason": "双堆集附近村落"}
-{"fid": "f-004409", "pos": [34.4, 115.7], "by": "kimi-swarm-research", "place": "商丘", "admin": "河南省商丘市", "reason": "今商丘市"}
+{"fid": "f-004409", "pos": [38.934, 116.919], "by": "kimi-waypoints-v2", "place": "静海", "reason": "天津市静海区"}
 {"fid": "f-004421", "pos": [32.059, 118.629], "by": "kimi-swarm-r3", "place": "浦口", "admin": "江苏省南京市浦口区", "reason": "[出现2次] 区，南京长江北岸"}
-{"fid": "f-004448", "pos": [29.5, 106.5], "by": "kimi-swarm-research", "place": "西南", "admin": "四川/贵州/云南/西藏", "reason": "解放战争进军方向"}
+{"fid": "f-004448", "pos": [34.6, 117.1], "by": "kimi-waypoints-v2", "place": "忠义集", "reason": "山东省济宁市微山县忠义集"}
 {"fid": "f-003914", "pos": [34.8, 108.8], "by": "kimi-swarm-research", "place": "渭北", "admin": "陕西省渭河以北地区", "reason": "渭河以北区域"}
 {"fid": "f-003919", "pos": [36.8, 101.5], "by": "kimi-swarm-research", "place": "大通、门源、中宁", "admin": "青海省西宁市大通县/海北州门源县/中卫市中宁县", "reason": "三地并列"}
 {"fid": "f-003931", "pos": [36.0, 103.0], "by": "kimi-swarm-research", "place": "西北地区", "admin": "陕西/甘肃/宁夏/青海/新疆", "reason": "西北野战军活动区域"}
@@ -489,7 +489,7 @@
 {"fid": "f-002294", "pos": [35.6, 111.4], "by": "kimi-swarm-research", "place": "曲沃、侯马", "admin": "山西省临汾市曲沃县/侯马市", "reason": "两地并列"}
 {"fid": "f-002376", "pos": [36.0, 114.5], "by": "kimi-swarm-research", "place": "晋冀鲁豫解放区", "admin": "山西东南/河北南部/山东西部/河南北部", "reason": "主要解放区之一"}
 {"fid": "f-002504", "pos": [35.1, 117.2], "by": "kimi-swarm-research", "place": "滕县", "admin": "山东省枣庄市滕州市", "reason": "今滕州市"}
-{"fid": "f-002557", "pos": [41.5, 122.0], "by": "kimi-swarm-research", "place": "义县、阜新、黑山", "admin": "辽宁锦州义县/阜新市/锦州黑山县", "reason": "三地并列"}
+{"fid": "f-002557", "pos": [36.709, 119.162], "by": "kimi-waypoints-v2", "place": "潍县", "reason": "山东省潍坊市潍城区"}
 {"fid": "f-000674", "pos": [34.5, 112.0], "by": "kimi-swarm-research", "place": "豫西", "admin": "河南省西部地区", "reason": "河南西部泛称"}
 {"fid": "f-000658", "pos": [34.4, 111.3], "by": "kimi-swarm-research", "place": "陕县东南、卢氏(河南)", "admin": "河南省三门峡市陕州区东南/卢氏县", "reason": "两地并列"}
 {"fid": "f-000617", "pos": [34.4, 110.3], "by": "kimi-swarm-research", "place": "潼关东南(陕西)", "admin": "陕西省渭南市潼关县东南", "reason": "潼关东南区域"}
@@ -519,7 +519,7 @@
 {"fid": "f-002133", "pos": [38.5, 115.5], "by": "kimi-swarm-research", "place": "河北", "admin": "河北省", "reason": "省名"}
 {"fid": "f-001235", "pos": [34.694, 116.595], "by": "kimi-swarm-r3", "place": "丰县", "admin": "江苏省徐州市丰县", "reason": ""}
 {"fid": "f-002165", "pos": [32.0, 119.0], "by": "kimi-swarm-research", "place": "华东地区", "admin": "山东/江苏/安徽/浙江/福建/上海", "reason": "华东军区辖区"}
-{"fid": "f-002929", "pos": [41.0, 119.0], "by": "kimi-swarm-research", "place": "热河", "admin": "河北省东北部/辽宁西南部/内蒙古东南部", "reason": "旧热河省，1955年撤销"}
+{"fid": "f-002929", "pos": [29.032, 111.699], "by": "kimi-waypoints-v2", "place": "常德", "reason": "湖南省常德市"}
 {"fid": "f-010673", "pos": [34.0, 115.0], "by": "kimi-swarm-r3", "place": "国民党军整编第25师在炮艇飞机支援下，由仙女庙、宜陵沿运河公路向邵伯、丁沟、乔墅一线华中野战军阵地猛", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002716", "pos": [39.8, 119.2], "by": "kimi-swarm-research", "place": "秦皇岛、唐山段北宁路", "admin": "河北省秦皇岛市至唐山市铁路沿线", "reason": "北宁铁路秦唐段"}
 {"fid": "f-010320", "pos": [34.3, 117.4], "by": "kimi-swarm-research", "place": "团山", "admin": "江苏省徐州市铜山区/邳州市交界处", "reason": "徐州东援碾庄途中山地"}
@@ -554,16 +554,16 @@
 {"fid": "f-002562", "pos": [35.0, 117.0], "by": "kimi-swarm-research", "place": "津浦路", "admin": "天津市至浦口铁路沿线", "reason": "天津至浦口铁路"}
 {"fid": "f-002534", "pos": [36.2, 117.1], "by": "kimi-swarm-research", "place": "泰安", "admin": "山东省泰安市", "reason": "今泰安市"}
 {"fid": "f-002537", "pos": [37.4, 114.5], "by": "kimi-swarm-research", "place": "临城", "admin": "河北省邢台市临城县", "reason": "今临城县"}
-{"fid": "f-002539", "pos": [41.2, 121.0], "by": "kimi-swarm-research", "place": "高桥(锦西锦州间)", "admin": "辽宁省葫芦岛市连山区高桥街道", "reason": "今连山区高桥街道"}
+{"fid": "f-002539", "pos": [37.766, 114.525], "by": "kimi-waypoints-v2", "place": "元氏", "reason": "河北省石家庄市元氏县"}
 {"fid": "f-000632", "pos": [35.1, 112.3], "by": "kimi-swarm-r3", "place": "垣曲/济源(黄河)", "admin": "山西省运城市垣曲县/河南省济源市", "reason": "黄河两岸，分属山西、河南"}
-{"fid": "f-000643", "pos": [34.2, 112.8], "by": "kimi-swarm-research", "place": "临汝", "admin": "河南省平顶山市汝州市", "reason": "今汝州市，旧称临汝县"}
-{"fid": "f-001404", "pos": [41.2, 121.2], "by": "kimi-swarm-research", "place": "锦州以北", "admin": "辽宁省锦州市北部", "reason": "锦州北部区域"}
+{"fid": "f-000643", "pos": [34.73, 112.13], "by": "kimi-waypoints-v2", "place": "新安(铁门)", "reason": "河南省洛阳市新安县铁门镇"}
+{"fid": "f-001404", "pos": [34.3, 117.95], "by": "kimi-waypoints-v2", "place": "运河镇", "reason": "江苏省徐州市邳州市运河街道"}
 {"fid": "f-001433", "pos": [34.3, 118.0], "by": "kimi-swarm-research", "place": "新安镇", "admin": "江苏省徐州市邳州市新安街道/新河镇", "reason": "黄百韬兵团西撤起点"}
 {"fid": "f-001335", "pos": [35.3, 118.1], "by": "kimi-swarm-research", "place": "芦山", "admin": "山东省临沂市蒙阴县孟良崮附近", "reason": "孟良崮战役战场山头"}
 {"fid": "f-002441", "pos": [34.7, 116.9], "by": "kimi-swarm-research", "place": "沛县", "admin": "江苏省徐州市沛县", "reason": "今沛县"}
 {"fid": "f-000859", "pos": [34.8, 117.6], "by": "kimi-swarm-research", "place": "圈沟镇", "admin": "山东省枣庄市台儿庄区/峄城区", "reason": "鲁南战役战场"}
 {"fid": "f-002625", "pos": [37.189, 112.176], "by": "kimi-swarm-r3", "place": "平遥县", "admin": "山西省晋中市平遥县", "reason": "[出现2次] 县，世界文化遗产"}
-{"fid": "f-001279", "pos": [34.3, 117.9], "by": "kimi-swarm-research", "place": "王家集", "admin": "江苏省徐州市邳州市碾庄镇北", "reason": "碾庄北侧村落"}
+{"fid": "f-001279", "pos": [34.567, 113.717], "by": "kimi-waypoints-v2", "place": "新郑", "reason": "河南省郑州市新郑市"}
 {"fid": "f-002928", "pos": [41.7, 122.1], "by": "kimi-swarm-research", "place": "黑山", "admin": "辽宁省锦州市黑山县", "reason": "今黑山县"}
 {"fid": "f-001135", "pos": [36.7, 117.0], "by": "kimi-swarm-research", "place": "济南", "admin": "山东省济南市", "reason": "今济南市"}
 {"fid": "f-001154", "pos": [37.871, 112.549], "by": "kimi-swarm-r3", "place": "河东(太原)", "admin": "山西省太原市迎泽区/小店区", "reason": "[出现2次] 太原城区汾河以东区域"}
@@ -577,7 +577,7 @@
 {"fid": "f-010559", "pos": [32.0, 118.8], "by": "kimi-swarm-research", "place": "南京", "admin": "江苏省南京市", "reason": "今南京市"}
 {"fid": "f-010698", "pos": [33.4, 116.9], "by": "kimi-swarm-r3", "place": "5军西援途中连续占领柘城、鹿邑，越过杞县至太康公路", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-010843", "pos": [33.6, 114.3], "by": "kimi-swarm-research", "place": "大小雷岗", "admin": "河南省周口市西华县/漯河市郾城区", "reason": "刘邓大军强渡汝河战场"}
-{"fid": "f-003068", "pos": [40.6, 120.7], "by": "kimi-swarm-research", "place": "兴城", "admin": "辽宁省葫芦岛市兴城市", "reason": "今兴城市"}
+{"fid": "f-003068", "pos": [29.999, 108.113], "by": "kimi-waypoints-v2", "place": "石柱", "reason": "重庆市石柱土家族自治县"}
 {"fid": "f-001784", "pos": [33.5, 115.5], "by": "kimi-swarm-research", "place": "豫皖苏边区", "admin": "河南/安徽/江苏三省交界地区", "reason": "解放区名称"}
 {"fid": "f-001463", "pos": [32.7, 112.1], "by": "kimi-swarm-research", "place": "邓州市", "admin": "河南省南阳市邓州市", "reason": "今邓州市"}
 {"fid": "f-001802", "pos": [33.9, 116.4], "by": "kimi-swarm-research", "place": "永城", "admin": "河南省商丘市永城市", "reason": "今永城市"}
@@ -588,7 +588,7 @@
 {"fid": "f-002274", "pos": [39.371, 117.01], "by": "kimi-swarm-r3", "place": "攻克武清县城，全歼守军2000余人，缴获军用物资300大车", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002275", "pos": [36.4, 112.5], "by": "kimi-swarm-r3", "place": "独立第10旅和第14军分区4个团及4个县大队13昼夜激战三河通县香河地区，共歼灭国民党军3000余人", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002276", "pos": [36.3, 112.9], "by": "kimi-swarm-research", "place": "屯留区", "admin": "山西省长治市屯留区", "reason": "今屯留区"}
-{"fid": "f-002526", "pos": [35.0, 117.0], "by": "kimi-swarm-research", "place": "津浦路", "admin": "天津市至浦口铁路沿线", "reason": "天津至浦口铁路"}
+{"fid": "f-002526", "pos": [36.838, 115.705], "by": "kimi-waypoints-v2", "place": "临清市", "reason": "山东省聊城市临清市"}
 {"fid": "f-002501", "pos": [37.4, 114.5], "by": "kimi-swarm-research", "place": "临城", "admin": "河北省邢台市临城县", "reason": "今临城县"}
 {"fid": "f-002503", "pos": [41.2, 121.0], "by": "kimi-swarm-research", "place": "高桥(锦西锦州间)", "admin": "辽宁省葫芦岛市连山区高桥街道", "reason": "今连山区高桥街道"}
 {"fid": "f-000611", "pos": [35.2, 112.5], "by": "kimi-swarm-research", "place": "垣曲/济源(黄河)", "admin": "山西省运城市垣曲县/河南省济源市", "reason": "黄河渡口区域"}
@@ -608,7 +608,7 @@
 {"fid": "f-003906", "pos": [33.0, 107.5], "by": "kimi-swarm-r3", "place": "陕南", "admin": "陕西省南部地区", "reason": "[出现2次] 区域性地名：汉中/安康/商洛地区"}
 {"fid": "f-002868", "pos": [42.17, 119.072], "by": "kimi-swarm-r3", "place": "第5纵队26日晨与新1军新30师遭遇，打乱其部队并阻住其向沈阳突围", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002874", "pos": [36.032, 112.299], "by": "kimi-swarm-r3", "place": "第5纵队进至蓟县及其东北", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-002773", "pos": [44.065, 125.649], "by": "kimi-swarm-r3", "place": "歼新1军50师1个团2600人", "admin": "", "reason": "前记录坐标（待核验）"}
+{"fid": "f-002773", "pos": [28.0, 110.0], "by": "kimi-waypoints-v2", "place": "湘西", "reason": "湖南省西部"}
 {"fid": "f-002776", "pos": [39.1, 117.2], "by": "kimi-swarm-r3", "place": "北宁线方向", "admin": "京山铁路沿线（北京-沈阳）", "reason": "[出现5次] 旧铁路名：北宁铁路，今京哈铁路南线"}
 {"fid": "f-003978", "pos": [32.167, 115.4], "by": "kimi-swarm-r3", "place": "固始/商城", "admin": "河南省信阳市固始县/商城县", "reason": "[出现2次] 组合地名：大别山区"}
 {"fid": "f-003980", "pos": [32.167, 115.683], "by": "kimi-swarm-r3", "place": "固始", "admin": "河南省信阳市固始县", "reason": ""}
@@ -618,7 +618,7 @@
 {"fid": "f-002904", "pos": [40.25, 118.35], "by": "kimi-swarm-r3", "place": "喜峰口", "admin": "河北省唐山市迁西县喜峰口", "reason": "[出现2次] 长城关口，喜峰口抗战发生地"}
 {"fid": "f-002636", "pos": [37.686, 111.318], "by": "kimi-swarm-r3", "place": "第四纵队并指挥太岳第二十四旅、第三五九旅、晋绥独立旅发起吕梁战役", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002638", "pos": [31.849, 117.226], "by": "kimi-swarm-r3", "place": "太岳军区第12旅及3个军分区部队共10个团在垣曲等地展开较大规模作战，解放垣曲一役歼灭国民党军第55", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-001336", "pos": [41.1, 121.2], "by": "kimi-swarm-r3", "place": "东突击集团8纵11时40分炮火准备,首次突击未成,19时15分二次突破成功", "admin": "", "reason": "前记录坐标（待核验）"}
+{"fid": "f-001336", "pos": [35.909, 117.768], "by": "kimi-waypoints-v2", "place": "新泰", "reason": "山东省泰安市新泰市"}
 {"fid": "f-001359", "pos": [37.9, 112.6], "by": "kimi-swarm-r3", "place": "第24旅附第22旅第64团进攻小窑头，27日全部占领1-6号阵地，28日又占8、13、14、15号阵", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-010548", "pos": [35.222, 109.517], "by": "kimi-swarm-r3", "place": "6月下旬，向黄龙山区北犯的胡宗南部进占白水", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002875", "pos": [39.858, 116.286], "by": "kimi-swarm-r3", "place": "丰台", "admin": "北京市丰台区", "reason": "[出现2次] 区，北京城西南，平汉铁路起点"}
@@ -632,7 +632,7 @@
 {"fid": "f-003926", "pos": [40.292, 97.045], "by": "kimi-swarm-r3", "place": "玉门", "admin": "甘肃省酒泉市玉门市", "reason": "[出现2次] 县级市，玉门油田所在地"}
 {"fid": "f-001362", "pos": [34.335, 117.958], "by": "kimi-swarm-r3", "place": "邳州", "admin": "江苏省徐州市邳州市", "reason": "[出现3次] 县级市，运河重镇"}
 {"fid": "f-001378", "pos": [33.1, 112.6], "by": "kimi-swarm-r3", "place": "南召/唐河", "admin": "河南省南阳市南召县/唐河县", "reason": "南召(33.490,112.429);唐河(32.681,112.808)"}
-{"fid": "f-001415", "pos": [34.0, 113.8], "by": "kimi-swarm-r3", "place": "由方城宝丰东进,破击平汉路许昌至驻马店段", "admin": "", "reason": "前记录坐标（待核验）"}
+{"fid": "f-001415", "pos": [40.841, 111.752], "by": "kimi-waypoints-v2", "place": "归绥", "reason": "内蒙古自治区呼和浩特市"}
 {"fid": "f-001328", "pos": [40.9, 119.7], "by": "kimi-swarm-r3", "place": "解放锦西外围据点，歼灭暂22师", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002702", "pos": [40.297, 118.451], "by": "kimi-swarm-r3", "place": "下旬由开原、昌图地区向指定地点开进", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-010734", "pos": [33.964, 118.27], "by": "kimi-swarm-r3", "place": "解放军将整69师师部及第41、60旅、预3旅分割包围于人和圩、苗庄、罗庄、晓店子等地", "admin": "", "reason": "前记录坐标（待核验）"}
@@ -640,10 +640,10 @@
 {"fid": "f-002912", "pos": [43.167, 124.365], "by": "kimi-swarm-r3", "place": "第7、第3纵队攻克城北三道林子、小红咀、179.1高地，控制瞰视全城制高点", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002919", "pos": [39.1, 117.2], "by": "kimi-swarm-r3", "place": "北宁线方向", "admin": "京山铁路沿线（北京-沈阳）", "reason": "[出现5次] 旧铁路名：北宁铁路，今京哈铁路南线"}
 {"fid": "f-002613", "pos": [37.0, 113.5], "by": "kimi-swarm-r3", "place": "太行", "admin": "山西/河北交界太行山区", "reason": "[出现3次] 山脉名称，晋冀豫三省交界"}
-{"fid": "f-001332", "pos": [40.5, 113.4], "by": "kimi-swarm-r3", "place": "红沙坝", "admin": "内蒙古自治区乌兰察布市丰镇市红沙坝镇", "reason": "今丰镇市红沙坝镇，位于丰镇市西北部"}
+{"fid": "f-001332", "pos": [35.802, 116.096], "by": "kimi-waypoints-v2", "place": "梁山", "reason": "山东省济宁市梁山县"}
 {"fid": "f-010787", "pos": [35.1, 118.3], "by": "kimi-swarm-r3", "place": "整编第83师由第1兵团司令汤恩伯指挥,集结于东海、新安镇、郯城、李家庄、临沂、阿湖地区,先配合第3兵", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-010577", "pos": [39.632, 118.171], "by": "kimi-swarm-r3", "place": "美国海军军舰将该18个师及东北保安司令长官部、8个交通警察总队约30万人运往各战略要地", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-010578", "pos": [42.28, 125.74], "by": "kimi-swarm-r3", "place": "柳河", "admin": "辽宁省/吉林省柳河地区", "reason": "[出现2次] 县/河流，梅河口附近"}
+{"fid": "f-010578", "pos": [34.48, 114.467], "by": "kimi-waypoints-v2", "place": "通许", "reason": "河南省开封市通许县"}
 {"fid": "f-002749", "pos": [44.031, 125.263], "by": "kimi-swarm-r3", "place": "1、6纵队及12纵队34、36师和5个独立师奔袭围歼出击之长春守军,占大房身机场", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002763", "pos": [40.297, 118.451], "by": "kimi-swarm-r3", "place": "中旬由九台地区出发开进", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-003414", "pos": [38.285, 109.729], "by": "kimi-swarm-r3", "place": "独1旅坑道爆破成功炸开城墙缺口但未能及时突入,第二次强攻榆林失败", "admin": "", "reason": "前记录坐标（待核验）"}
@@ -655,16 +655,16 @@
 {"fid": "f-010790", "pos": [35.568, 117.96], "by": "kimi-swarm-r3", "place": "孟良崮", "admin": "山东省临沂市蒙阴县垛庄镇", "reason": "孟良崮战役(1947年5月)，今蒙阴县垛庄镇泉桥村"}
 {"fid": "f-002824", "pos": [41.268, 125.349], "by": "kimi-swarm-r3", "place": "11师拔除国民党军重要据点碱厂，歼灭新6军207师1个加强营及保安团队1000余人", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002825", "pos": [39.649, 118.003], "by": "kimi-swarm-r3", "place": "攻克桓仁，歼敌一部", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-001342", "pos": [34.066, 117.967], "by": "kimi-swarm-r3", "place": "5日攻占王花园史河崔庄，7日在黄瓦房歼击孙兵团突围之第41军俘4500余人，8日突破刘集后又被敌反扑", "admin": "", "reason": "前记录坐标（待核验）"}
+{"fid": "f-001342", "pos": [31.725, 115.934], "by": "kimi-waypoints-v2", "place": "金寨", "reason": "安徽省六安市金寨县"}
 {"fid": "f-002602", "pos": [35.85, 114.15], "by": "kimi-swarm-r3", "place": "鹿楼／汤阴西", "admin": "河南省鹤壁市鹿楼乡/汤阴县西", "reason": "[出现2次] 组合地名：鹤壁市郊区及汤阴县西部"}
 {"fid": "f-002603", "pos": [34.94, 113.08], "by": "kimi-swarm-r3", "place": "温县", "admin": "河南省焦作市温县", "reason": "[出现2次] 县"}
-{"fid": "f-001420", "pos": [36.7, 117.0], "by": "kimi-swarm-r3", "place": "24日2时25分再次发起攻击，第9纵队第73团突击成功，登上内城制高点气象台，主力源源攻入内城", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-001393", "pos": [40.667, 122.235], "by": "kimi-swarm-r3", "place": "营口", "admin": "辽宁省营口市", "reason": "[出现5次] 地级市，辽河入海口港口"}
+{"fid": "f-001420", "pos": [34.14, 113.488], "by": "kimi-waypoints-v2", "place": "禹州", "reason": "河南省许昌市禹州市"}
+{"fid": "f-001393", "pos": [42.507, 123.408], "by": "kimi-waypoints-v2", "place": "梨树沟门", "reason": "辽宁省沈阳市法库县"}
 {"fid": "f-002272", "pos": [39.8, 118.5], "by": "kimi-swarm-r3", "place": "冀东", "admin": "河北省东部（唐山/秦皇岛）", "reason": "[出现2次] 区域性地名：河北省东部地区"}
 {"fid": "f-002637", "pos": [35.297, 111.67], "by": "kimi-swarm-r3", "place": "垣曲", "admin": "山西省运城市垣曲县", "reason": "[出现2次] 县"}
 {"fid": "f-003904", "pos": [38.285, 109.729], "by": "kimi-swarm-r3", "place": "主力东调三岔湾、归德堡、响水堡地区,准备再攻榆林城", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002774", "pos": [41.806, 123.432], "by": "kimi-swarm-r3", "place": "沈阳", "admin": "辽宁省沈阳市", "reason": "[出现4次] 省会城市，东北最大城市"}
-{"fid": "f-002482", "pos": [34.762, 117.591], "by": "kimi-swarm-r3", "place": "峄县(平山)", "admin": "山东省枣庄市峄城区", "reason": "[出现2次] 旧县名→1960年撤销峄县设枣庄市"}
+{"fid": "f-002482", "pos": [36.554, 116.752], "by": "kimi-waypoints-v2", "place": "长清区", "reason": "山东省济南市长清区"}
 {"fid": "f-002485", "pos": [36.813, 118.049], "by": "kimi-swarm-r3", "place": "鲁中军区部队向胶济线及张店莱芜公路广泛破袭，炸毁铁桥6座摧毁碉堡13座，歼国民党军近4000人", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-000640", "pos": [34.73, 112.13], "by": "kimi-swarm-r3", "place": "新安(铁门)", "admin": "河南省洛阳市新安县铁门镇", "reason": "[出现2次] 镇，陇海铁路铁门站"}
 {"fid": "f-010680", "pos": [31.231, 121.47], "by": "kimi-swarm-r3", "place": "整25师由烟台、整9师师部率9旅由城阳先后海运上海,转用中原战场", "admin": "", "reason": "前记录坐标（待核验）"}
@@ -708,7 +708,7 @@
 {"fid": "f-002836", "pos": [40.7, 122.2], "by": "kimi-swarm-r3", "place": "25日包围，26日营口解放", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002092", "pos": [36.933, 116.633], "by": "kimi-swarm-r3", "place": "禹城", "admin": "山东省德州市禹城市", "reason": ""}
 {"fid": "f-001394", "pos": [40.667, 122.235], "by": "kimi-swarm-r3", "place": "营口", "admin": "辽宁省营口市", "reason": "[出现5次] 地级市，辽河入海口港口"}
-{"fid": "f-001395", "pos": [37.018, 119.447], "by": "kimi-swarm-r3", "place": "第9纵队沿沭河东岸南下经新安镇以东,切断至高流公路的交通线", "admin": "", "reason": "前记录坐标（待核验）"}
+{"fid": "f-001395", "pos": [34.433, 112.783], "by": "kimi-waypoints-v2", "place": "偃师", "reason": "河南省洛阳市偃师区"}
 {"fid": "f-002778", "pos": [41.7, 122.1], "by": "kimi-swarm-r3", "place": "第2纵队进至黑山附近", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002779", "pos": [39.057, 117.724], "by": "kimi-swarm-r3", "place": "北塘", "admin": "天津市滨海新区北塘街道", "reason": "[出现3次] 街道，塘沽北侧沿海"}
 {"fid": "f-010710", "pos": [37.578, 121.482], "by": "kimi-swarm-r3", "place": "国民党广州行辕出动整64师3个旅、整63师152旅一部及8个保安总队'扫荡'东江北江，捕杀东纵复员人", "admin": "", "reason": "前记录坐标（待核验）"}
@@ -717,9 +717,9 @@
 {"fid": "f-002947", "pos": [39.89, 116.601], "by": "kimi-swarm-r3", "place": "中旬由北镇地区出发开进", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002839", "pos": [41.308, 120.875], "by": "kimi-swarm-r3", "place": "塔山", "admin": "辽宁省葫芦岛市连山区塔山乡", "reason": "[出现2次] 塔山阻击战战场（1948年），今塔山乡/塔山镇"}
 {"fid": "f-010526", "pos": [34.015, 106.77], "by": "kimi-swarm-r3", "place": "胡宗南在陕西安康至甘肃天水间地区构筑'秦岭防线'：38军防守观音堂、东河桥、黄牛铺一线；1军位于两当", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-010560", "pos": [30.055, 107.875], "by": "kimi-swarm-r3", "place": "蒋令胡宗南集团由秦岭大巴山南撤入川,并以第1、第3军车运重庆加强防御力量", "admin": "", "reason": "前记录坐标（待核验）"}
+{"fid": "f-010560", "pos": [31.23, 121.474], "by": "kimi-waypoints-v2", "place": "上海", "reason": "上海市"}
 {"fid": "f-001382", "pos": [36.681, 117.52], "by": "kimi-swarm-r3", "place": "王耀武派73、75师五个旅增援周村，九纵26师在明水、章丘一线予以坚决阻击，敌军被迫收兵回济南", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-002801", "pos": [35.991, 116.563], "by": "kimi-swarm-r3", "place": "第3纵队在小谢屯击溃新3军，使该军与兵团部失去联系", "admin": "", "reason": "前记录坐标（待核验）"}
+{"fid": "f-002801", "pos": [40.432, 116.843], "by": "kimi-waypoints-v2", "place": "密云", "reason": "北京市密云区"}
 {"fid": "f-002811", "pos": [39.832, 118.162], "by": "kimi-swarm-r3", "place": "丰润", "admin": "河北省唐山市丰润区", "reason": "[出现2次] 区"}
 {"fid": "f-002093", "pos": [40.363, 119.887], "by": "kimi-swarm-r3", "place": "一部攻击济南以东明水国民党军,激战3夜后占领该地", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002094", "pos": [37.434, 116.359], "by": "kimi-swarm-r3", "place": "德州", "admin": "山东省德州市", "reason": "[出现2次] 地级市"}
@@ -727,7 +727,7 @@
 {"fid": "f-002079", "pos": [31.724, 114.84], "by": "kimi-swarm-r3", "place": "第2纵队2个师从羊寨地区出发，15日拂晓对益林完成包围，开始攻击（战况延续至下一分册）", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002086", "pos": [34.369, 118.345], "by": "kimi-swarm-r3", "place": "新沂", "admin": "江苏省徐州市新沂市", "reason": "[出现2次] 县级市"}
 {"fid": "f-003921", "pos": [34.956, 109.586], "by": "kimi-swarm-r3", "place": "蒲城", "admin": "陕西省渭南市蒲城县", "reason": "[出现3次] 县"}
-{"fid": "f-002100", "pos": [40.005, 119.759], "by": "kimi-swarm-r3", "place": "山海关", "admin": "河北省秦皇岛市山海关区", "reason": "[出现2次] 区，长城起点，山海关战役发生地"}
+{"fid": "f-002100", "pos": [34.3, 117.7], "by": "kimi-waypoints-v2", "place": "碾庄圩", "reason": "江苏省徐州市邳州市碾庄镇"}
 {"fid": "f-004088", "pos": [33.706, 118.61], "by": "kimi-swarm-r3", "place": "配合宛西战役收复荥阳、密县，歼灭国民党整编第47军第127旅大部", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-004090", "pos": [34.719, 113.976], "by": "kimi-swarm-r3", "place": "中牟", "admin": "河南省郑州市中牟县", "reason": "[出现2次] 县"}
 {"fid": "f-010794", "pos": [35.712, 116.491], "by": "kimi-swarm-r3", "place": "整编第85师由第2兵团司令王敬久指挥,集结于汶上、宁阳地区,在第2绥区策应下拟打通津浦路济南兖州段后", "admin": "", "reason": "前记录坐标（待核验）"}
@@ -780,17 +780,17 @@
 {"fid": "f-003920", "pos": [35.2, 109.9], "by": "kimi-swarm-r3", "place": "西北野战军放弃澄城、合阳向北转移", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-010642", "pos": [34.521, 117.525], "by": "kimi-swarm-r3", "place": "11师先头部队进至曹县以南的大义集、土山集地区，胡琏主力驻大义集，覃道善旅驻土山集。", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-010643", "pos": [32.605, 114.386], "by": "kimi-swarm-r3", "place": "胡琏率整11师轻装北援，已到正阳西北宋店与刘邓部队交火", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-001198", "pos": [36.9, 120.7], "by": "kimi-swarm-r3", "place": "二纵在水沟头阻击国民党64师198旅(含坦克)增援莱阳，完成阻击任务后主动撤出", "admin": "", "reason": "前记录坐标（待核验）"}
+{"fid": "f-001198", "pos": [35.104, 118.357], "by": "kimi-waypoints-v2", "place": "临沂", "reason": "山东省临沂市"}
 {"fid": "f-001199", "pos": [33.76, 119.797], "by": "kimi-swarm-r3", "place": "第2纵队由诸城以东地区南下，越过陇海路，3月14日到达阜宁以西之羊寨地区", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002927", "pos": [41.533, 121.239], "by": "kimi-swarm-r3", "place": "义县", "admin": "辽宁省锦州市义县", "reason": "[出现3次] 县，辽沈战役义县战斗发生地"}
 {"fid": "f-001044", "pos": [32.5, 120.0], "by": "kimi-swarm-r3", "place": "华中野战军第7、第10纵队留置苏中地区", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-002705", "pos": [41.7, 122.1], "by": "kimi-swarm-r3", "place": "东北野战军拟争取在黑山之第10纵队尽可能先行出动入关", "admin": "", "reason": "前记录坐标（待核验）"}
+{"fid": "f-002705", "pos": [35.8, 112.5], "by": "kimi-waypoints-v2", "place": "垣曲／辉县／翼城／灵石", "reason": "山西省运城市垣曲县/河南省新乡市辉县市/山西省临汾市翼城县/晋中市灵石县"}
 {"fid": "f-001138", "pos": [33.4, 116.9], "by": "kimi-swarm-r3", "place": "总攻黄维兵团命令组成西集团，陈锡联统一指挥，歼灭三官庙马围子玉王庙许庄之敌", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002585", "pos": [35.171, 113.064], "by": "kimi-swarm-r3", "place": "博爱县", "admin": "河南省焦作市博爱县", "reason": "[出现2次] 县"}
 {"fid": "f-001078", "pos": [32.588, 120.482], "by": "kimi-swarm-r3", "place": "华东局令11、12纵对通榆线中段发起攻击，11纵攻克白驹、田舍两据点，切断国民党军交通线", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-001049", "pos": [34.9, 115.9], "by": "kimi-swarm-r3", "place": "宋时轮指挥十纵在成武、定陶地区牵制国民党5军、75师，掩护主力南下。", "admin": "", "reason": "前记录坐标（待核验）"}
+{"fid": "f-001049", "pos": [34.0, 113.5], "by": "kimi-waypoints-v2", "place": "平汉路以西", "reason": "京广铁路北段以西区域"}
 {"fid": "f-002703", "pos": [41.694, 122.121], "by": "kimi-swarm-r3", "place": "黑山", "admin": "辽宁省锦州市黑山县", "reason": "[出现2次] 县，黑山阻击战战场（1948年）"}
-{"fid": "f-010524", "pos": [34.797, 109.941], "by": "kimi-swarm-r3", "place": "大荔", "admin": "陕西省渭南市大荔县", "reason": "[出现2次] 县"}
+{"fid": "f-010524", "pos": [34.035, 113.826], "by": "kimi-waypoints-v2", "place": "许昌", "reason": "河南省许昌市"}
 {"fid": "f-001330", "pos": [34.797, 114.307], "by": "kimi-swarm-r3", "place": "开封(新南门)", "admin": "河南省开封市南部", "reason": "[出现2次] 开封城南门附近"}
 {"fid": "f-001375", "pos": [36.365, 119.801], "by": "kimi-swarm-r3", "place": "九纵在丈岭、尹家屯与国民党9师遭遇激战，未能全歼，我军伤亡1600余人", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-004056", "pos": [34.747, 113.625], "by": "kimi-swarm-r3", "place": "郑州", "admin": "河南省郑州市", "reason": ""}
@@ -852,7 +852,7 @@
 {"fid": "f-002937", "pos": [39.084, 117.201], "by": "kimi-swarm-r3", "place": "天津", "admin": "天津市", "reason": "[出现11次] 直辖市，华北重要港口"}
 {"fid": "f-001218", "pos": [30.7, 117.22], "by": "kimi-swarm-r3", "place": "枞阳", "admin": "安徽省铜陵市枞阳县", "reason": "[出现2次] 县"}
 {"fid": "f-002792", "pos": [42.124, 125.848], "by": "kimi-swarm-r3", "place": "3纵及4纵10师诱敌至红石镇设伏，全歼国民党军第13军89师及第54师162团共8400余人", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-002793", "pos": [44.299, 124.044], "by": "kimi-swarm-r3", "place": "南满第3纵队8、9师对沈吉铁路上的草市、山城镇国民党军发起攻击", "admin": "", "reason": "前记录坐标（待核验）"}
+{"fid": "f-002793", "pos": [29.458, 109.443], "by": "kimi-waypoints-v2", "place": "龙山", "reason": "湖南省湘西土家族苗族自治州龙山县"}
 {"fid": "f-010376", "pos": [34.3, 117.2], "by": "kimi-swarm-r3", "place": "国民党徐州守军约30万人沿徐永公路开始向西南撤退，邱清泉、孙元良兵团在前，李弥兵团殿后掩护。", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002931", "pos": [35.017, 116.983], "by": "kimi-swarm-r3", "place": "姜屯", "admin": "山东省枣庄市滕州市姜屯镇", "reason": "今滕州市姜屯镇"}
 {"fid": "f-010370", "pos": [35.712, 116.491], "by": "kimi-swarm-r3", "place": "第2兵团王敬久辖第5军及整编72、75、85师集结汶上、宁阳,拟打通津浦路后攻莱芜、新泰", "admin": "", "reason": "前记录坐标（待核验）"}
@@ -876,10 +876,10 @@
 {"fid": "f-002262", "pos": [36.313, 120.112], "by": "kimi-swarm-r3", "place": "胶东军区增建2个旅，鲁中军区渤海军区各增建1个师，拟逐渐改建为野战纵队", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002263", "pos": [36.65, 118.05], "by": "kimi-swarm-r3", "place": "胶济线", "admin": "山东省（济南-青岛铁路）", "reason": "铁路线，西起济南，东至青岛，横贯山东半岛"}
 {"fid": "f-001270", "pos": [35.507, 114.444], "by": "kimi-swarm-r3", "place": "六纵16、17、18师联合攻克王庄,残敌向北突围", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-002923", "pos": [42.507, 123.408], "by": "kimi-swarm-r3", "place": "梨树沟门", "admin": "辽宁省沈阳市法库县", "reason": "法库县附近地名"}
+{"fid": "f-002923", "pos": [41.533, 121.239], "by": "kimi-waypoints-v2", "place": "义县", "reason": "辽宁省锦州市义县"}
 {"fid": "f-003984", "pos": [32.343, 114.74], "by": "kimi-swarm-r3", "place": "河南息县", "admin": "河南省信阳市息县", "reason": "[出现2次] 县"}
 {"fid": "f-010634", "pos": [35.389, 116.057], "by": "kimi-swarm-r3", "place": "第5军南撤柳林集以南，整11师退缩沙窝地区，晋冀鲁豫野战军遂结束巨野战役", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-010635", "pos": [33.964, 118.27], "by": "kimi-swarm-r3", "place": "整11师由宿迁向东进攻解放军来龙庵小牌坊阵地", "admin": "", "reason": "前记录坐标（待核验）"}
+{"fid": "f-010635", "pos": [32.01, 114.919], "by": "kimi-waypoints-v2", "place": "光山", "reason": "河南省信阳市光山县"}
 {"fid": "f-002089", "pos": [34.1, 117.5], "by": "kimi-swarm-r3", "place": "16日夜粟裕令苏北兵团撤向房村、双沟，放弃切断行动", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002090", "pos": [33.318, 117.316], "by": "kimi-swarm-r3", "place": "固镇", "admin": "安徽省蚌埠市固镇县", "reason": "[出现2次] 县，淮海战役固镇战斗"}
 {"fid": "f-002590", "pos": [37.612, 113.707], "by": "kimi-swarm-r3", "place": "昔阳县", "admin": "山西省晋中市昔阳县", "reason": "[出现2次] 县，大寨所在地"}
@@ -900,8 +900,8 @@
 {"fid": "f-010310", "pos": [32.805, 114.01], "by": "kimi-swarm-r3", "place": "蒋介石令黄维兵团集结确山地区，11月6日由确山东援徐州", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-010312", "pos": [33.258, 116.566], "by": "kimi-swarm-r3", "place": "由驻马店、确山出发，经正阳、新蔡、阜阳、蒙城、宿县向徐州东进", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-001281", "pos": [36.5, 118.5], "by": "kimi-swarm-r3", "place": "六纵渡弥河增援临朐，河水暴涨冒险徒涉，人员装备损失甚多，28日夜方到达临朐城外。", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-001283", "pos": [35.802, 116.096], "by": "kimi-swarm-r3", "place": "梁山", "admin": "山东省济宁市梁山县", "reason": "[出现2次] 县"}
-{"fid": "f-001201", "pos": [33.929, 116.45], "by": "kimi-swarm-r3", "place": "永城", "admin": "河南省商丘市永城市", "reason": "今河南省永城市(2014年县级市)"}
+{"fid": "f-001283", "pos": [35.567, 114.517], "by": "kimi-waypoints-v2", "place": "李石林", "reason": "河南省安阳市滑县"}
+{"fid": "f-001201", "pos": [29.8, 121.5], "by": "kimi-waypoints-v2", "place": "浙东", "reason": "浙江省东部地区"}
 {"fid": "f-001192", "pos": [30.945, 117.812], "by": "kimi-swarm-r3", "place": "铜陵", "admin": "安徽省铜陵市", "reason": "[出现2次] 地级市"}
 {"fid": "f-002457", "pos": [36.838, 115.705], "by": "kimi-swarm-r3", "place": "临清市", "admin": "山东省聊城市临清市", "reason": "[出现2次] 县级市"}
 {"fid": "f-010305", "pos": [33.004, 112.528], "by": "kimi-swarm-r3", "place": "南阳市东", "admin": "河南省南阳市东部区域", "reason": "[出现2次] 南阳市区以东"}
@@ -929,14 +929,14 @@
 {"fid": "f-002642", "pos": [35.147, 110.747], "by": "kimi-swarm-r3", "place": "嵋阳镇（山西）", "admin": "山西省运城市临猗县嵋阳镇", "reason": "[出现2次] 镇"}
 {"fid": "f-002655", "pos": [37.0, 112.0], "by": "kimi-swarm-r3", "place": "晋冀鲁豫军区以太岳纵队及太岳军区部队共15个团3万余人，由陈赓、谢富治、王新亭、王鹤峰统一指挥，发起", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002935", "pos": [41.6, 122.1], "by": "kimi-swarm-r3", "place": "第8纵队沿北宁路向大虎山前进，参与合围廖兵团", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-001214", "pos": [36.7, 117.0], "by": "kimi-swarm-r3", "place": "21日8师占领国民党山东省党部并围青年教导总队，师长王吉文中弹牺牲", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-002807", "pos": [43.167, 124.365], "by": "kimi-swarm-r3", "place": "第3纵队进至四平东北", "admin": "", "reason": "前记录坐标（待核验）"}
+{"fid": "f-001214", "pos": [29.65, 121.41], "by": "kimi-waypoints-v2", "place": "奉化", "reason": "浙江省宁波市奉化区"}
+{"fid": "f-002807", "pos": [26.68, 111.78], "by": "kimi-waypoints-v2", "place": "文明铺", "reason": "湖南省永州市祁阳市文明铺镇"}
 {"fid": "f-001182", "pos": [34.37, 118.349], "by": "kimi-swarm-r3", "place": "11日晚继续攻歼窑湾之敌", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-001165", "pos": [35.567, 114.517], "by": "kimi-swarm-r3", "place": "李石林", "admin": "河南省安阳市滑县", "reason": "滑县附近村庄⚠️"}
 {"fid": "f-010636", "pos": [35.553, 116.784], "by": "kimi-swarm-r3", "place": "兖州", "admin": "山东省济宁市兖州区", "reason": "[出现3次] 区，津浦铁路重镇"}
 {"fid": "f-003972", "pos": [32.404, 114.865], "by": "kimi-swarm-r3", "place": "11月6日第2纵队前锋攻占息县,击溃当地国军守备力量", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002596", "pos": [36.535, 113.045], "by": "kimi-swarm-r3", "place": "太行军区部队和第17师解放上党战役首个目标——长治北面的襄垣县城", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-001191", "pos": [32.137, 117.417], "by": "kimi-swarm-r3", "place": "16团、17团分攻王塘、李村,16日凌晨全歼王塘守敌一个营", "admin": "", "reason": "前记录坐标（待核验）"}
+{"fid": "f-001191", "pos": [30.945, 117.812], "by": "kimi-waypoints-v2", "place": "铜陵", "reason": "安徽省铜陵市"}
 {"fid": "f-010797", "pos": [32.009, 112.122], "by": "kimi-swarm-r3", "place": "襄阳", "admin": "湖北省襄阳市", "reason": "[出现3次] 地级市，襄樊战役发生地"}
 {"fid": "f-010756", "pos": [32.625, 116.999], "by": "kimi-swarm-r3", "place": "淮南", "admin": "安徽省淮南市/淮河以南地区", "reason": "区域性地名:淮河以南，合肥以北地区"}
 {"fid": "f-002422", "pos": [34.914, 113.524], "by": "kimi-swarm-r3", "place": "军区独立旅和第3军分区第8团打掉终兴集、张庄两据点，曹楼据点之敌闻风逃窜", "admin": "", "reason": "前记录坐标（待核验）"}
@@ -945,7 +945,7 @@
 {"fid": "f-004081", "pos": [32.5, 117.0], "by": "kimi-swarm-r3", "place": "淮河", "admin": "河南省/安徽省交界淮河流域", "reason": "[出现2次] 自然地理：中国南北分界线"}
 {"fid": "f-002407", "pos": [35.074, 116.314], "by": "kimi-swarm-r3", "place": "解放金乡县城", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-001204", "pos": [33.16, 113.898], "by": "kimi-swarm-r3", "place": "对退守金刚寺的整3师第20旅发起攻击,26日拂晓将其歼灭", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-001205", "pos": [34.68, 112.5], "by": "kimi-swarm-r3", "place": "洛阳(东关)", "admin": "河南省洛阳市瀍河回族区", "reason": "[出现2次] 洛阳老城东部"}
+{"fid": "f-001205", "pos": [33.759, 119.802], "by": "kimi-waypoints-v2", "place": "阜宁", "reason": "江苏省盐城市阜宁县"}
 {"fid": "f-001028", "pos": [34.81, 117.323], "by": "kimi-swarm-r3", "place": "枣庄", "admin": "山东省枣庄市", "reason": "今山东省枣庄市"}
 {"fid": "f-002911", "pos": [42.33, 122.015], "by": "kimi-swarm-r3", "place": "7纵攻克阜新,歼灭暂编51师师部及1个团", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002918", "pos": [43.17, 124.371], "by": "kimi-swarm-r3", "place": "四平", "admin": "吉林省四平市", "reason": "[出现3次] 地级市，四战四平"}
@@ -953,7 +953,7 @@
 {"fid": "f-003425", "pos": [34.444, 107.622], "by": "kimi-swarm-r3", "place": "岐山/蔡家坡/虢镇", "admin": "陕西省宝鸡市岐山县/陈仓区", "reason": "[出现2次] 组合地名：西府战役战场"}
 {"fid": "f-006750", "pos": [40.8, 114.9], "by": "kimi-swarm-r3", "place": "至10日第35军退回新保安，第104军撤回怀来，华北第2兵团完成对新保安第35军的包围", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-006756", "pos": [39.757, 117.006], "by": "kimi-swarm-r3", "place": "香河", "admin": "河北省廊坊市香河县", "reason": "[出现2次] 县"}
-{"fid": "f-002782", "pos": [41.3, 123.8], "by": "kimi-swarm-r3", "place": "再犯本溪之国民党军14、25师被击溃,4纵10旅协同3纵8旅在姚千户屯击退敌增援", "admin": "", "reason": "前记录坐标（待核验）"}
+{"fid": "f-002782", "pos": [34.747, 113.625], "by": "kimi-waypoints-v2", "place": "郑州", "reason": "河南省郑州市"}
 {"fid": "f-002783", "pos": [42.972, 126.746], "by": "kimi-swarm-r3", "place": "桦甸", "admin": "吉林省吉林市桦甸市", "reason": "[出现2次] 县级市"}
 {"fid": "f-001223", "pos": [35.1, 118.3], "by": "kimi-swarm-r3", "place": "第3纵队与讨郝北返之第2纵队等共18个团伪装主力，在临沂以南机动防御迟滞南线国民党军", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-002469", "pos": [39.3, 116.5], "by": "kimi-swarm-r3", "place": "独立第7旅及第10军分区部队攻克永清县城，全歼河北省保安第3总队主力1000余人", "admin": "", "reason": "前记录坐标（待核验）"}
@@ -963,15 +963,15 @@
 {"fid": "f-000647", "pos": [33.582, 114.016], "by": "kimi-swarm-r3", "place": "漯河", "admin": "河南省漯河市", "reason": "[出现2次] 地级市"}
 {"fid": "f-010646", "pos": [34.107, 114.808], "by": "kimi-swarm-r3", "place": "胡琏率第18军北上太康增援区寿年，被中原野战军一、二、三纵队牵制未能前进", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-010647", "pos": [33.5, 116.7], "by": "kimi-swarm-r3", "place": "南坪集", "admin": "安徽省淮北市濉溪县南坪镇", "reason": "今濉溪县南坪镇，淮海战役南坪集战斗"}
-{"fid": "f-001314", "pos": [36.979, 120.707], "by": "kimi-swarm-r3", "place": "许世友命七纵插向敌军后方，25日占领姜家集", "admin": "", "reason": "前记录坐标（待核验）"}
-{"fid": "f-001315", "pos": [37.174, 118.401], "by": "kimi-swarm-r3", "place": "广饶", "admin": "山东省东营市广饶县", "reason": "[出现2次] 县"}
+{"fid": "f-001314", "pos": [32.918, 117.389], "by": "kimi-waypoints-v2", "place": "蚌埠", "reason": "安徽省蚌埠市"}
+{"fid": "f-001315", "pos": [32.918, 117.389], "by": "kimi-waypoints-v2", "place": "蚌埠", "reason": "安徽省蚌埠市"}
 {"fid": "f-000980", "pos": [40.691, 117.135], "by": "kimi-swarm-r3", "place": "出击平古线古北口至怀柔段，19日攻占小营、石匣，20至22日进攻古北口，未克但迫敌西调", "admin": "", "reason": "前记录坐标（待核验）"}
 {"fid": "f-001429", "pos": [34.773, 117.59], "by": "kimi-swarm-r3", "place": "峄县", "admin": "山东省枣庄市峄城区", "reason": "旧县名，今为枣庄市峄城区"}
 {"fid": "f-001436", "pos": [34.35, 118.75], "by": "kimi-swarm-r3", "place": "白塔埠(东海)", "admin": "江苏省连云港市东海县白塔埠镇", "reason": "镇"}
 {"fid": "f-001891", "pos": [35.909, 117.768], "by": "kimi-swarm-r3", "place": "新泰", "admin": "山东省泰安市新泰市", "reason": "[出现2次] 县级市"}
 {"fid": "f-001455", "pos": [36.512, 118.543], "by": "kimi-swarm-r3", "place": "临朐", "admin": "山东省潍坊市临朐县", "reason": "县"}
 {"fid": "f-001907", "pos": [35.997, 119.397], "by": "kimi-swarm-r3", "place": "诸城", "admin": "山东省潍坊市诸城市", "reason": "[出现2次] 县级市"}
-{"fid": "f-001459", "pos": [36.858, 119.398], "by": "kimi-swarm-r3", "place": "昌邑", "admin": "山东省潍坊市昌邑市", "reason": "县级市"}
+{"fid": "f-001459", "pos": [40.667, 122.235], "by": "kimi-waypoints-v2", "place": "营口", "reason": "辽宁省营口市"}
 {"fid": "f-001466", "pos": [34.035, 113.826], "by": "kimi-swarm-r3", "place": "许昌", "admin": "河南省许昌市", "reason": "[出现3次] 地级市"}
 {"fid": "f-001986", "pos": [34.224, 117.071], "by": "kimi-swarm-r3", "place": "徐州-萧县", "admin": "江苏省徐州市/安徽省萧县", "reason": "[出现2次] 组合地名：淮海战役战场"}
 {"fid": "f-004333", "pos": [34.8, 117.2], "by": "kimi-swarm-r3", "place": "陇海路以北", "admin": "陇海铁路线以北区域", "reason": "[出现2次] 陇海铁路以北，山东/江苏/河南交界地区"}
@@ -983,7 +983,7 @@
 {"fid": "f-004125", "pos": [30.454, 116.308], "by": "kimi-swarm-r3", "place": "太湖", "admin": "安徽省安庆市太湖县", "reason": "县"}
 {"fid": "f-004128", "pos": [34.5, 115.5], "by": "kimi-swarm-r3", "place": "马刘营", "admin": "河南省或山东省某地", "reason": "⚠️存疑：无法确定具体位置，可能与豫东战役相关"}
 {"fid": "f-004398", "pos": [34.415, 115.656], "by": "kimi-swarm-r3", "place": "商丘", "admin": "河南省商丘市", "reason": "[出现2次] 地级市"}
-{"fid": "f-004417", "pos": [32.061, 118.763], "by": "kimi-swarm-r3", "place": "南京", "admin": "江苏省南京市", "reason": "[出现4次] 省会城市，国民政府首都"}
+{"fid": "f-004417", "pos": [34.747, 113.625], "by": "kimi-waypoints-v2", "place": "郑州", "reason": "河南省郑州市"}
 {"fid": "f-004419", "pos": [32.061, 118.763], "by": "kimi-swarm-r3", "place": "南京", "admin": "江苏省南京市", "reason": "[出现4次] 省会城市，国民政府首都"}
 {"fid": "f-004162", "pos": [29.7, 118.333], "by": "kimi-swarm-r3", "place": "屯溪", "admin": "安徽省黄山市屯溪区", "reason": ""}
 {"fid": "f-004420", "pos": [27.386, 118.078], "by": "kimi-swarm-r3", "place": "南平", "admin": "福建省南平市", "reason": ""}
@@ -1002,19 +1002,19 @@
 {"fid": "f-002527", "pos": [34.5, 117.0], "by": "kimi-swarm-r3", "place": "津浦路", "admin": "天津市至浦口铁路沿线", "reason": "铁路线，今京沪铁路"}
 {"fid": "f-002544", "pos": [40.667, 122.235], "by": "kimi-swarm-r3", "place": "营口", "admin": "辽宁省营口市", "reason": "[出现5次] 地级市，辽河入海口港口"}
 {"fid": "f-002502", "pos": [34.8, 117.2], "by": "kimi-swarm-r3", "place": "临城", "admin": "山东省枣庄市薛城区", "reason": "旧县名，今属枣庄市薛城区"}
-{"fid": "f-002866", "pos": [39.858, 116.286], "by": "kimi-swarm-r3", "place": "丰台", "admin": "北京市丰台区", "reason": "[出现2次] 区，北京城西南，平汉铁路起点"}
+{"fid": "f-002866", "pos": [39.084, 117.201], "by": "kimi-waypoints-v2", "place": "天津", "reason": "天津市"}
 {"fid": "f-001062", "pos": [41.998, 122.859], "by": "kimi-swarm-r3", "place": "新民", "admin": "辽宁省沈阳市新民市", "reason": "县级市"}
 {"fid": "f-001042", "pos": [34.261, 117.185], "by": "kimi-swarm-r3", "place": "徐州", "admin": "江苏省徐州市", "reason": "[出现3次] 地级市，淮海战役中心战场"}
 {"fid": "f-001029", "pos": [34.3, 117.2], "by": "kimi-swarm-r3", "place": "寺山口", "admin": "江苏省徐州市铜山区/鼓楼区寺山口", "reason": "淮海战役徐东阻击战战场，今徐州市东郊安然村附近"}
-{"fid": "f-001392", "pos": [41.196, 121.227], "by": "kimi-swarm-r3", "place": "锦州以北", "admin": "辽宁省锦州市北部区域", "reason": "[出现2次] 锦州北部，辽沈战役作战区域"}
-{"fid": "f-001421", "pos": [34.38, 118.35], "by": "kimi-swarm-r3", "place": "新安镇", "admin": "江苏省徐州市新沂市新安街道", "reason": "淮海战役黄百韬兵团驻地，今新沂市城区"}
+{"fid": "f-001392", "pos": [35.1, 115.7], "by": "kimi-waypoints-v2", "place": "沙土集(曹县)", "reason": "山东省菏泽市曹县沙土集镇"}
+{"fid": "f-001421", "pos": [34.797, 114.307], "by": "kimi-waypoints-v2", "place": "开封", "reason": "河南省开封市"}
 {"fid": "f-000678", "pos": [34.721, 111.104], "by": "kimi-swarm-r3", "place": "陕县", "admin": "河南省三门峡市陕州区", "reason": "[出现2次] 旧县名→2016年陕县改陕州区"}
 {"fid": "f-001352", "pos": [33.732, 114.886], "by": "kimi-swarm-r3", "place": "淮阳", "admin": "河南省周口市淮阳区", "reason": "今为周口市淮阳区"}
 {"fid": "f-001354", "pos": [34.14, 113.488], "by": "kimi-swarm-r3", "place": "禹州", "admin": "河南省许昌市禹州市", "reason": "县级市"}
 {"fid": "f-002235", "pos": [40.676, 117.124], "by": "kimi-swarm-r3", "place": "古北口", "admin": "北京市密云区古北口镇", "reason": "[出现3次] 长城关口，古北口抗战发生地"}
 {"fid": "f-002236", "pos": [40.077, 113.3], "by": "kimi-swarm-r3", "place": "平绥路", "admin": "北京市至内蒙古包头市", "reason": "[出现2次] 旧铁路：北平-绥远铁路，今京包铁路"}
 {"fid": "f-000853", "pos": [34.563, 117.734], "by": "kimi-swarm-r3", "place": "台儿庄", "admin": "山东省枣庄市台儿庄区", "reason": "[出现3次] 1938年台儿庄大捷地，今枣庄市辖区"}
-{"fid": "f-002794", "pos": [42.65, 125.45], "by": "kimi-swarm-r3", "place": "山城镇", "admin": "吉林省通化市梅河口市山城镇", "reason": "镇"}
+{"fid": "f-002794", "pos": [29.583, 106.833], "by": "kimi-waypoints-v2", "place": "木洞", "reason": "重庆市巴南区木洞镇"}
 {"fid": "f-002589", "pos": [37.665, 114.386], "by": "kimi-swarm-r3", "place": "赞皇县", "admin": "河北省石家庄市赞皇县", "reason": "县"}
 {"fid": "f-002660", "pos": [35.356, 111.224], "by": "kimi-swarm-r3", "place": "闻喜", "admin": "山西省运城市闻喜县", "reason": "县"}
 {"fid": "f-001269", "pos": [36.3, 117.5], "by": "kimi-swarm-r3", "place": "王家集", "admin": "山东省济南市莱芜区或周边", "reason": "⚠️存疑：莱芜战役相关小地名，今属地不详"}
@@ -1037,7 +1037,7 @@
 {"fid": "f-010789", "pos": [34.5, 117.5], "by": "kimi-swarm-r3", "place": "野猪旺", "admin": "山东省或江苏省某地", "reason": "⚠️存疑：无法确定具体位置，可能与淮海战役相关"}
 {"fid": "f-010512", "pos": [32.061, 118.763], "by": "kimi-swarm-r3", "place": "南京", "admin": "江苏省南京市", "reason": "[出现4次] 省会城市，国民政府首都"}
 {"fid": "f-010514", "pos": [26.1, 119.3], "by": "kimi-swarm-r3", "place": "福建", "admin": "福建省", "reason": "省份，中心福州"}
-{"fid": "f-002687", "pos": [32.057, 110.742], "by": "kimi-swarm-r3", "place": "房县", "admin": "湖北省十堰市房县", "reason": "县"}
+{"fid": "f-002687", "pos": [37.698, 112.708], "by": "kimi-waypoints-v2", "place": "榆次", "reason": "山西省晋中市榆次区"}
 {"fid": "f-002689", "pos": [40.292, 97.046], "by": "kimi-swarm-r3", "place": "甘肃省玉门", "admin": "甘肃省酒泉市玉门市", "reason": "县级市"}
 {"fid": "f-010793", "pos": [32.6, 114.4], "by": "kimi-swarm-r3", "place": "大小雷岗", "admin": "河南省驻马店市正阳县油坊店乡雷岗村", "reason": "刘邓大军强渡汝河战场，有雷岗血战遗址纪念馆"}
 {"fid": "f-003032", "pos": [40.614, 120.717], "by": "kimi-swarm-r3", "place": "兴城", "admin": "辽宁省葫芦岛市兴城市", "reason": "[出现2次] 县级市"}
@@ -1051,10 +1051,354 @@
 {"fid": "f-002954", "pos": [39.117, 116.391], "by": "kimi-swarm-r3", "place": "霸州", "admin": "河北省廊坊市霸州市", "reason": "县级市"}
 {"fid": "f-002917", "pos": [39.084, 117.201], "by": "kimi-swarm-r3", "place": "天津", "admin": "天津市", "reason": "[出现11次] 直辖市，华北重要港口"}
 {"fid": "f-002914", "pos": [39.084, 117.201], "by": "kimi-swarm-r3", "place": "天津", "admin": "天津市", "reason": "[出现11次] 直辖市，华北重要港口"}
-{"fid": "f-002922", "pos": [39.084, 117.201], "by": "kimi-swarm-r3", "place": "天津", "admin": "天津市", "reason": "[出现11次] 直辖市，华北重要港口"}
+{"fid": "f-002922", "pos": [39.1, 117.2], "by": "kimi-waypoints-v2", "place": "北宁线方向", "reason": "京山铁路沿线（北京-沈阳）"}
 {"fid": "f-002731", "pos": [38.994, 117.648], "by": "kimi-swarm-r3", "place": "塘沽", "admin": "天津市滨海新区", "reason": "今为天津市滨海新区"}
 {"fid": "f-002741", "pos": [39.084, 117.201], "by": "kimi-swarm-r3", "place": "天津", "admin": "天津市", "reason": "[出现11次] 直辖市，华北重要港口"}
 {"fid": "f-002752", "pos": [39.084, 117.201], "by": "kimi-swarm-r3", "place": "天津", "admin": "天津市", "reason": "[出现11次] 直辖市，华北重要港口"}
-{"fid": "f-002768", "pos": [39.321, 116.499], "by": "kimi-swarm-r3", "place": "永清", "admin": "河北省廊坊市永清县", "reason": "县"}
-{"fid": "f-002812", "pos": [39.904, 116.407], "by": "kimi-swarm-r3", "place": "北平", "admin": "北京市", "reason": "[出现3次] 旧称→1949年9月改称北京"}
-{"fid": "f-002813", "pos": [39.75, 116.55], "by": "kimi-swarm-r3", "place": "马驹桥", "admin": "北京市通州区马驹桥镇", "reason": "镇"}
+{"fid": "f-002768", "pos": [29.117, 110.479], "by": "kimi-waypoints-v2", "place": "大庸", "reason": "湖南省张家界市"}
+{"fid": "f-002812", "pos": [31.054, 117.002], "by": "kimi-waypoints-v2", "place": "桐城", "reason": "安徽省安庆市桐城市"}
+{"fid": "f-002813", "pos": [39.712, 119.164], "by": "kimi-waypoints-v2", "place": "昌黎", "reason": "河北省秦皇岛市昌黎县"}
+{"fid": "f-002802", "pos": [28.054, 115.547], "by": "kimi-waypoints-v2", "place": "樟树", "reason": "江西省宜春市樟树市"}
+{"fid": "f-004345", "pos": [40.292, 97.045], "by": "kimi-waypoints-v2", "place": "玉门", "reason": "甘肃省酒泉市玉门市"}
+{"fid": "f-004611", "pos": [39.717, 117.308], "by": "kimi-waypoints-v2", "place": "宝坻", "reason": "天津市宝坻区"}
+{"fid": "f-004403", "pos": [41.806, 123.432], "by": "kimi-waypoints-v2", "place": "沈阳", "reason": "辽宁省沈阳市"}
+{"fid": "f-004469", "pos": [29.665, 109.14], "by": "kimi-waypoints-v2", "place": "咸丰", "reason": "湖北省恩施土家族苗族自治州咸丰县"}
+{"fid": "f-003098", "pos": [29.7, 116.0], "by": "kimi-waypoints-v2", "place": "九江", "reason": "江西省九江市浔阳区"}
+{"fid": "f-001425", "pos": [34.335, 117.958], "by": "kimi-waypoints-v2", "place": "炮车", "reason": "江苏省徐州市邳州市炮车镇"}
+{"fid": "f-000681", "pos": [34.55, 110.25], "by": "kimi-waypoints-v2", "place": "潼关方向", "reason": "陕西省渭南市潼关县方向"}
+{"fid": "f-003841", "pos": [34.011, 105.3], "by": "kimi-waypoints-v2", "place": "西和", "reason": "甘肃省陇南市西和县"}
+{"fid": "f-003159", "pos": [34.567, 119.217], "by": "kimi-waypoints-v2", "place": "海州", "reason": "江苏省连云港市海州区"}
+{"fid": "f-001480", "pos": [34.035, 113.826], "by": "kimi-waypoints-v2", "place": "许昌", "reason": "河南省许昌市"}
+{"fid": "f-003165", "pos": [39.1, 117.2], "by": "kimi-waypoints-v2", "place": "北宁线方向", "reason": "京山铁路沿线（北京-沈阳）"}
+{"fid": "f-010619", "pos": [32.0, 119.5], "by": "kimi-waypoints-v2", "place": "江北", "reason": "长江以北地区"}
+{"fid": "f-002478", "pos": [35.066, 116.311], "by": "kimi-waypoints-v2", "place": "金乡县", "reason": "山东省济宁市金乡县"}
+{"fid": "f-001424", "pos": [41.034, 113.116], "by": "kimi-waypoints-v2", "place": "集宁", "reason": "内蒙古自治区乌兰察布市集宁区"}
+{"fid": "f-010457", "pos": [42.28, 125.74], "by": "kimi-waypoints-v2", "place": "柳河", "reason": "辽宁省/吉林省柳河地区"}
+{"fid": "f-001088", "pos": [40.0, 119.0], "by": "kimi-waypoints-v2", "place": "滦县至兴城", "reason": "河北省唐山市滦州市-辽宁省葫芦岛市兴城市"}
+{"fid": "f-001400", "pos": [41.533, 121.239], "by": "kimi-waypoints-v2", "place": "义县", "reason": "辽宁省锦州市义县"}
+{"fid": "f-004407", "pos": [39.833, 116.2], "by": "kimi-waypoints-v2", "place": "长辛店", "reason": "北京市丰台区长辛店镇"}
+{"fid": "f-002704", "pos": [35.297, 111.67], "by": "kimi-waypoints-v2", "place": "垣曲", "reason": "山西省运城市垣曲县"}
+{"fid": "f-001145", "pos": [33.57, 116.804], "by": "kimi-waypoints-v2", "place": "双堆集", "reason": "安徽省淮北市濉溪县双堆集镇"}
+{"fid": "f-003814", "pos": [39.732, 98.494], "by": "kimi-waypoints-v2", "place": "酒泉", "reason": "甘肃省酒泉市"}
+{"fid": "f-010604", "pos": [35.19, 109.932], "by": "kimi-waypoints-v2", "place": "澄城", "reason": "陕西省渭南市澄城县"}
+{"fid": "f-004363", "pos": [28.97, 118.86], "by": "kimi-waypoints-v2", "place": "衢州", "reason": "浙江省衢州市"}
+{"fid": "f-002476", "pos": [36.333, 116.25], "by": "kimi-waypoints-v2", "place": "东阿县(存疑)", "reason": "山东省聊城市东阿县"}
+{"fid": "f-004364", "pos": [27.24, 108.91], "by": "kimi-waypoints-v2", "place": "玉屏", "reason": "贵州省铜仁市玉屏侗族自治县"}
+{"fid": "f-001216", "pos": [26.661, 119.548], "by": "kimi-waypoints-v2", "place": "宁德", "reason": "福建省宁德市"}
+{"fid": "f-004609", "pos": [30.927, 113.912], "by": "kimi-waypoints-v2", "place": "孝感", "reason": "湖北省孝感市"}
+{"fid": "f-001285", "pos": [31.833, 120.267], "by": "kimi-waypoints-v2", "place": "江阴", "reason": "江苏省无锡市江阴市"}
+{"fid": "f-004582", "pos": [29.3, 108.167], "by": "kimi-waypoints-v2", "place": "彭水", "reason": "重庆市彭水苗族土家族自治县"}
+{"fid": "f-010603", "pos": [31.288, 114.618], "by": "kimi-waypoints-v2", "place": "黄安", "reason": "湖北省黄冈市红安县"}
+{"fid": "f-003100", "pos": [23.873, 113.533], "by": "kimi-waypoints-v2", "place": "佛冈", "reason": "广东省清远市佛冈县"}
+{"fid": "f-001089", "pos": [35.104, 118.357], "by": "kimi-waypoints-v2", "place": "临沂", "reason": "山东省临沂市"}
+{"fid": "f-003213", "pos": [39.8, 118.5], "by": "kimi-waypoints-v2", "place": "冀东", "reason": "河北省东部（唐山/秦皇岛）"}
+{"fid": "f-004412", "pos": [32.01, 114.919], "by": "kimi-waypoints-v2", "place": "光山", "reason": "河南省信阳市光山县"}
+{"fid": "f-004576", "pos": [30.233, 115.433], "by": "kimi-waypoints-v2", "place": "蕲春", "reason": "湖北省黄冈市蕲春县"}
+{"fid": "f-004424", "pos": [39.058, 116.688], "by": "kimi-waypoints-v2", "place": "胜芳", "reason": "河北省廊坊市霸州市胜芳镇"}
+{"fid": "f-002330", "pos": [44.552, 129.633], "by": "kimi-waypoints-v2", "place": "牡丹江", "reason": "黑龙江省牡丹江市"}
+{"fid": "f-002535", "pos": [38.083, 116.567], "by": "kimi-waypoints-v2", "place": "泊镇", "reason": "河北省沧州市泊头市泊镇"}
+{"fid": "f-001087", "pos": [34.649, 115.148], "by": "kimi-waypoints-v2", "place": "民权", "reason": "河南省商丘市民权县"}
+{"fid": "f-003811", "pos": [36.062, 103.832], "by": "kimi-waypoints-v2", "place": "兰州", "reason": "甘肃省兰州市"}
+{"fid": "f-004607", "pos": [31.23, 121.474], "by": "kimi-waypoints-v2", "place": "上海", "reason": "上海市"}
+{"fid": "f-001447", "pos": [36.803, 117.97], "by": "kimi-waypoints-v2", "place": "周村", "reason": "山东省淄博市周村区"}
+{"fid": "f-003139", "pos": [19.543, 110.797], "by": "kimi-waypoints-v2", "place": "文昌", "reason": "海南省文昌市"}
+{"fid": "f-010591", "pos": [35.553, 116.784], "by": "kimi-waypoints-v2", "place": "兖州", "reason": "山东省济宁市兖州区"}
+{"fid": "f-002177", "pos": [40.005, 119.759], "by": "kimi-waypoints-v2", "place": "山海关", "reason": "河北省秦皇岛市山海关区"}
+{"fid": "f-003223", "pos": [39.1, 117.2], "by": "kimi-waypoints-v2", "place": "北宁线方向", "reason": "京山铁路沿线（北京-沈阳）"}
+{"fid": "f-010675", "pos": [32.5, 114.4], "by": "kimi-waypoints-v2", "place": "汝南埠(汝河南岸)", "reason": "河南省驻马店市正阳县汝南埠镇"}
+{"fid": "f-001195", "pos": [27.324, 120.216], "by": "kimi-waypoints-v2", "place": "福鼎", "reason": "福建省宁德市福鼎市"}
+{"fid": "f-004480", "pos": [30.4, 104.55], "by": "kimi-waypoints-v2", "place": "简阳", "reason": "四川省成都市简阳市"}
+{"fid": "f-002172", "pos": [37.434, 116.359], "by": "kimi-waypoints-v2", "place": "德州", "reason": "山东省德州市"}
+{"fid": "f-004383", "pos": [33.387, 113.922], "by": "kimi-waypoints-v2", "place": "西平", "reason": "河南省驻马店市西平县"}
+{"fid": "f-004622", "pos": [34.719, 113.976], "by": "kimi-waypoints-v2", "place": "中牟", "reason": "河南省郑州市中牟县"}
+{"fid": "f-002115", "pos": [34.369, 118.345], "by": "kimi-waypoints-v2", "place": "新沂", "reason": "江苏省徐州市新沂市"}
+{"fid": "f-002170", "pos": [36.933, 116.633], "by": "kimi-waypoints-v2", "place": "禹城", "reason": "山东省德州市禹城市"}
+{"fid": "f-002829", "pos": [38.994, 117.648], "by": "kimi-waypoints-v2", "place": "塘沽", "reason": "天津市滨海新区"}
+{"fid": "f-004614", "pos": [27.117, 114.979], "by": "kimi-waypoints-v2", "place": "吉安", "reason": "江西省吉安市"}
+{"fid": "f-003099", "pos": [28.688, 115.402], "by": "kimi-waypoints-v2", "place": "奉新", "reason": "江西省宜春市奉新县"}
+{"fid": "f-004473", "pos": [33.0, 114.35], "by": "kimi-waypoints-v2", "place": "汝河", "reason": "河南省驻马店市汝南县境内"}
+{"fid": "f-003205", "pos": [41.196, 121.227], "by": "kimi-waypoints-v2", "place": "锦州以北", "reason": "辽宁省锦州市北部区域"}
+{"fid": "f-010235", "pos": [32.918, 117.389], "by": "kimi-waypoints-v2", "place": "蚌埠", "reason": "安徽省蚌埠市"}
+{"fid": "f-002561", "pos": [33.9, 119.8], "by": "kimi-waypoints-v2", "place": "苏北", "reason": "江苏省北部地区"}
+{"fid": "f-003776", "pos": [38.042, 114.514], "by": "kimi-waypoints-v2", "place": "石家庄", "reason": "河北省石家庄市"}
+{"fid": "f-003072", "pos": [40.0, 122.5], "by": "kimi-waypoints-v2", "place": "辽南", "reason": "辽宁省南部地区"}
+{"fid": "f-003126", "pos": [41.433, 122.9], "by": "kimi-waypoints-v2", "place": "公主屯", "reason": "辽宁省沈阳市新民市公主屯镇"}
+{"fid": "f-003149", "pos": [41.308, 120.875], "by": "kimi-waypoints-v2", "place": "塔山", "reason": "辽宁省葫芦岛市连山区塔山乡"}
+{"fid": "f-010437", "pos": [34.164, 108.222], "by": "kimi-waypoints-v2", "place": "周至", "reason": "陕西省西安市周至县"}
+{"fid": "f-003893", "pos": [35.879, 110.019], "by": "kimi-waypoints-v2", "place": "瓦子街", "reason": "陕西省延安市黄龙县瓦子街镇"}
+{"fid": "f-001075", "pos": [33.765, 119.268], "by": "kimi-waypoints-v2", "place": "涟水", "reason": "江苏省淮安市涟水县"}
+{"fid": "f-004375", "pos": [28.238, 114.948], "by": "kimi-waypoints-v2", "place": "上高", "reason": "江西省宜春市上高县"}
+{"fid": "f-000968", "pos": [37.687, 112.752], "by": "kimi-waypoints-v2", "place": "晋中", "reason": "山西省晋中市"}
+{"fid": "f-003130", "pos": [40.25, 118.35], "by": "kimi-waypoints-v2", "place": "喜峰口", "reason": "河北省唐山市迁西县喜峰口"}
+{"fid": "f-001175", "pos": [34.28, 118.28], "by": "kimi-waypoints-v2", "place": "瓦窑", "reason": "⚠️存疑-可能为江苏省新沂市瓦窑镇"}
+{"fid": "f-001157", "pos": [35.567, 114.517], "by": "kimi-waypoints-v2", "place": "李石林", "reason": "河南省安阳市滑县"}
+{"fid": "f-001200", "pos": [31.23, 121.474], "by": "kimi-waypoints-v2", "place": "上海", "reason": "上海市"}
+{"fid": "f-004624", "pos": [33.4, 117.2], "by": "kimi-waypoints-v2", "place": "宿县至固镇", "reason": "安徽省宿州市埇桥区/蚌埠市固镇县"}
+{"fid": "f-004441", "pos": [31.798, 115.408], "by": "kimi-waypoints-v2", "place": "商城", "reason": "河南省信阳市商城县"}
+{"fid": "f-003067", "pos": [34.054, 111.048], "by": "kimi-waypoints-v2", "place": "卢氏", "reason": "河南省三门峡市卢氏县"}
+{"fid": "f-001032", "pos": [33.9, 119.8], "by": "kimi-waypoints-v2", "place": "苏北", "reason": "江苏省北部地区"}
+{"fid": "f-002341", "pos": [40.667, 122.235], "by": "kimi-waypoints-v2", "place": "营口", "reason": "辽宁省营口市"}
+{"fid": "f-001180", "pos": [32.0, 120.9], "by": "kimi-waypoints-v2", "place": "狼山", "reason": "江苏省南通市狼山镇(存疑)"}
+{"fid": "f-002842", "pos": [41.096, 121.136], "by": "kimi-waypoints-v2", "place": "锦州", "reason": "辽宁省锦州市"}
+{"fid": "f-001298", "pos": [35.997, 119.397], "by": "kimi-waypoints-v2", "place": "诸城", "reason": "山东省潍坊市诸城市"}
+{"fid": "f-003103", "pos": [22.857, 110.552], "by": "kimi-waypoints-v2", "place": "容县", "reason": "广西壮族自治区玉林市容县"}
+{"fid": "f-004594", "pos": [35.088, 117.158], "by": "kimi-waypoints-v2", "place": "滕县", "reason": "山东省枣庄市滕州市"}
+{"fid": "f-004592", "pos": [36.648, 117.022], "by": "kimi-waypoints-v2", "place": "济南", "reason": "山东省济南市"}
+{"fid": "f-003179", "pos": [42.65, 124.25], "by": "kimi-waypoints-v2", "place": "开原东北威远堡", "reason": "辽宁省铁岭市开原市威远堡镇"}
+{"fid": "f-004586", "pos": [30.41, 103.46], "by": "kimi-waypoints-v2", "place": "邛崃", "reason": "四川省成都市邛崃市"}
+{"fid": "f-004466", "pos": [33.647, 116.984], "by": "kimi-waypoints-v2", "place": "宿州", "reason": "安徽省宿州市"}
+{"fid": "f-001181", "pos": [32.233, 119.817], "by": "kimi-waypoints-v2", "place": "扬中", "reason": "江苏省镇江市扬中市"}
+{"fid": "f-002784", "pos": [41.995, 122.828], "by": "kimi-waypoints-v2", "place": "新民以西", "reason": "辽宁省沈阳市新民市西部"}
+{"fid": "f-001397", "pos": [34.797, 114.307], "by": "kimi-waypoints-v2", "place": "开封", "reason": "河南省开封市"}
+{"fid": "f-001196", "pos": [31.872, 121.182], "by": "kimi-waypoints-v2", "place": "海门", "reason": "江苏省南通市海门区"}
+{"fid": "f-002695", "pos": [36.609, 114.491], "by": "kimi-waypoints-v2", "place": "邯郸市", "reason": "河北省邯郸市"}
+{"fid": "f-001369", "pos": [35.104, 118.357], "by": "kimi-waypoints-v2", "place": "临沂", "reason": "山东省临沂市"}
+{"fid": "f-010253", "pos": [34.0, 113.5], "by": "kimi-waypoints-v2", "place": "中原地区", "reason": "河南省中南部（泛指）"}
+{"fid": "f-001043", "pos": [32.01, 114.919], "by": "kimi-waypoints-v2", "place": "光山", "reason": "河南省信阳市光山县"}
+{"fid": "f-001444", "pos": [32.681, 112.808], "by": "kimi-waypoints-v2", "place": "唐河", "reason": "河南省南阳市唐河县"}
+{"fid": "f-001118", "pos": [36.201, 117.087], "by": "kimi-waypoints-v2", "place": "泰安", "reason": "山东省泰安市"}
+{"fid": "f-002668", "pos": [38.043, 114.513], "by": "kimi-waypoints-v2", "place": "正太铁路", "reason": "河北省石家庄市至山西省太原市"}
+{"fid": "f-010601", "pos": [35.104, 118.357], "by": "kimi-waypoints-v2", "place": "临沂", "reason": "山东省临沂市"}
+{"fid": "f-001311", "pos": [36.3, 117.5], "by": "kimi-waypoints-v2", "place": "王家集", "reason": "山东省济南市莱芜区或周边"}
+{"fid": "f-002845", "pos": [41.57, 122.15], "by": "kimi-waypoints-v2", "place": "大虎山", "reason": "辽宁省锦州市黑山县大虎山镇"}
+{"fid": "f-004297", "pos": [35.4, 109.117], "by": "kimi-waypoints-v2", "place": "宜君", "reason": "陕西省铜川市宜君县"}
+{"fid": "f-001017", "pos": [34.999, 114.82], "by": "kimi-waypoints-v2", "place": "兰考", "reason": "河南省开封市兰考县"}
+{"fid": "f-001486", "pos": [34.38, 118.35], "by": "kimi-waypoints-v2", "place": "新安镇", "reason": "江苏省徐州市新沂市新安街道"}
+{"fid": "f-004626", "pos": [30.531, 117.115], "by": "kimi-waypoints-v2", "place": "安庆", "reason": "安徽省安庆市"}
+{"fid": "f-002339", "pos": [36.65, 118.05], "by": "kimi-waypoints-v2", "place": "胶济线", "reason": "山东省（济南-青岛铁路）"}
+{"fid": "f-004329", "pos": [34.363, 107.238], "by": "kimi-waypoints-v2", "place": "西府(泾渭之间)", "reason": "陕西省宝鸡市及周边"}
+{"fid": "f-000978", "pos": [39.0, 115.0], "by": "kimi-waypoints-v2", "place": "新城", "reason": "⚠️存疑"}
+{"fid": "f-003813", "pos": [35.596, 110.712], "by": "kimi-waypoints-v2", "place": "河津", "reason": "山西省运城市河津市"}
+{"fid": "f-002799", "pos": [39.834, 119.486], "by": "kimi-waypoints-v2", "place": "北戴河", "reason": "河北省秦皇岛市北戴河区"}
+{"fid": "f-004472", "pos": [40.125, 116.289], "by": "kimi-waypoints-v2", "place": "沙河", "reason": "北京市昌平区沙河镇"}
+{"fid": "f-001171", "pos": [34.102, 114.177], "by": "kimi-waypoints-v2", "place": "鄢陵", "reason": "河南省许昌市鄢陵县"}
+{"fid": "f-003808", "pos": [35.578, 107.37], "by": "kimi-waypoints-v2", "place": "屯子镇(镇原)", "reason": "甘肃省庆阳市镇原县屯字镇"}
+{"fid": "f-004601", "pos": [32.5, 117.0], "by": "kimi-waypoints-v2", "place": "淮河", "reason": "河南省/安徽省交界淮河流域"}
+{"fid": "f-003194", "pos": [39.084, 117.201], "by": "kimi-waypoints-v2", "place": "天津", "reason": "天津市"}
+{"fid": "f-000936", "pos": [36.709, 119.162], "by": "kimi-waypoints-v2", "place": "潍县", "reason": "山东省潍坊市潍城区"}
+{"fid": "f-004608", "pos": [29.1, 119.65], "by": "kimi-waypoints-v2", "place": "金华", "reason": "浙江省金华市婺城区"}
+{"fid": "f-002844", "pos": [41.57, 122.15], "by": "kimi-waypoints-v2", "place": "大虎山", "reason": "辽宁省锦州市黑山县大虎山镇"}
+{"fid": "f-001299", "pos": [34.999, 114.82], "by": "kimi-waypoints-v2", "place": "兰考", "reason": "河南省开封市兰考县"}
+{"fid": "f-002533", "pos": [35.5, 114.0], "by": "kimi-waypoints-v2", "place": "豫北", "reason": "河南省北部地区"}
+{"fid": "f-002924", "pos": [40.752, 120.836], "by": "kimi-waypoints-v2", "place": "葫芦岛", "reason": "辽宁省葫芦岛市"}
+{"fid": "f-003193", "pos": [40.824, 119.838], "by": "kimi-waypoints-v2", "place": "建昌", "reason": "辽宁省葫芦岛市建昌县"}
+{"fid": "f-010551", "pos": [36.979, 120.712], "by": "kimi-waypoints-v2", "place": "莱阳", "reason": "山东省烟台市莱阳市"}
+{"fid": "f-002531", "pos": [36.195, 113.116], "by": "kimi-waypoints-v2", "place": "长治市", "reason": "山西省长治市"}
+{"fid": "f-002101", "pos": [34.0, 113.5], "by": "kimi-waypoints-v2", "place": "中原", "reason": "河南省及周边（泛指）"}
+{"fid": "f-004579", "pos": [33.318, 117.316], "by": "kimi-waypoints-v2", "place": "固镇", "reason": "安徽省蚌埠市固镇县"}
+{"fid": "f-010254", "pos": [35.066, 116.311], "by": "kimi-waypoints-v2", "place": "金乡", "reason": "山东省济宁市金乡县"}
+{"fid": "f-003180", "pos": [41.533, 121.239], "by": "kimi-waypoints-v2", "place": "义县", "reason": "辽宁省锦州市义县"}
+{"fid": "f-004578", "pos": [32.386, 111.674], "by": "kimi-waypoints-v2", "place": "老河口", "reason": "湖北省老河口市"}
+{"fid": "f-003047", "pos": [40.05, 117.4], "by": "kimi-waypoints-v2", "place": "蓟县", "reason": "天津市蓟州区"}
+{"fid": "f-003202", "pos": [41.576, 120.45], "by": "kimi-waypoints-v2", "place": "朝阳", "reason": "辽宁省朝阳市"}
+{"fid": "f-010554", "pos": [35.104, 118.357], "by": "kimi-waypoints-v2", "place": "临沂", "reason": "山东省临沂市"}
+{"fid": "f-010523", "pos": [32.605, 114.389], "by": "kimi-waypoints-v2", "place": "正阳", "reason": "河南省驻马店市正阳县"}
+{"fid": "f-004306", "pos": [35.4, 107.0], "by": "kimi-waypoints-v2", "place": "陇东", "reason": "甘肃省平凉市/庆阳市"}
+{"fid": "f-002995", "pos": [41.2, 122.4], "by": "kimi-waypoints-v2", "place": "沙岭", "reason": "辽宁省盘锦市盘山县沙岭镇"}
+{"fid": "f-002692", "pos": [35.067, 112.601], "by": "kimi-waypoints-v2", "place": "济源市", "reason": "河南省济源市"}
+{"fid": "f-010461", "pos": [42.386, 122.538], "by": "kimi-waypoints-v2", "place": "彰武", "reason": "辽宁省阜新市彰武县"}
+{"fid": "f-004445", "pos": [32.681, 112.808], "by": "kimi-waypoints-v2", "place": "唐河", "reason": "河南省南阳市唐河县"}
+{"fid": "f-003076", "pos": [40.05, 117.4], "by": "kimi-waypoints-v2", "place": "蓟县", "reason": "天津市蓟州区"}
+{"fid": "f-004411", "pos": [40.125, 116.289], "by": "kimi-waypoints-v2", "place": "沙河", "reason": "北京市昌平区沙河镇"}
+{"fid": "f-001300", "pos": [34.8, 116.4], "by": "kimi-waypoints-v2", "place": "运河", "reason": "京杭大运河"}
+{"fid": "f-004367", "pos": [25.03, 103.66], "by": "kimi-waypoints-v2", "place": "陆良", "reason": "云南省曲靖市陆良县"}
+{"fid": "f-004568", "pos": [34.999, 114.82], "by": "kimi-waypoints-v2", "place": "兰考", "reason": "河南省开封市兰考县"}
+{"fid": "f-002843", "pos": [42.286, 123.843], "by": "kimi-waypoints-v2", "place": "铁岭", "reason": "辽宁省铁岭市"}
+{"fid": "f-004606", "pos": [33.267, 114.267], "by": "kimi-waypoints-v2", "place": "河南上蔡(经方城)", "reason": "河南省驻马店市上蔡县"}
+{"fid": "f-000934", "pos": [36.2, 115.6], "by": "kimi-waypoints-v2", "place": "鲁西", "reason": "山东省西部地区"}
+{"fid": "f-000935", "pos": [37.174, 118.401], "by": "kimi-waypoints-v2", "place": "广饶", "reason": "山东省东营市广饶县"}
+{"fid": "f-010427", "pos": [33.867, 113.054], "by": "kimi-waypoints-v2", "place": "宝丰(河南)", "reason": "河南省平顶山市宝丰县"}
+{"fid": "f-003107", "pos": [22.14, 107.072], "by": "kimi-waypoints-v2", "place": "宁明", "reason": "广西壮族自治区崇左市宁明县"}
+{"fid": "f-001292", "pos": [35.104, 118.357], "by": "kimi-waypoints-v2", "place": "临沂", "reason": "山东省临沂市"}
+{"fid": "f-010520", "pos": [34.415, 115.656], "by": "kimi-waypoints-v2", "place": "商丘", "reason": "河南省商丘市"}
+{"fid": "f-003164", "pos": [43.17, 124.371], "by": "kimi-waypoints-v2", "place": "四平", "reason": "吉林省四平市"}
+{"fid": "f-010515", "pos": [33.963, 118.275], "by": "kimi-waypoints-v2", "place": "宿迁", "reason": "江苏省宿迁市"}
+{"fid": "f-001158", "pos": [33.9, 116.4], "by": "kimi-waypoints-v2", "place": "陈官庄（朱小庄）", "reason": "河南省永城市陈官庄乡"}
+{"fid": "f-001297", "pos": [33.929, 116.45], "by": "kimi-waypoints-v2", "place": "永城", "reason": "河南省商丘市永城市"}
+{"fid": "f-004447", "pos": [32.343, 114.74], "by": "kimi-waypoints-v2", "place": "河南息县", "reason": "河南省信阳市息县"}
+{"fid": "f-010541", "pos": [35.4, 109.117], "by": "kimi-waypoints-v2", "place": "宜君", "reason": "陕西省铜川市宜君县"}
+{"fid": "f-002696", "pos": [36.34, 111.75], "by": "kimi-waypoints-v2", "place": "山西洪洞赵城镇", "reason": "山西省临汾市洪洞县赵城镇"}
+{"fid": "f-004474", "pos": [31.393, 116.333], "by": "kimi-waypoints-v2", "place": "霍山", "reason": "安徽省六安市霍山县"}
+{"fid": "f-002669", "pos": [36.5, 114.5], "by": "kimi-waypoints-v2", "place": "晋冀鲁豫", "reason": "晋冀鲁豫边区(四省交界)"}
+{"fid": "f-001140", "pos": [34.563, 117.734], "by": "kimi-waypoints-v2", "place": "台儿庄", "reason": "山东省枣庄市台儿庄区"}
+{"fid": "f-004443", "pos": [32.167, 115.683], "by": "kimi-waypoints-v2", "place": "固始", "reason": "河南省信阳市固始县"}
+{"fid": "f-002910", "pos": [41.806, 123.432], "by": "kimi-waypoints-v2", "place": "沈阳", "reason": "辽宁省沈阳市"}
+{"fid": "f-010198", "pos": [33.266, 116.564], "by": "kimi-waypoints-v2", "place": "蒙城", "reason": "安徽省亳州市蒙城县"}
+{"fid": "f-000644", "pos": [34.544, 110.246], "by": "kimi-waypoints-v2", "place": "潼关县", "reason": "陕西省渭南市潼关县"}
+{"fid": "f-002550", "pos": [34.762, 117.591], "by": "kimi-waypoints-v2", "place": "峄县(平山)", "reason": "山东省枣庄市峄城区"}
+{"fid": "f-001147", "pos": [35.4, 117.9], "by": "kimi-waypoints-v2", "place": "西邱沟", "reason": "山东省临沂市费县西邱沟村(存疑)"}
+{"fid": "f-003227", "pos": [40.824, 119.838], "by": "kimi-waypoints-v2", "place": "建昌", "reason": "辽宁省葫芦岛市建昌县"}
+{"fid": "f-001451", "pos": [36.709, 119.162], "by": "kimi-waypoints-v2", "place": "潍县", "reason": "山东省潍坊市潍城区"}
+{"fid": "f-001440", "pos": [37.001, 119.957], "by": "kimi-waypoints-v2", "place": "大泽山", "reason": "山东省青岛市平度市大泽山镇"}
+{"fid": "f-002800", "pos": [40.432, 116.843], "by": "kimi-waypoints-v2", "place": "密云", "reason": "北京市密云区"}
+{"fid": "f-002178", "pos": [40.005, 119.759], "by": "kimi-waypoints-v2", "place": "山海关", "reason": "河北省秦皇岛市山海关区"}
+{"fid": "f-004627", "pos": [25.118, 114.311], "by": "kimi-waypoints-v2", "place": "南雄", "reason": "广东省韶关市南雄市"}
+{"fid": "f-004361", "pos": [34.369, 118.345], "by": "kimi-waypoints-v2", "place": "新沂", "reason": "江苏省徐州市新沂市"}
+{"fid": "f-003128", "pos": [43.17, 124.371], "by": "kimi-waypoints-v2", "place": "四平地区", "reason": "吉林省四平市及周边"}
+{"fid": "f-003184", "pos": [35.017, 116.983], "by": "kimi-waypoints-v2", "place": "姜屯", "reason": "山东省枣庄市滕州市姜屯镇"}
+{"fid": "f-003074", "pos": [41.995, 122.828], "by": "kimi-waypoints-v2", "place": "新民以西", "reason": "辽宁省沈阳市新民市西部"}
+{"fid": "f-010516", "pos": [35.553, 116.784], "by": "kimi-waypoints-v2", "place": "兖州", "reason": "山东省济宁市兖州区"}
+{"fid": "f-001005", "pos": [40.125, 116.289], "by": "kimi-waypoints-v2", "place": "沙河", "reason": "北京市昌平区沙河镇"}
+{"fid": "f-004573", "pos": [35.074, 115.573], "by": "kimi-waypoints-v2", "place": "定陶", "reason": "山东省菏泽市定陶区"}
+{"fid": "f-004616", "pos": [22.355, 110.947], "by": "kimi-waypoints-v2", "place": "信宜", "reason": "广东省茂名市信宜市"}
+{"fid": "f-001210", "pos": [31.42, 121.42], "by": "kimi-waypoints-v2", "place": "月浦", "reason": "上海市宝山区月浦镇"}
+{"fid": "f-001207", "pos": [33.929, 116.45], "by": "kimi-waypoints-v2", "place": "永城", "reason": "河南省商丘市永城市"}
+{"fid": "f-003095", "pos": [41.8, 122.5], "by": "kimi-waypoints-v2", "place": "姚家窝棚", "reason": "辽宁省沈阳市新民市/黑山县附近"}
+{"fid": "f-002479", "pos": [35.066, 113.94], "by": "kimi-waypoints-v2", "place": "原阳县", "reason": "河南省新乡市原阳县"}
+{"fid": "f-010290", "pos": [30.945, 117.812], "by": "kimi-waypoints-v2", "place": "铜陵", "reason": "安徽省铜陵市"}
+{"fid": "f-007128", "pos": [39.757, 117.006], "by": "kimi-waypoints-v2", "place": "香河", "reason": "河北省廊坊市香河县"}
+{"fid": "f-002552", "pos": [36.814, 118.055], "by": "kimi-waypoints-v2", "place": "淄博", "reason": "山东省淄博市"}
+{"fid": "f-002727", "pos": [35.356, 111.224], "by": "kimi-waypoints-v2", "place": "闻喜", "reason": "山西省运城市闻喜县"}
+{"fid": "f-010193", "pos": [33.625, 114.697], "by": "kimi-waypoints-v2", "place": "周家口", "reason": "河南省周口市川汇区"}
+{"fid": "f-010598", "pos": [36.067, 120.382], "by": "kimi-waypoints-v2", "place": "青岛", "reason": "山东省青岛市"}
+{"fid": "f-001194", "pos": [28.001, 120.701], "by": "kimi-waypoints-v2", "place": "温州", "reason": "浙江省温州市"}
+{"fid": "f-000650", "pos": [33.582, 114.016], "by": "kimi-waypoints-v2", "place": "漯河", "reason": "河南省漯河市"}
+{"fid": "f-001184", "pos": [36.183, 118.167], "by": "kimi-waypoints-v2", "place": "沂源", "reason": "山东省淄博市沂源县"}
+{"fid": "f-002652", "pos": [35.171, 113.064], "by": "kimi-waypoints-v2", "place": "博爱县", "reason": "河南省焦作市博爱县"}
+{"fid": "f-003081", "pos": [29.999, 108.113], "by": "kimi-waypoints-v2", "place": "石柱", "reason": "重庆市石柱土家族自治县"}
+{"fid": "f-002538", "pos": [38.042, 114.514], "by": "kimi-waypoints-v2", "place": "石门", "reason": "河北省石家庄市"}
+{"fid": "f-001377", "pos": [37.174, 118.401], "by": "kimi-waypoints-v2", "place": "广饶", "reason": "山东省东营市广饶县"}
+{"fid": "f-010677", "pos": [32.009, 112.122], "by": "kimi-waypoints-v2", "place": "襄阳", "reason": "湖北省襄阳市"}
+{"fid": "f-004313", "pos": [38.285, 109.735], "by": "kimi-waypoints-v2", "place": "榆林", "reason": "陕西省榆林市"}
+{"fid": "f-000977", "pos": [39.712, 119.164], "by": "kimi-waypoints-v2", "place": "昌黎", "reason": "河北省秦皇岛市昌黎县"}
+{"fid": "f-003898", "pos": [35.583, 114.483], "by": "kimi-waypoints-v2", "place": "屯子镇", "reason": "河南省鹤壁市浚县屯子镇"}
+{"fid": "f-003909", "pos": [33.8, 107.8], "by": "kimi-waypoints-v2", "place": "秦岭", "reason": "陕西省南部秦岭山脉"}
+{"fid": "f-003035", "pos": [32.01, 114.919], "by": "kimi-waypoints-v2", "place": "光山", "reason": "河南省信阳市光山县"}
+{"fid": "f-003023", "pos": [27.35, 111.783], "by": "kimi-waypoints-v2", "place": "界岭", "reason": "湖南省邵阳市邵东市界岭镇"}
+{"fid": "f-003024", "pos": [25.283, 110.283], "by": "kimi-waypoints-v2", "place": "桂林", "reason": "广西壮族自治区桂林市象山区"}
+{"fid": "f-003025", "pos": [23.129, 113.264], "by": "kimi-waypoints-v2", "place": "广东", "reason": "广东省"}
+{"fid": "f-003027", "pos": [22.63, 110.15], "by": "kimi-waypoints-v2", "place": "郁林", "reason": "广西壮族自治区玉林市"}
+{"fid": "f-003060", "pos": [23.354, 116.682], "by": "kimi-waypoints-v2", "place": "汕头", "reason": "广东省汕头市"}
+{"fid": "f-003061", "pos": [23.354, 116.682], "by": "kimi-waypoints-v2", "place": "汕头", "reason": "广东省汕头市"}
+{"fid": "f-003034", "pos": [21.65, 112.75], "by": "kimi-waypoints-v2", "place": "上下川岛", "reason": "广东省江门市台山市川岛镇"}
+{"fid": "f-004534", "pos": [39.936, 119.588], "by": "kimi-waypoints-v2", "place": "秦皇岛", "reason": "河北省秦皇岛市"}
+{"fid": "f-004481", "pos": [40.005, 119.759], "by": "kimi-waypoints-v2", "place": "山海关", "reason": "河北省秦皇岛市山海关区"}
+{"fid": "f-004536", "pos": [40.317, 120.333], "by": "kimi-waypoints-v2", "place": "绥中", "reason": "辽宁省葫芦岛市绥中县"}
+{"fid": "f-004537", "pos": [40.752, 120.836], "by": "kimi-waypoints-v2", "place": "葫芦岛", "reason": "辽宁省葫芦岛市"}
+{"fid": "f-004538", "pos": [41.308, 120.875], "by": "kimi-waypoints-v2", "place": "塔山", "reason": "辽宁省葫芦岛市连山区塔山乡"}
+{"fid": "f-004482", "pos": [41.096, 121.136], "by": "kimi-waypoints-v2", "place": "锦州", "reason": "辽宁省锦州市"}
+{"fid": "f-004539", "pos": [40.952, 117.932], "by": "kimi-waypoints-v2", "place": "承德", "reason": "河北省承德市"}
+{"fid": "f-004540", "pos": [42.386, 122.538], "by": "kimi-waypoints-v2", "place": "彰武", "reason": "辽宁省阜新市彰武县"}
+{"fid": "f-004483", "pos": [42.386, 122.538], "by": "kimi-waypoints-v2", "place": "彰武", "reason": "辽宁省阜新市彰武县"}
+{"fid": "f-004541", "pos": [42.386, 122.538], "by": "kimi-waypoints-v2", "place": "彰武", "reason": "辽宁省阜新市彰武县"}
+{"fid": "f-003122", "pos": [36.383, 120.833], "by": "kimi-waypoints-v2", "place": "即墨", "reason": "山东省青岛市即墨区"}
+{"fid": "f-003123", "pos": [37.265, 111.788], "by": "kimi-waypoints-v2", "place": "汾阳", "reason": "山西省吕梁市汾阳市"}
+{"fid": "f-003097", "pos": [30.592, 114.872], "by": "kimi-waypoints-v2", "place": "团风", "reason": "湖北省黄冈市团风县"}
+{"fid": "f-002971", "pos": [36.35, 114.1], "by": "kimi-waypoints-v2", "place": "漳河", "reason": "晋冀豫三省交界河流"}
+{"fid": "f-002884", "pos": [34.826, 113.189], "by": "kimi-waypoints-v2", "place": "汜水", "reason": "河南省郑州市荥阳市汜水镇"}
+{"fid": "f-001458", "pos": [41.196, 121.227], "by": "kimi-waypoints-v2", "place": "锦州以北", "reason": "辽宁省锦州市北部区域"}
+{"fid": "f-001460", "pos": [40.667, 122.235], "by": "kimi-waypoints-v2", "place": "营口", "reason": "辽宁省营口市"}
+{"fid": "f-001418", "pos": [33.732, 114.886], "by": "kimi-waypoints-v2", "place": "淮阳", "reason": "河南省周口市淮阳区"}
+{"fid": "f-001426", "pos": [34.335, 117.958], "by": "kimi-waypoints-v2", "place": "炮车", "reason": "江苏省徐州市邳州市炮车镇"}
+{"fid": "f-000676", "pos": [34.841, 111.211], "by": "kimi-waypoints-v2", "place": "平陆(山西)", "reason": "山西省运城市平陆县"}
+{"fid": "f-001312", "pos": [36.3, 117.5], "by": "kimi-waypoints-v2", "place": "王家集", "reason": "山东省济南市莱芜区或周边"}
+{"fid": "f-002477", "pos": [34.721, 116.937], "by": "kimi-waypoints-v2", "place": "沛县", "reason": "江苏省徐州市沛县"}
+{"fid": "f-004405", "pos": [36.609, 114.49], "by": "kimi-waypoints-v2", "place": "邯郸", "reason": "河北省邯郸市"}
+{"fid": "f-004406", "pos": [36.609, 114.49], "by": "kimi-waypoints-v2", "place": "邯郸", "reason": "河北省邯郸市"}
+{"fid": "f-003215", "pos": [19.2, 109.7], "by": "kimi-waypoints-v2", "place": "海南岛", "reason": "海南省"}
+{"fid": "f-003199", "pos": [19.225, 109.452], "by": "kimi-waypoints-v2", "place": "白沙", "reason": "海南省白沙黎族自治县"}
+{"fid": "f-003200", "pos": [19.737, 110.007], "by": "kimi-waypoints-v2", "place": "澄迈", "reason": "海南省澄迈县"}
+{"fid": "f-003201", "pos": [19.2, 109.7], "by": "kimi-waypoints-v2", "place": "海南岛", "reason": "海南省"}
+{"fid": "f-003216", "pos": [36.5, 118.0], "by": "kimi-waypoints-v2", "place": "山东", "reason": "山东省"}
+{"fid": "f-003218", "pos": [36.508, 117.862], "by": "kimi-waypoints-v2", "place": "博山", "reason": "山东省淄博市博山区"}
+{"fid": "f-003219", "pos": [35.909, 117.768], "by": "kimi-waypoints-v2", "place": "新泰", "reason": "山东省泰安市新泰市"}
+{"fid": "f-003220", "pos": [35.909, 117.768], "by": "kimi-waypoints-v2", "place": "新泰", "reason": "山东省泰安市新泰市"}
+{"fid": "f-003221", "pos": [36.203, 117.662], "by": "kimi-waypoints-v2", "place": "莱芜", "reason": "山东省济南市莱芜区"}
+{"fid": "f-003208", "pos": [30.531, 117.115], "by": "kimi-waypoints-v2", "place": "安庆", "reason": "安徽省安庆市"}
+{"fid": "f-003231", "pos": [28.228, 112.938], "by": "kimi-waypoints-v2", "place": "长沙", "reason": "湖南省长沙市"}
+{"fid": "f-003209", "pos": [27.0, 113.397], "by": "kimi-waypoints-v2", "place": "攸县", "reason": "湖南省株洲市攸县"}
+{"fid": "f-003211", "pos": [26.894, 112.572], "by": "kimi-waypoints-v2", "place": "衡阳", "reason": "湖南省衡阳市"}
+{"fid": "f-003232", "pos": [25.928, 111.073], "by": "kimi-waypoints-v2", "place": "全州", "reason": "广西壮族自治区桂林市全州县"}
+{"fid": "f-002780", "pos": [34.064, 114.837], "by": "kimi-waypoints-v2", "place": "太康", "reason": "河南省周口市太康县"}
+{"fid": "f-002765", "pos": [29.258, 106.777], "by": "kimi-waypoints-v2", "place": "观音寺", "reason": "重庆市巴南区观音寺"}
+{"fid": "f-002766", "pos": [30.692, 111.286], "by": "kimi-waypoints-v2", "place": "宜昌", "reason": "湖北省宜昌市"}
+{"fid": "f-002770", "pos": [29.3, 108.167], "by": "kimi-waypoints-v2", "place": "彭水", "reason": "重庆市彭水苗族土家族自治县"}
+{"fid": "f-002771", "pos": [29.323, 106.261], "by": "kimi-waypoints-v2", "place": "江津", "reason": "重庆市江津区"}
+{"fid": "f-002772", "pos": [29.563, 106.551], "by": "kimi-waypoints-v2", "place": "重庆", "reason": "重庆市"}
+{"fid": "f-002656", "pos": [37.665, 114.386], "by": "kimi-waypoints-v2", "place": "赞皇县", "reason": "河北省石家庄市赞皇县"}
+{"fid": "f-003771", "pos": [40.841, 111.752], "by": "kimi-waypoints-v2", "place": "归绥", "reason": "内蒙古自治区呼和浩特市"}
+{"fid": "f-003773", "pos": [36.756, 112.7], "by": "kimi-waypoints-v2", "place": "沁县", "reason": "山西省长治市沁县"}
+{"fid": "f-003774", "pos": [40.9, 112.6], "by": "kimi-waypoints-v2", "place": "卓资山", "reason": "内蒙古自治区乌兰察布市卓资县"}
+{"fid": "f-003775", "pos": [41.034, 113.116], "by": "kimi-waypoints-v2", "place": "集宁", "reason": "内蒙古自治区乌兰察布市集宁区"}
+{"fid": "f-003751", "pos": [41.034, 113.116], "by": "kimi-waypoints-v2", "place": "集宁", "reason": "内蒙古自治区乌兰察布市集宁区"}
+{"fid": "f-003752", "pos": [35.92, 114.36], "by": "kimi-waypoints-v2", "place": "汤阴（河南）", "reason": "河南省安阳市汤阴县"}
+{"fid": "f-003753", "pos": [33.9, 115.8], "by": "kimi-waypoints-v2", "place": "龙岗集／郑县镇（豫皖苏）", "reason": "河南省商丘市/安徽省亳州市一带"}
+{"fid": "f-002796", "pos": [40.952, 117.932], "by": "kimi-waypoints-v2", "place": "承德", "reason": "河北省承德市"}
+{"fid": "f-002814", "pos": [39.6, 118.2], "by": "kimi-waypoints-v2", "place": "唐山段北宁路", "reason": "河北省唐山市境内北宁铁路段"}
+{"fid": "f-002798", "pos": [39.712, 119.164], "by": "kimi-waypoints-v2", "place": "昌黎", "reason": "河北省秦皇岛市昌黎县"}
+{"fid": "f-002820", "pos": [29.7, 116.0], "by": "kimi-waypoints-v2", "place": "九江", "reason": "江西省九江市浔阳区"}
+{"fid": "f-003196", "pos": [28.7, 113.9], "by": "kimi-waypoints-v2", "place": "长寿街", "reason": "湖南省岳阳市平江县长寿镇"}
+{"fid": "f-003197", "pos": [27.718, 112.534], "by": "kimi-waypoints-v2", "place": "湘乡", "reason": "湖南省湘潭市湘乡市"}
+{"fid": "f-003186", "pos": [23.594, 109.663], "by": "kimi-waypoints-v2", "place": "武宣", "reason": "广西壮族自治区来宾市武宣县"}
+{"fid": "f-003198", "pos": [23.112, 109.599], "by": "kimi-waypoints-v2", "place": "贵港", "reason": "广西壮族自治区贵港市"}
+{"fid": "f-003187", "pos": [22.105, 106.755], "by": "kimi-waypoints-v2", "place": "凭祥", "reason": "广西壮族自治区崇左市凭祥市"}
+{"fid": "f-003188", "pos": [22.5, 110.5], "by": "kimi-waypoints-v2", "place": "桂东南", "reason": "广西壮族自治区东南部"}
+{"fid": "f-003855", "pos": [35.303, 113.926], "by": "kimi-waypoints-v2", "place": "新乡", "reason": "河南省新乡市"}
+{"fid": "f-003856", "pos": [36.067, 120.382], "by": "kimi-waypoints-v2", "place": "青岛", "reason": "山东省青岛市"}
+{"fid": "f-003857", "pos": [31.25, 112.667], "by": "kimi-waypoints-v2", "place": "丰乐镇", "reason": "湖北省荆门市钟祥市丰乐镇"}
+{"fid": "f-004450", "pos": [27.95, 109.6], "by": "kimi-waypoints-v2", "place": "凤凰", "reason": "湖南省湘西土家族苗族自治州凤凰县"}
+{"fid": "f-004432", "pos": [27.7, 106.933], "by": "kimi-waypoints-v2", "place": "遵义", "reason": "贵州省遵义市汇川区"}
+{"fid": "f-004433", "pos": [29.15, 105.38], "by": "kimi-waypoints-v2", "place": "泸县", "reason": "四川省泸州市泸县"}
+{"fid": "f-004434", "pos": [30.05, 103.7], "by": "kimi-waypoints-v2", "place": "眉山", "reason": "四川省眉山市"}
+{"fid": "f-004620", "pos": [42.258, 118.887], "by": "kimi-waypoints-v2", "place": "赤峰", "reason": "内蒙古自治区赤峰市"}
+{"fid": "f-004617", "pos": [26.67, 102.21], "by": "kimi-waypoints-v2", "place": "会理", "reason": "四川省凉山彝族自治州会理市"}
+{"fid": "f-010204", "pos": [24.288, 116.122], "by": "kimi-waypoints-v2", "place": "兴梅", "reason": "广东省梅州地区"}
+{"fid": "f-000596", "pos": [38.472, 111.128], "by": "kimi-waypoints-v2", "place": "兴县", "reason": "山西省吕梁市兴县"}
+{"fid": "f-003827", "pos": [32.88, 117.63], "by": "kimi-waypoints-v2", "place": "临淮关", "reason": "安徽省滁州市凤阳县临淮关镇"}
+{"fid": "f-003828", "pos": [33.956, 116.799], "by": "kimi-waypoints-v2", "place": "淮北", "reason": "安徽省淮北市"}
+{"fid": "f-003829", "pos": [33.482, 117.91], "by": "kimi-waypoints-v2", "place": "泗县", "reason": "安徽省宿州市泗县"}
+{"fid": "f-003830", "pos": [33.793, 118.368], "by": "kimi-waypoints-v2", "place": "洋河镇", "reason": "江苏省宿迁市宿城区洋河镇"}
+{"fid": "f-003831", "pos": [35.553, 116.784], "by": "kimi-waypoints-v2", "place": "兖州", "reason": "山东省济宁市兖州区"}
+{"fid": "f-003832", "pos": [35.104, 118.357], "by": "kimi-waypoints-v2", "place": "临沂", "reason": "山东省临沂市"}
+{"fid": "f-003833", "pos": [35.15, 118.45], "by": "kimi-waypoints-v2", "place": "汤头", "reason": "山东省临沂市河东区汤头街道"}
+{"fid": "f-003834", "pos": [35.791, 118.63], "by": "kimi-waypoints-v2", "place": "沂水", "reason": "山东省临沂市沂水县"}
+{"fid": "f-003835", "pos": [35.568, 117.96], "by": "kimi-waypoints-v2", "place": "孟良崮", "reason": "山东省临沂市蒙阴县垛庄镇"}
+{"fid": "f-003836", "pos": [34.81, 117.323], "by": "kimi-waypoints-v2", "place": "枣庄", "reason": "山东省枣庄市"}
+{"fid": "f-003825", "pos": [43.817, 125.323], "by": "kimi-waypoints-v2", "place": "长春", "reason": "吉林省长春市"}
+{"fid": "f-003820", "pos": [43.817, 125.323], "by": "kimi-waypoints-v2", "place": "长春", "reason": "吉林省长春市"}
+{"fid": "f-003826", "pos": [43.817, 125.323], "by": "kimi-waypoints-v2", "place": "长春", "reason": "吉林省长春市"}
+{"fid": "f-003842", "pos": [22.355, 110.947], "by": "kimi-waypoints-v2", "place": "信宜", "reason": "广东省茂名市信宜市"}
+{"fid": "f-003063", "pos": [41.57, 122.15], "by": "kimi-waypoints-v2", "place": "大虎山", "reason": "辽宁省锦州市黑山县大虎山镇"}
+{"fid": "f-003077", "pos": [39.858, 116.286], "by": "kimi-waypoints-v2", "place": "丰台", "reason": "北京市丰台区"}
+{"fid": "f-010565", "pos": [34.0, 115.5], "by": "kimi-waypoints-v2", "place": "豫东", "reason": "河南省东部"}
+{"fid": "f-004479", "pos": [35.55, 106.667], "by": "kimi-waypoints-v2", "place": "平凉", "reason": "甘肃省平凉市崆峒区"}
+{"fid": "f-002342", "pos": [44.552, 129.633], "by": "kimi-waypoints-v2", "place": "牡丹江", "reason": "黑龙江省牡丹江市"}
+{"fid": "f-002541", "pos": [43.0, 125.0], "by": "kimi-waypoints-v2", "place": "东北", "reason": "辽宁/吉林/黑龙江"}
+{"fid": "f-002121", "pos": [23.35, 114.5], "by": "kimi-waypoints-v2", "place": "东江", "reason": "珠江流域东江水系"}
+{"fid": "f-002126", "pos": [37.55, 121.45], "by": "kimi-waypoints-v2", "place": "烟台", "reason": "山东省烟台市芝罘区"}
+{"fid": "f-002124", "pos": [32.0, 119.0], "by": "kimi-waypoints-v2", "place": "华东", "reason": "华东地区"}
+{"fid": "f-002525", "pos": [37.2, 115.3], "by": "kimi-waypoints-v2", "place": "隆尧县/清河县", "reason": "河北省邢台市隆尧县/清河县"}
+{"fid": "f-010472", "pos": [43.0, 125.0], "by": "kimi-waypoints-v2", "place": "东北", "reason": "辽宁/吉林/黑龙江"}
+{"fid": "f-010473", "pos": [40.29, 123.282], "by": "kimi-waypoints-v2", "place": "岫岩", "reason": "辽宁省鞍山市岫岩满族自治县"}
+{"fid": "f-010669", "pos": [34.5, 117.5], "by": "kimi-waypoints-v2", "place": "野猪旺", "reason": "山东省或江苏省某地"}
+{"fid": "f-010396", "pos": [29.7, 116.0], "by": "kimi-waypoints-v2", "place": "九江", "reason": "江西省九江市浔阳区"}
+{"fid": "f-010527", "pos": [33.5, 116.7], "by": "kimi-waypoints-v2", "place": "南坪集", "reason": "安徽省淮北市濉溪县南坪镇"}
+{"fid": "f-010531", "pos": [33.57, 116.804], "by": "kimi-waypoints-v2", "place": "双堆集", "reason": "安徽省淮北市濉溪县双堆集镇"}
+{"fid": "f-003168", "pos": [34.38, 118.35], "by": "kimi-waypoints-v2", "place": "江苏新安镇", "reason": "江苏省徐州市新沂市新安街道"}
+{"fid": "f-003846", "pos": [30.5, 114.5], "by": "kimi-waypoints-v2", "place": "团山", "reason": "⚠️存疑-湖北省"}
+{"fid": "f-003867", "pos": [34.011, 116.583], "by": "kimi-waypoints-v2", "place": "陈官庄", "reason": "河南省商丘市永城市陈官庄乡"}
+{"fid": "f-001401", "pos": [41.1, 121.167], "by": "kimi-waypoints-v2", "place": "锦州(东郊)", "reason": "辽宁省锦州市凌河区"}
+{"fid": "f-001402", "pos": [41.096, 121.136], "by": "kimi-waypoints-v2", "place": "锦州(瓦斯会社)", "reason": "辽宁省锦州市"}
+{"fid": "f-003761", "pos": [42.386, 122.538], "by": "kimi-waypoints-v2", "place": "彰武", "reason": "辽宁省阜新市彰武县"}
+{"fid": "f-003779", "pos": [41.933, 122.333], "by": "kimi-waypoints-v2", "place": "新立屯", "reason": "辽宁省锦州市黑山县新立屯镇"}
+{"fid": "f-003780", "pos": [41.8, 122.15], "by": "kimi-waypoints-v2", "place": "胡家窝棚", "reason": "辽宁省锦州市黑山县胡家镇胡家窝棚（辽沈战役遗址）"}
+{"fid": "f-003645", "pos": [40.05, 117.4], "by": "kimi-waypoints-v2", "place": "蓟县", "reason": "天津市蓟州区"}
+{"fid": "f-002815", "pos": [40.432, 116.843], "by": "kimi-waypoints-v2", "place": "密云", "reason": "北京市密云区"}
+{"fid": "f-002816", "pos": [40.432, 116.843], "by": "kimi-waypoints-v2", "place": "密云", "reason": "北京市密云区"}
+{"fid": "f-002817", "pos": [39.904, 116.407], "by": "kimi-waypoints-v2", "place": "北平", "reason": "北京市"}
+{"fid": "f-002818", "pos": [39.906, 116.222], "by": "kimi-waypoints-v2", "place": "石景山", "reason": "北京市石景山区"}
+{"fid": "f-002819", "pos": [39.909, 116.657], "by": "kimi-waypoints-v2", "place": "通州", "reason": "北京市通州区"}
+{"fid": "f-003022", "pos": [40.415, 115.518], "by": "kimi-waypoints-v2", "place": "怀来", "reason": "河北省张家口市怀来县"}
+{"fid": "f-003053", "pos": [40.768, 114.886], "by": "kimi-waypoints-v2", "place": "张家口", "reason": "河北省张家口市"}
+{"fid": "f-003214", "pos": [39.084, 117.201], "by": "kimi-waypoints-v2", "place": "天津", "reason": "天津市"}
+{"fid": "f-003207", "pos": [39.084, 117.201], "by": "kimi-waypoints-v2", "place": "天津", "reason": "天津市"}
+{"fid": "f-003230", "pos": [39.117, 116.391], "by": "kimi-waypoints-v2", "place": "霸州", "reason": "河北省廊坊市霸州市"}
+{"fid": "f-003170", "pos": [39.057, 117.724], "by": "kimi-waypoints-v2", "place": "北塘", "reason": "天津市滨海新区北塘街道"}
+{"fid": "f-003161", "pos": [39.084, 117.201], "by": "kimi-waypoints-v2", "place": "天津", "reason": "天津市"}
+{"fid": "f-003151", "pos": [39.084, 117.201], "by": "kimi-waypoints-v2", "place": "天津", "reason": "天津市"}
+{"fid": "f-003171", "pos": [39.084, 117.201], "by": "kimi-waypoints-v2", "place": "天津", "reason": "天津市"}
+{"fid": "f-002789", "pos": [39.533, 116.683], "by": "kimi-waypoints-v2", "place": "廊坊", "reason": "河北省廊坊市广阳区"}
+{"fid": "f-002790", "pos": [39.438, 116.299], "by": "kimi-waypoints-v2", "place": "固安", "reason": "河北省廊坊市固安县"}
+{"fid": "f-002883", "pos": [39.084, 117.201], "by": "kimi-waypoints-v2", "place": "天津", "reason": "天津市"}
+{"fid": "f-003131", "pos": [38.233, 115.533], "by": "kimi-waypoints-v2", "place": "安平镇", "reason": "河北省衡水市安平县安平镇"}
+{"fid": "f-003121", "pos": [39.084, 117.201], "by": "kimi-waypoints-v2", "place": "天津", "reason": "天津市"}

@@ -467,8 +467,27 @@ def main():
         day = d if isinstance(d, str) else d["earliest"]
         control.setdefault(name, {"pos": f["place"]["pos"], "events": []})
         control[name]["events"].append((day, d, side, f["claim"][:60], f["fid"]))
+    # 考证控制真值表优先（治单侧记载偏差）
+    researched = {}
+    ct = REPO / "data" / "facts" / "control_timelines.jsonl"
+    if ct.exists():
+        for line in ct.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                t = json.loads(line)
+                researched[t["name"]] = t
     places = []
+    for name, tl in researched.items():
+        seq = [{"date": c["date"], "side": c["side"], "note": "考证控制史"}
+               for c in tl["control"] if lo <= c["date"] <= hi and c["side"] in {s["id"] for s in (cfg.get("sides") or [{"id":"pla"},{"id":"roc"}])}]
+        dedup = []
+        for c in seq:
+            if not dedup or dedup[-1]["side"] != c["side"]:
+                dedup.append(c)
+        if dedup:
+            places.append({"name": name, "pos": tl["pos"], "control": dedup})
     for name, info in control.items():
+        if name in researched:
+            continue
         evs = sorted(info["events"], key=lambda e: e[0])
         seq, last_side = [], None
         for day, d, side, claim, fid in evs:
