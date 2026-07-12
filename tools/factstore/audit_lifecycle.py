@@ -69,24 +69,25 @@ def main():
         last_d = date.fromisoformat(kday(tr[-1])).toordinal()
         first_d = date.fromisoformat(kday(tr[0])).toordinal()
         if not u.get("fate") and p_end - last_d > SILENCE_DAYS:
-            term = terminal.get(u.get("registryId", ""))
+            known = " / ".join(frame_line(k, facts) for k in tr[-2:])
             cases.append({
                 "case_id": f"tail-{u['id']}", "类型": "无尾·去向待考", "部队/地名": u["name"],
                 "关键时段": f"{kday(tr[-1])} 之后",
-                "研究任务": f"请查阅《全国解放战争史》相应卷册、该部队军史/战史、地方志及公开史料："
-                            f"「{u['name']}」在 {kday(tr[-1])} 之后的沿革与去向。"
-                            f"列出此后每个节点：日期+事件（改编/改称/合编/被歼/起义/驻防/参战）+地点（今属行政区划）。"
+                "研究任务": f"部队：「{u['name']}」。我方掌握的该部队最后记录原文（出处仅作溯源）：{known}。"
+                            f"此后无任何记录。需要查明：该部队在 {kday(tr[-1])} 之后的沿革与去向，"
+                            f"列出每个节点：日期+事件（改编/改称/合编/被歼/起义/驻防/参战）+地点（今属行政区划）。"
                             f"若该部队在此之前已改称或被歼，请给出确切日期与依据。",
-                "已知记录与出处": " / ".join(frame_line(k, facts) for k in tr[-2:]),
+                "已知记录与出处": known,
             })
         if not u.get("origin") and first_d - p_start > SILENCE_DAYS:
+            known = " / ".join(frame_line(k, facts) for k in tr[:2])
             cases.append({
                 "case_id": f"head-{u['id']}", "类型": "无头·来历待考", "部队/地名": u["name"],
                 "关键时段": f"{kday(tr[0])} 之前",
-                "研究任务": f"请查阅《全国解放战争史》相应卷册、该部队军史/战史及公开史料："
-                            f"「{u['name']}」在 {kday(tr[0])} 之前的组建沿革与驻地。"
-                            f"列出组建时间、前身部队、组建地点与此前主要驻防节点（日期+地点+今属行政区划）。",
-                "已知记录与出处": " / ".join(frame_line(k, facts) for k in tr[:2]),
+                "研究任务": f"部队：「{u['name']}」。我方掌握的该部队最早记录原文（出处仅作溯源）：{known}。"
+                            f"此前无任何记录。需要查明：该部队的组建时间、前身部队、组建地点，"
+                            f"及 {kday(tr[0])} 之前的主要驻防/行动节点（日期+地点+今属行政区划）。",
+                "已知记录与出处": known,
             })
 
     # 僵尸事实：记录日期晚于 registry 终点事件（同名/继承部队或日期抽取错误）

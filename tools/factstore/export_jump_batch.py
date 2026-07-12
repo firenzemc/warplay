@@ -1,7 +1,9 @@
-"""Convert review_jumps.jsonl into the batchA literature-lookup CSV for the
-research swarm: one row per large jump, with the unit's +-2 surrounding fact
-records as context (the v2 lesson: transcription questions with context get
-answered; truth-judgment questions don't)."""
+"""Convert review_jumps.jsonl into the batchA research CSV for the swarm.
+
+Question format (user rule, 2026-07-12): Kimi has no access to our books —
+never ask it to "check page N". Give it the unit name, our extracted
+original text (citations attached as provenance only), and a precise
+statement of the information needed; it researches from its own sources."""
 import csv
 import json
 from collections import defaultdict
@@ -41,18 +43,24 @@ def main():
         ctx_lines = "\n".join(
             f" {f['date']['earliest']} [{(f.get('place') or {}).get('name') or '?'}] {f.get('claim', '')[:80]}（{cite1(f)}）"
             for f in ctx)
-        src = cite1(f1)
+        unit = f1.get("unitRaw") or f1["unitId"]
+        def rec_line(rec):
+            src = (rec.get("出处") or ["?"])[0]
+            return f"{rec['日期']}：{(rec.get('陈述') or '?')[:90]}（{src}）"
         rows.append({
             "case_id": c["case_id"], "位移km": c["位移公里"],
-            "查阅任务": f"请查阅{src}所在章节（前后各2-3页），摘录关于「{f1.get('unitRaw') or f1['unitId']}」"
-                        f"在 {d0} 至 {d1} 间行动的完整叙述，列出每个机动节点：日期+地名+今属行政区划+十进制经纬度",
-            "单位": f1.get("unitRaw") or f1["unitId"],
+            "研究任务": f"部队：「{unit}」。我方已掌握的相邻两条记录原文（出处仅作溯源）："
+                        f"① {rec_line(c['前一记录'])} ② {rec_line(c['后一记录'])}。"
+                        f"两记录间位移约{c['位移公里']}公里。需要查明：该部队在 {d0} 至 {d1} 间的实际行动路线，"
+                        f"列出每个机动节点：日期+地名+今属行政区划+十进制经纬度；"
+                        f"若某条记录的地名系同名异地之误，请给出正确定位与依据。",
+            "单位": unit,
             "该单位前后记录上下文": ctx_lines,
         })
     rows.sort(key=lambda r: -r["位移km"])
-    out = REPO / "data/facts/kimi_batches_v2" / f"batchA_文献查阅_机动节点_{len(rows)}案_r2.csv"
+    out = REPO / "data/facts/kimi_batches_v2" / f"batchA_机动节点考_{len(rows)}案.csv"
     with open(out, "w", newline="", encoding="utf-8-sig") as fh:
-        w = csv.DictWriter(fh, fieldnames=["case_id", "位移km", "查阅任务", "单位", "该单位前后记录上下文"])
+        w = csv.DictWriter(fh, fieldnames=["case_id", "位移km", "研究任务", "单位", "该单位前后记录上下文"])
         w.writeheader()
         w.writerows(rows)
     print(f"{len(rows)} jump cases -> {out.relative_to(REPO)}")
