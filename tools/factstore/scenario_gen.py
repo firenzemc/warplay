@@ -65,6 +65,7 @@ CONFIGS = {
         "donor_events": None,
         "events_from_battles": True,
         "registry_only": True,
+        "campaign_lenses": ["liaoshen", "huaihai", "pingjin"],
         "unit_min_facts": 5,
         "cmd_keywords": None,  # all commands
         "phases": [
@@ -603,6 +604,14 @@ def main():
         "units": units, "events": events, "commands": commands, "places": places,
         "phases": cfg.get("phases") or ([p for p in donor.get("phases", []) if p["start"] >= lo] if donor else []),
     }
+    # 战争优先：战役是战争数据内的聚焦镜头（period+map），不再是独立数据集
+    lenses = cfg.get("campaign_lenses")
+    if lenses:
+        scenario["campaigns"] = [
+            {"id": CONFIGS[k]["id"], "title": CONFIGS[k]["title"],
+             "period": {"start": CONFIGS[k]["period"][0], "end": CONFIGS[k]["period"][1]},
+             "map": CONFIGS[k]["map"]}
+            for k in lenses if k in CONFIGS]
     out = REPO / "data" / "scenarios" / f"{cfg['id']}.json"
     out.write_text(json.dumps(scenario, ensure_ascii=False, indent=1), encoding="utf-8")
     if REVIEW_QUEUE:
