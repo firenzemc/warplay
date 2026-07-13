@@ -107,6 +107,11 @@ def test_chronicle_person_positions_from_registry():
     assert gov["from"] == "1949-10-01" and gov["to"] == "1954-09-27"
     # people without a registry record still work, positions just empty
     assert client.get("/api/chronicle/people/粟裕").json()["positions"] == []
+    # wiki positions duplicating a corpus tenure (中央军委+主席) are dropped
+    assert "中国共产党中央军事委员会主席" not in titles
+    # the index counts positions too, not just unit tenures
+    people = {p["name"]: p for p in client.get("/api/chronicle/people").json()["people"]}
+    assert people["毛泽东"]["tenureCount"] >= 6
 
 
 def test_chronicle_orders_grouped_by_issuer():
