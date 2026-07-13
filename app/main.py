@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SCENARIO_DIR = ROOT / "data" / "scenarios"
 STATIC_DIR = ROOT / "static"
 REGISTRY_PATH = ROOT / "data" / "registry" / "units.json"
+PEOPLE_PATH = ROOT / "data" / "registry" / "people.json"
 FACTS_PATH = ROOT / "data" / "facts" / "facts.jsonl"
 
 app = FastAPI(title="warplay", root_path=os.environ.get("BASE_PATH", ""))
@@ -76,9 +77,12 @@ ORG_ISSUERS = {"中央", "军委", "中央军委", "中共中央", "中共中央
 
 
 def load_chronicle():
-    key = (REGISTRY_PATH.stat().st_mtime_ns, FACTS_PATH.stat().st_mtime_ns)
+    key = (REGISTRY_PATH.stat().st_mtime_ns, FACTS_PATH.stat().st_mtime_ns,
+           PEOPLE_PATH.stat().st_mtime_ns if PEOPLE_PATH.exists() else 0)
     if _chronicle_cache["key"] != key:
         registry = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
+        people_reg = (json.loads(PEOPLE_PATH.read_text(encoding="utf-8"))
+                      if PEOPLE_PATH.exists() else {"people": {}})
         units = {u["id"]: u for u in registry["units"]}
         facts_by_unit: dict[str, list] = {}
         all_facts = []
@@ -115,6 +119,11 @@ def load_chronicle():
                     "role": c.get("role"), "from": c.get("from"), "to": c.get("to"),
                     "note": c.get("note"),
                 })
+        for name, rec in people_reg["people"].items():
+            p = person(name)
+            if rec.get("side"):
+                p["sides"].add(rec["side"])
+            p["positions"] = rec.get("positions") or []
         for fact in all_facts:
             for part in (fact.get("issuer") or "").replace("/", "、").split("、"):
                 part = part.strip()
@@ -252,6 +261,7 @@ def chronicle_person(name: str):
     return {
         "name": name,
         "sides": p["sides"],
+        "positions": p.get("positions") or [],
         "tenures": p["tenures"],
         "facts": [{**{k: f[k] for k in FACT_KEYS if f.get(k)},
                    "unitId": f["unitId"],

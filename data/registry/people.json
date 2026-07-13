@@ -1,0 +1,64 @@
+{
+ "note": "High-level position records (要职) for head figures, extracted from zh.wikipedia.org infoboxes. Supplements the unit-commander tenures that come from the fact corpus. Only positions whose term intersects the war window (1945-1950) are kept. Dates are as stated by Wikipedia; null to = still holding / end not stated.",
+ "source": "zh.wikipedia",
+ "people": {
+  "毛泽东": {
+   "side": "pla",
+   "positions": [
+    {"title": "中国共产党中央政治局主席", "from": "1943-03-20", "to": null},
+    {"title": "中共中央书记处主席", "from": "1943-03-20", "to": null},
+    {"title": "中国共产党中央委员会主席", "from": "1945-06-19", "to": null},
+    {"title": "中国共产党中央军事委员会主席", "from": "1945-08-23", "to": "1948-11-21"},
+    {"title": "中央人民政府主席", "from": "1949-10-01", "to": "1954-09-27"},
+    {"title": "中央人民政府人民革命军事委员会主席", "from": "1949-10-01", "to": "1954-09-27"}
+   ]
+  },
+  "朱德": {
+   "side": "pla",
+   "positions": [
+    {"title": "中共中央军委副主席", "from": "1937-08", "to": null},
+    {"title": "国民革命军第十八集团军总司令", "from": "1937-08-22", "to": "1947-02-10"},
+    {"title": "中国人民解放军总司令", "from": "1946-11-28", "to": "1954-09-27"},
+    {"title": "中央人民政府副主席", "from": "1949-09-30", "to": "1954-09-27"}
+   ]
+  },
+  "周恩来": {
+   "side": "pla",
+   "positions": [
+    {"title": "中央革命军事委员会副主席", "from": "1931", "to": "1949-09-30"},
+    {"title": "中央人民政府政务院总理兼外交部部长", "from": "1949-10-21", "to": "1954-09-27"}
+   ]
+  },
+  "刘少奇": {
+   "side": "pla",
+   "positions": [
+    {"title": "中共中央书记处书记", "from": "1945-06", "to": null},
+    {"title": "中共中央革命军事委员会副主席", "from": "1945-07", "to": "1949"},
+    {"title": "中共中央华北局第一书记", "from": "1948-05", "to": "1949"},
+    {"title": "中央人民政府副主席", "from": "1949-10-01", "to": "1954-09-27"}
+   ]
+  },
+  "蒋介石": {
+   "side": "roc",
+   "positions": [
+    {"title": "陆军军官学校校长", "from": "1924-05-03", "to": "1947-10-01"},
+    {"title": "国民政府军事委员会委员长", "from": "1931-12-15", "to": "1946-05-31"},
+    {"title": "中国国民党总裁", "from": "1938-04-01", "to": null},
+    {"title": "国民政府主席", "from": "1943-08-01", "to": "1948-05-20"},
+    {"title": "行政院院长", "from": "1947-03-01", "to": null},
+    {"title": "中华民国总统", "from": "1948-05-20", "to": "1949-01-21"},
+    {"title": "中华民国总统（复行视事）", "from": "1950-03-01", "to": null}
+   ]
+  },
+  "李宗仁": {
+   "side": "roc",
+   "positions": [
+    {"title": "国民政府军事委员会委员长汉中行营主任", "from": "1945-02-10", "to": "1945-09"},
+    {"title": "国民政府军事委员会委员长北平行营主任", "from": "1945-09-01", "to": "1948-04"},
+    {"title": "中华民国副总统", "from": "1948-05-20", "to": "1954-03-10"},
+    {"title": "中华民国代总统", "from": "1949-01-21", "to": "1950-03-01"},
+    {"title": "中国国民党中央非常委员会副主席", "from": "1949-07-16", "to": "1950"}
+   ]
+  }
+ }
+}
