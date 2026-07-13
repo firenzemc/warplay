@@ -12144,7 +12144,7 @@
   "广平县/馆陶县(费寨、尚寨)": null,
   "广德": {
    "pos": [
-    30.9,
+    30.877,
     119.417
    ],
    "source": "kimi-researched",
@@ -24081,10 +24081,11 @@
   },
   "秦皇岛": {
    "pos": [
-    39.936,
-    119.588
+    39.943,
+    119.587
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "河北省秦皇岛市"
   },
   "秦皇岛、唐山段北宁路": {
    "pos": [
@@ -33244,6 +33245,46 @@
    ],
    "source": "kimi-researched",
    "admin": "湖南省湘潭市"
+  },
+  "蚌埠→浦口": {
+   "pos": [
+    32.064,
+    118.302
+   ],
+   "source": "kimi-researched",
+   "admin": "安徽省蚌埠市→江苏省南京市浦口区"
+  },
+  "蚌埠→浦口→南京": {
+   "pos": [
+    32.061,
+    118.778
+   ],
+   "source": "kimi-researched",
+   "admin": "江苏省南京市"
+  },
+  "铜井至马鞍山": {
+   "pos": [
+    31.676,
+    118.511
+   ],
+   "source": "kimi-researched",
+   "admin": "安徽省马鞍山市"
+  },
+  "漳州→厦门": {
+   "pos": [
+    24.479,
+    118.089
+   ],
+   "source": "kimi-researched",
+   "admin": "福建省漳州市→福建省厦门市"
+  },
+  "厦门→台湾高雄": {
+   "pos": [
+    22.62,
+    120.312
+   ],
+   "source": "kimi-researched",
+   "admin": "福建省厦门市→台湾高雄市"
   }
  }
 }

@@ -17,7 +17,9 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent.parent
 FACTS = REPO / "data" / "facts"
-CSV = FACTS / "kimi_batches_v2" / "解放战争考证_v4_最终汇总.csv"
+CSV = FACTS / "kimi_batches_v2" / "解放战争考证_v4_最终汇总_拆解版.csv"
+UNIT_TOKEN = re.compile(r"^[^ ，。]{2,20}(军|师|兵团|纵队|旅|总队|长官部|司令部)$")
+PLACE_SUFFIX = re.compile(r"(登陆|地区|附近|一线|集结|方向)$")
 
 TERM_PATTERNS = [  # order matters: annihilation beats reorganization wording
     (re.compile(r"被歼|全歼|覆没"), "destroyed"),
@@ -110,6 +112,20 @@ def main():
                 gaz_upd += 1
             cur.update(entry)
 
+    # current fact table for override fid translation (batch case_ids are era fids)
+    cur_by_claim = defaultdict(list)
+    for line in (FACTS / "facts.jsonl").read_text(encoding="utf-8").splitlines():
+        f = json.loads(line)
+        if f.get("claim"):
+            cur_by_claim[(f.get("unitId") or "", f["claim"][:30])].append(f)
+
+    def current_fid(orig):
+        hits = cur_by_claim.get((orig.get("unitId") or "", (orig.get("claim") or "")[:30]), [])
+        if len(hits) == 1:
+            return hits[0]["fid"]
+        best = [h for h in hits if h["date"]["earliest"] == orig["date"]["earliest"]]
+        return best[0]["fid"] if len(best) == 1 else None
+
     # ---- f-* waypoints ----
     for r in rows:
         cid = r["case_id"].strip()
@@ -126,15 +142,26 @@ def main():
             pos = [round(float(r["纬度"]), 3), round(float(r["经度"]), 3)]
         place = r["地名或事件"].strip()
         claim = r["简介"].strip()
-        unit_label = (orig.get("unitRaw") or "").strip()
-        if unit_label and claim.startswith(unit_label):
-            claim = claim[len(unit_label):].strip(" ，,")
+        # 拆解版 rows may name their own subject: "第13军第4师 @ 秦皇岛登陆"
+        # in the place column, or a unit designation prefixing the 简介
+        unit = (orig.get("unitRaw") or "").strip()
+        if "@" in place:
+            u_part, p_part = (x.strip() for x in place.split("@", 1))
+            if u_part:
+                unit = u_part
+            place = PLACE_SUFFIX.sub("", p_part).strip()
+        else:
+            prefix = claim.split(" ", 1)[0] if " " in claim else ""
+            if UNIT_TOKEN.match(prefix):
+                unit = prefix
+        if claim.startswith(unit):
+            claim = claim[len(unit):].strip(" ，,")
         claim = re.sub(r"（考证行军节点[^）]*）?$", "", claim).strip()
-        key = (cid, d["earliest"], place)
+        key = (cid, d["earliest"], unit, place)
         if key in seen_rec:
             continue
         seen_rec.add(key)
-        rec = {"type": "movement", "date": d, "unit": orig.get("unitRaw") or "",
+        rec = {"type": "movement", "date": d, "unit": unit,
                "side": orig.get("side"), "place": place, "claim": claim[:160],
                "source": {"doc": "kimi-waypoints-v4", "page": None}, "confidence": "high"}
         if pos:
@@ -142,10 +169,14 @@ def main():
         records.append(rec)
         if pos:
             add_gazetteer(place, pos, r["今属行政区划"].strip())
-            if (d["earliest"] == d["latest"]
+            # a node about a DIFFERENT unit must not reposition the case fact
+            if (unit == (orig.get("unitRaw") or "").strip()
+                    and d["earliest"] == d["latest"]
                     and orig["date"]["earliest"] <= d["earliest"] <= orig["date"]["latest"]):
-                overrides.append({"fid": cid, "pos": pos, "by": "kimi-v4",
-                                  "place": place, "reason": r["今属行政区划"].strip()[:40]})
+                nfid = current_fid(orig)
+                if nfid:
+                    overrides.append({"fid": nfid, "pos": pos, "by": "kimi-v4",
+                                      "place": place, "reason": r["今属行政区划"].strip()[:40]})
 
     # ---- tail-* / head-* lineage ----
     term_patch, rebirth_patch = {}, {}
@@ -311,7 +342,12 @@ def main():
     with open(outdir / "records.jsonl", "w", encoding="utf-8") as fh:
         for rec in records:
             fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
-    with open(FACTS / "position_overrides.jsonl", "a", encoding="utf-8") as fh:
+    ov_path = FACTS / "position_overrides.jsonl"
+    kept_lines = [line for line in ov_path.read_text(encoding="utf-8").splitlines()
+                  if line.strip() and json.loads(line).get("by") != "kimi-v4"]
+    with open(ov_path, "w", encoding="utf-8") as fh:
+        for line in kept_lines:
+            fh.write(line + "\n")
         for o in overrides:
             fh.write(json.dumps(o, ensure_ascii=False) + "\n")
     with open(ctrl_path, "w", encoding="utf-8") as fh:
