@@ -15,37 +15,36 @@
 {"name": "东江", "pos": [23.35, 114.5], "control": [{"date": "1945-08-09", "side": "roc"}, {"date": "1945-09-21", "side": "pla"}, {"date": "1945-11-21", "side": "roc"}, {"date": "1949-05-16", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "太康", "pos": [34.064, 114.837], "control": [{"date": "1945-10-05", "side": "roc"}, {"date": "1947-02-25", "side": "pla"}, {"date": "1947-12-13", "side": "roc"}, {"date": "1948-04-17", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "北平", "pos": [39.904, 116.407], "control": [{"date": "1948-12-11", "side": "pla"}, {"date": "1949-01-21", "side": "roc"}, {"date": "1949-01-21", "side": "pla"}], "by": "kimi-control-research"}
-{"name": "彰武", "pos": [42.386, 122.538], "control": [{"date": "1946-01-26", "side": "roc"}, {"date": "1947-10-07", "side": "pla"}, {"date": "1948-10-11", "side": "roc"}], "by": "kimi-control-research"}
+{"name": "彰武", "pos": [42.386, 122.538], "control": [{"date": "1946-01-26", "side": "roc"}, {"date": "1947-10-07", "side": "pla"}, {"date": "1948-10-11", "side": "roc"}, {"date": "1948-10-25", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "黑山", "pos": [41.694, 122.121], "control": [{"date": "1947-10-11", "side": "pla"}, {"date": "1947-10-12", "side": "roc"}, {"date": "1947-12-30", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "大荔", "pos": [34.797, 109.941], "control": [{"date": "1948-10-06", "side": "pla"}, {"date": "1948-10-12", "side": "roc"}, {"date": "1948-10-15", "side": "pla"}], "by": "kimi-control-research"}
-{"name": "全国解放区", "pos": [35.0, 110.0], "control": [{"date": "1945-09-01", "side": "pla"}, {"date": "1945-09-11", "side": "roc"}, {"date": "1946-10-01", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "北京", "pos": [39.904, 116.407], "control": [{"date": "1949-01-01", "side": "roc"}, {"date": "1949-01-31", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "蔚县", "pos": [39.837, 114.589], "control": [{"date": "1946-11-01", "side": "roc"}, {"date": "1948-03-24", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "峰山", "pos": [35.5, 117.5], "control": [{"date": "1946-12-15", "side": "pla"}, {"date": "1946-12-16", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "晋中", "pos": [37.687, 112.752], "control": [{"date": "1946-05-15", "side": "roc"}, {"date": "1948-02-27", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "古城", "pos": [37.0, 112.0], "control": [{"date": "1948-09-16", "side": "roc"}, {"date": "1948-09-17", "side": "pla"}], "by": "kimi-control-research"}
-{"name": "盐城", "pos": [33.35, 120.167], "control": [{"date": "1947-08-06", "side": "pla"}, {"date": "1947-08-23", "side": "roc"}], "by": "kimi-control-research"}
+{"name": "盐城", "pos": [33.35, 120.167], "control": [{"date": "1946-01-11", "side": "pla"}, {"date": "1946-12-01", "side": "roc"}, {"date": "1947-08-06", "side": "pla"}, {"date": "1947-08-23", "side": "roc"}, {"date": "1948-10-10", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "淮阴", "pos": [33.631, 119.034], "control": [{"date": "1946-09-13", "side": "roc"}, {"date": "1947-03-24", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "铁岭", "pos": [42.286, 123.843], "control": [{"date": "1946-03-18", "side": "roc"}, {"date": "1948-10-28", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "济南", "pos": [36.648, 117.022], "control": [{"date": "1946-06-01", "side": "roc"}, {"date": "1948-09-22", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "海门", "pos": [31.872, 121.182], "control": [{"date": "1945-08-09", "side": "roc"}, {"date": "1949-06-25", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "诸城", "pos": [35.997, 119.397], "control": [{"date": "1947-09-09", "side": "roc"}, {"date": "1947-10-02", "side": "pla"}], "by": "kimi-control-research"}
-{"name": "淄川", "pos": [36.641, 118.023], "control": [{"date": "1946-07-09", "side": "roc"}, {"date": "1947-02-23", "side": "pla"}], "by": "kimi-control-research"}
+{"name": "淄川", "pos": [36.641, 118.023], "control": [{"date": "1946-07-09", "side": "roc"}, {"date": "1947-02-23", "side": "pla"}, {"date": "1947-08-18", "side": "roc"}, {"date": "1948-03-21", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "义县", "pos": [41.533, 121.239], "control": [{"date": "1948-10-01", "side": "pla"}, {"date": "1948-10-01", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "峄县", "pos": [34.773, 117.59], "control": [{"date": "1946-10-05", "side": "roc"}, {"date": "1947-01-02", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "宁阳", "pos": [35.759, 116.805], "control": [{"date": "1947-04-27", "side": "roc"}, {"date": "1947-04-28", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "郯城", "pos": [34.614, 118.367], "control": [{"date": "1946-12-31", "side": "roc"}, {"date": "1948-11-07", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "上海", "pos": [31.23, 121.474], "control": [{"date": "1949-05-12", "side": "roc"}, {"date": "1949-05-13", "side": "pla"}], "by": "kimi-control-research"}
-{"name": "昌邑", "pos": [36.858, 119.398], "control": [{"date": "1945-08-13", "side": "pla"}, {"date": "1947-10-06", "side": "roc"}], "by": "kimi-control-research"}
+{"name": "昌邑", "pos": [36.858, 119.398], "control": [{"date": "1945-08-13", "side": "pla"}, {"date": "1947-08-21", "side": "roc"}, {"date": "1947-10-08", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "大同", "pos": [40.077, 113.3], "control": [{"date": "1945-10-19", "side": "pla"}, {"date": "1949-05-01", "side": "pla"}], "by": "kimi-control-research"}
-{"name": "烟台", "pos": [37.55, 121.45], "control": [{"date": "1945-08-13", "side": "pla"}, {"date": "1947-09-26", "side": "roc"}], "by": "kimi-control-research"}
+{"name": "烟台", "pos": [37.55, 121.45], "control": [{"date": "1945-08-13", "side": "pla"}, {"date": "1947-09-26", "side": "roc"}, {"date": "1948-10-15", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "长治", "pos": [36.195, 113.116], "control": [{"date": "1945-08-11", "side": "roc"}, {"date": "1945-09-20", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "赵城", "pos": [36.382, 111.694], "control": [{"date": "1945-10-30", "side": "pla"}, {"date": "1945-11-21", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "运城", "pos": [35.026, 111.007], "control": [{"date": "1945-09-01", "side": "roc"}, {"date": "1947-12-16", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "淄博", "pos": [36.814, 118.055], "control": [{"date": "1946-07-01", "side": "roc"}, {"date": "1946-08-25", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "滕县", "pos": [35.088, 117.158], "control": [{"date": "1945-10-03", "side": "roc"}, {"date": "1945-11-18", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "襄垣县", "pos": [36.533, 113.05], "control": [{"date": "1945-08-21", "side": "pla"}, {"date": "1945-08-21", "side": "roc"}, {"date": "1945-09-01", "side": "pla"}], "by": "kimi-control-research"}
-{"name": "平陆县", "pos": [34.829, 111.217], "control": [{"date": "1945-08-17", "side": "pla"}, {"date": "1945-08-19", "side": "roc"}], "by": "kimi-control-research"}
+{"name": "平陆县", "pos": [34.829, 111.217], "control": [{"date": "1945-08-17", "side": "pla"}, {"date": "1945-08-19", "side": "roc"}, {"date": "1947-05-01", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "宜昌", "pos": [30.692, 111.286], "control": [{"date": "1949-07-10", "side": "roc"}, {"date": "1949-07-15", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "廊坊", "pos": [39.533, 116.683], "control": [{"date": "1946-05-01", "side": "roc"}, {"date": "1948-12-14", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "承德", "pos": [40.952, 117.932], "control": [{"date": "1946-08-27", "side": "roc"}, {"date": "1948-05-20", "side": "pla"}], "by": "kimi-control-research"}
@@ -55,8 +54,8 @@
 {"name": "辽阳", "pos": [41.269, 123.237], "control": [{"date": "1946-03-21", "side": "roc"}, {"date": "1947-10-01", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "延庆", "pos": [40.455, 115.975], "control": [{"date": "1946-10-02", "side": "roc"}, {"date": "1948-12-11", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "广州", "pos": [23.129, 113.264], "control": [{"date": "1949-04-21", "side": "roc"}, {"date": "1949-10-12", "side": "pla"}], "by": "kimi-control-research"}
-{"name": "永修", "pos": [29.021, 115.809], "control": [{"date": "1949-05-18", "side": "pla"}, {"date": "1949-05-21", "side": "roc"}], "by": "kimi-control-research"}
-{"name": "法库", "pos": [42.5, 123.4], "control": [{"date": "1947-10-01", "side": "pla"}, {"date": "1948-10-09", "side": "roc"}], "by": "kimi-control-research"}
+{"name": "永修", "pos": [29.021, 115.809], "control": [{"date": "1949-05-18", "side": "pla"}, {"date": "1949-05-21", "side": "roc"}, {"date": "1949-05-22", "side": "pla"}], "by": "kimi-control-research"}
+{"name": "法库", "pos": [42.5, 123.4], "control": [{"date": "1947-10-01", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "阜新", "pos": [42.022, 121.67], "control": [{"date": "1945-12-30", "side": "roc"}, {"date": "1947-10-17", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "盘山", "pos": [41.24, 122.05], "control": [{"date": "1945-12-01", "side": "roc"}, {"date": "1948-01-30", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "兴城", "pos": [40.614, 120.717], "control": [{"date": "1945-11-21", "side": "roc"}, {"date": "1948-09-29", "side": "pla"}], "by": "kimi-control-research"}
@@ -68,11 +67,10 @@
 {"name": "光山", "pos": [32.01, 114.919], "control": [{"date": "1946-06-20", "side": "roc"}, {"date": "1948-01-03", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "张北", "pos": [41.152, 114.7], "control": [{"date": "1946-10-08", "side": "roc"}, {"date": "1948-12-15", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "北票", "pos": [41.801, 120.778], "control": [{"date": "1946-01-04", "side": "roc"}, {"date": "1947-07-01", "side": "pla"}], "by": "kimi-control-research"}
-{"name": "晋绥解放区", "pos": [38.5, 111.5], "control": [{"date": "1946-11-01", "side": "roc"}, {"date": "1948-01-01", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "淮南", "pos": [32.625, 116.999], "control": [{"date": "1946-07-01", "side": "roc"}, {"date": "1946-07-29", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "庆阳", "pos": [35.734, 107.638], "control": [{"date": "1947-03-01", "side": "roc"}, {"date": "1949-07-28", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "张掖", "pos": [38.925, 100.449], "control": [{"date": "1949-08-26", "side": "roc"}, {"date": "1949-09-18", "side": "pla"}], "by": "kimi-control-research"}
-{"name": "固镇", "pos": [33.318, 117.316], "control": [{"date": "1948-11-13", "side": "pla"}, {"date": "1948-11-15", "side": "roc"}], "by": "kimi-control-research"}
+{"name": "固镇", "pos": [33.318, 117.316], "control": [{"date": "1948-11-13", "side": "pla"}, {"date": "1948-11-15", "side": "roc"}, {"date": "1948-11-28", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "桂东", "pos": [25.95, 112.1], "control": [{"date": "1949-06-16", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "南京", "pos": [32.061, 118.763], "control": [{"date": "1949-04-20", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "平山县", "pos": [38.259, 113.98], "control": [{"date": "1948-05-27", "side": "pla"}], "by": "kimi-control-research"}
@@ -244,7 +242,6 @@
 {"name": "邹平", "pos": [36.862, 117.743], "control": [{"date": "1946-08-23", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "上饶", "pos": [28.455, 117.943], "control": [{"date": "1949-05-01", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "绥远、察南", "pos": [40.8, 111.7], "control": [{"date": "1948-09-01", "side": "pla"}], "by": "kimi-control-research"}
-{"name": "华北解放区", "pos": [38.042, 114.515], "control": [{"date": "1948-05-09", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "尚义", "pos": [41.076, 113.97], "control": [{"date": "1945-09-01", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "红沙坝", "pos": [40.5, 113.4], "control": [{"date": "1945-10-20", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "定县", "pos": [38.516, 115.002], "control": [{"date": "1947-01-28", "side": "pla"}], "by": "kimi-control-research"}
@@ -356,7 +353,7 @@
 {"name": "西丰", "pos": [42.738, 124.727], "control": [{"date": "1947-05-31", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "开原", "pos": [42.576, 124.039], "control": [{"date": "1948-02-27", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "浏阳", "pos": [28.163, 113.643], "control": [{"date": "1949-07-17", "side": "pla"}], "by": "kimi-control-research"}
-{"name": "漳河", "pos": [36.35, 114.1], "control": [{"date": "1945-10-20", "side": "roc"}], "by": "kimi-control-research"}
+{"name": "漳河", "pos": [36.35, 114.1], "control": [{"date": "1945-10-20", "side": "roc"}, {"date": "1947-04-01", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "桦甸", "pos": [42.972, 126.746], "control": [{"date": "1946-06-06", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "柳河", "pos": [42.28, 125.74], "control": [{"date": "1947-02-22", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "咸宁", "pos": [29.843, 114.324], "control": [{"date": "1949-05-18", "side": "pla"}], "by": "kimi-control-research"}
@@ -364,7 +361,6 @@
 {"name": "梧州", "pos": [23.477, 111.279], "control": [{"date": "1949-11-25", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "本溪", "pos": [41.294, 123.766], "control": [{"date": "1946-10-24", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "宽甸", "pos": [40.733, 124.783], "control": [{"date": "1946-10-31", "side": "pla"}], "by": "kimi-control-research"}
-{"name": "本溪以东地区", "pos": [41.3, 124.0], "control": [{"date": "1947-02-08", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "桓仁", "pos": [41.267, 125.367], "control": [{"date": "1947-02-21", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "桓仁县城", "pos": [41.267, 125.36], "control": [{"date": "1947-03-17", "side": "pla"}], "by": "kimi-control-research"}
 {"name": "梅河口", "pos": [42.539, 125.684], "control": [{"date": "1947-05-24", "side": "pla"}], "by": "kimi-control-research"}

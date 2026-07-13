@@ -70,6 +70,7 @@ def county_level(admin):
 def clean_toponym(name):
     name = name.strip()
     return (2 <= len(name) <= 8 and name not in GENERIC
+            and not name.endswith(("解放区", "地区"))
             and not re.search(r"[0-9a-zA-Z，。、/ ]", name))
 
 

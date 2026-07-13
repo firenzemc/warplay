@@ -369,8 +369,8 @@
   },
   "万县": {
    "pos": [
-    30.81,
-    108.39
+    30.808,
+    108.409
    ],
    "source": "kimi-researched",
    "admin": "重庆市万州区"
@@ -1366,7 +1366,8 @@
     34.694,
     116.595
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "江苏省徐州市丰县"
   },
   "丰县/沛县/萧县/铜山区": {
    "pos": [
@@ -1560,8 +1561,8 @@
   },
   "临沂": {
    "pos": [
-    35.05,
-    118.35
+    35.104,
+    118.357
    ],
    "source": "kimi-researched",
    "admin": "山东省临沂市"
@@ -1688,8 +1689,8 @@
   },
   "丹东": {
    "pos": [
-    40.001,
-    124.361
+    40.125,
+    124.377
    ],
    "source": "kimi-researched",
    "admin": "辽宁省丹东市"
@@ -2706,8 +2707,8 @@
   },
   "保定": {
    "pos": [
-    38.87,
-    115.47
+    38.874,
+    115.465
    ],
    "source": "kimi-researched",
    "admin": "河北省保定市"
@@ -3118,8 +3119,8 @@
   },
   "兰州": {
    "pos": [
-    36.06,
-    103.83
+    36.062,
+    103.832
    ],
    "source": "kimi-researched",
    "admin": "甘肃省兰州市"
@@ -3188,11 +3189,11 @@
   },
   "兰州东南": {
    "pos": [
-    36.033,
-    104.03
+    35.84,
+    104.12
    ],
    "source": "kimi-researched",
-   "admin": "甘肃省定西市/榆中县（兰州市东南方向）"
+   "admin": "甘肃省兰州市榆中县"
   },
   "兰州或酒泉": {
    "pos": [
@@ -3277,7 +3278,7 @@
   },
   "兴县": {
    "pos": [
-    38.462,
+    38.472,
     111.128
    ],
    "source": "kimi-researched",
@@ -3398,11 +3399,11 @@
   "冀东十六专署（迁安、卢龙、青县一带）": null,
   "冀中": {
    "pos": [
-    38.87,
-    115.47
+    38.5,
+    115.5
    ],
    "source": "kimi-researched",
-   "admin": "河北省保定市"
+   "admin": "河北省中部地区（区域性地名）"
   },
   "冀中/获鹿": {
    "pos": [
@@ -3714,10 +3715,11 @@
   "内蒙古呼和浩特（归绥）、乌兰察布（集宁）": null,
   "内黄": {
    "pos": [
-    35.954,
-    114.901
+    35.95,
+    114.9
    ],
-   "source": "nominatim"
+   "source": "kimi-researched",
+   "admin": "河南省安阳市内黄县"
   },
   "内黄(河南)回隆/楚旺": null,
   "内黄/濮阳/滑县/南乐(河南)": null,
@@ -3748,7 +3750,8 @@
     39.033,
     117.65
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "天津市东丽区军粮城街道"
   },
   "军隅里、价川、安州、新安州": null,
   "农安": {
@@ -4022,10 +4025,11 @@
   },
   "北京": {
    "pos": [
-    39.904,
-    116.407
+    39.9,
+    116.4
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "北京市"
   },
   "北京、河北、山西、察哈尔、绥远、平原、内蒙古": null,
   "北京市": {
@@ -4465,10 +4469,11 @@
   },
   "南乐": {
    "pos": [
-    22.709,
-    108.905
+    36.08,
+    115.2
    ],
-   "source": "nominatim"
+   "source": "kimi-researched",
+   "admin": "河南省濮阳市南乐县"
   },
   "南乐县": {
    "pos": [
@@ -4514,8 +4519,8 @@
   },
   "南京": {
    "pos": [
-    32.06,
-    118.78
+    32.061,
+    118.763
    ],
    "source": "kimi-researched",
    "admin": "江苏省南京市"
@@ -4917,7 +4922,8 @@
     31.983,
     120.883
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "江苏省南通市崇川区"
   },
   "南长山岛": {
    "pos": [
@@ -5167,8 +5173,8 @@
   },
   "厦门": {
    "pos": [
-    24.48,
-    118.08
+    24.479,
+    118.089
    ],
    "source": "kimi-researched",
    "admin": "福建省厦门市"
@@ -5184,8 +5190,8 @@
   },
   "双堆集": {
    "pos": [
-    33.58,
-    116.8
+    33.57,
+    116.804
    ],
    "source": "kimi-researched",
    "admin": "安徽省淮北市濉溪县双堆集镇"
@@ -5564,7 +5570,8 @@
     36.1,
     110.667
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "山西省临汾市吉县"
   },
   "吉安": {
    "pos": [
@@ -6031,10 +6038,11 @@
   },
   "和田": {
    "pos": [
-    31.267,
-    121.46
+    37.111,
+    79.922
    ],
-   "source": "nominatim"
+   "source": "kimi-researched",
+   "admin": "新疆维吾尔自治区和田地区"
   },
   "和硕、焉耆、库尔勒、喀什": null,
   "和辽公路(号家沟,山西)": null,
@@ -6137,9 +6145,10 @@
   "响水口": {
    "pos": [
     34.2,
-    119.583
+    119.58
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "江苏省盐城市响水县响水镇"
   },
   "响水口/陈家港(滨海)": null,
   "哑柏镇, 眉县, 罗局, 扶风, 蔡家坡": null,
@@ -6812,10 +6821,11 @@
   "土山（碾庄圩以南10公里）": null,
   "土桥": {
    "pos": [
-    34.363,
-    107.404
+    34.15,
+    119.62
    ],
-   "source": "disambiguated"
+   "source": "kimi-researched",
+   "admin": "江苏省盐城市响水县小尖镇土桥村"
   },
   "土门": {
    "pos": [
@@ -7221,10 +7231,11 @@
   "大同江以东、成川、三登、厚昌": null,
   "大名": {
    "pos": [
-    36.282,
-    115.141
+    36.28,
+    115.15
    ],
-   "source": "nominatim"
+   "source": "kimi-researched",
+   "admin": "河北省邯郸市大名县"
   },
   "大名东北金滩镇": {
    "pos": [
@@ -7945,8 +7956,8 @@
   },
   "太康": {
    "pos": [
-    34.06,
-    114.84
+    34.064,
+    114.837
    ],
    "source": "kimi-researched",
    "admin": "河南省周口市太康县"
@@ -8014,11 +8025,11 @@
   },
   "太行": {
    "pos": [
-    36.2,
-    113.1
+    37.0,
+    113.5
    ],
    "source": "kimi-researched",
-   "admin": "山西省长治市"
+   "admin": "山西/河北交界太行山区"
   },
   "太行(山西)": {
    "pos": [
@@ -8388,7 +8399,8 @@
     30.5,
     119.6
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "浙江省湖州市安吉县孝丰镇"
   },
   "孝义": {
    "pos": [
@@ -9359,7 +9371,8 @@
     35.4,
     109.117
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "陕西省铜川市宜君县"
   },
   "宜君/黄陵(中部)": null,
   "宜君、同官、耀县": {
@@ -9459,7 +9472,8 @@
     36.05,
     110.017
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "陕西省延安市宜川县"
   },
   "宜得": {
    "pos": [
@@ -9471,8 +9485,8 @@
   },
   "宜昌": {
    "pos": [
-    30.69,
-    111.28
+    30.692,
+    111.286
    ],
    "source": "kimi-researched",
    "admin": "湖北省宜昌市"
@@ -9584,8 +9598,8 @@
   },
   "宝鸡": {
    "pos": [
-    34.36,
-    107.24
+    34.363,
+    107.238
    ],
    "source": "kimi-researched",
    "admin": "陕西省宝鸡市"
@@ -9812,8 +9826,8 @@
   "宿蚌铁路沿线": null,
   "宿迁": {
    "pos": [
-    33.96,
-    118.28
+    33.963,
+    118.275
    ],
    "source": "kimi-researched",
    "admin": "江苏省宿迁市"
@@ -9891,10 +9905,11 @@
   },
   "富县": {
    "pos": [
-    35.988,
-    109.137
+    35.99,
+    109.38
    ],
-   "source": "nominatim"
+   "source": "kimi-researched",
+   "admin": "陕西省延安市富县"
   },
   "富县、临真": {
    "pos": [
@@ -10772,8 +10787,8 @@
   "山西辽县以东、河北邢台磁县段以西": null,
   "山西运城": {
    "pos": [
-    35.026,
-    111.007
+    35.03,
+    111.01
    ],
    "source": "kimi-researched",
    "admin": "山西省运城市"
@@ -11145,7 +11160,8 @@
     31.622,
     121.397
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "上海市崇明区"
   },
   "崇礼": {
    "pos": [
@@ -12863,7 +12879,8 @@
     38.925,
     100.449
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "甘肃省张掖市"
   },
   "张掖、武威、青海、宁夏": null,
   "张村驿、羊泉镇、富县": null,
@@ -13007,8 +13024,8 @@
   },
   "徐州": {
    "pos": [
-    34.26,
-    117.28
+    34.261,
+    117.185
    ],
    "source": "kimi-researched",
    "admin": "江苏省徐州市"
@@ -13609,8 +13626,8 @@
   },
   "成都": {
    "pos": [
-    30.57,
-    104.07
+    30.572,
+    104.066
    ],
    "source": "kimi-researched",
    "admin": "四川省成都市"
@@ -13790,7 +13807,8 @@
     41.871,
     123.957
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "辽宁省抚顺市"
   },
   "披山": {
    "pos": [
@@ -14495,7 +14513,8 @@
     31.303,
     117.76
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "安徽省芜湖市无为市"
   },
   "无定河": {
    "pos": [
@@ -14873,11 +14892,11 @@
   },
   "晋南": {
    "pos": [
-    35.6,
-    111.2
+    35.8,
+    111.4
    ],
    "source": "kimi-researched",
-   "admin": "山西省南部（区域性地名，含临汾、运城等地区）"
+   "admin": "山西省运城市/临汾市"
   },
   "晋南、晋中、晋北": {
    "pos": [
@@ -15476,10 +15495,11 @@
   },
   "本溪": {
    "pos": [
-    41.294,
-    123.766
+    41.3,
+    123.77
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "辽宁省本溪市"
   },
   "本溪、抚顺": {
    "pos": [
@@ -15604,7 +15624,8 @@
     23.752,
     109.221
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "广西壮族自治区来宾市"
   },
   "来龙庵": {
    "pos": [
@@ -15820,7 +15841,8 @@
     30.7,
     117.22
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "安徽省铜陵市枞阳县"
   },
   "枞阳镇至望江县段": null,
   "枣庄": {
@@ -15932,7 +15954,8 @@
     24.326,
     109.428
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "广西壮族自治区柳州市"
   },
   "柳林": {
    "pos": [
@@ -16048,10 +16071,11 @@
   },
   "桃源": {
    "pos": [
-    28.89,
-    111.253
+    28.9,
+    111.48
    ],
-   "source": "nominatim"
+   "source": "kimi-researched",
+   "admin": "湖南省常德市桃源县"
   },
   "桃花岛": {
    "pos": [
@@ -16152,7 +16176,8 @@
     42.972,
     126.746
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "吉林省吉林市桦甸市"
   },
   "桦甸、双阳、海龙": {
    "pos": [
@@ -16235,7 +16260,8 @@
     23.477,
     111.279
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "广西壮族自治区梧州市"
   },
   "梨树": {
    "pos": [
@@ -17287,8 +17313,8 @@
   },
   "汉中": {
    "pos": [
-    33.07,
-    107.03
+    33.068,
+    107.023
    ],
    "source": "kimi-researched",
    "admin": "陕西省汉中市"
@@ -18008,8 +18034,8 @@
   },
   "汾阳": {
    "pos": [
-    37.27,
-    111.79
+    37.265,
+    111.788
    ],
    "source": "kimi-researched",
    "admin": "山西省吕梁市汾阳市"
@@ -18185,7 +18211,8 @@
     35.791,
     118.63
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "山东省临沂市沂水县"
   },
   "沂沭河": {
    "pos": [
@@ -18246,7 +18273,7 @@
   "沈阳": {
    "pos": [
     41.806,
-    123.431
+    123.432
    ],
    "source": "kimi-researched",
    "admin": "辽宁省沈阳市"
@@ -18401,14 +18428,16 @@
     41.2,
     122.4
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "辽宁省盘锦市盘山县沙岭镇"
   },
   "沙市": {
    "pos": [
     30.315,
     112.245
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "湖北省荆州市沙市区"
   },
   "沙市(普济观)": {
    "pos": [
@@ -18612,8 +18641,8 @@
   },
   "河北石家庄": {
    "pos": [
-    38.043,
-    114.513
+    38.04,
+    114.51
    ],
    "source": "kimi-researched",
    "admin": "河北省石家庄市"
@@ -18754,8 +18783,8 @@
   },
   "河南开封": {
    "pos": [
-    34.797,
-    114.307
+    34.8,
+    114.3
    ],
    "source": "kimi-researched",
    "admin": "河南省开封市"
@@ -18925,8 +18954,8 @@
   },
   "河南郑州": {
    "pos": [
-    34.746,
-    113.625
+    34.75,
+    113.63
    ],
    "source": "kimi-researched",
    "admin": "河南省郑州市"
@@ -19145,8 +19174,8 @@
   },
   "泰安": {
    "pos": [
-    36.2,
-    117.09
+    36.201,
+    117.087
    ],
    "source": "kimi-researched",
    "admin": "山东省泰安市"
@@ -19728,7 +19757,8 @@
     36.554,
     116.752
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "山东省济南市长清区"
   },
   "济南长清西南": {
    "pos": [
@@ -20177,8 +20207,8 @@
   },
   "海口": {
    "pos": [
-    20.02,
-    110.35
+    20.044,
+    110.199
    ],
    "source": "kimi-researched",
    "admin": "海南省海口市"
@@ -20364,7 +20394,8 @@
     21.033,
     109.125
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "广西壮族自治区北海市海城区涠洲镇"
   },
   "涡阳": {
    "pos": [
@@ -20664,10 +20695,11 @@
   },
   "清丰": {
    "pos": [
-    44.605,
-    123.356
+    35.885,
+    115.105
    ],
-   "source": "nominatim"
+   "source": "kimi-researched",
+   "admin": "河南省濮阳市清丰县"
   },
   "清丰县": {
    "pos": [
@@ -22082,7 +22114,14 @@
    "source": "user-ruled"
   },
   "热河、察哈尔、东北": null,
-  "热西冀东": null,
+  "热西冀东": {
+   "pos": [
+    41.0,
+    118.0
+   ],
+   "source": "kimi-researched",
+   "admin": "河北省东北部（承德、唐山、秦皇岛一带）及内蒙古自治区赤峰市、通辽市西部"
+  },
   "焉耆": {
    "pos": [
     40.361,
@@ -22456,10 +22495,11 @@
   },
   "琵琶山": {
    "pos": [
-    36.6,
-    116.9
+    32.01,
+    112.04
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "湖北省襄阳市襄城区西（襄阳古城西）"
   },
   "琼东南": {
    "pos": [
@@ -22539,13 +22579,21 @@
    "admin": "重庆市璧山区"
   },
   "瓦亭、莲花镇、天水": null,
-  "瓦子口": null,
+  "瓦子口": {
+   "pos": [
+    34.3,
+    116.65
+   ],
+   "source": "kimi-researched",
+   "admin": "安徽省宿州市萧县瓦子口"
+  },
   "瓦子街": {
    "pos": [
     35.879,
     110.019
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "陕西省延安市黄龙县瓦子街镇"
   },
   "瓦岭村（山西平定）": {
    "pos": [
@@ -22643,10 +22691,11 @@
   },
   "甘泉": {
    "pos": [
-    36.368,
-    109.125
+    36.277,
+    109.35
    ],
-   "source": "nominatim"
+   "source": "kimi-researched",
+   "admin": "陕西省延安市甘泉县"
   },
   "甘泉、富县": {
    "pos": [
@@ -22946,7 +22995,8 @@
     35.178,
     109.592
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "陕西省渭南市白水县"
   },
   "白水、同官": {
    "pos": [
@@ -23251,7 +23301,8 @@
     41.24,
     122.05
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "辽宁省盘锦市盘山县"
   },
   "盘山、台安、辽中": null,
   "盘江": {
@@ -23487,8 +23538,8 @@
   },
   "石家庄": {
    "pos": [
-    38.04,
-    114.51
+    38.042,
+    114.514
    ],
    "source": "kimi-researched",
    "admin": "河北省石家庄市"
@@ -24763,7 +24814,7 @@
     116.0
    ],
    "source": "kimi-researched",
-   "admin": "江西省赣州市宁都县"
+   "admin": "江西省赣州市宁都县翠微峰"
   },
   "翼城": {
    "pos": [
@@ -24970,7 +25021,8 @@
     41.8,
     122.15
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "辽宁省锦州市黑山县胡家镇胡家窝棚（辽沈战役遗址）"
   },
   "胡海子(金乡)": null,
   "胭脂山": {
@@ -25657,7 +25709,8 @@
     34.188,
     116.945
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "安徽省宿州市萧县"
   },
   "萧县-陇海铁路": {
    "pos": [
@@ -26100,7 +26153,7 @@
   },
   "蚌埠": {
    "pos": [
-    32.917,
+    32.918,
     117.389
    ],
    "source": "kimi-researched",
@@ -26154,7 +26207,8 @@
     25.066,
     109.256
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "广西壮族自治区柳州市融水苗族自治县"
   },
   "蟠龙": {
    "pos": [
@@ -26265,7 +26319,7 @@
   },
   "襄垣": {
    "pos": [
-    36.53,
+    36.535,
     113.05
    ],
    "source": "kimi-researched",
@@ -26324,7 +26378,7 @@
   "襄城": {
    "pos": [
     33.85,
-    113.48
+    113.482
    ],
    "source": "kimi-researched",
    "admin": "河南省许昌市襄城县"
@@ -26335,7 +26389,7 @@
     112.122
    ],
    "source": "kimi-researched",
-   "admin": "湖北省襄阳市（古襄阳、樊城）"
+   "admin": "湖北省襄阳市"
   },
   "襄河": {
    "pos": [
@@ -26549,8 +26603,8 @@
   },
   "西安": {
    "pos": [
-    34.27,
-    108.93
+    34.341,
+    108.94
    ],
    "source": "kimi-researched",
    "admin": "陕西省西安市"
@@ -26909,10 +26963,11 @@
   },
   "观城": {
    "pos": [
-    35.978,
-    115.44
+    36.217,
+    115.617
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "山东省聊城市莘县观城镇"
   },
   "观城、南乐、清丰、大名、内黄、濮阳及漳河以北": null,
   "观城、朝城→巨野、金乡、鱼台": null,
@@ -27554,8 +27609,8 @@
   },
   "赤峰": {
    "pos": [
-    42.26,
-    118.89
+    42.258,
+    118.887
    ],
    "source": "kimi-researched",
    "admin": "内蒙古自治区赤峰市"
@@ -27997,8 +28052,8 @@
   },
   "辽阳": {
    "pos": [
-    41.27,
-    123.24
+    41.269,
+    123.237
    ],
    "source": "kimi-researched",
    "admin": "辽宁省辽阳市"
@@ -28192,8 +28247,8 @@
   },
   "迪化": {
    "pos": [
-    43.83,
-    87.62
+    43.825,
+    87.616
    ],
    "source": "kimi-researched",
    "admin": "新疆维吾尔自治区乌鲁木齐市"
@@ -28474,7 +28529,14 @@
    "admin": "河北省唐山市遵化市"
   },
   "遵化／丰润／卢龙／蓟县": null,
-  "邓县": null,
+  "邓县": {
+   "pos": [
+    32.683,
+    112.083
+   ],
+   "source": "kimi-researched",
+   "admin": "河南省南阳市邓州市"
+  },
   "邓县(吴集/潦河/黑龙集)": null,
   "邓县(河南邓州)": {
    "pos": [
@@ -28660,7 +28722,8 @@
     27.233,
     111.467
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "湖南省邵阳市大祥区"
   },
   "邹县": {
    "pos": [
@@ -28735,8 +28798,8 @@
   },
   "郑州": {
    "pos": [
-    34.75,
-    113.65
+    34.747,
+    113.625
    ],
    "source": "kimi-researched",
    "admin": "河南省郑州市"
@@ -29042,8 +29105,8 @@
   },
   "酒泉": {
    "pos": [
-    39.73,
-    98.5
+    39.732,
+    98.494
    ],
    "source": "kimi-researched",
    "admin": "甘肃省酒泉市"
@@ -29265,11 +29328,11 @@
   },
   "金门": {
    "pos": [
-    24.43,
-    118.32
+    24.45,
+    118.3
    ],
    "source": "kimi-researched",
-   "admin": "福建省金门县（台湾实际控制）"
+   "admin": "福建省泉州市金门县"
   },
   "金门岛": {
    "pos": [
@@ -29361,10 +29424,11 @@
   },
   "铜川": {
    "pos": [
-    35.0,
-    109.1
+    34.9,
+    108.933
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "陕西省铜川市"
   },
   "铜川/宜君": {
    "pos": [
@@ -29391,16 +29455,16 @@
   },
   "银川": {
    "pos": [
-    38.49,
-    106.23
+    38.467,
+    106.267
    ],
    "source": "kimi-researched",
-   "admin": "宁夏银川市"
+   "admin": "宁夏回族自治区银川市兴庆区"
   },
   "锦州": {
    "pos": [
     41.096,
-    121.119
+    121.136
    ],
    "source": "kimi-researched",
    "admin": "辽宁省锦州市"
@@ -29597,10 +29661,11 @@
   },
   "锦西": {
    "pos": [
-    40.756,
-    120.837
+    40.75,
+    120.833
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "辽宁省葫芦岛市（原锦西县，1994年更名）"
   },
   "锦西、沈阳": {
    "pos": [
@@ -30901,11 +30966,11 @@
   },
   "陕甘宁边区及周边": {
    "pos": [
-    36.061,
-    109.502
+    36.6,
+    108.9
    ],
    "source": "kimi-researched",
-   "admin": "陕西省延安市（陕甘宁边区首府）"
+   "admin": "陕西省北部、甘肃省东部、宁夏省东南部交界地区"
   },
   "陕甘宁边区及蒋管区": null,
   "陕甘宁边区周围": null,
@@ -31344,8 +31409,8 @@
   "青化砭、房家桥": null,
   "青岛": {
    "pos": [
-    36.07,
-    120.38
+    36.067,
+    120.382
    ],
    "source": "kimi-researched",
    "admin": "山东省青岛市"
@@ -31824,10 +31889,11 @@
   },
   "马驹桥": {
    "pos": [
-    39.7,
-    116.6
+    39.75,
+    116.55
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "北京市通州区马驹桥镇"
   },
   "马鹿镇、固关镇": {
    "pos": [
@@ -31991,7 +32057,8 @@
     35.367,
     111.25
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "山西省运城市闻喜县高村镇"
   },
   "高桥": {
    "pos": [
@@ -32684,10 +32751,11 @@
   },
   "黄龙山区": {
    "pos": [
-    35.6,
-    109.8
+    35.583,
+    109.833
    ],
-   "source": "kimi-researched"
+   "source": "kimi-researched",
+   "admin": "陕西省延安市黄龙县及周边地区"
   },
   "黎城": {
    "pos": [
@@ -33149,10 +33217,10 @@
   "干县": {
    "pos": [
     34.53,
-    108.242
+    108.24
    ],
    "source": "kimi-researched",
-   "admin": "陕西省咸阳市乾县（旧称干县→乾县，谐音异写）"
+   "admin": "陕西省咸阳市乾县"
   },
   "麟游": {
    "pos": [
@@ -33553,6 +33621,366 @@
    ],
    "source": "kimi-researched",
    "admin": "江苏省盐城市东台市"
+  },
+  "猴集": {
+   "pos": [
+    32.56,
+    115.7
+   ],
+   "source": "kimi-researched",
+   "admin": "安徽省阜南县王化镇附近（猴集/侯集）"
+  },
+  "陈家港(滨海)": {
+   "pos": [
+    34.483,
+    119.8
+   ],
+   "source": "kimi-researched",
+   "admin": "江苏省盐城市响水县陈家港镇"
+  },
+  "淮河沿岸(张老庄": {
+   "pos": [
+    32.55,
+    115.7
+   ],
+   "source": "kimi-researched",
+   "admin": "安徽省阜南县王化镇张老庄"
+  },
+  "辽宁黑山": {
+   "pos": [
+    41.683,
+    122.117
+   ],
+   "source": "kimi-researched",
+   "admin": "辽宁省锦州市黑山县"
+  },
+  "辽宁法库": {
+   "pos": [
+    42.5,
+    123.4
+   ],
+   "source": "kimi-researched",
+   "admin": "辽宁省沈阳市法库县"
+  },
+  "通江口": {
+   "pos": [
+    42.7,
+    124.0
+   ],
+   "source": "kimi-researched",
+   "admin": "辽宁省铁岭市昌图县通江口镇"
+  },
+  "大凌河": {
+   "pos": [
+    41.2,
+    120.5
+   ],
+   "source": "kimi-researched",
+   "admin": "辽宁省朝阳市/锦州市/凌海市"
+  },
+  "孟县(河南)": {
+   "pos": [
+    34.91,
+    112.79
+   ],
+   "source": "kimi-researched",
+   "admin": "河南省焦作市孟州市"
+  },
+  "淮河沿岸(王化集": {
+   "pos": [
+    32.55,
+    115.71
+   ],
+   "source": "kimi-researched",
+   "admin": "安徽省阜南县王化镇"
+  },
+  "南阳(琢头": {
+   "pos": [
+    33.06,
+    112.95
+   ],
+   "source": "kimi-researched",
+   "admin": "河南省南阳市社旗县桥头镇"
+  },
+  "白水等": {
+   "pos": [
+    35.178,
+    109.591
+   ],
+   "source": "kimi-researched",
+   "admin": "陕西省渭南市白水县"
+  },
+  "金乡县(柳林集)": {
+   "pos": [
+    35.067,
+    116.3
+   ],
+   "source": "kimi-researched",
+   "admin": "山东省济宁市金乡县（柳林集在今金乡县境内）"
+  },
+  "河南商丘": {
+   "pos": [
+    34.414,
+    115.644
+   ],
+   "source": "kimi-researched",
+   "admin": "河南省商丘市"
+  },
+  "辽宁昌图金山堡": {
+   "pos": [
+    42.8,
+    124.1
+   ],
+   "source": "kimi-researched",
+   "admin": "辽宁省铁岭市昌图县大洼镇金山堡村（大洼村附近）"
+  },
+  "濮阳及漳河以北": {
+   "pos": [
+    35.76,
+    115.03
+   ],
+   "source": "kimi-researched",
+   "admin": "河南省濮阳市及漳河以北地区（跨河南、河北）"
+  },
+  "秭归": {
+   "pos": [
+    30.826,
+    110.978
+   ],
+   "source": "kimi-researched",
+   "admin": "湖北省宜昌市秭归县"
+  },
+  "陕西延安": {
+   "pos": [
+    36.59,
+    109.49
+   ],
+   "source": "kimi-researched",
+   "admin": "陕西省延安市"
+  },
+  "福建金门": {
+   "pos": [
+    24.44,
+    118.32
+   ],
+   "source": "kimi-researched",
+   "admin": "福建省金门县"
+  },
+  "山西大同": {
+   "pos": [
+    40.08,
+    113.3
+   ],
+   "source": "kimi-researched",
+   "admin": "山西省大同市"
+  },
+  "福建厦门": {
+   "pos": [
+    24.48,
+    118.13
+   ],
+   "source": "kimi-researched",
+   "admin": "福建省厦门市"
+  },
+  "浙江舟山": {
+   "pos": [
+    30.0,
+    122.1
+   ],
+   "source": "kimi-researched",
+   "admin": "浙江省舟山市"
+  },
+  "山东潍坊": {
+   "pos": [
+    36.71,
+    119.16
+   ],
+   "source": "kimi-researched",
+   "admin": "山东省潍坊市"
+  },
+  "山东博兴": {
+   "pos": [
+    37.16,
+    118.11
+   ],
+   "source": "kimi-researched",
+   "admin": "山东省滨州市博兴县"
+  },
+  "山东青岛": {
+   "pos": [
+    36.07,
+    120.38
+   ],
+   "source": "kimi-researched",
+   "admin": "山东省青岛市"
+  },
+  "河南新乡": {
+   "pos": [
+    35.3,
+    113.93
+   ],
+   "source": "kimi-researched",
+   "admin": "河南省新乡市"
+  },
+  "河北保定": {
+   "pos": [
+    38.87,
+    115.47
+   ],
+   "source": "kimi-researched",
+   "admin": "河北省保定市"
+  },
+  "河北邢台": {
+   "pos": [
+    37.07,
+    114.5
+   ],
+   "source": "kimi-researched",
+   "admin": "河北省邢台市"
+  },
+  "广西上思": {
+   "pos": [
+    22.15,
+    107.98
+   ],
+   "source": "kimi-researched",
+   "admin": "广西壮族自治区防城港市上思县"
+  },
+  "四川万县": {
+   "pos": [
+    30.81,
+    108.39
+   ],
+   "source": "kimi-researched",
+   "admin": "重庆市万州区"
+  },
+  "新疆乌鲁木齐": {
+   "pos": [
+    43.83,
+    87.62
+   ],
+   "source": "kimi-researched",
+   "admin": "新疆维吾尔自治区乌鲁木齐市"
+  },
+  "甘肃徽县": {
+   "pos": [
+    33.77,
+    106.08
+   ],
+   "source": "kimi-researched",
+   "admin": "甘肃省陇南市徽县"
+  },
+  "河南沈丘": {
+   "pos": [
+    33.41,
+    115.1
+   ],
+   "source": "kimi-researched",
+   "admin": "河南省周口市沈丘县"
+  },
+  "四川重庆": {
+   "pos": [
+    29.56,
+    106.55
+   ],
+   "source": "kimi-researched",
+   "admin": "重庆市"
+  },
+  "四川邛崃": {
+   "pos": [
+    30.42,
+    103.47
+   ],
+   "source": "kimi-researched",
+   "admin": "四川省成都市邛崃市"
+  },
+  "陕西西安": {
+   "pos": [
+    34.27,
+    108.95
+   ],
+   "source": "kimi-researched",
+   "admin": "陕西省西安市"
+  },
+  "海南琼山": {
+   "pos": [
+    19.98,
+    110.35
+   ],
+   "source": "kimi-researched",
+   "admin": "海南省海口市琼山区"
+  },
+  "海南海口": {
+   "pos": [
+    20.02,
+    110.35
+   ],
+   "source": "kimi-researched",
+   "admin": "海南省海口市"
+  },
+  "河南陈官庄": {
+   "pos": [
+    33.93,
+    116.4
+   ],
+   "source": "kimi-researched",
+   "admin": "河南省商丘市永城市"
+  },
+  "安徽宿县": {
+   "pos": [
+    33.63,
+    116.98
+   ],
+   "source": "kimi-researched",
+   "admin": "安徽省宿州市"
+  },
+  "湖北武昌": {
+   "pos": [
+    30.59,
+    114.31
+   ],
+   "source": "kimi-researched",
+   "admin": "湖北省武汉市"
+  },
+  "安徽宿县双堆集": {
+   "pos": [
+    33.63,
+    116.7
+   ],
+   "source": "kimi-researched",
+   "admin": "安徽省宿州市濉溪县"
+  },
+  "四川成都": {
+   "pos": [
+    30.57,
+    104.07
+   ],
+   "source": "kimi-researched",
+   "admin": "四川省成都市"
+  },
+  "山东金乡羊山集": {
+   "pos": [
+    35.07,
+    116.32
+   ],
+   "source": "kimi-researched",
+   "admin": "山东省济宁市金乡县"
+  },
+  "江苏宿迁": {
+   "pos": [
+    33.96,
+    118.28
+   ],
+   "source": "kimi-researched",
+   "admin": "江苏省宿迁市"
+  },
+  "河南信阳": {
+   "pos": [
+    32.13,
+    114.07
+   ],
+   "source": "kimi-researched",
+   "admin": "河南省信阳市"
   }
  }
 }

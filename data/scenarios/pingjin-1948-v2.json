@@ -17,7 +17,7 @@
  },
  "summary": "由事实库自动生成的平津战役势态：关键帧回链史料页码（factRefs），附作战命令动机层。与手工版《平津战役》可对照观看。",
  "sources": [
-  "事实库自动生成（数据源：bjorge-huaihai, dashiji, erye-zhanshi-2, jfzs3, jfzs4, jfzs5, juezhan-huadong, junshi-4, junshi-wenxuan-1947-48, kimi-lifecycle-v4, kimi-lifecycle-v5, kimi-waypoints, kimi-waypoints-v4, kimi-waypoints-v5, linbiao-1945-50, sandazhanyi-tzx, yiye-wenxuan-1, yiye-wenxuan-2；事件叙述沿用手工版）"
+  "事实库自动生成（数据源：bjorge-huaihai, dashiji, erye-zhanshi-2, jfzs3, jfzs4, jfzs5, juezhan-huadong, junshi-4, junshi-wenxuan-1947-48, kimi-lifecycle-v4, kimi-lifecycle-v5, kimi-lifecycle-v6, kimi-waypoints, kimi-waypoints-v4, kimi-waypoints-v5, kimi-waypoints-v6, linbiao-1945-50, sandazhanyi-tzx, yiye-wenxuan-1, yiye-wenxuan-2；事件叙述沿用手工版）"
  ],
  "symbology": "app6-simplified",
  "sides": [
@@ -942,10 +942,7 @@
      ]
     },
     {
-     "date": {
-      "earliest": "1948-12-11",
-      "latest": "1948-12-19"
-     },
+     "date": "1948-12-11",
      "pos": [
       39.9,
       116.4
@@ -957,13 +954,10 @@
      ]
     },
     {
-     "date": {
-      "earliest": "1949-01-21",
-      "latest": "1949-01-31"
-     },
+     "date": "1949-01-21",
      "pos": [
-      39.7,
-      116.6
+      39.75,
+      116.55
      ],
      "status": "moving",
      "note": "第3纵队位于马驹桥、青云店一带监视出城傅部",
@@ -1873,6 +1867,20 @@
    "control": [
     {
      "date": "1948-12-15",
+     "side": "pla",
+     "note": "考证控制史"
+    }
+   ]
+  },
+  {
+   "name": "固镇",
+   "pos": [
+    33.318,
+    117.316
+   ],
+   "control": [
+    {
+     "date": "1948-11-28",
      "side": "pla",
      "note": "考证控制史"
     }

@@ -6,6 +6,7 @@ original text (citations attached as provenance only), and a precise
 statement of the information needed; it researches from its own sources."""
 import csv
 import json
+import re
 from collections import defaultdict
 from pathlib import Path
 
@@ -30,6 +31,7 @@ def main():
     for fs in by_unit.values():
         fs.sort(key=lambda f: f["date"]["earliest"])
 
+    skipped_researched = skipped_transport = 0
     cases = [json.loads(l) for l in (REPO / "data/facts/review_jumps.jsonl").read_text(encoding="utf-8").splitlines()]
     rows = []
     for c in cases:
@@ -37,6 +39,19 @@ def main():
         if not f1:
             continue
         d0, d1 = c["前一记录"]["日期"], c["后一记录"]["日期"]
+        d0_, d1_ = c["前一记录"]["日期"], c["后一记录"]["日期"]
+        # already researched: kimi waypoints inside the window mean the swarm
+        # subdivided this hop as far as sources allow — don't re-ask forever
+        if any(f["date"]["earliest"] > d0_ and f["date"]["earliest"] < d1_
+               and any(src.get("doc", "").startswith("kimi") for src in f.get("sources", []))
+               for f in by_unit[f1["unitId"]]):
+            skipped_researched += 1
+            continue
+        # explained transport: a sea/air lift IS one long leg, nothing to subdivide
+        TRANSPORT = r"海运|船运|登船|登陆|航渡|起渡|乘船|空运|海路"
+        if re.search(TRANSPORT, (c["前一记录"].get("陈述") or "") + (c["后一记录"].get("陈述") or "")):
+            skipped_transport += 1
+            continue
         unit_facts = by_unit[f1["unitId"]]
         idx = next((i for i, f in enumerate(unit_facts) if f["fid"] == c["case_id"]), None)
         ctx = unit_facts[max(0, (idx or 0) - 3): (idx or 0) + 3]
@@ -63,7 +78,8 @@ def main():
         w = csv.DictWriter(fh, fieldnames=["case_id", "位移km", "研究任务", "单位", "该单位前后记录上下文"])
         w.writeheader()
         w.writerows(rows)
-    print(f"{len(rows)} jump cases -> {out.relative_to(REPO)}")
+    print(f"{len(rows)} jump cases -> {out.relative_to(REPO)} "
+          f"(skipped: {skipped_researched} already-researched, {skipped_transport} explained-transport)")
 
 
 if __name__ == "__main__":
