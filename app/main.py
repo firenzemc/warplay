@@ -123,7 +123,15 @@ def load_chronicle():
             p = person(name)
             if rec.get("side"):
                 p["sides"].add(rec["side"])
-            p["positions"] = rec.get("positions") or []
+            # drop wiki positions already covered by a corpus tenure
+            # (unit name or alias + role == position title, e.g. 中央军委+主席)
+            covered = set()
+            for t in p["tenures"]:
+                u = units.get(t["unitId"]) or {}
+                for alias in {t["unitName"], *(u.get("names") or [])}:
+                    covered.add(alias + (t.get("role") or ""))
+            p["positions"] = [pos for pos in rec.get("positions") or []
+                              if pos["title"] not in covered]
         for fact in all_facts:
             for part in (fact.get("issuer") or "").replace("/", "、").split("、"):
                 part = part.strip()
@@ -240,7 +248,7 @@ def chronicle_people():
         out.append({
             "name": name,
             "sides": p["sides"],
-            "tenureCount": len(p["tenures"]),
+            "tenureCount": len(p["tenures"]) + len(p.get("positions") or []),
             "factCount": fact_count,
         })
     out.sort(key=lambda x: -(x["factCount"] + 3 * x["tenureCount"]))

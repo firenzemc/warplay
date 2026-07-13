@@ -362,7 +362,7 @@ function renderPerson() {
   $("chron-panels").hidden = false;
   $("panel-sub").querySelector("h3").textContent = "任职沿革";
   const posRows = (p.positions || []).map((t) =>
-    `<tr><td>${esc(t.title)} <span class="tbl-role">维基百科</span></td>` +
+    `<tr><td>${esc(t.title)} <span class="src-tag">维基百科</span></td>` +
     `<td class="tbl-date">${range(t.from, t.to)}</td></tr>`);
   const tenRows = p.tenures.map((t) =>
     `<tr><td><a href="#${encodeURIComponent("unit:" + t.unitId)}">${esc(t.unitName)}</a> ` +
