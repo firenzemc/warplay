@@ -62,7 +62,8 @@ CONFIGS = {
         "period": ("1945-08-09", "1950-05-01"),
         "bbox": (18.0, 53.5, 97.0, 135.0),
         "map": {"center": [35.5, 114.0], "zoom": 5},
-        "donor_events": None,
+        # 战役手工版事件（含叙述与重要度）全部注入战争视图，战斗索引补余
+        "donor_events": ["liaoshen-1948", "huaihai-1948", "pingjin-1948", "dongbei-1945"],
         "events_from_battles": True,
         "registry_only": True,
         "campaign_lenses": ["liaoshen", "huaihai", "pingjin"],
@@ -555,16 +556,27 @@ def main():
         places = places[:400]
 
     events, donor = [], None
-    if cfg.get("donor_events"):
-        donor_path = REPO / "data" / "scenarios" / "archive" / f"{cfg['donor_events']}.json"
+    donors = cfg.get("donor_events") or []
+    if isinstance(donors, str):
+        donors = [donors]
+    seen_names, seen_ids = set(), set()
+    for name in donors:
+        donor_path = REPO / "data" / "scenarios" / "archive" / f"{name}.json"
         if not donor_path.exists():
-            donor_path = REPO / "data" / "scenarios" / f"{cfg['donor_events']}.json"
-        donor = json.loads(donor_path.read_text(encoding="utf-8"))
-        for e in donor["events"]:
-            if lo <= e["start"] <= hi:
-                events.append({**e, "units": []})  # unit ids differ in this scenario
+            donor_path = REPO / "data" / "scenarios" / f"{name}.json"
+        d = json.loads(donor_path.read_text(encoding="utf-8"))
+        donor = donor or d
+        for e in d["events"]:
+            if not (lo <= e["start"] <= hi) or e["name"] in seen_names:
+                continue
+            seen_names.add(e["name"])
+            eid = e["id"] if e["id"] not in seen_ids else f"{name}-{e['id']}"
+            seen_ids.add(eid)
+            events.append({**e, "id": eid, "units": []})  # unit ids differ in this scenario
     if cfg.get("events_from_battles"):
         seen_ev = set()
+        def dup_of_donor(bt_name):
+            return any(dn in bt_name or bt_name in dn for dn in seen_names if len(dn) >= 3)
         for line in (REPO / "data" / "facts" / "battles.jsonl").read_text(encoding="utf-8").splitlines():
             bt = json.loads(line)
             if not bt.get("pos") or not (lo <= bt["start"] <= hi):
@@ -574,8 +586,8 @@ def main():
             if not (b[0] <= bt["pos"][0] <= b[1] and b[2] <= bt["pos"][1] <= b[3]):
                 continue
             key = bt["name"]
-            if key in seen_ev:
-                continue
+            if key in seen_ev or dup_of_donor(key):
+                continue  # curated donor narration outranks the index stub
             seen_ev.add(key)
             events.append({"id": f"bt-{len(events)+1:03d}", "name": bt["name"], "type": "battle",
                            "start": bt["start"], "end": min(bt["end"], hi), "pos": bt["pos"],
