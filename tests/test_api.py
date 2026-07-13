@@ -99,6 +99,16 @@ def test_chronicle_people_no_duplicates_or_orgs():
     assert people["蒋介石"]["sides"] == ["roc"]
 
 
+def test_chronicle_person_positions_from_registry():
+    d = client.get("/api/chronicle/people/毛泽东").json()
+    titles = {p["title"] for p in d["positions"]}
+    assert "中央人民政府主席" in titles
+    gov = next(p for p in d["positions"] if p["title"] == "中央人民政府主席")
+    assert gov["from"] == "1949-10-01" and gov["to"] == "1954-09-27"
+    # people without a registry record still work, positions just empty
+    assert client.get("/api/chronicle/people/粟裕").json()["positions"] == []
+
+
 def test_chronicle_orders_grouped_by_issuer():
     r = client.get("/api/chronicle/orders")
     assert r.status_code == 200

@@ -355,19 +355,23 @@ function renderPerson() {
   $("chron-name").style.color = color;
   $("chron-meta").innerHTML =
     p.sides.map((s) => `<span class="chron-badge" style="background:${SIDE_COLOR[s] || '#666'}">${esc(SIDE_LABEL[s] || s)}</span>`).join("") +
-    `<span class="chron-badge dim">任职 ${p.tenures.length}</span>` +
+    `<span class="chron-badge dim">任职 ${p.tenures.length + (p.positions || []).length}</span>` +
     `<span class="chron-badge dim">${p.facts.length} 条相关史实</span>`;
   $("chron-aliases").textContent = "";
 
   $("chron-panels").hidden = false;
   $("panel-sub").querySelector("h3").textContent = "任职沿革";
-  $("sub-table").innerHTML = p.tenures.length
-    ? p.tenures.map((t) =>
-        `<tr><td><a href="#${encodeURIComponent("unit:" + t.unitId)}">${esc(t.unitName)}</a> ` +
-        `<span class="tbl-role">${esc(t.role || "")}</span></td>` +
-        `<td class="tbl-date">${range(t.from, t.to)}</td></tr>`
-      ).join("")
+  const posRows = (p.positions || []).map((t) =>
+    `<tr><td>${esc(t.title)} <span class="tbl-role">维基百科</span></td>` +
+    `<td class="tbl-date">${range(t.from, t.to)}</td></tr>`);
+  const tenRows = p.tenures.map((t) =>
+    `<tr><td><a href="#${encodeURIComponent("unit:" + t.unitId)}">${esc(t.unitName)}</a> ` +
+    `<span class="tbl-role">${esc(t.role || "")}</span></td>` +
+    `<td class="tbl-date">${range(t.from, t.to)}</td></tr>`);
+  const disclaimer = posRows.length || tenRows.length
+    ? `<tr><td class="tbl-none" colspan="2">（任职数据仅来自参考文献与公开资料，会有缺漏）</td></tr>`
     : `<tr><td class="tbl-none">（注册表无任职记录，条目来自署名与正文提及）</td></tr>`;
+  $("sub-table").innerHTML = posRows.join("") + tenRows.join("") + disclaimer;
   $("panel-cmd").querySelector("h3").textContent = "相关条目构成";
   const byKind = {};
   for (const f of p.facts) byKind[(KIND_META[f.type] || ["·", f.type])[1]] = (byKind[(KIND_META[f.type] || ["·", f.type])[1]] || 0) + 1;
@@ -377,6 +381,13 @@ function renderPerson() {
 
   renderFilterChips(renderPerson);
   const items = [];
+  for (const t of p.positions || []) {
+    items.push({
+      date: t.from, kind: "commander", major: true,
+      title: `就任 ${t.title}`,
+      body: `任期 ${range(t.from, t.to)} · 维基百科`,
+    });
+  }
   for (const t of p.tenures) {
     if (!t.from) continue;
     items.push({
