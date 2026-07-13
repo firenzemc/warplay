@@ -146,7 +146,10 @@ def main():
             (home.append(r) if home else clusters.append([r]))
 
         for c in clusters:
-            docs = {x["source"]["doc"] for x in c}
+            # kimi research rounds are one agent re-asked, not independent
+            # sources — they neither corroborate nor conflict with each other
+            docs = {("kimi" if x["source"]["doc"].startswith("kimi") else x["source"]["doc"])
+                    for x in c}
             earliest = max(x["date"]["earliest"] for x in c)
             latest = min(x["date"]["latest"] for x in c)
             if earliest > latest:  # windows touch via chain but don't all intersect

@@ -17,7 +17,7 @@
  },
  "summary": "由事实库自动生成的辽沈战役势态：关键帧回链史料页码（factRefs），附作战命令动机层（含林彪文电）。与手工版《辽沈战役》可对照观看。",
  "sources": [
-  "事实库自动生成（数据源：bjorge-huaihai, dashiji, dashiji-appendix, erye-zhanshi-2, huaihai-shiliao, jfzs3, jfzs4, jfzs5, juezhan-huadong, junshi-4, junshi-wenxuan-1947-48, kimi-lifecycle-v4, kimi-waypoints, kimi-waypoints-v4, sandazhanyi-tzx, yiye-wenxuan-1, yiye-wenxuan-2；事件叙述沿用手工版）"
+  "事实库自动生成（数据源：bjorge-huaihai, dashiji, dashiji-appendix, erye-zhanshi-2, huaihai-shiliao, jfzs3, jfzs4, jfzs5, juezhan-huadong, junshi-4, junshi-wenxuan-1947-48, kimi-lifecycle-v4, kimi-lifecycle-v5, kimi-waypoints, kimi-waypoints-v4, kimi-waypoints-v5, sandazhanyi-tzx, yiye-wenxuan-1, yiye-wenxuan-2；事件叙述沿用手工版）"
  ],
  "symbology": "app6-simplified",
  "sides": [
@@ -33,150 +33,6 @@
   }
  ],
  "units": [
-  {
-   "id": "pla-nena-12z",
-   "side": "pla",
-   "name": "东北野战军第12纵队",
-   "shortName": "东野第12纵队",
-   "echelon": "corps",
-   "kind": "infantry",
-   "track": [
-    {
-     "date": "1948-09-10",
-     "pos": [
-      43.17,
-      124.371
-     ],
-     "status": "moving",
-     "note": "中旬由长春以南出发开进",
-     "factRefs": [
-      "f-b8a92fc13b"
-     ]
-    },
-    {
-     "date": "1948-09-27",
-     "pos": [
-      41.096,
-      121.136
-     ],
-     "status": "moving",
-     "note": "沈阳49军空运锦州增援,因机场遭炮火封锁仅运到79师2个团另1个营",
-     "factRefs": [
-      "f-bf036e3e12"
-     ]
-    },
-    {
-     "date": "1948-10-20",
-     "pos": [
-      42.286,
-      123.843
-     ],
-     "status": "moving",
-     "note": "第12纵队自长春出发经四平昌图开原插至铁岭以南，包围国民党军第53军直属队及1个师",
-     "factRefs": [
-      "f-e0b4b91537"
-     ],
-     "inferred": true
-    },
-    {
-     "date": {
-      "earliest": "1948-10-21",
-      "latest": "1948-10-31"
-     },
-     "pos": [
-      42.0,
-      122.7
-     ],
-     "status": "attacking",
-     "note": "南撤受堵截，105师部被截击，与兵团部联系切断",
-     "factRefs": [
-      "f-9882cd69f7"
-     ]
-    },
-    {
-     "date": "1948-10-24",
-     "pos": [
-      41.865,
-      122.438
-     ],
-     "status": "moving",
-     "note": "黄昏到达黑山东北半拉门",
-     "factRefs": [
-      "f-6b8689f453"
-     ]
-    },
-    {
-     "date": "1948-10-27",
-     "pos": [
-      41.805,
-      123.431
-     ],
-     "status": "moving",
-     "note": "令12纵队和自长春南下各独立师兼程向沈阳疾进",
-     "factRefs": [
-      "f-bfd1294297"
-     ]
-    },
-    {
-     "date": "1948-10-28",
-     "pos": [
-      42.286,
-      123.843
-     ],
-     "status": "attacking",
-     "note": "36师攻歼铁岭守军53军116师1个团，解放铁岭",
-     "factRefs": [
-      "f-8b3b5511fb"
-     ]
-    },
-    {
-     "date": "1948-10-29",
-     "pos": [
-      41.8,
-      123.3
-     ],
-     "status": "moving",
-     "note": "35师29日在吴家荒、大兴屯歼灭53军130师1个团，毙俘团长以下2800余人",
-     "factRefs": [
-      "f-5297da91c9"
-     ]
-    },
-    {
-     "date": "1948-10-31",
-     "pos": [
-      41.665,
-      123.344
-     ],
-     "status": "attacking",
-     "note": "纵队主力31日凌晨抵浑河岸边，当日攻占苏家屯，歼207师暂10团主力",
-     "factRefs": [
-      "f-193b5afb3c"
-     ]
-    },
-    {
-     "date": "1948-11-01",
-     "pos": [
-      41.805,
-      123.431
-     ],
-     "status": "attacking",
-     "note": "12纵队主力19时攻占城南机场，歼207师及守备总队各一部",
-     "factRefs": [
-      "f-8ea359beb4"
-     ]
-    }
-   ],
-   "registryId": "pla-nena-12z",
-   "commander": "钟伟（司令员）",
-   "commanders": [
-    {
-     "name": "钟伟",
-     "role": "司令员",
-     "from": "1948-03",
-     "to": "1948-11"
-    }
-   ]
-  },
   {
    "id": "pla-nena-4z",
    "side": "pla",
@@ -299,6 +155,150 @@
    ]
   },
   {
+   "id": "pla-nena-12z",
+   "side": "pla",
+   "name": "东北野战军第12纵队",
+   "shortName": "东野第12纵队",
+   "echelon": "corps",
+   "kind": "infantry",
+   "track": [
+    {
+     "date": "1948-09-10",
+     "pos": [
+      43.17,
+      124.371
+     ],
+     "status": "moving",
+     "note": "中旬由长春以南出发开进",
+     "factRefs": [
+      "f-b8a92fc13b"
+     ]
+    },
+    {
+     "date": "1948-09-27",
+     "pos": [
+      41.096,
+      121.119
+     ],
+     "status": "moving",
+     "note": "沈阳49军空运锦州增援,因机场遭炮火封锁仅运到79师2个团另1个营",
+     "factRefs": [
+      "f-bf036e3e12"
+     ]
+    },
+    {
+     "date": "1948-10-20",
+     "pos": [
+      42.286,
+      123.843
+     ],
+     "status": "moving",
+     "note": "第12纵队自长春出发经四平昌图开原插至铁岭以南，包围国民党军第53军直属队及1个师",
+     "factRefs": [
+      "f-e0b4b91537"
+     ],
+     "inferred": true
+    },
+    {
+     "date": {
+      "earliest": "1948-10-21",
+      "latest": "1948-10-31"
+     },
+     "pos": [
+      42.0,
+      122.7
+     ],
+     "status": "attacking",
+     "note": "南撤受堵截，105师部被截击，与兵团部联系切断",
+     "factRefs": [
+      "f-9882cd69f7"
+     ]
+    },
+    {
+     "date": "1948-10-24",
+     "pos": [
+      41.865,
+      122.438
+     ],
+     "status": "moving",
+     "note": "黄昏到达黑山东北半拉门",
+     "factRefs": [
+      "f-6b8689f453"
+     ]
+    },
+    {
+     "date": "1948-10-27",
+     "pos": [
+      41.806,
+      123.431
+     ],
+     "status": "moving",
+     "note": "令12纵队和自长春南下各独立师兼程向沈阳疾进",
+     "factRefs": [
+      "f-bfd1294297"
+     ]
+    },
+    {
+     "date": "1948-10-28",
+     "pos": [
+      42.286,
+      123.843
+     ],
+     "status": "attacking",
+     "note": "36师攻歼铁岭守军53军116师1个团，解放铁岭",
+     "factRefs": [
+      "f-8b3b5511fb"
+     ]
+    },
+    {
+     "date": "1948-10-29",
+     "pos": [
+      41.8,
+      123.3
+     ],
+     "status": "moving",
+     "note": "35师29日在吴家荒、大兴屯歼灭53军130师1个团，毙俘团长以下2800余人",
+     "factRefs": [
+      "f-5297da91c9"
+     ]
+    },
+    {
+     "date": "1948-10-31",
+     "pos": [
+      41.665,
+      123.344
+     ],
+     "status": "attacking",
+     "note": "纵队主力31日凌晨抵浑河岸边，当日攻占苏家屯，歼207师暂10团主力",
+     "factRefs": [
+      "f-193b5afb3c"
+     ]
+    },
+    {
+     "date": "1948-11-01",
+     "pos": [
+      41.806,
+      123.431
+     ],
+     "status": "attacking",
+     "note": "12纵队主力19时攻占城南机场，歼207师及守备总队各一部",
+     "factRefs": [
+      "f-8ea359beb4"
+     ]
+    }
+   ],
+   "registryId": "pla-nena-12z",
+   "commander": "钟伟（司令员）",
+   "commanders": [
+    {
+     "name": "钟伟",
+     "role": "司令员",
+     "from": "1948-03",
+     "to": "1948-11"
+    }
+   ]
+  },
+  {
    "id": "pla-nena-10z",
    "side": "pla",
    "name": "东北野战军第10纵队",
@@ -404,6 +404,19 @@
      "factRefs": [
       "f-d9fa5bc46b"
      ]
+    },
+    {
+     "date": "1948-11-01",
+     "pos": [
+      43.0,
+      125.0
+     ],
+     "status": "moving",
+     "note": "东北野战军第10纵队改称中国人民解放军第47军，隶属第四野战军第13兵团",
+     "factRefs": [
+      "f-056bb10ee0"
+     ],
+     "inferred": true
     }
    ],
    "registryId": "pla-nena-10z",
@@ -525,7 +538,7 @@
     {
      "date": "1948-10-26",
      "pos": [
-      41.805,
+      41.806,
       123.431
      ],
      "status": "moving",
@@ -720,7 +733,7 @@
     {
      "date": "1948-11-01",
      "pos": [
-      41.805,
+      41.806,
       123.431
      ],
      "status": "moving",
@@ -737,6 +750,74 @@
      "name": "李天佑",
      "role": "司令员",
      "from": "1947-05",
+     "to": "1948-11"
+    }
+   ]
+  },
+  {
+   "id": "pla-nena-9z",
+   "side": "pla",
+   "name": "东北野战军第9纵队",
+   "shortName": "东野第9纵队",
+   "echelon": "corps",
+   "kind": "infantry",
+   "track": [
+    {
+     "date": "1948-09-24",
+     "pos": [
+      41.196,
+      121.227
+     ],
+     "status": "attacking",
+     "note": "插锦州以北，克达子营、五姓屯、白老虎屯",
+     "factRefs": [
+      "f-9fc582ba07"
+     ]
+    },
+    {
+     "date": "1948-10-28",
+     "pos": [
+      41.111,
+      122.995
+     ],
+     "status": "moving",
+     "note": "9纵队经小边、五台子、海青湾过河，经牛庄向鞍山、海城前进",
+     "factRefs": [
+      "f-ab46f33542"
+     ]
+    },
+    {
+     "date": "1948-11-01",
+     "pos": [
+      40.667,
+      122.235
+     ],
+     "status": "moving",
+     "note": "9纵队由大虎山南下经台安渡辽河，一部解放海城，主力直取营口",
+     "factRefs": [
+      "f-8ed39ba8c4"
+     ]
+    },
+    {
+     "date": "1948-11-02",
+     "pos": [
+      40.667,
+      122.235
+     ],
+     "status": "attacking",
+     "note": "25师从东南邵家屯突破，30分钟攻占海关码头，进占火车站，歼近2个营",
+     "factRefs": [
+      "f-56003cda14"
+     ]
+    }
+   ],
+   "registryId": "pla-nena-9z",
+   "commander": "詹才芳（司令员）",
+   "commanders": [
+    {
+     "name": "詹才芳",
+     "role": "司令员",
+     "from": "1947-08",
      "to": "1948-11"
     }
    ]
@@ -926,74 +1007,6 @@
    ]
   },
   {
-   "id": "pla-nena-9z",
-   "side": "pla",
-   "name": "东北野战军第9纵队",
-   "shortName": "东野第9纵队",
-   "echelon": "corps",
-   "kind": "infantry",
-   "track": [
-    {
-     "date": "1948-09-24",
-     "pos": [
-      41.196,
-      121.227
-     ],
-     "status": "attacking",
-     "note": "插锦州以北，克达子营、五姓屯、白老虎屯",
-     "factRefs": [
-      "f-9fc582ba07"
-     ]
-    },
-    {
-     "date": "1948-10-28",
-     "pos": [
-      41.111,
-      122.995
-     ],
-     "status": "moving",
-     "note": "9纵队经小边、五台子、海青湾过河，经牛庄向鞍山、海城前进",
-     "factRefs": [
-      "f-ab46f33542"
-     ]
-    },
-    {
-     "date": "1948-11-01",
-     "pos": [
-      40.667,
-      122.235
-     ],
-     "status": "moving",
-     "note": "9纵队由大虎山南下经台安渡辽河，一部解放海城，主力直取营口",
-     "factRefs": [
-      "f-8ed39ba8c4"
-     ]
-    },
-    {
-     "date": "1948-11-02",
-     "pos": [
-      40.667,
-      122.235
-     ],
-     "status": "attacking",
-     "note": "25师从东南邵家屯突破，30分钟攻占海关码头，进占火车站，歼近2个营",
-     "factRefs": [
-      "f-56003cda14"
-     ]
-    }
-   ],
-   "registryId": "pla-nena-9z",
-   "commander": "詹才芳（司令员）",
-   "commanders": [
-    {
-     "name": "詹才芳",
-     "role": "司令员",
-     "from": "1947-08",
-     "to": "1948-11"
-    }
-   ]
-  },
-  {
    "id": "roc-71j",
    "side": "roc",
    "name": "国民党军第71军",
@@ -1174,7 +1187,7 @@
     {
      "date": "1948-11-02",
      "pos": [
-      41.805,
+      41.806,
       123.431
      ],
      "status": "moving",
@@ -1266,6 +1279,63 @@
      "name": "韩先楚",
      "role": "司令员",
      "from": "1947-09",
+     "to": "1948-11"
+    }
+   ]
+  },
+  {
+   "id": "pla-nena-8z",
+   "side": "pla",
+   "name": "东北野战军第8纵队",
+   "shortName": "东野第8纵队",
+   "echelon": "corps",
+   "kind": "infantry",
+   "track": [
+    {
+     "date": "1948-10-01",
+     "pos": [
+      41.096,
+      121.119
+     ],
+     "status": "moving",
+     "note": "第8纵队担负在锦州东北方向的围攻任务",
+     "factRefs": [
+      "f-d1d40cde21"
+     ]
+    },
+    {
+     "date": "1948-10-20",
+     "pos": [
+      41.57,
+      122.15
+     ],
+     "status": "moving",
+     "note": "第8纵队沿北宁路向大虎山前进，参与合围廖兵团",
+     "factRefs": [
+      "f-2c1457d76d"
+     ]
+    },
+    {
+     "date": "1948-11-01",
+     "pos": [
+      43.0,
+      125.0
+     ],
+     "status": "moving",
+     "note": "东北野战军第8纵队改称中国人民解放军第45军",
+     "factRefs": [
+      "f-e85b1829bc"
+     ],
+     "inferred": true
+    }
+   ],
+   "registryId": "pla-nena-8z",
+   "commander": "段苏权（司令员）",
+   "commanders": [
+    {
+     "name": "段苏权",
+     "role": "司令员",
+     "from": "1948-05",
      "to": "1948-11"
     }
    ]
@@ -2059,25 +2129,6 @@
    ]
   },
   {
-   "name": "沈阳",
-   "pos": [
-    41.806,
-    123.432
-   ],
-   "control": [
-    {
-     "date": "1948-11-01",
-     "side": "pla",
-     "note": "考证控制史"
-    },
-    {
-     "date": "1948-11-01",
-     "side": "roc",
-     "note": "考证控制史"
-    }
-   ]
-  },
-  {
    "name": "古城",
    "pos": [
     37.0,
@@ -2097,25 +2148,6 @@
    ]
   },
   {
-   "name": "义县",
-   "pos": [
-    41.533,
-    121.239
-   ],
-   "control": [
-    {
-     "date": "1948-10-01",
-     "side": "pla",
-     "note": "考证控制史"
-    },
-    {
-     "date": "1948-10-01",
-     "side": "roc",
-     "note": "考证控制史"
-    }
-   ]
-  },
-  {
    "name": "长春",
    "pos": [
     43.817,
@@ -2130,6 +2162,20 @@
    ]
   },
   {
+   "name": "沈阳",
+   "pos": [
+    41.806,
+    123.432
+   ],
+   "control": [
+    {
+     "date": "1948-11-01",
+     "side": "pla",
+     "note": "考证控制史"
+    }
+   ]
+  },
+  {
    "name": "锦州",
    "pos": [
     41.096,
@@ -2138,7 +2184,7 @@
    "control": [
     {
      "date": "1948-10-15",
-     "side": "roc",
+     "side": "pla",
      "note": "考证控制史"
     }
    ]
@@ -2180,6 +2226,20 @@
    "control": [
     {
      "date": "1948-09-22",
+     "side": "pla",
+     "note": "考证控制史"
+    }
+   ]
+  },
+  {
+   "name": "义县",
+   "pos": [
+    41.533,
+    121.239
+   ],
+   "control": [
+    {
+     "date": "1948-10-01",
      "side": "pla",
      "note": "考证控制史"
     }

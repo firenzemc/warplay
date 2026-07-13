@@ -4437,7 +4437,14 @@
    ],
    "side": "pla",
    "echelon": "army-group",
-   "subordination": "pla-jq-jcj"
+   "subordination": "pla-jq-jcj",
+   "lifecycle": [
+    {
+     "date": "1949-07-01",
+     "event": "disbanded",
+     "note": "冀东军区撤销番号（考证v5：冀东军区沿革）"
+    }
+   ]
   },
   {
    "id": "pla-jq-jn",
@@ -4446,7 +4453,14 @@
    ],
    "side": "pla",
    "echelon": "army-group",
-   "subordination": "pla-jq-jjlyu"
+   "subordination": "pla-jq-jjlyu",
+   "lifecycle": [
+    {
+     "date": "1949-08-01",
+     "event": "disbanded",
+     "note": "冀南军区番号撤销，一部分编入河北军区，一部分编入平原军区（考证v5：百度百科冀南军区词条/解放军大事典）"
+    }
+   ]
   },
   {
    "id": "pla-jq-jiaod",

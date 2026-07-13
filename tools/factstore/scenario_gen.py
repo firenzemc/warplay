@@ -491,8 +491,8 @@ def main():
             continue
         GENERIC_PLACES = {"东北", "华北", "华东", "西北", "华中", "中原", "华南", "苏北", "苏中",
                           "鲁南", "鲁中", "冀东", "冀中", "热河", "绥远", "大别山", "山东", "山西",
-                          "河南", "河北", "陕北", "东北全境", "全国"}
-        if name in GENERIC_PLACES:
+                          "河南", "河北", "陕北", "东北全境", "全国", "胶东", "平北", "渤海", "晋南"}
+        if name in GENERIC_PLACES or name.endswith(("解放区", "地区")):
             continue
         # 控制点只到城市/区域级：高地、村落、桥梁等战术地物的"占领"是暂态，不上图
         if _re.search(r"高地|阵地|据点|车站|渡口|机场|窝棚|桥|圩$|集$|庄$|村$|寨$|屯$|沟$|洼$|崮|坨|铺$|楼$", name):
@@ -504,6 +504,17 @@ def main():
         side = f.get("side")
         if side not in ("pla", "roc"):
             continue
+        # 事实的 side 是主语部队的阵营，控制点要的是攻占方：败方主语的
+        # "X解放/放弃X" 类记载攻占方相反（语料均为解放战争史，敌=roc）
+        c30 = f.get("claim", "")[:40]
+        if _re.search(r"(解放军|我军|人民解放军|华野|东野|中野|西野)[^，。]{0,10}(攻占|攻克|占领|解放|收复)", c30):
+            side = "pla"
+        elif _re.search(r"国民党[^，。]{0,12}(占领|进占|重占|抢占)", c30):
+            side = "roc"
+        elif _re.search(r"和平解放|解放[，。]|解放$", c30):
+            side = "pla"
+        elif side == "roc" and _re.search(r"放弃|撤离|撤出|被歼|被攻占|失守|歼灭?守敌", c30):
+            side = "pla"
         d = as_scenario_date(f["date"], lo, hi)
         day = d if isinstance(d, str) else d["earliest"]
         control.setdefault(name, {"pos": f["place"]["pos"], "events": []})

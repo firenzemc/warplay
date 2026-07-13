@@ -17,7 +17,7 @@
  },
  "summary": "由事实库自动生成的平津战役势态：关键帧回链史料页码（factRefs），附作战命令动机层。与手工版《平津战役》可对照观看。",
  "sources": [
-  "事实库自动生成（数据源：bjorge-huaihai, dashiji, erye-zhanshi-2, jfzs3, jfzs4, jfzs5, juezhan-huadong, junshi-4, junshi-wenxuan-1947-48, kimi-lifecycle-v4, kimi-waypoints, kimi-waypoints-v4, linbiao-1945-50, sandazhanyi-tzx, yiye-wenxuan-1, yiye-wenxuan-2；事件叙述沿用手工版）"
+  "事实库自动生成（数据源：bjorge-huaihai, dashiji, erye-zhanshi-2, jfzs3, jfzs4, jfzs5, juezhan-huadong, junshi-4, junshi-wenxuan-1947-48, kimi-lifecycle-v4, kimi-lifecycle-v5, kimi-waypoints, kimi-waypoints-v4, kimi-waypoints-v5, linbiao-1945-50, sandazhanyi-tzx, yiye-wenxuan-1, yiye-wenxuan-2；事件叙述沿用手工版）"
  ],
  "symbology": "app6-simplified",
  "sides": [
@@ -441,7 +441,10 @@
      ]
     },
     {
-     "date": "1949-01-21",
+     "date": {
+      "earliest": "1949-01-21",
+      "latest": "1949-01-31"
+     },
      "pos": [
       39.858,
       116.286
@@ -491,7 +494,7 @@
       "latest": "1949-01-07"
      },
      "pos": [
-      39.084,
+      39.13,
       117.2
      ],
      "status": "idle",
@@ -503,7 +506,7 @@
     {
      "date": "1949-01-05",
      "pos": [
-      39.084,
+      39.13,
       117.2
      ],
      "status": "attacking",
@@ -515,7 +518,7 @@
     {
      "date": "1949-01-14",
      "pos": [
-      39.084,
+      39.13,
       117.2
      ],
      "status": "attacking",
@@ -648,8 +651,8 @@
       "latest": "1949-01-17"
      },
      "pos": [
-      39.0,
-      117.6
+      38.994,
+      117.648
      ],
      "status": "moving",
      "note": "天津解放后塘沽守军第17兵团率第87军等部5个师乘船南撤,第12纵队追歼其后尾3400余人,17日解放塘沽",
@@ -660,7 +663,7 @@
     {
      "date": "1949-01-21",
      "pos": [
-      39.084,
+      39.13,
       117.2
      ],
      "status": "moving",
@@ -703,8 +706,8 @@
       "latest": "1949-01-07"
      },
      "pos": [
-      39.084,
-      117.201
+      39.13,
+      117.2
      ],
      "status": "idle",
      "note": "司令员李天佑、政委梁必业统一指挥第1、第2纵队组成西集团,为第1主攻方向,由西向东攻击,首指金汤桥",
@@ -715,8 +718,8 @@
     {
      "date": "1949-01-15",
      "pos": [
-      39.084,
-      117.201
+      39.13,
+      117.2
      ],
      "status": "attacking",
      "note": "15日5时许包围并歼灭天津警备司令部,俘陈长捷、秋宗鼎等",
@@ -795,7 +798,7 @@
       "latest": "1949-01-14"
      },
      "pos": [
-      39.084,
+      39.13,
       117.2
      ],
      "status": "idle",
@@ -1441,7 +1444,7 @@
   {
    "date": {
     "earliest": "1948-12-20",
-    "latest": "1948-12-27"
+    "latest": "1948-12-25"
    },
    "issuer": "东北野战军第3、6、7、8、9、10纵队",
    "recipients": [],
@@ -1458,6 +1461,16 @@
    "claim": "军委指示攻塘沽早晚视能否完全封锁海港而定,并要求军事政治攻势并举劝降侯镜如",
    "source": {
     "page": 458,
+    "doc": "jfzs4"
+   }
+  },
+  {
+   "date": "1948-12-21",
+   "issuer": "东北野战军",
+   "recipients": [],
+   "claim": "林彪、罗荣桓、刘亚楼决心先取塘沽后攻天津,由第7纵队司令员邓华、政委吴富善统一指挥第2、第7、第9纵队共10个师,预定27日后攻击",
+   "source": {
+    "page": 457,
     "doc": "jfzs4"
    }
   },
@@ -1509,6 +1522,16 @@
    "issuer": "中央军委",
    "recipients": [],
    "claim": "军委连续指示加强包围平津兵力防敌突围,可调华北第2、第3兵团参战,并速控制卢沟桥、静海防敌南逃",
+   "source": {
+    "page": 459,
+    "doc": "jfzs4"
+   }
+  },
+  {
+   "date": "1948-12-26",
+   "issuer": "东北野战军",
+   "recipients": [],
+   "claim": "邓华、吴富善鉴于塘沽地形复杂建议推迟攻击;林彪根据平津守军突围征象亦致电军委建议推迟攻塘沽",
    "source": {
     "page": 459,
     "doc": "jfzs4"
