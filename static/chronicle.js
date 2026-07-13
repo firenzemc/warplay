@@ -22,11 +22,11 @@ const LIFECYCLE_LABEL = {
   "entered-theater": "进入战区", split: "分编", subordinated: "改隶",
 };
 const FILTERS = ["全部", "战斗", "机动", "命令", "建制", "人事", "隶属", "实力", "控制"];
-const DIMS = [["unit", "部队"], ["person", "人物"], ["order", "命令"]];
+const DIMS = [["unit", "部队"], ["person", "人物"], ["order", "命令"], ["oob", "序列"]];
 
 const state = {
   dim: "unit",
-  units: null, people: null, ordersIdx: null,
+  units: null, people: null, ordersIdx: null, scenarios: null, oobOpen: new Set(),
   current: null,           // detail payload of the open item
   currentKey: null,        // "unit:<id>" / "person:<name>" / "orders:<issuer>"
   filter: "全部",
@@ -53,6 +53,8 @@ async function ensureIndex(dim) {
     state.people = (await (await fetch("api/chronicle/people")).json()).people;
   if (dim === "order" && !state.ordersIdx)
     state.ordersIdx = await (await fetch("api/chronicle/orders")).json();
+  if (dim === "oob" && !state.scenarios)
+    state.scenarios = await (await fetch("api/scenarios")).json();
 }
 
 function renderTabs() {
@@ -143,6 +145,19 @@ function renderList() {
         (p.tenureCount ? ` · 任职 ${p.tenureCount}` : "") + `</span>`,
         "person:" + p.name, SIDE_COLOR[side] || "#7a5f9e"));
     }
+  } else if (state.dim === "oob") {
+    const h = document.createElement("li");
+    h.className = "side-head";
+    h.textContent = "选择日期查看当日战斗序列";
+    list.appendChild(h);
+    for (const s of state.scenarios || []) {
+      if (q && !s.title.toLowerCase().includes(q)) continue;
+      for (const [label, d] of [["开始", s.period.start], ["结束", s.period.end]]) {
+        list.appendChild(listItem(
+          `${esc(s.title)} ${label}<span class="ev-date">${d}</span>`,
+          "oob:" + d, "#5a8a5a"));
+      }
+    }
   } else {
     const all = (state.ordersIdx?.issuers || []);
     const total = all.reduce((s, i) => s + i.count, 0);
@@ -175,14 +190,19 @@ async function openFromHash() {
   } else if (kind === "orders") {
     await ensureIndex("order");
     state.current = { issuer: arg };
+  } else if (kind === "oob") {
+    await ensureIndex("oob");
+    const res = await fetch(`api/chronicle/oob?date=${encodeURIComponent(arg)}`);
+    if (!res.ok) return;
+    state.current = await res.json();
   } else return;
   state.currentKey = `${kind}:${arg}`;
-  state.dim = kind === "orders" ? "order" : kind;
+  state.dim = { orders: "order" }[kind] || kind;
   state.filter = "全部";
   await ensureIndex(state.dim);
   renderTabs();
   renderList();
-  ({ unit: renderUnit, person: renderPerson, orders: renderOrders })[kind]();
+  ({ unit: renderUnit, person: renderPerson, orders: renderOrders, oob: renderOOB })[kind]();
   $("chron-wrap").scrollTop = 0;
 }
 
@@ -393,6 +413,55 @@ function renderOrders() {
             docTitle: o.docTitle, unitId: o.unitId, unitName: o.unitName, sources: [] },
   }));
   renderItems(items, true);
+}
+
+/* ---------------- order-of-battle tree ---------------- */
+
+function oobNodeHtml(n, depth) {
+  const open = (depth < 2) !== state.oobOpen.has(n.id);  // toggled set flips the default
+  const caret = n.children.length
+    ? `<span class="oob-caret" data-id="${esc(n.id)}">${open ? "▾" : "▸"}</span>`
+    : `<span class="oob-caret oob-leaf">·</span>`;
+  const cmd = n.commander ? `<span class="oob-cmd">${esc(n.commander.name)}${n.commander.role ? " " + esc(n.commander.role) : ""}</span>` : "";
+  const ech = n.echelon ? `<span class="oob-ech">${esc(ECHELON_LABEL[n.echelon] || n.echelon)}</span>` : "";
+  let html = `<li>${caret}<a href="#${encodeURIComponent("unit:" + n.id)}">${esc(n.name)}</a>${ech}${cmd}`;
+  if (n.children.length && open) {
+    html += `<ul class="oob-branch">` + n.children.map((c) => oobNodeHtml(c, depth + 1)).join("") + `</ul>`;
+  } else if (n.children.length) {
+    html += `<span class="oob-count">${n.children.length} 部</span>`;
+  }
+  return html + `</li>`;
+}
+
+function renderOOB() {
+  const r = state.current;
+  viewShell();
+  $("chron-name").textContent = "战斗序列 · " + r.date;
+  $("chron-name").style.color = "#5a8a5a";
+  $("chron-meta").innerHTML =
+    `<input id="oob-date" type="date" value="${esc(r.date)}">` +
+    `<span class="chron-badge dim">${r.unitCount} 个在编单位</span>`;
+  $("chron-aliases").textContent = "隶属关系带起止日期——拖动日期看编制随战争重组。点部队名进入其编年史。";
+  $("chron-panels").hidden = true;
+  $("chron-filters").innerHTML = "";
+
+  const ol = $("chron-timeline");
+  const sideOrder = Object.keys(r.sides).sort((a, b) =>
+    ({ pla: 0, roc: 1 }[a] ?? 9) - ({ pla: 0, roc: 1 }[b] ?? 9));
+  ol.innerHTML = `<div id="oob-cols">` + sideOrder.map((side) => {
+    const color = SIDE_COLOR[side] || "#666";
+    return `<div class="oob-col"><h3 style="color:${color}">${esc(SIDE_LABEL[side] || side)}</h3>` +
+      `<ul class="oob-tree">` + r.sides[side].map((n) => oobNodeHtml(n, 0)).join("") + `</ul></div>`;
+  }).join("") + `</div>`;
+
+  $("oob-date").onchange = (e) => { if (e.target.value) goto("oob:" + e.target.value); };
+  ol.querySelectorAll(".oob-caret:not(.oob-leaf)").forEach((el) => {
+    el.onclick = () => {
+      const id = el.dataset.id;
+      state.oobOpen.has(id) ? state.oobOpen.delete(id) : state.oobOpen.add(id);
+      renderOOB();
+    };
+  });
 }
 
 boot();

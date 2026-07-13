@@ -234,3 +234,19 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .st-good { background: #e2efdf; color: #4a7a42; }
 .st-bad { background: #f7ddd8; color: #a33; }
 .st-dim { background: #eee9dd; color: #8a877f; }
+
+/* ---------- OOB tree ---------- */
+#oob-cols { display: flex; gap: 22px; align-items: flex-start; flex-wrap: wrap; margin-left: -18px; }
+.oob-col { flex: 1; min-width: 300px; background: #fff; border: 1px solid #e2ded4; border-radius: 8px; padding: 12px 16px; }
+.oob-col h3 { font-size: 14px; margin-bottom: 8px; letter-spacing: 1px; }
+.oob-tree, .oob-branch { list-style: none; }
+.oob-branch { margin-left: 14px; border-left: 1px dashed #d8d3c6; padding-left: 10px; }
+.oob-tree li { padding: 2.5px 0; font-size: 13px; }
+.oob-caret { display: inline-block; width: 16px; cursor: pointer; color: #8a877f; user-select: none; }
+.oob-caret.oob-leaf { cursor: default; color: #cfc9bb; }
+.oob-tree a { text-decoration: none; }
+.oob-tree a:hover { text-decoration: underline; }
+.oob-ech { margin-left: 6px; padding: 0 5px; border-radius: 4px; font-size: 9.5px; background: #eee9dd; color: #8a877f; }
+.oob-cmd { margin-left: 6px; font-size: 11px; color: #7a5f9e; }
+.oob-count { margin-left: 6px; font-size: 10.5px; color: #b0aca2; }
+#oob-date { padding: 2px 8px; border: 1px solid #d8d3c6; border-radius: 6px; background: #fff; color: #2a2a28; font-size: 12.5px; }

@@ -267,6 +267,106 @@ def chronicle_orders():
     }
 
 
+TERMINAL_EVENTS = {"destroyed", "disbanded", "dissolved", "merged-into", "side-changed"}
+
+
+@app.get("/api/chronicle/oob")
+def chronicle_oob(date: str = Query(pattern=r"^\d{4}-\d{2}-\d{2}$")):
+    """Order of battle at a date: subordination windows containing it become
+    parent→child edges; the tree is time-scrubbed, not static."""
+    ch = load_chronicle()
+    units = ch["units"]
+
+    def alive(u):
+        events = sorted((lc["date"], lc.get("event") == "created")
+                        for lc in u.get("lifecycle") or []
+                        if lc.get("date") and (lc.get("event") == "created"
+                                               or lc.get("event") in TERMINAL_EVENTS))
+        if not events:
+            return True
+        # before its first recorded event a unit exists only if that event is terminal
+        state = not events[0][1]
+        for d, is_created in events:
+            if d > date:
+                break
+            state = is_created
+        return state
+
+    def commander_at(u):
+        ym = date[:7]
+        for c in u.get("commanders") or []:
+            if (c.get("from") or "0000")[:7] <= ym <= (c.get("to") or "9999")[:7]:
+                return {"name": c["name"], "role": c.get("role")}
+        return None
+
+    def facts_near(uid):
+        fs = ch["facts"].get(uid)
+        if not fs:
+            return False
+        lo, hi = fs[0]["date"]["earliest"], fs[-1]["date"]["earliest"]
+        return f"{int(lo[:4]) - 1}{lo[4:]}" <= date <= f"{int(hi[:4]) + 2}{hi[4:]}"
+
+    parent_at, involved = {}, set()
+    for u in units.values():
+        if not alive(u):
+            continue
+        # a unit whose entire fact record lies far from this date belongs to
+        # another war's tree (Midway ships in 1946), whatever its windows say
+        if ch["facts"].get(u["id"]) and not facts_near(u["id"]):
+            continue
+        subs = u.get("subordination") or []
+        if isinstance(subs, str):
+            subs = [subs]
+        dated = [s for s in subs if isinstance(s, dict)]
+        hit = next((s for s in dated
+                    if (s.get("from") or "0000") <= date <= (s.get("to") or "9999")), None)
+        if hit is None and not dated:
+            hit = next(({"parent": s} for s in subs if isinstance(s, str)), None)
+        if hit and hit.get("parent"):
+            parent_at[u["id"]] = hit["parent"]
+            involved.add(u["id"])
+            involved.add(hit["parent"])
+
+    def node(uid):
+        u = units.get(uid)
+        name = (u.get("nameZh") or (u["names"] or [uid])[0]) if u else uid
+        return {"id": uid, "name": name,
+                "echelon": u.get("echelon") if u else None,
+                "side": u.get("side") if u else None,
+                "commander": commander_at(u) if u else None,
+                "children": []}
+
+    nodes = {uid: node(uid) for uid in involved}
+    ECH_RANK = {"front": 0, "army-group": 1, "corps": 2, "other": 3}
+    roots = []
+    for uid, n in nodes.items():
+        pid = parent_at.get(uid)
+        if pid and pid in nodes and pid != uid:
+            nodes[pid]["children"].append(n)
+        else:
+            if units.get(uid) and not alive(units[uid]):
+                continue
+            roots.append(n)
+
+    def has_evidence(n):
+        return facts_near(n["id"]) or any(has_evidence(c) for c in n["children"])
+    roots = [r for r in roots if has_evidence(r)]  # factless HQ skeletons drop out
+
+    def sort_tree(ns):
+        ns.sort(key=lambda n: (ECH_RANK.get(n["echelon"], 9), n["name"]))
+        for n in ns:
+            sort_tree(n["children"])
+    sort_tree(roots)
+    for n in nodes.values():  # a root with no side takes its children's
+        if n["side"] is None and n["children"]:
+            n["side"] = n["children"][0]["side"]
+
+    sides: dict[str, list] = {}
+    for r in roots:
+        sides.setdefault(r["side"] or "other", []).append(r)
+    return {"date": date, "unitCount": len(nodes), "sides": sides}
+
+
 @app.get("/api/search")
 def search(q: str = Query(min_length=1)):
     """Search events and units across all scenarios by name/description."""

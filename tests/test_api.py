@@ -95,3 +95,15 @@ def test_chronicle_orders_grouped_by_issuer():
     assert any(i["name"] == "毛泽东" for i in data["issuers"])
     dates = [o["date"] for o in data["orders"]]
     assert dates == sorted(dates)
+
+
+def test_chronicle_oob_tree_is_time_scoped():
+    r = client.get("/api/chronicle/oob?date=1948-11-10")
+    assert r.status_code == 200
+    data = r.json()
+    assert data["unitCount"] > 100
+    assert "pla" in data["sides"] and "roc" in data["sides"]
+    assert "ijn" not in data["sides"]  # Midway fleets belong to 1942, not 1948
+    midway = client.get("/api/chronicle/oob?date=1942-06-04").json()
+    assert "ijn" in midway["sides"]
+    assert client.get("/api/chronicle/oob?date=nope").status_code == 422
