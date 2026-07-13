@@ -108,3 +108,12 @@ def test_chronicle_oob_tree_is_time_scoped():
     midway = client.get("/api/chronicle/oob?date=1942-06-04").json()
     assert not midway["sides"]
     assert client.get("/api/chronicle/oob?date=nope").status_code == 422
+
+
+def test_labels_carry_period_names_with_eras():
+    s = client.get("/api/scenarios/quanguo-1945").json()
+    labels = s.get("labels") or []
+    assert 25 <= len(labels) <= 80
+    beiping = next(l for l in labels if l["name"] == "北平")
+    eras = beiping["eras"]
+    assert eras[0]["until"] == eras[1]["from"] == "1949-09-27"
