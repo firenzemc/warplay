@@ -29,18 +29,19 @@ PACIFIC_SCOPE = ("1941-11-01", "1945-09-30")
 
 def load_registry():
     reg = json.loads((REPO / "data" / "registry" / "units.json").read_text(encoding="utf-8"))
-    name_to_id = {}
+    name_to_id, uid_side = {}, {}
     for u in reg["units"]:
         side = u.get("side", "")
+        uid_side[u["id"]] = side
         for n in u["names"]:
             name_to_id[n] = u["id"]
             name_to_id[(n, side)] = u["id"]   # side-scoped: 国共同号部队安全区分
             if n.isascii():
                 name_to_id[n.lower()] = u["id"]
-    return name_to_id
+    return name_to_id, uid_side
 
 
-def resolve_unit(name, name_to_id: dict, side=None) -> str | None:
+def resolve_unit(name, name_to_id: dict, side=None, uid_side=None) -> str | None:
     if not name:
         return None
     if side and (name, side) in name_to_id:
@@ -53,6 +54,8 @@ def resolve_unit(name, name_to_id: dict, side=None) -> str | None:
                          key=lambda x: -len(x[0])):
         if n.isascii():
             continue  # latin substrings are treacherous (ise ⊂ enterprise)
+        if side and uid_side and uid_side.get(uid) and uid_side[uid] != side:
+            continue  # cross-side substring is how 国民党军第13军 landed on 解放军13军
         if len(n) >= 2 and n in name:
             return uid
     return None
@@ -81,7 +84,7 @@ def load_resolutions():
 
 
 def main():
-    name_to_id = load_registry()
+    name_to_id, uid_side = load_registry()
     resolutions = load_resolutions()
     places = json.loads((REPO / "data" / "registry" / "places.json").read_text(encoding="utf-8"))["places"]
 
@@ -108,7 +111,7 @@ def main():
     buckets = defaultdict(list)
     unmatched_units = defaultdict(int)
     for r in records:
-        uid = resolve_unit(r.get("unit") or r.get("issuer") or "", name_to_id, r.get("side"))
+        uid = resolve_unit(r.get("unit") or r.get("issuer") or "", name_to_id, r.get("side"), uid_side)
         if uid is None:
             unmatched_units[r.get("unit", "")] += 1
         r["_uid"] = uid or f"raw:{r.get('unit', '')}"

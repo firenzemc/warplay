@@ -744,7 +744,12 @@
   },
   {
    "id": "roc-60j",
-   "names": [],
+   "names": [
+    "国民党军第60军",
+    "国民党第60军",
+    "第60军",
+    "60军"
+   ],
    "side": "roc",
    "echelon": "corps",
    "lifecycle": [
@@ -771,7 +776,12 @@
   },
   {
    "id": "roc-71j",
-   "names": [],
+   "names": [
+    "国民党军第71军",
+    "国民党第71军",
+    "第71军",
+    "71军"
+   ],
    "side": "roc",
    "echelon": "corps",
    "lifecycle": [
@@ -804,7 +814,12 @@
   },
   {
    "id": "roc-52j",
-   "names": [],
+   "names": [
+    "国民党军第52军",
+    "国民党第52军",
+    "第52军",
+    "52军"
+   ],
    "side": "roc",
    "echelon": "corps",
    "lifecycle": [
@@ -836,7 +851,12 @@
   },
   {
    "id": "roc-13j",
-   "names": [],
+   "names": [
+    "国民党军第13军",
+    "国民党第13军",
+    "第13军",
+    "13军"
+   ],
    "side": "roc",
    "echelon": "corps",
    "lifecycle": [
