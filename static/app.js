@@ -72,18 +72,40 @@ const $ = (id) => document.getElementById(id);
 /* 历史地名层：当年称呼的重镇（数据来自事实库，底图零注记） */
 const labelLayer = L.layerGroup();
 map.on("zoomend", () => renderPlaceLabels(state.scenario));
+function eraName(l, dateStr) {
+  // 窗口内改名的城市（北平→北京 1949-09-27）：标签随时间轴换字
+  if (!l.eras || !dateStr) return l.name;
+  for (const e of l.eras) {
+    if ((!e.from || dateStr >= e.from) && (!e.until || dateStr < e.until)) return e.name;
+  }
+  return l.name;
+}
+let labelDateKey = "";
 function renderPlaceLabels(sc) {
   labelLayer.clearLayers();
   if (!sc || !sc.labels) return;
   const z = map.getZoom();
+  const dateStr = currentDateStr();
+  labelDateKey = sc.labels.map((l) => (l.eras ? eraName(l, dateStr) : "")).join("|");
   for (const l of sc.labels) {
     if (l.tier > 1 && z < 7) continue;
     labelLayer.addLayer(L.marker(l.pos, {
       interactive: false, keyboard: false,
       icon: L.divIcon({ className: "place-label-wrap",
-        html: `<span class="place-label t${l.tier}">${l.name}</span>`, iconSize: [0, 0] }),
+        html: `<span class="place-label t${l.tier}">${eraName(l, dateStr)}</span>`, iconSize: [0, 0] }),
     }));
   }
+}
+function currentDateStr() {
+  if (!state.scenario) return "";
+  const t0 = Date.parse(state.scenario.period.start + "T00:00:00Z");
+  return new Date(t0 + Math.floor(state.t) * DAY_MS).toISOString().slice(0, 10);
+}
+function refreshEraLabels() {
+  if (!state.scenario || !state.scenario.labels) return;
+  const dateStr = currentDateStr();
+  const key = state.scenario.labels.map((l) => (l.eras ? eraName(l, dateStr) : "")).join("|");
+  if (key !== labelDateKey) renderPlaceLabels(state.scenario);
 }
 
 
@@ -408,6 +430,7 @@ function eventPopupHtml(e) {
 let lastRenderT = -Infinity;
 
 function render() {
+  refreshEraLabels();
   const t = state.t;
   if (state.playing && t < lastRenderT - 0.5) {
     console.warn(`[warplay] time regressed during playback: ${lastRenderT.toFixed(1)} -> ${t.toFixed(1)}`,

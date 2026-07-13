@@ -633,16 +633,23 @@ def main():
         lbl_cnt[nm] = lbl_cnt.get(nm, 0) + 1
         lbl_pos[nm] = p2
     ranked = sorted(lbl_cnt.items(), key=lambda x: -x[1])
+    renames_reg = json.loads((REPO / "data" / "registry" / "place_renames.json")
+                             .read_text(encoding="utf-8"))["renames"]
+    rename_of = {n: r for r in renames_reg for n in r["names"]}
     labels, taken = [], []
     for nm, c in ranked:
         if len(labels) >= 80:
             break  # 只放重镇——史料频次前80，其余地名留给控制点弹窗
         p2 = lbl_pos[nm]
-        # 同城异名（北平/北京）按位置去重，取史料高频称呼
+        # 同城异名按位置去重；窗口内改名的城市带 eras，标签随时间轴换字
         if any(geo_km(p2, t) < 10 for t in taken):
             continue
         taken.append(p2)
-        labels.append({"name": nm, "pos": p2, "tier": 1 if len(labels) < 25 else 2})
+        lbl = {"name": nm, "pos": p2, "tier": 1 if len(labels) < 25 else 2}
+        if nm in rename_of:
+            lbl["eras"] = rename_of[nm]["eras"]
+            lbl["name"] = rename_of[nm]["eras"][0]["name"]
+        labels.append(lbl)
     docs = sorted({s["doc"] for f in facts if in_window(f) and (in_bbox(f) or f["type"] == "command")
                    for s in f["sources"]})
     scenario = {
