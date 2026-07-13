@@ -47,3 +47,28 @@ def test_index_serves_frontend():
     r = client.get("/")
     assert r.status_code == 200
     assert "Warplay" in r.text
+
+
+def test_chronicle_units_index():
+    r = client.get("/api/chronicle/units")
+    assert r.status_code == 200
+    units = r.json()["units"]
+    assert units
+    u = units[0]
+    assert {"id", "name", "side", "echelon", "factCount"} <= set(u)
+    assert any(x["factCount"] > 0 for x in units)
+
+
+def test_chronicle_unit_detail_has_timeline_material():
+    r = client.get("/api/chronicle/units/roc-zb25s")
+    assert r.status_code == 200
+    u = r.json()
+    assert u["commanders"] and u["lifecycle"]
+    dates = [f["date"]["earliest"] for f in u["facts"]]
+    assert dates == sorted(dates)
+    for s in u["subordination"]:
+        assert s["parentName"]
+
+
+def test_chronicle_unknown_unit_is_404():
+    assert client.get("/api/chronicle/units/nope").status_code == 404
