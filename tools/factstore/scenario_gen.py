@@ -324,10 +324,22 @@ def main():
                 continue
             used_days.add(day)
             if f["type"] == "dissolution" or f.get("action") in FATE_ACTION:
-                fate = {"date": as_scenario_date(f["date"], lo, hi),
-                        "type": FATE_ACTION.get(f.get("action"), "destroyed"),
-                        "note": f["claim"][:80]}
-                break
+                claim = f.get("claim", "")
+                # a subordinate's revolt or a redesignation must not end the
+                # parent: the claim has to name THIS unit, and a rename event
+                # near the date means continuation under a new designation
+                subj_ok = (not regu) or any(n in claim for n in regu["names"] if len(n) >= 3)
+                renames = [l["date"] for l in ((regu or {}).get("lifecycle") or [])
+                           if l.get("event") == "renamed" and l.get("date")]
+                near_rename = any(abs(_d.fromisoformat(f["date"]["earliest"]).toordinal()
+                                      - _d.fromisoformat(rd[:10] if len(rd) >= 10 else rd + "-15").toordinal()) <= 90
+                                  for rd in renames)
+                if subj_ok and not near_rename:
+                    fate = {"date": as_scenario_date(f["date"], lo, hi),
+                            "type": FATE_ACTION.get(f.get("action"), "destroyed"),
+                            "note": claim[:80]}
+                    break
+                # otherwise fall through: the fact still informs the track
             if f["type"] == "formation" and not track:
                 origin = {"date": as_scenario_date(f["date"], lo, hi), "type": "created", "note": f["claim"][:80]}
             if is_organ and not HQ_SIGNAL.search(f.get("claim", "")):

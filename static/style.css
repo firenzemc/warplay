@@ -250,3 +250,12 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .oob-cmd { margin-left: 6px; font-size: 11px; color: #7a5f9e; }
 .oob-count { margin-left: 6px; font-size: 10.5px; color: #b0aca2; }
 #oob-date { padding: 2px 8px; border: 1px solid #d8d3c6; border-radius: 6px; background: #fff; color: #2a2a28; font-size: 12.5px; }
+
+/* ---------- site footer links ---------- */
+#site-links {
+  padding: 8px 16px 12px; font-size: 11px; border-top: 1px solid #333947;
+  color: #6f6c66; display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+}
+#site-links a { color: #9a978f; text-decoration: none; }
+#site-links a:hover { color: #e8e6e0; }
+#site-links .site-note { flex-basis: 100%; color: #6f6c66; font-size: 10px; }

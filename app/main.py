@@ -423,4 +423,9 @@ def chronicle_page():
     return FileResponse(STATIC_DIR / "chronicle.html")
 
 
+@app.get("/credits")
+def credits_page():
+    return FileResponse(STATIC_DIR / "credits.html")
+
+
 app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
