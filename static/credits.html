@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warplay · 致谢</title>
+<link rel="stylesheet" href="static/style.css">
+<style>
+  #credits-wrap { max-width: 760px; margin: 0 auto; padding: 40px 30px 80px; color: #2a2a28; }
+  body { background: #f4f2ec; }
+  #credits-wrap h1 { font-size: 24px; margin-bottom: 4px; }
+  #credits-wrap .sub { color: #8a877f; font-size: 13px; margin-bottom: 26px; }
+  #credits-wrap h2 { font-size: 16px; margin: 26px 0 10px; border-bottom: 1px solid #e2ded4; padding-bottom: 6px; }
+  #credits-wrap p, #credits-wrap li { font-size: 13.5px; line-height: 1.9; }
+  #credits-wrap ul { padding-left: 20px; }
+  #credits-wrap a { color: #7a5f9e; }
+  .note-box {
+    margin: 22px 0; padding: 12px 16px; background: #fff; border-left: 3px solid #e0533d;
+    border-radius: 6px; font-size: 13px; line-height: 1.8;
+  }
+  .back { display: inline-block; margin-bottom: 18px; font-size: 12.5px; color: #8a877f; text-decoration: none; }
+  .back:hover { color: #2a2a28; }
+</style>
+</head>
+<body>
+<div id="credits-wrap">
+  <a class="back" href="./">◂ 返回态势地图</a>
+  <h1>致谢</h1>
+  <div class="sub">warplay · 战争势态可视化</div>
+
+  <div class="note-box">
+    ⚠ 本项目数据仍在持续整理与校核中——跨源冲突在逐批裁决、地名定位在逐轮考证、
+    部队谱系在不断补全。如发现史实、定位或谱系错误，欢迎在
+    <a href="https://github.com/firenzemc/warplay/issues" target="_blank" rel="noopener">GitHub Issues</a>
+    指正，注明具体单位/日期/地点即可。
+  </div>
+
+  <p>本项目站在大量前人工作之上。数据层的每一条事实都带页码回指下列文献。</p>
+
+  <h2>史料著作者与出版机构</h2>
+  <ul>
+    <li>军事科学院军事历史研究部《中国人民解放军全国解放战争史》（全五卷）——本项目冲突裁决的最终信源</li>
+    <li>军事科学院《中国人民解放军战史》；《中国人民解放军第二野战军战史》</li>
+    <li>《东北解放战争大事记》，中共党史资料出版社，1987</li>
+    <li>刘统《决战：华东解放战争 1945–1949》，上海人民出版社，2017</li>
+    <li>《淮海战役史料选》《三大战役统一战线文件选》《第一野战军文选编》《毛泽东军事文电》</li>
+    <li>Gary J. Bjorge, <i>Moving the Enemy: Operational Art in the Chinese PLA's Huai Hai Campaign</i>, 2004</li>
+  </ul>
+
+  <h2>公开史料库</h2>
+  <ul>
+    <li>marxists.org 中文文库、USC 数字图书馆、CIA FOIA 阅览室</li>
+    <li>中/英文维基百科及维基共享资源（结构化底稿，一律回中文军史核校）</li>
+    <li>各地地方志与公开战史（逐案考证的主要旁证来源）</li>
+  </ul>
+
+  <h2>开源软件与地图</h2>
+  <ul>
+    <li><a href="https://leafletjs.com/" target="_blank" rel="noopener">Leaflet</a>；FastAPI / uvicorn；Nominatim 地理编码</li>
+    <li><a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap</a> 及 CyclOSM / OpenTopoMap 图层贡献者——底图版权归各图层提供方所有</li>
+  </ul>
+
+  <h2>AI 协作者</h2>
+  <p>
+    本项目是人机协作实验：Claude（Anthropic）承担工程与数据架构，DeepSeek 承担批量文献抽取，
+    Kimi（月之暗面）代理蜂群承担逐案史料考证（机动节点、控制易手、部队存亡）。
+    所有 AI 产出均经跨源核验、物理合理性校验与人工抽样后方可入库；冲突由人工终审。
+  </p>
+
+  <h2>协议</h2>
+  <p>
+    本项目（代码、数据、文档）以
+    <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>
+    （署名—非商业性使用）协议发布。引用数据时请保留事实条目所附的史料出处。
+    史料著作版权归原著作权人所有，本项目不含任何扫描原件。
+  </p>
+</div>
+</body>
+</html>
