@@ -25,6 +25,9 @@ SCOPE = ("1945-07-01", "1950-06-30")
 # per-war scopes by doc prefix; default = liberation war
 PACIFIC_DOCS = ("cf-trom", "wiki-midway", "janac", "navweaps", "ow-ww2", "midway")
 PACIFIC_SCOPE = ("1941-11-01", "1945-09-30")
+# 本版下线太平洋战场（USN 侧史料未达标准）：其记录不入事实表，midway 场景已归档。
+# 恢复：置 False 并把 archive/midway-1942.json 移回 data/scenarios/。
+PACIFIC_DISABLED = True
 
 
 def load_registry():
@@ -99,6 +102,9 @@ def main():
                 out_of_scope += 1  # undated records can't join the timeline
                 continue
             doc = (r.get("source") or {}).get("doc", "")
+            if PACIFIC_DISABLED and doc.startswith(PACIFIC_DOCS):
+                out_of_scope += 1
+                continue
             lo_s, hi_s = (PACIFIC_SCOPE if doc.startswith(PACIFIC_DOCS) else SCOPE)
             if d["latest"] < lo_s or d["earliest"] > hi_s:
                 out_of_scope += 1

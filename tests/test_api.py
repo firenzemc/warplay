@@ -11,15 +11,15 @@ def test_health_returns_ok():
     assert r.json()["status"] == "ok"
 
 
-def test_scenario_list_includes_huaihai():
+def test_scenario_list_includes_the_war():
     r = client.get("/api/scenarios")
     assert r.status_code == 200
     ids = [s["id"] for s in r.json()]
-    assert "huaihai-1948-v2" in ids
+    assert "quanguo-1945" in ids
 
 
 def test_get_scenario_returns_full_document():
-    r = client.get("/api/scenarios/huaihai-1948-v2")
+    r = client.get("/api/scenarios/quanguo-1945")
     assert r.status_code == 200
     data = r.json()
     assert data["format"] == "warplay-scenario"
@@ -34,7 +34,7 @@ def test_search_finds_battle_by_name():
     r = client.get("/api/search", params={"q": "碾庄"})
     assert r.status_code == 200
     results = r.json()["results"]
-    assert any(h["kind"] == "event" and h["id"] == "nianzhuang" for h in results)
+    assert any(h["kind"] == "event" and "碾庄" in h["name"] for h in results)
 
 
 def test_search_finds_unit_by_commander():
@@ -104,6 +104,7 @@ def test_chronicle_oob_tree_is_time_scoped():
     assert data["unitCount"] > 100
     assert "pla" in data["sides"] and "roc" in data["sides"]
     assert "ijn" not in data["sides"]  # Midway fleets belong to 1942, not 1948
+    # 太平洋战场本版下线：1942 树应为空（数据回归时此断言反转）
     midway = client.get("/api/chronicle/oob?date=1942-06-04").json()
-    assert "ijn" in midway["sides"]
+    assert not midway["sides"]
     assert client.get("/api/chronicle/oob?date=nope").status_code == 422

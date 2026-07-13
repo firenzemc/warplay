@@ -134,10 +134,15 @@ def load_chronicle():
 def chronicle_units():
     ch = load_chronicle()
     units, facts_by_unit = ch["units"], ch["facts"]
+    # a side with zero facts anywhere has no war in this dataset — its
+    # registry-only units (e.g. an archived theater) stay off the index
+    live_sides = {u["side"] for u in units.values() if facts_by_unit.get(u["id"])}
     out = []
     for u in units.values():
         facts = facts_by_unit.get(u["id"], [])
         if not facts and not u.get("lifecycle"):
+            continue
+        if u["side"] not in live_sides:
             continue
         out.append(
             {
@@ -200,11 +205,15 @@ def chronicle_unit(unit_id: str):
 @app.get("/api/chronicle/people")
 def chronicle_people():
     ch = load_chronicle()
+    live_sides = {u["side"] for u in ch["units"].values() if ch["facts"].get(u["id"])}
     out = []
     for name, p in ch["people"].items():
         fact_count = len(ch["person_fids"].get(name) or [])
         if not p["tenures"] and fact_count < 2:
             continue  # an issuer fragment seen once is noise, not a person
+        if fact_count == 0 and not any(s_ in live_sides for pt in p["tenures"]
+                                       for s_ in [ch["units"][pt["unitId"]]["side"]]):
+            continue  # commanders of a factless side (archived theater)
         out.append({
             "name": name,
             "sides": p["sides"],

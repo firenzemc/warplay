@@ -199,11 +199,12 @@ function renderLegend(sc) {
         <span>${side.name.split("（")[0]}（${n} 个单位）</span></div>`;
     })
     .join("");
-  // campaign lenses: in the war view, campaigns are focus jumps, not separate data
+  // campaign lenses: campaigns are focus jumps inside the war's own data —
+  // the scenario carries them; falling back to sibling scenarios is legacy
   const isWarView = sc.id === ALL || sc.id.startsWith("quanguo");
-  const lenses = (state.scenarioList || []).filter(
+  const lenses = sc.campaigns || (state.scenarioList || []).filter(
     (s) => s.map && !s.id.startsWith("quanguo") && s.id !== sc.id);
-  if (isWarView && lenses.length) {
+  if ((sc.campaigns || isWarView) && lenses.length) {
     html += `<div class="legend-title">战役聚焦</div><div class="lens-row">` + lenses
       .map((s) => `<button class="lens-btn" data-lens="${s.id}">${s.title}</button>`)
       .join("") + `</div>`;
@@ -227,7 +228,8 @@ function renderLegend(sc) {
   }
   for (const btn of $("legend").querySelectorAll(".lens-btn")) {
     btn.onclick = () => {
-      const s = state.scenarioList.find((x) => x.id === btn.dataset.lens);
+      const s = (sc.campaigns || []).find((x) => x.id === btn.dataset.lens) ||
+        state.scenarioList.find((x) => x.id === btn.dataset.lens);
       if (!s) return;
       stopPlayback();
       const t0 = Date.parse(state.scenario.period.start + "T00:00:00Z");
