@@ -49,17 +49,26 @@ def resolve_unit(name, name_to_id: dict, side=None, uid_side=None) -> str | None
         return None
     if side and (name, side) in name_to_id:
         return name_to_id[(name, side)]
-    if name in name_to_id:
+
+    def side_ok(uid):
+        # 国共同号部队（第1/7/39军…）：已知阵营的事实绝不落到对面单位
+        return not (side and uid_side and uid_side.get(uid) and uid_side[uid] != side)
+
+    if name in name_to_id and side_ok(name_to_id[name]):
         return name_to_id[name]
-    if name.isascii() and name.lower() in name_to_id:
+    if name.isascii() and name.lower() in name_to_id and side_ok(name_to_id[name.lower()]):
         return name_to_id[name.lower()]
     for n, uid in sorted(((k, v) for k, v in name_to_id.items() if isinstance(k, str)),
                          key=lambda x: -len(x[0])):
         if n.isascii():
             continue  # latin substrings are treacherous (ise ⊂ enterprise)
-        if side and uid_side and uid_side.get(uid) and uid_side[uid] != side:
+        if not side_ok(uid):
             continue  # cross-side substring is how 国民党军第13军 landed on 解放军13军
         if len(n) >= 2 and n in name:
+            # "第16军" inside "第16军分区" is a different echelon, not a match
+            tail = name[name.find(n) + len(n):]
+            if tail.startswith(("分区", "区")):
+                continue
             return uid
     return None
 
