@@ -99,6 +99,22 @@ def test_chronicle_people_no_duplicates_or_orgs():
     assert people["蒋介石"]["sides"] == ["roc"]
 
 
+def test_chronicle_command_graph():
+    g = client.get("/api/chronicle/graph").json()
+    assert g["format"] == "warplay-command-graph"
+    assert g["orders"] and g["nodes"]
+    fids = {o["fid"] for o in g["orders"]}
+    # every derived link must reference real orders, with its signal attached
+    for p in g["pursuant"]:
+        assert p["orderFid"] in fids and p["signal"] == "place-match"
+    for r in g["relays"]:
+        assert r["upFid"] in fids and r["downFid"] in fids
+        assert r["inferred"] and r["places"] and 0 <= r["lagDays"] <= 15
+    # person recipients route to the unit they command at the date
+    mao = next(n for n in g["nodes"] if n["id"] == "p:毛泽东")
+    assert mao["out"] > 0
+
+
 def test_chronicle_person_positions_from_registry():
     d = client.get("/api/chronicle/people/毛泽东").json()
     titles = {p["title"] for p in d["positions"]}

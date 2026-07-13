@@ -22,11 +22,11 @@ const LIFECYCLE_LABEL = {
   "entered-theater": "进入战区", split: "分编", subordinated: "改隶",
 };
 const FILTERS = ["全部", "战斗", "机动", "命令", "建制", "人事", "隶属", "实力", "控制"];
-const DIMS = [["unit", "部队"], ["person", "人物"], ["order", "命令"], ["oob", "序列"]];
+const DIMS = [["unit", "部队"], ["person", "人物"], ["order", "命令"], ["graph", "指令链"], ["oob", "序列"]];
 
 const state = {
   dim: "unit",
-  units: null, people: null, ordersIdx: null, scenarios: null, oobOpen: new Set(),
+  units: null, people: null, ordersIdx: null, scenarios: null, graph: null, oobOpen: new Set(),
   current: null,           // detail payload of the open item
   currentKey: null,        // "unit:<id>" / "person:<name>" / "orders:<issuer>"
   filter: "全部",
@@ -55,6 +55,8 @@ async function ensureIndex(dim) {
     state.ordersIdx = await (await fetch("api/chronicle/orders")).json();
   if (dim === "oob" && !state.scenarios)
     state.scenarios = await (await fetch("api/scenarios")).json();
+  if (dim === "graph" && !state.graph)
+    state.graph = await (await fetch("api/chronicle/graph")).json();
 }
 
 function renderTabs() {
@@ -158,6 +160,26 @@ function renderList() {
           "oob:" + d, "#5a8a5a"));
       }
     }
+  } else if (state.dim === "graph") {
+    const nodes = state.graph?.nodes || [];
+    const issuers = nodes.filter((n) => (n.out || 0) > 0);
+    const units = nodes.filter((n) => n.kind === "unit" && (n.in || 0) > 0);
+    if (groupHead(list, "g:issuers", `签发者（${issuers.length}）`, "#7a5f9e")) {
+      for (const n of issuers) {
+        if (q && !n.name.toLowerCase().includes(q)) continue;
+        list.appendChild(listItem(
+          `${esc(n.name)}<span class="ev-date">发 ${n.out}${n.in ? ` · 收 ${n.in}` : ""}</span>`,
+          "graph:" + n.id, "#7a5f9e"));
+      }
+    }
+    if (groupHead(list, "g:units", `受令部队（${units.length}）`, "#5a8a5a")) {
+      for (const n of units) {
+        if (q && !n.name.toLowerCase().includes(q)) continue;
+        list.appendChild(listItem(
+          `${esc(n.name)}<span class="ev-date">收 ${n.in}</span>`,
+          "graph:" + n.id, SIDE_COLOR[n.sides[0]] || "#5a8a5a"));
+      }
+    }
   } else {
     const all = (state.ordersIdx?.issuers || []);
     const total = all.reduce((s, i) => s + i.count, 0);
@@ -195,6 +217,9 @@ async function openFromHash() {
     const res = await fetch(`api/chronicle/oob?date=${encodeURIComponent(arg)}`);
     if (!res.ok) return;
     state.current = await res.json();
+  } else if (kind === "graph") {
+    await ensureIndex("graph");
+    state.current = { nodeId: arg };
   } else return;
   state.currentKey = `${kind}:${arg}`;
   state.dim = { orders: "order" }[kind] || kind;
@@ -202,7 +227,7 @@ async function openFromHash() {
   await ensureIndex(state.dim);
   renderTabs();
   renderList();
-  ({ unit: renderUnit, person: renderPerson, orders: renderOrders, oob: renderOOB })[kind]();
+  ({ unit: renderUnit, person: renderPerson, orders: renderOrders, oob: renderOOB, graph: renderGraph })[kind]();
   $("chron-wrap").scrollTop = 0;
 }
 
@@ -211,6 +236,8 @@ async function openFromHash() {
 function viewShell() {
   $("chron-empty").hidden = true;
   $("chron-view").hidden = false;
+  $("chron-graph").hidden = true;
+  $("chron-graph").innerHTML = "";
 }
 
 function renderFilterChips(onpick) {
@@ -293,7 +320,8 @@ function renderUnit() {
   $("chron-meta").innerHTML =
     `<span class="chron-badge" style="background:${color}">${esc(SIDE_LABEL[u.side] || u.side)}</span>` +
     `<span class="chron-badge dim">${esc(ECHELON_LABEL[u.echelon] || u.echelon)}</span>` +
-    `<span class="chron-badge dim">${u.facts.length} 条史实</span>`;
+    `<span class="chron-badge dim">${u.facts.length} 条史实</span>` +
+    `<a class="unit-badge" href="#${encodeURIComponent("graph:u:" + u.id)}">指令链 ▸</a>`;
   const aliases = u.names.filter((n) => n !== u.name);
   $("chron-aliases").textContent = aliases.length ? "别称：" + aliases.join(" / ") : "";
 
@@ -356,7 +384,8 @@ function renderPerson() {
   $("chron-meta").innerHTML =
     p.sides.map((s) => `<span class="chron-badge" style="background:${SIDE_COLOR[s] || '#666'}">${esc(SIDE_LABEL[s] || s)}</span>`).join("") +
     `<span class="chron-badge dim">任职 ${p.tenures.length + (p.positions || []).length}</span>` +
-    `<span class="chron-badge dim">${p.facts.length} 条相关史实</span>`;
+    `<span class="chron-badge dim">${p.facts.length} 条相关史实</span>` +
+    `<a class="unit-badge" href="#${encodeURIComponent("graph:p:" + p.name)}">指令链 ▸</a>`;
   $("chron-aliases").textContent = "";
 
   $("chron-panels").hidden = false;
@@ -400,6 +429,141 @@ function renderPerson() {
   for (const f of p.facts) items.push({ date: f.date.earliest, kind: f.type, fact: f });
   items.sort((a, b) => sortKey(a.date).localeCompare(sortKey(b.date)));
   renderItems(items, true);
+}
+
+/* ---------------- command-graph view ---------------- */
+
+function graphOrdersFor(id) {
+  const isPerson = id.startsWith("p:");
+  const name = id.slice(2);
+  const inbound = [], outbound = [];
+  for (const o of state.graph.orders) {
+    const isIssuer = o.issuerNode === id || (isPerson && (o.persons || []).includes(name));
+    if (isIssuer) outbound.push(o);
+    const hit = (o.recipients || []).some((r) =>
+      (r.nodes || []).includes(id) ||
+      (isPerson && (r.persons ? r.persons.includes(name) : r.name === name)));
+    if (hit && !isIssuer) inbound.push(o);
+  }
+  return { inbound, outbound };
+}
+
+function nodeGoto(nid) {
+  return `href="#${encodeURIComponent("graph:" + nid)}"`;
+}
+
+function drawEgoSvg(node, upC, downC) {
+  const g = state.graph;
+  const byId = new Map(g.nodes.map((n) => [n.id, n]));
+  const ups = [...upC.entries()].sort((a, b) => b[1] - a[1]).slice(0, 14);
+  const downs = [...downC.entries()].sort((a, b) => b[1] - a[1]).slice(0, 14);
+  const rows = Math.max(ups.length, downs.length, 1);
+  const H = Math.max(rows * 30 + 40, 120), W = 860, cy = H / 2;
+  const nameOf = (nid) => (byId.get(nid) || { name: nid.slice(2) }).name;
+  const colorOf = (nid) => {
+    const n = byId.get(nid);
+    return n && n.kind === "unit" ? (SIDE_COLOR[n.sides[0]] || "#5a8a5a") : "#7a5f9e";
+  };
+  let svg = "";
+  const col = (items, x, anchor, edgeFrom) => {
+    items.forEach(([nid, cnt], i) => {
+      const y = 30 + i * ((H - 60) / Math.max(items.length - 1, 1) || 0);
+      const w = Math.min(1 + cnt * 0.8, 6);
+      const [x1, y1, x2, y2] = edgeFrom === "left" ? [x + 8, y, 430 - 60, cy] : [430 + 60, cy, x - 8, y];
+      svg += `<path d="M${x1},${y1} C${(x1 + x2) / 2},${y1} ${(x1 + x2) / 2},${y2} ${x2},${y2}" fill="none" stroke="#c9c2b2" stroke-width="${w}" opacity="0.7"/>`;
+      svg += `<a ${nodeGoto(nid)}><text x="${x}" y="${y + 4}" text-anchor="${anchor}" fill="${colorOf(nid)}" class="g-label">${esc(nameOf(nid))}<tspan fill="#b0aca2"> ${cnt}</tspan></text></a>`;
+    });
+  };
+  col(ups, 180, "end", "left");
+  col(downs, 680, "start", "right");
+  svg += `<rect x="${430 - 58}" y="${cy - 16}" width="116" height="32" rx="6" fill="#fff" stroke="${colorOf(node.id)}"/>` +
+    `<text x="430" y="${cy + 4}" text-anchor="middle" fill="${colorOf(node.id)}" class="g-center">${esc(node.name.slice(0, 12))}</text>`;
+  svg += `<text x="180" y="14" text-anchor="end" class="g-colhead">← 向其发令</text>` +
+    `<text x="680" y="14" text-anchor="start" class="g-colhead">其发令对象 →</text>`;
+  $("chron-graph").innerHTML =
+    `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">${svg}</svg>`;
+  $("chron-graph").hidden = false;
+}
+
+function renderGraph() {
+  const g = state.graph;
+  const nid = state.current.nodeId;
+  let node = g.nodes.find((n) => n.id === nid);
+  if (!node) {
+    viewShell();
+    $("chron-name").textContent = nid.slice(2) || nid;
+    $("chron-name").style.color = "#8a877f";
+    $("chron-meta").innerHTML = `<span class="chron-badge dim">指令链中无此节点</span>`;
+    $("chron-aliases").textContent = "该部队/人物在现有命令事实中没有指令往来记录。";
+    $("chron-panels").hidden = true;
+    $("chron-filters").innerHTML = "";
+    $("chron-timeline").innerHTML = "";
+    return;
+  }
+  viewShell();
+  const color = node.kind === "unit" ? (SIDE_COLOR[node.sides[0]] || "#5a8a5a") : "#7a5f9e";
+  $("chron-name").textContent = node.name;
+  $("chron-name").style.color = color;
+  const { inbound, outbound } = graphOrdersFor(node.id);
+  const crossLink = node.kind === "unit"
+    ? `<a class="unit-badge" href="#${encodeURIComponent("unit:" + node.unitId)}">部队页 ▸</a>`
+    : node.kind === "person"
+      ? `<a class="unit-badge" href="#${encodeURIComponent("person:" + node.name)}">人物页 ▸</a>` : "";
+  $("chron-meta").innerHTML =
+    `<span class="chron-badge dim">受令 ${inbound.length}</span>` +
+    `<span class="chron-badge dim">发令 ${outbound.length}</span>` + crossLink;
+  $("chron-aliases").textContent =
+    "连线粗细 = 指令往来数量；点击节点跳转。承转与依令行动为推断关联（时间窗 + 共享地名），均有标注。";
+
+  const upC = new Map(), downC = new Map();
+  for (const o of inbound) upC.set(o.issuerNode, (upC.get(o.issuerNode) || 0) + 1);
+  for (const o of outbound)
+    for (const r of o.recipients || [])
+      if (r.nodes && r.nodes.length) {
+        const k = r.nodes[r.nodes.length - 1];
+        downC.set(k, (downC.get(k) || 0) + 1);
+      }
+  drawEgoSvg(node, upC, downC);
+
+  // 承转链: orders relayed through / around this node
+  const fids = new Set([...inbound, ...outbound].map((o) => o.fid));
+  const byFid = new Map(g.orders.map((o) => [o.fid, o]));
+  const relays = g.relays.filter((r) =>
+    fids.has(r.upFid) || fids.has(r.downFid) ||
+    (node.kind === "person" && r.via.includes(node.name)));
+  $("chron-panels").hidden = false;
+  $("panel-sub").querySelector("h3").textContent = `承转链（${relays.length}，推断）`;
+  $("sub-table").innerHTML = relays.slice(0, 30).map((r) => {
+    const up = byFid.get(r.upFid), dn = byFid.get(r.downFid);
+    return `<tr><td>${up.date} ${esc(up.issuer)}令 ⇒ +${r.lagDays}天 ${esc(dn.issuer)}下达` +
+      `<span class="tbl-role">经 ${esc(r.via)} · 涉 ${esc(r.places.join("、"))}</span>` +
+      `<div class="tl-foot">${esc(dn.claim.slice(0, 60))}</div></td></tr>`;
+  }).join("") || `<tr><td class="tbl-none">（无）</td></tr>`;
+
+  // 依令行动: strong place-match executions
+  const pursuant = g.pursuant.filter((p) =>
+    fids.has(p.orderFid) || (node.kind === "unit" && p.unitId === node.unitId));
+  $("panel-cmd").querySelector("h3").textContent = `依令行动（${pursuant.length}，地名吻合）`;
+  $("cmd-table").innerHTML = pursuant.slice(0, 30).map((p) => {
+    const o = byFid.get(p.orderFid);
+    return `<tr><td>${o.date} ${esc(o.issuer)}令 ⇒ +${p.lagDays}天 行动@${esc(p.place)}` +
+      `<div class="tl-foot">${esc(p.action)}</div></td></tr>`;
+  }).join("") || `<tr><td class="tbl-none">（无强信号关联）</td></tr>`;
+
+  $("chron-filters").innerHTML = "";
+  const items = [];
+  for (const o of inbound) items.push({
+    date: o.date, kind: "command",
+    title: `[收] ${o.issuer}${o.title ? `《${o.title}》` : " 令"}`,
+    body: o.claim,
+  });
+  for (const o of outbound) items.push({
+    date: o.date, kind: "command", major: true,
+    title: `[发] 致 ${(o.recipients || []).map((r) => r.name).join("、") || "—"}${o.title ? `《${o.title}》` : ""}`,
+    body: o.claim,
+  });
+  items.sort((a, b) => sortKey(a.date).localeCompare(sortKey(b.date)));
+  renderItems(items, false);
 }
 
 /* ---------------- orders view ---------------- */
