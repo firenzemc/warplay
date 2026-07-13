@@ -111,6 +111,15 @@ STATUS = {"进至": "moving", "渡海": "moving", "撤退": "moving", "追击": 
           "整训": "idle", "被歼": "attacking", "起义": "idle"}
 FATE_ACTION = {"被歼": "destroyed", "起义": "defected"}
 
+GENERIC_PLACES = {"东北", "华北", "华东", "西北", "华中", "中原", "华南", "苏北", "苏中",
+                  "鲁南", "鲁中", "冀东", "冀中", "热河", "绥远", "大别山", "山东", "山西",
+                  "河南", "河北", "陕北", "东北全境", "全国", "胶东", "平北", "渤海", "晋南"}
+
+
+def unplottable_place(name):
+    """Region-scale or directional names have no point position."""
+    return name in GENERIC_PLACES or name.endswith(("解放区", "地区", "方向", "沿线"))
+
 
 def load_facts():
     return [json.loads(l) for l in
@@ -179,6 +188,33 @@ def display_name(regu, window_start):
             if marker in n and frm <= window_start[:7] and frm > best_from and len(n) >= 6:
                 best, best_from = n, frm
     return best
+
+
+def unit_eras(regu, lo, hi, start_name):
+    """Era-correct designations across the window, from lifecycle renames.
+
+    Long scenarios span renames (东北人民自治军→民主联军→东北野战军); the
+    display name must switch with the timeline, mirroring place-label eras.
+    """
+    evs = sorted((l for l in (regu.get("lifecycle") or [])
+                  if l.get("event") == "renamed" and l.get("date")),
+                 key=lambda l: l["date"])
+    eras = [{"from": lo, "name": start_name}]
+    for l in evs:
+        if not (lo < l["date"] <= hi):
+            continue
+        to = (l.get("to") or "").split("（")[0].strip()
+        if not to:
+            continue
+        # resolve against registry aliases; keep the 总部 variant when the
+        # unit is displayed as a headquarters
+        wants_hq = start_name.endswith("总部")
+        cand = next((n for n in ((to + "总部", to) if wants_hq else (to,))
+                     if n in regu["names"]), None) \
+            or next((n for n in regu["names"] if to in n), None)
+        if cand and cand != eras[-1]["name"]:
+            eras.append({"from": l["date"], "name": cand})
+    return eras if len(eras) > 1 else None
 
 
 def commander_for(regu, window):
@@ -344,6 +380,8 @@ def main():
                 origin = {"date": as_scenario_date(f["date"], lo, hi), "type": "created", "note": f["claim"][:80]}
             if is_organ and not HQ_SIGNAL.search(f.get("claim", "")):
                 continue  # 指挥机关：无驻地信号的（下属作战描写）不生成位置
+            if unplottable_place((f["place"].get("name") or "").strip()):
+                continue  # 泛地域/方位短语（"东北"、"北宁线方向"）不生成定位帧
             cands = cands_of(f)
             if not cands:
                 continue
@@ -388,18 +426,26 @@ def main():
         if len(track) > 28:  # thin dense tracks, keep first/last
             step = len(track) / 28
             track = [track[int(i * step)] for i in range(27)] + [track[-1]]
-        short = (name.replace("华东野战军", "华野").replace("中原野战军", "中野")
-                     .replace("东北野战军", "东野"))
+        def shorten(n):
+            return (n.replace("华东野战军", "华野").replace("中原野战军", "中野")
+                     .replace("东北野战军", "东野")
+                     .replace("中国人民解放军", "解放军"))[:14]
+        short = shorten(name)
         if regu and regu.get("domain") == "naval":
-            short = name.replace("USS ", "")  # 图注：原始语言舰名，译名进弹窗
+            short = name.replace("USS ", "")[:14]  # 图注：原始语言舰名，译名进弹窗
         u = {"id": sid, "side": side, "name": name,
-             "shortName": short[:14],
+             "shortName": short,
              "echelon": ech if ech in ("front", "army-group", "corps", "division", "other") else "other",
              "kind": ("naval" if (regu and regu.get("domain") == "naval")
                       else "hq" if (regu and regu.get("echelon") == "front") else "infantry"),
              "track": track}
         if regu:
             u["registryId"] = uid
+            eras = unit_eras(regu, lo, hi, name)
+            if eras:
+                for e in eras:
+                    e["short"] = shorten(e["name"])
+                u["eras"] = eras
             if regu.get("nameZh"):
                 u["nameZh"] = regu["nameZh"]
             attrs = regu.get("attributes") or {}
@@ -503,10 +549,7 @@ def main():
         name = (f["place"].get("name") or "").strip()
         if not name or len(name) > 8 or not f["place"].get("pos"):
             continue
-        GENERIC_PLACES = {"东北", "华北", "华东", "西北", "华中", "中原", "华南", "苏北", "苏中",
-                          "鲁南", "鲁中", "冀东", "冀中", "热河", "绥远", "大别山", "山东", "山西",
-                          "河南", "河北", "陕北", "东北全境", "全国", "胶东", "平北", "渤海", "晋南"}
-        if name in GENERIC_PLACES or name.endswith(("解放区", "地区")):
+        if unplottable_place(name):
             continue
         # 控制点只到城市/区域级：高地、村落、桥梁等战术地物的"占领"是暂态，不上图
         if _re.search(r"高地|阵地|据点|车站|渡口|机场|窝棚|桥|圩$|集$|庄$|村$|寨$|屯$|沟$|洼$|崮|坨|铺$|楼$", name):

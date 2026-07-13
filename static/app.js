@@ -361,6 +361,15 @@ function unitAt(u, t) {
 
 /* ---------- rendering ---------- */
 
+function unitEra(u) {
+  // era-correct designation (东北民主联军→东北野战军) for the current date
+  if (!u.eras) return null;
+  const d = currentDateStr();
+  let cur = u.eras[0];
+  for (const e of u.eras) { if (e.from <= d) cur = e; else break; }
+  return cur;
+}
+
 function unitIconHtml(u, snap) {
   const cls = `unit-symbol status-${snap.status}${snap.eliminated ? " eliminated" : ""}` +
     (snap.inferred || snap.stale ? " inferred" : "");
@@ -369,7 +378,7 @@ function unitIconHtml(u, snap) {
   return `<div class="${cls}">
     <div class="unit-echelon">${tag}</div>
     <div class="unit-frame kind-${u.kind}" style="border-color:${u.sideColor};color:${u.sideColor}">${u.kind === "naval" ? `<span class="ship-code">${u.typeCode || "•"}</span>` : ""}</div>
-    <div class="unit-label">${u.shortName || u.name}</div>
+    <div class="unit-label">${(unitEra(u) || {}).short || u.shortName || u.name}</div>
   </div>`;
 }
 
@@ -416,7 +425,9 @@ function unitPopupHtml(u, snap) {
     rows.push(`<span class="pop-cmd-head">相关命令：当前日期±15天无，全程共 ${all.length} 条</span>`);
   }
   if (u.srcTitle) rows.push(`<span class="pop-note">史料：${u.srcTitle}</span>`);
-  return `<h3>${u.name}</h3>${rows.join("<br>")}`;
+  const era = unitEra(u);
+  const eraNote = era && era.name !== u.name ? `<span class="pop-tenure">（原 ${u.name}）</span>` : "";
+  return `<h3>${(era || {}).name || u.name}${eraNote}</h3>${rows.join("<br>")}`;
 }
 
 function eventPopupHtml(e) {
@@ -455,7 +466,7 @@ function render() {
       u.trail.setLatLngs(pts);
     }
 
-    const iconKey = `${snap.status}|${snap.eliminated}`;
+    const iconKey = `${snap.status}|${snap.eliminated}|${(unitEra(u) || {}).short || ""}`;
     if (!u.marker) {
       u.marker = L.marker(snap.pos, {
         icon: L.divIcon({ className: "unit-icon", html: unitIconHtml(u, snap), iconSize: [64, 40], iconAnchor: [32, 20] }),
