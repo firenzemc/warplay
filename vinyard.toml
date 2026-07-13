@@ -1,0 +1,8 @@
+name = "warplay"
+port = 8080
+health = "/health"
+route = "port"
+public_port = 42090
+pinned = true
+memory = "512m"
+cpus = 1

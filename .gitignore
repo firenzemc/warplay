@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+build/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/
+.pytest_cache/
+
+# Editors
+.vscode/
+.idea/
+
+# copyrighted source material, kept local only
+reference/
+
+# AI agent instruction docs, kept local only
+CLAUDE.md
+AGENTS.md
+.claude/
+.cursor/
+.windsurfrules
+.github/copilot-instructions.md
