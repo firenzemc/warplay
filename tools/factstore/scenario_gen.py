@@ -612,6 +612,37 @@ def main():
                 e.pop("end", None)
         events.sort(key=lambda e: e["start"])
 
+    # 历史地名层：史料原文怎么称呼（北平/归绥/宿县），图上就怎么标——
+    # 按事实引用频次分级，底图无注记，地名全部"复刻当年"
+    import re as _re3
+    REGION_NAMES = {"新疆", "晋察冀", "晋冀鲁豫", "冀鲁豫", "豫皖苏", "陕甘宁", "察哈尔", "鲁西南", "豫北", "豫东", "冀南", "晋中", "晋西北",
+                    "苏中", "苏北", "皖西", "豫西", "鄂豫皖", "湘鄂西", "内蒙古", "内蒙"}
+    TACT3 = _re3.compile(r"高地|阵地|据点|车站|渡口|机场|窝棚|桥|圩$|集$|庄$|村$|寨$|屯$|沟$|洼$|崮|坨|铺$|楼$")
+    lbl_cnt, lbl_pos = {}, {}
+    for f in facts:
+        if not in_window(f) or not in_bbox(f):
+            continue
+        nm = (f["place"].get("name") or "").strip()
+        p2 = f["place"].get("pos")
+        if not nm or not p2 or len(nm) > 6 or nm in REGION_NAMES or TACT3.search(nm):
+            continue
+        if nm in {"东北", "华北", "华东", "西北", "华中", "中原", "华南", "鲁南", "鲁中", "冀东",
+                  "冀中", "热河", "绥远", "大别山", "山东", "山西", "河南", "河北", "陕北",
+                  "东北全境", "全国", "胶东", "平北", "渤海", "晋南"}                 or nm.endswith(("解放区", "地区", "一线", "方向", "边区")):
+            continue
+        lbl_cnt[nm] = lbl_cnt.get(nm, 0) + 1
+        lbl_pos[nm] = p2
+    ranked = sorted(lbl_cnt.items(), key=lambda x: -x[1])
+    labels, taken = [], []
+    for nm, c in ranked:
+        if len(labels) >= 80:
+            break  # 只放重镇——史料频次前80，其余地名留给控制点弹窗
+        p2 = lbl_pos[nm]
+        # 同城异名（北平/北京）按位置去重，取史料高频称呼
+        if any(geo_km(p2, t) < 10 for t in taken):
+            continue
+        taken.append(p2)
+        labels.append({"name": nm, "pos": p2, "tier": 1 if len(labels) < 25 else 2})
     docs = sorted({s["doc"] for f in facts if in_window(f) and (in_bbox(f) or f["type"] == "command")
                    for s in f["sources"]})
     scenario = {
@@ -626,6 +657,7 @@ def main():
             {"id": "pla", "name": "中国人民解放军", "color": "#C8362B"},
             {"id": "roc", "name": "国民党军（国民革命军）", "color": "#2B5DA8"}],
         "units": units, "events": events, "commands": commands, "places": places,
+        "labels": labels,
         "phases": cfg.get("phases") or ([p for p in donor.get("phases", []) if p["start"] >= lo] if donor else []),
     }
     # 战争优先：战役是战争数据内的聚焦镜头（period+map），不再是独立数据集

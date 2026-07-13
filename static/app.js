@@ -69,6 +69,24 @@ L.control.layers({ "战史底图（地形）": warmap, "简洁 (CyclOSM)": cyclo
 
 const $ = (id) => document.getElementById(id);
 
+/* 历史地名层：当年称呼的重镇（数据来自事实库，底图零注记） */
+const labelLayer = L.layerGroup();
+map.on("zoomend", () => renderPlaceLabels(state.scenario));
+function renderPlaceLabels(sc) {
+  labelLayer.clearLayers();
+  if (!sc || !sc.labels) return;
+  const z = map.getZoom();
+  for (const l of sc.labels) {
+    if (l.tier > 1 && z < 7) continue;
+    labelLayer.addLayer(L.marker(l.pos, {
+      interactive: false, keyboard: false,
+      icon: L.divIcon({ className: "place-label-wrap",
+        html: `<span class="place-label t${l.tier}">${l.name}</span>`, iconSize: [0, 0] }),
+    }));
+  }
+}
+
+
 function parseDay(dateStr, t0) {
   return (Date.parse(dateStr + "T00:00:00Z") - t0) / DAY_MS;
 }
@@ -162,6 +180,8 @@ async function loadScenario(id) {
   }
   if (seq !== loadSeq) return;  // a newer load superseded this one
   state.scenario = sc;
+  labelLayer.addTo(map);
+  renderPlaceLabels(sc);
   const t0 = Date.parse(sc.period.start + "T00:00:00Z");
   state.totalDays = parseDay(sc.period.end, t0);
   state.t = 0;
