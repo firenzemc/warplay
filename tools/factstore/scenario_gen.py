@@ -641,8 +641,12 @@ def main():
         if len(labels) >= 80:
             break  # 只放重镇——史料频次前80，其余地名留给控制点弹窗
         p2 = lbl_pos[nm]
-        # 同城异名按位置去重；窗口内改名的城市带 eras，标签随时间轴换字
+        # 同城异名按位置去重；窗口内改名的城市带 eras，标签随时间轴换字。
+        # 被去重的名字若不在 renames 注册表中，打印出来——它可能是一次
+        # 尚未录入的改名（约定：未考证期显示「旧名（新名）」三段式）
         if any(geo_km(p2, t) < 10 for t in taken):
+            if nm not in rename_of:
+                print(f"    [rename?] {nm}（{c}次）与已收录重镇同位——若系改名请录入 place_renames.json")
             continue
         taken.append(p2)
         lbl = {"name": nm, "pos": p2, "tier": 1 if len(labels) < 25 else 2}
