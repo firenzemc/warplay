@@ -32,17 +32,40 @@ const cyclosm = L.tileLayer("https://{s}.tile-cyclosm.openstreetmap.fr/cyclosm/{
   attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 贡献者 | ' +
     '渲染 © <a href="https://www.cyclosm.org">CyclOSM</a>',
 });
-const topo = L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
-  maxZoom: 17,
-  attribution: '地图数据 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 贡献者, ' +
-    'SRTM | 渲染 © <a href="https://opentopomap.org">OpenTopoMap</a> (CC-BY-SA)',
-});
 const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
   maxZoom: 19,
   attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 贡献者',
 });
-cyclosm.addTo(map);
-L.control.layers({ "简洁 (CyclOSM)": cyclosm, "地形 (OpenTopoMap)": topo, "标准 (OSM)": osm }).addTo(map);
+// 战史底图：纯地形晕渲，无边界/注记/道路（当年边界未定，也规避审图问题）；
+// 大江大河为战史阅读刚需，用 Natural Earth 公版数据自托管叠加
+const relief = L.tileLayer(
+  "https://server.arcgisonline.com/ArcGIS/rest/services/World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}", {
+  maxZoom: 16, maxNativeZoom: 13, attribution: "地形 © Esri",
+});
+const hillshade = L.tileLayer(
+  "https://server.arcgisonline.com/ArcGIS/rest/services/Elevation/World_Hillshade/MapServer/tile/{z}/{y}/{x}", {
+  maxZoom: 16, maxNativeZoom: 16, opacity: 0.35, attribution: "山影 © Esri",
+});
+const hydro = L.layerGroup();  // rivers + lakes, filled async below
+const warmap = L.layerGroup([relief, hillshade, hydro]);
+warmap.addTo(map);
+(async () => {
+  try {
+    const [rv, lk] = await Promise.all([
+      fetch("static/geo/rivers.json").then((r) => r.json()),
+      fetch("static/geo/lakes.json").then((r) => r.json()),
+    ]);
+    hydro.addLayer(L.geoJSON(rv, {
+      interactive: false,
+      style: (f) => ({ color: "#7fa8c9", weight: f.properties.name ? 1.2 : 0.8, opacity: 0.75 }),
+    }));
+    hydro.addLayer(L.geoJSON(lk, {
+      interactive: false,
+      style: { color: "#7fa8c9", weight: 0.7, fillColor: "#a9c6dd", fillOpacity: 0.55, opacity: 0.8 },
+    }));
+  } catch (e) { /* 水系加载失败不阻塞地图 */ }
+})();
+L.control.layers({ "战史底图（地形）": warmap, "简洁 (CyclOSM)": cyclosm, "标准 (OSM)": osm }).addTo(map);
 
 const $ = (id) => document.getElementById(id);
 
