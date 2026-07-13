@@ -190,6 +190,36 @@ def commander_for(regu, window):
     return "、".join(names[:3]) or None
 
 
+TERMINAL_EVENTS = {"destroyed", "disbanded", "side-changed", "merged-into"}
+FATE_TYPE = {"destroyed": "destroyed", "side-changed": "defected",
+             "disbanded": "disbanded", "merged-into": "disbanded"}
+
+
+def incarnation_segments(regu):
+    """Split a designation's lifecycle into incarnations. 整74师 died at
+    孟良崮 and was rebuilt four months later — post-rebuild facts belong to a
+    second scenario unit, and facts in the dead zone between a terminal event
+    and the next created event belong to neither (宁缺勿错)."""
+    lcs = sorted((regu or {}).get("lifecycle") or [], key=lambda l: l.get("date") or "")
+    segs, start, created = [], None, None
+    for lc in lcs:
+        if lc.get("event") == "created" and start is None:
+            start, created = lc["date"], lc
+        elif lc.get("event") in TERMINAL_EVENTS and not (start is None and segs):
+            # first incarnation stays open-ended below: registry created dates
+            # are often approximate and must not shed slightly-earlier facts
+            segs.append((start if segs else None, lc["date"], created, lc, len(segs)))
+            start, created = None, None
+    if start is not None or not segs:
+        segs.append((start if segs else None, None, created, None, len(segs)))
+    return segs
+
+
+def seg_contains(seg, f):
+    d = f["date"]["earliest"]
+    return (seg[0] is None or d >= seg[0]) and (seg[1] is None or d <= seg[1])
+
+
 REVIEW_QUEUE = []
 
 
@@ -216,15 +246,23 @@ def main():
 
     units, unit_names = [], {}
     min_facts = cfg.get("unit_min_facts", 3)
+    seg_jobs = []
     for uid, fs in sorted(buckets.items(), key=lambda kv: -len(kv[1])):
-        if len(fs) < min_facts or uid.startswith("raw:国民党军") or uid == "raw:":
+        if uid.startswith("raw:国民党军") or uid == "raw:":
             continue
         if cfg.get("registry_only") and uid.startswith("raw:"):
             continue
         fs.sort(key=lambda f: date_key(f["date"]))
+        for seg in incarnation_segments(registry.get(uid)):
+            seg_fs = [f for f in fs if seg_contains(seg, f)]
+            if len(seg_fs) >= min_facts:
+                seg_jobs.append((uid, seg_fs, seg))
+    for uid, fs, seg in seg_jobs:
         regu = registry.get(uid)
         raw = uid.startswith("raw:")
         name = (display_name(regu, lo) if regu else uid[4:])
+        if seg[4] > 0:
+            name = f"{name}（重建）"
         allowed = {s["id"] for s in cfg.get("sides", [])} or {"pla", "roc"}
         side = (regu["side"] if regu else (Counter(f.get("side") for f in fs).most_common(1)[0][0] or ""))
         if side not in allowed:
@@ -233,6 +271,8 @@ def main():
             "army-group" if "兵团" in name else
             "corps" if ("纵队" in name or "军" in name) else "other")
         sid = uid.replace("raw:", "r-")[:40].replace(":", "-")
+        if seg[4] > 0:
+            sid = f"{sid}-r{seg[4] + 1}"
         # 位置解析层：多候选 + 行军物理约束（120km/日，海军1400；铁运/海运豁免）
         places_reg = getattr(main, "_places", None)
         if places_reg is None:
@@ -297,7 +337,9 @@ def main():
             slack = 5.0 if any(w in f.get("claim", "") for w in TRANSPORT_KW) else 1.5
             if prev_pos is None:
                 pos = min(cands, key=lambda c: geo_km(c, anchor)) if anchor else cands[0]
-                if anchor and geo_km(pos, anchor) > 600:
+                # birth-region rejection only binds 军区/地方部队 — field armies
+                # redeploy (东野入关 units legitimately first appear in 华北)
+                if anchor and "军区" in name and geo_km(pos, anchor) > 600:
                     dropped += 1
                     REVIEW_QUEUE.append({"reason": "anchor-mismatch", "unit": name, "unitId": uid,
                                          "date": f["date"]["earliest"], "place": f["place"].get("name"),
@@ -361,15 +403,14 @@ def main():
                      and not (c.get("to") and c["to"][:7] < lo[:7])][:8]
             if staff:
                 u["commanders"] = staff
+        if not origin and seg[2] and lo <= seg[2]["date"] <= hi:
+            origin = {"date": seg[2]["date"], "type": "created",
+                      "note": (seg[2].get("note") or "")[:80]}
         if origin:
             u["origin"] = origin
-        if not fate and regu:
-            for lc in regu.get("lifecycle", []):
-                if lc.get("event") in ("destroyed", "side-changed", "disbanded") and lo <= lc.get("date", "") <= hi:
-                    fate = {"date": lc["date"],
-                            "type": {"destroyed": "destroyed", "side-changed": "defected",
-                                     "disbanded": "disbanded"}[lc["event"]],
-                            "note": (lc.get("note") or "")[:80]}
+        if not fate and seg[3] and lo <= seg[3]["date"] <= hi:
+            fate = {"date": seg[3]["date"], "type": FATE_TYPE[seg[3]["event"]],
+                    "note": (seg[3].get("note") or "")[:80]}
         if fate:
             fd = fate["date"] if isinstance(fate["date"], str) else fate["date"]["latest"]
             # rebuilt namesakes (e.g. 胡琏1949年重建12兵团) otherwise haunt the dead unit

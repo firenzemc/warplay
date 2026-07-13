@@ -50,7 +50,7 @@
      "status": "moving",
      "note": "离开吴港前往塞班",
      "factRefs": [
-      "f-000003"
+      "f-2e7f02e615"
      ]
     },
     {
@@ -62,7 +62,7 @@
      "status": "moving",
      "note": "作为第11水上飞机母舰战队，从中途岛入侵部队出发",
      "factRefs": [
-      "f-000004"
+      "f-31eb1b8ae0"
      ]
     },
     {
@@ -74,7 +74,7 @@
      "status": "moving",
      "note": "遭遇B-17轰炸，未受损",
      "factRefs": [
-      "f-000001"
+      "f-f105740efa"
      ]
     },
     {
@@ -86,7 +86,7 @@
      "status": "moving",
      "note": "起飞水上战斗机拦截并击落PBY巡逻机",
      "factRefs": [
-      "f-000002"
+      "f-f92e5dc5f2"
      ]
     },
     {
@@ -98,7 +98,7 @@
      "status": "moving",
      "note": "离开编队前往威克岛",
      "factRefs": [
-      "f-000005"
+      "f-43cf69325f"
      ]
     }
    ],
@@ -131,7 +131,7 @@
      "status": "moving",
      "note": "返回柱岛",
      "factRefs": [
-      "f-000035"
+      "f-11dc40251f"
      ]
     },
     {
@@ -143,7 +143,7 @@
      "status": "moving",
      "note": "作为支援部队，随第一机动部队出击中途岛",
      "factRefs": [
-      "f-000036"
+      "f-5063b923d4"
      ]
     },
     {
@@ -155,7 +155,7 @@
      "status": "moving",
      "note": "发射侦察机，随后被SBD攻击，两枚近失弹",
      "factRefs": [
-      "f-000033"
+      "f-f67d4cb650"
      ]
     },
     {
@@ -167,7 +167,7 @@
      "status": "moving",
      "note": "被SBD攻击，后部炮塔近失弹爆炸",
      "factRefs": [
-      "f-000034"
+      "f-32186c3ef4"
      ]
     },
     {
@@ -179,7 +179,7 @@
      "status": "moving",
      "note": "返回柱岛",
      "factRefs": [
-      "f-000037"
+      "f-6d829b2fa3"
      ]
     }
    ],
@@ -214,7 +214,7 @@
      "status": "moving",
      "note": "Kirishima离开佐世保。",
      "factRefs": [
-      "f-000043"
+      "f-d9dedf0e8e"
      ]
     },
     {
@@ -226,7 +226,7 @@
      "status": "moving",
      "note": "Kirishima到达柱岛并进行战斗训练。",
      "factRefs": [
-      "f-000044"
+      "f-a972a7759c"
      ]
     },
     {
@@ -238,7 +238,7 @@
      "status": "moving",
      "note": "Kirishima随第一机动部队从柱岛出发参加中途岛战役。",
      "factRefs": [
-      "f-000045"
+      "f-0eb8e555a5"
      ]
     },
     {
@@ -250,7 +250,7 @@
      "status": "moving",
      "note": "Kirishima在航母打击群中防空，用主炮击落两架B-26。",
      "factRefs": [
-      "f-000042"
+      "f-b07a9c9866"
      ]
     },
     {
@@ -262,7 +262,7 @@
      "status": "moving",
      "note": "Kirishima返回柱岛。",
      "factRefs": [
-      "f-000047"
+      "f-acb71892cb"
      ]
     }
    ],
@@ -297,7 +297,7 @@
      "status": "moving",
      "note": "Departs Kure with DesDiv 15, 16, 18 and temporary destroyer-transports.",
      "factRefs": [
-      "f-000091"
+      "f-40e904b225"
      ]
     },
     {
@@ -309,7 +309,7 @@
      "status": "moving",
      "note": "Arrives at Saipan.",
      "factRefs": [
-      "f-000092"
+      "f-d98d156c73"
      ]
     },
     {
@@ -321,7 +321,7 @@
      "status": "moving",
      "note": "Departs Saipan escorting the Transport Group for Midway Invasion.",
      "factRefs": [
-      "f-000093"
+      "f-5034aebc23"
      ]
     },
     {
@@ -333,7 +333,7 @@
      "status": "moving",
      "note": "Arrives at Truk.",
      "factRefs": [
-      "f-000094"
+      "f-f0c2f0e103"
      ]
     },
     {
@@ -345,7 +345,7 @@
      "status": "moving",
      "note": "Departs Truk.",
      "factRefs": [
-      "f-000095"
+      "f-073c1491dc"
      ]
     }
    ],
@@ -378,7 +378,7 @@
      "status": "moving",
      "note": "Supply Group departs Hiroshima Wan with oilers KYOKUTO, KOKUYO, TOHO, NIPPON and SHINKOKU MARUs esco",
      "factRefs": [
-      "f-000104"
+      "f-b69205790a"
      ]
     },
     {
@@ -390,7 +390,7 @@
      "status": "moving",
      "note": "AKAGI departs Hashirajima as flagship of CarDiv 1 of Vice Admiral Nagumo's First Mobile Force for th",
      "factRefs": [
-      "f-000105"
+      "f-76638d76b8"
      ]
     },
     {
@@ -402,7 +402,7 @@
      "status": "moving",
      "note": "Launches air strike against Midway Island with 18 D3A1 'Val' and 9 A6M2 'Zeke'.",
      "factRefs": [
-      "f-000101"
+      "f-6b34657f1f"
      ]
     }
    ],
@@ -442,7 +442,7 @@
      "status": "moving",
      "note": "离开横须贺前往柱岛",
      "factRefs": [
-      "f-000053"
+      "f-109c58ee79"
      ]
     },
     {
@@ -454,7 +454,7 @@
      "status": "moving",
      "note": "到达柱岛",
      "factRefs": [
-      "f-000054"
+      "f-76ca179477"
      ]
     },
     {
@@ -466,7 +466,7 @@
      "status": "moving",
      "note": "作为近藤第二舰队主力，出击中途岛",
      "factRefs": [
-      "f-000055"
+      "f-175996ea57"
      ]
     },
     {
@@ -478,7 +478,7 @@
      "status": "moving",
      "note": "返回柱岛",
      "factRefs": [
-      "f-000056"
+      "f-3bd9e625ed"
      ]
     }
    ],
@@ -511,7 +511,7 @@
      "status": "moving",
      "note": "离开横须贺前往柱岛",
      "factRefs": [
-      "f-000060"
+      "f-d2474358f3"
      ]
     },
     {
@@ -523,7 +523,7 @@
      "status": "moving",
      "note": "到达柱岛",
      "factRefs": [
-      "f-000061"
+      "f-a05fe5a18a"
      ]
     },
     {
@@ -535,7 +535,7 @@
      "status": "moving",
      "note": "作为近藤第二舰队主力，出击中途岛",
      "factRefs": [
-      "f-000062"
+      "f-8b35fa9990"
      ]
     },
     {
@@ -547,7 +547,7 @@
      "status": "moving",
      "note": "返回柱岛-吴港",
      "factRefs": [
-      "f-000063"
+      "f-21634514a3"
      ]
     }
    ],
@@ -580,7 +580,7 @@
      "status": "moving",
      "note": "第七战队夜间出航",
      "factRefs": [
-      "f-000067"
+      "f-772665cd1e"
      ]
     },
     {
@@ -592,7 +592,7 @@
      "status": "moving",
      "note": "抵达关岛，与运输船团会合并加油",
      "factRefs": [
-      "f-000068"
+      "f-366b00184c"
      ]
     },
     {
@@ -604,7 +604,7 @@
      "status": "moving",
      "note": "随近接支援群出航",
      "factRefs": [
-      "f-000069"
+      "f-7996682c00"
      ]
     },
     {
@@ -616,7 +616,7 @@
      "status": "moving",
      "note": "抵达特鲁克",
      "factRefs": [
-      "f-000070"
+      "f-e9f8b7ff54"
      ]
     }
    ],
@@ -651,7 +651,7 @@
      "status": "moving",
      "note": "Arrives at Hashirajima.",
      "factRefs": [
-      "f-000114"
+      "f-252a988b9b"
      ]
     },
     {
@@ -663,7 +663,7 @@
      "status": "moving",
      "note": "Departs Hashirajima for MI Operation with Carrier Strike Force.",
      "factRefs": [
-      "f-000115"
+      "f-121c0b913b"
      ]
     },
     {
@@ -675,7 +675,7 @@
      "status": "moving",
      "note": "Contributed 18 D3A1 Val and 9 A6M2 Zeke to the first strike against Midway.",
      "factRefs": [
-      "f-000110"
+      "f-527c79f291"
      ]
     }
    ],
@@ -715,7 +715,7 @@
      "status": "moving",
      "note": "离开吴港开始第二次战争巡逻，侦察库雷环礁和中途岛",
      "factRefs": [
-      "f-000173"
+      "f-c5e2002625"
      ]
     },
     {
@@ -727,7 +727,7 @@
      "status": "moving",
      "note": "拂晓到达中途岛西北，首次潜望镜侦察沙岛，报告起飞频繁",
      "factRefs": [
-      "f-000175"
+      "f-7cd4b46da1"
      ]
     },
     {
@@ -739,7 +739,7 @@
      "status": "moving",
      "note": "0124浮出水面炮击中途岛，发射6发炮弹，未造成损伤，被海岸炮火逼退",
      "factRefs": [
-      "f-000170"
+      "f-d3947d68ec"
      ]
     },
     {
@@ -751,7 +751,7 @@
      "status": "moving",
      "note": "接近并攻击受损的约克城号航母，最终使其于6月7日沉没",
      "factRefs": [
-      "f-000171"
+      "f-9934c4492d"
      ]
     }
    ],
@@ -784,7 +784,7 @@
      "status": "moving",
      "note": "返回柱岛",
      "factRefs": [
-      "f-000028"
+      "f-40dded137d"
      ]
     },
     {
@@ -796,7 +796,7 @@
      "status": "moving",
      "note": "从柱岛出发，随第一舰队主力参加MI作战",
      "factRefs": [
-      "f-000029"
+      "f-76a3eb5fb5"
      ]
     },
     {
@@ -808,7 +808,7 @@
      "status": "moving",
      "note": "返回柱岛",
      "factRefs": [
-      "f-000031"
+      "f-2c5e9143f0"
      ]
     }
    ],
@@ -843,7 +843,7 @@
      "status": "moving",
      "note": "返回柱岛",
      "factRefs": [
-      "f-000039"
+      "f-a8fd8c65a1"
      ]
     },
     {
@@ -855,7 +855,7 @@
      "status": "moving",
      "note": "作为近藤主力部队，出击中途岛",
      "factRefs": [
-      "f-000040"
+      "f-9554988d7a"
      ]
     },
     {
@@ -867,7 +867,7 @@
      "status": "moving",
      "note": "奉令脱离第二舰队，北上前往阿留申",
      "factRefs": [
-      "f-000041"
+      "f-a52d5afc40"
      ]
     }
    ],
@@ -900,7 +900,7 @@
      "status": "moving",
      "note": "从佐世保出发前往柱岛",
      "factRefs": [
-      "f-000050"
+      "f-75aede660c"
      ]
     },
     {
@@ -912,7 +912,7 @@
      "status": "moving",
      "note": "随第二舰队主力部队出击，参与中途岛作战",
      "factRefs": [
-      "f-000051"
+      "f-046717d4ec"
      ]
     },
     {
@@ -924,7 +924,7 @@
      "status": "moving",
      "note": "被美军潜艇GUDGEON发现，因日机迫降未遭攻击",
      "factRefs": [
-      "f-000048"
+      "f-aaa0f5b072"
      ]
     }
    ],
@@ -957,7 +957,7 @@
      "status": "moving",
      "note": "作为第八战队随机动部队出击中途岛",
      "factRefs": [
-      "f-000059"
+      "f-5f9a7ca87f"
      ]
     },
     {
@@ -969,7 +969,7 @@
      "status": "moving",
      "note": "发射侦察机发现约克城号，引导舰载机攻击",
      "factRefs": [
-      "f-000057"
+      "f-78d1437f9b"
      ]
     },
     {
@@ -981,7 +981,7 @@
      "status": "moving",
      "note": "浮机发现受损约克城号，引导I-168将其击沉",
      "factRefs": [
-      "f-000058"
+      "f-e9e1c9ceb8"
      ]
     }
    ],
@@ -1016,7 +1016,7 @@
      "status": "moving",
      "note": "第七战队夜间出航，驱逐舰护航",
      "factRefs": [
-      "f-000076"
+      "f-7e16df2b05"
      ]
     },
     {
@@ -1028,7 +1028,7 @@
      "status": "moving",
      "note": "抵达关岛，与运输船团会合",
      "factRefs": [
-      "f-000077"
+      "f-cfa1735969"
      ]
     },
     {
@@ -1040,7 +1040,7 @@
      "status": "moving",
      "note": "遭中途岛陆基飞机近失弹攻击",
      "factRefs": [
-      "f-000072"
+      "f-2899ee51c9"
      ]
     }
    ],
@@ -1080,7 +1080,7 @@
      "status": "moving",
      "note": "第七战队夜间出航",
      "factRefs": [
-      "f-000083"
+      "f-f2732b8a23"
      ]
     },
     {
@@ -1092,7 +1092,7 @@
      "status": "moving",
      "note": "抵达关岛，与运输船团会合",
      "factRefs": [
-      "f-000084"
+      "f-22b42b93e5"
      ]
     },
     {
@@ -1104,7 +1104,7 @@
      "status": "moving",
      "note": "遭陆基飞机近失弹攻击，2人死亡",
      "factRefs": [
-      "f-000079"
+      "f-2a5850800c"
      ]
     }
    ],
@@ -1139,7 +1139,7 @@
      "status": "moving",
      "note": "I-156到达夸贾林环礁。",
      "factRefs": [
-      "f-000154"
+      "f-6a8a9cabf2"
      ]
     },
     {
@@ -1151,7 +1151,7 @@
      "status": "moving",
      "note": "I-156从夸贾林出发执行第五次战争巡逻，部署于28-20N, 162-20W至26-00N, 165W。",
      "factRefs": [
-      "f-000155"
+      "f-f4b6e9bb4b"
      ]
     },
     {
@@ -1163,7 +1163,7 @@
      "status": "moving",
      "note": "中途岛海战：第六舰队司令命令巡逻线西移，I-156向西北移动。",
      "factRefs": [
-      "f-000156"
+      "f-ff30fb1316"
      ]
     }
    ],
@@ -1196,7 +1196,7 @@
      "status": "moving",
      "note": "约克城号出动35架飞机",
      "factRefs": [
-      "f-011160"
+      "f-d28f39b500"
      ]
     },
     {
@@ -1208,7 +1208,7 @@
      "status": "moving",
      "note": "约克城号沉没",
      "factRefs": [
-      "f-011162"
+      "f-948bb3fa83"
      ]
     }
    ],
@@ -1234,7 +1234,7 @@
      "status": "moving",
      "note": "Nisshin作为主力部队一部分从柱岛出发，携带袖珍潜艇。",
      "factRefs": [
-      "f-000006"
+      "f-4a7ed2daff"
      ]
     },
     {
@@ -1246,7 +1246,7 @@
      "status": "moving",
      "note": "Nisshin位于31°17'N, 168°57'E，准备放飞水上飞机攻击TF16但被取消。",
      "factRefs": [
-      "f-000008"
+      "f-7bfd241a3d"
      ]
     }
    ],
@@ -1279,7 +1279,7 @@
      "status": "moving",
      "note": "Returns to Hashirajima.",
      "factRefs": [
-      "f-000010"
+      "f-750e641941"
      ]
     },
     {
@@ -1291,7 +1291,7 @@
      "status": "moving",
      "note": "Sorties with Main Body for Operation MI.",
      "factRefs": [
-      "f-000011"
+      "f-cc1ac1bf0c"
      ]
     }
    ],
@@ -1324,7 +1324,7 @@
      "status": "moving",
      "note": "Mutsu作为主力部队从柱岛出发。",
      "factRefs": [
-      "f-000016"
+      "f-43b32b2893"
      ]
     },
     {
@@ -1336,7 +1336,7 @@
      "status": "moving",
      "note": "Mutsu返回柱岛。",
      "factRefs": [
-      "f-000018"
+      "f-06c22b9ade"
      ]
     }
    ],
@@ -1371,7 +1371,7 @@
      "status": "moving",
      "note": "随第一舰队主力部队出击",
      "factRefs": [
-      "f-000019"
+      "f-f7c1863318"
      ]
     },
     {
@@ -1383,7 +1383,7 @@
      "status": "moving",
      "note": "主力部队返回柱岛",
      "factRefs": [
-      "f-000020"
+      "f-826c430b3e"
      ]
     }
    ],
@@ -1418,7 +1418,7 @@
      "status": "moving",
      "note": "返回柱岛",
      "factRefs": [
-      "f-000021"
+      "f-2b3b0767e0"
      ]
     },
     {
@@ -1430,7 +1430,7 @@
      "status": "moving",
      "note": "MI作战取消后，第2战队北调支援阿留申作战",
      "factRefs": [
-      "f-000024"
+      "f-85b8b8ce91"
      ]
     }
    ],
@@ -1463,7 +1463,7 @@
      "status": "moving",
      "note": "到达吴港",
      "factRefs": [
-      "f-000064"
+      "f-2d7f1f9260"
      ]
     },
     {
@@ -1475,7 +1475,7 @@
      "status": "moving",
      "note": "作为第五战队，随第二舰队出击中途岛",
      "factRefs": [
-      "f-000065"
+      "f-5f39b5bd20"
      ]
     }
    ],
@@ -1508,7 +1508,7 @@
      "status": "moving",
      "note": "作为旗舰随北方部队主力出航",
      "factRefs": [
-      "f-000088"
+      "f-5133f700f2"
      ]
     },
     {
@@ -1520,7 +1520,7 @@
      "status": "moving",
      "note": "机动部队脱离并发动空袭",
      "factRefs": [
-      "f-000087"
+      "f-42b4406d37"
      ]
     }
    ],
@@ -1553,7 +1553,7 @@
      "status": "moving",
      "note": "Departed Hashirajima for the Midway Operation with VADM Nagumo's Carrier Striking Force.",
      "factRefs": [
-      "f-000109"
+      "f-c1e020acb9"
      ]
     },
     {
@@ -1565,7 +1565,7 @@
      "status": "moving",
      "note": "Launched two strikes at 1050 and 1245 against USS YORKTOWN.",
      "factRefs": [
-      "f-000108"
+      "f-8355de967a"
      ]
     }
    ],
@@ -1600,7 +1600,7 @@
      "status": "moving",
      "note": "从柱岛出击，参加中途岛作战",
      "factRefs": [
-      "f-000119"
+      "f-bf6146eada"
      ]
     },
     {
@@ -1612,7 +1612,7 @@
      "status": "moving",
      "note": "中途岛海战，上午发起攻击，下午被美机攻击沉没",
      "factRefs": [
-      "f-000118"
+      "f-341d1792b9"
      ]
     }
    ],
@@ -1647,7 +1647,7 @@
      "status": "moving",
      "note": "Sorties with Main Body for Operation MI.",
      "factRefs": [
-      "f-000123"
+      "f-293b9f047f"
      ]
     },
     {
@@ -1659,7 +1659,7 @@
      "status": "moving",
      "note": "Main Body returns to Hashirajima; HOSHO anchors off Iwakuni.",
      "factRefs": [
-      "f-000125"
+      "f-0daec9c702"
      ]
     }
    ],
@@ -1694,7 +1694,7 @@
      "status": "moving",
      "note": "离开夸贾林，随第3潜艇战队部署于中途岛和夏威夷之间",
      "factRefs": [
-      "f-000135"
+      "f-10e8c5bc17"
      ]
     },
     {
@@ -1706,7 +1706,7 @@
      "status": "moving",
      "note": "到达指定巡逻区域",
      "factRefs": [
-      "f-000136"
+      "f-f98b4388ba"
      ]
     }
    ],
@@ -1732,7 +1732,7 @@
      "status": "moving",
      "note": "离开夸贾林参与K-2行动，空袭珍珠港",
      "factRefs": [
-      "f-000138"
+      "f-473d22b98e"
      ]
     },
     {
@@ -1744,7 +1744,7 @@
      "status": "moving",
      "note": "到达瓦胡岛东南20海里，为飞艇空袭珍珠港担任救生任务",
      "factRefs": [
-      "f-000139"
+      "f-986fd912c8"
      ]
     }
    ],
@@ -1770,7 +1770,7 @@
      "status": "moving",
      "note": "Departs Kwajalein for French Frigate Shoals for Operation K-2.",
      "factRefs": [
-      "f-000145"
+      "f-d7b4cb09b3"
      ]
     },
     {
@@ -1782,7 +1782,7 @@
      "status": "moving",
      "note": "Departs French Frigate Shoals and heads west.",
      "factRefs": [
-      "f-000146"
+      "f-9f37839a08"
      ]
     }
    ],
@@ -1815,7 +1815,7 @@
      "status": "moving",
      "note": "Arrives at Kwajalein.",
      "factRefs": [
-      "f-000147"
+      "f-7aecd88c1f"
      ]
     },
     {
@@ -1827,7 +1827,7 @@
      "status": "moving",
      "note": "Drydocked at Maizuru.",
      "factRefs": [
-      "f-000148"
+      "f-b59ce8fa07"
      ]
     }
    ],
@@ -1860,7 +1860,7 @@
      "status": "moving",
      "note": "I-157到达夸贾林。",
      "factRefs": [
-      "f-000157"
+      "f-004636a85b"
      ]
     },
     {
@@ -1872,7 +1872,7 @@
      "status": "moving",
      "note": "I-157离开夸贾林，部署于28-20N, 162-20W至26-00N, 165W。",
      "factRefs": [
-      "f-000158"
+      "f-4d462bfa10"
      ]
     }
    ],
@@ -1905,7 +1905,7 @@
      "status": "moving",
      "note": "I-158到达夸贾林。",
      "factRefs": [
-      "f-000159"
+      "f-2d3b3bfd98"
      ]
     },
     {
@@ -1917,7 +1917,7 @@
      "status": "moving",
      "note": "I-158作为第六舰队第5潜艇战队一员离开夸贾林，部署于28-20N, 162-20W至26-00N, 165W。",
      "factRefs": [
-      "f-000160"
+      "f-75d150b9ab"
      ]
     }
    ],
@@ -1950,7 +1950,7 @@
      "status": "moving",
      "note": "I-159到达夸贾林，编入第5潜艇战队。",
      "factRefs": [
-      "f-000161"
+      "f-58ae2d668f"
      ]
     },
     {
@@ -1962,7 +1962,7 @@
      "status": "moving",
      "note": "I-159从夸贾林出发执行第三次战争巡逻。",
      "factRefs": [
-      "f-000162"
+      "f-513363f812"
      ]
     }
    ],
@@ -1995,7 +1995,7 @@
      "status": "moving",
      "note": "I-162到达夸贾林。",
      "factRefs": [
-      "f-000163"
+      "f-6d43c83e90"
      ]
     },
     {
@@ -2007,7 +2007,7 @@
      "status": "moving",
      "note": "I-162离开夸贾林执行第四次巡逻，编入第5潜艇战队。",
      "factRefs": [
-      "f-000164"
+      "f-d8168494e5"
      ]
     }
    ],
@@ -2040,7 +2040,7 @@
      "status": "moving",
      "note": "到达夸贾林环礁",
      "factRefs": [
-      "f-000165"
+      "f-e89b90ef25"
      ]
     },
     {
@@ -2052,7 +2052,7 @@
      "status": "moving",
      "note": "离开夸贾林开始第四次战争巡逻，参与中途岛海战",
      "factRefs": [
-      "f-000166"
+      "f-b21d3932e5"
      ]
     }
    ],
@@ -2085,7 +2085,7 @@
      "status": "moving",
      "note": "到达夸贾林环礁",
      "factRefs": [
-      "f-000168"
+      "f-1d1ef7d71e"
      ]
     },
     {
@@ -2097,7 +2097,7 @@
      "status": "moving",
      "note": "离开夸贾林开始第四次战争巡逻",
      "factRefs": [
-      "f-000169"
+      "f-ad3a393395"
      ]
     }
    ],

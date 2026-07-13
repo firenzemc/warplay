@@ -115,7 +115,7 @@ def main():
         r["_pos"] = r.get("pos") or (places.get(r.get("place", "")) or {}).get("pos")
         buckets[(r["_uid"], r.get("type", "movement"))].append(r)
 
-    facts, n_conflict = [], 0
+    facts, n_conflict, seen_fids = [], 0, set()
     for (uid, typ), recs in sorted(buckets.items()):
         recs.sort(key=lambda r: r["date"]["earliest"])
         clusters = []
@@ -153,8 +153,16 @@ def main():
             conflicted = len(claims) > 1 and len(docs) > 1
             authority = [x for x in c if x["source"]["doc"] in AUTHORITY_DOCS]
             primary = authority[0] if authority else c[0]
+            # content-addressed fid: stable across re-merges, so overrides and
+            # research case_ids keyed by fid survive new records being ingested
+            # (sequential fids drifted 94% in one merge and rotted the overrides)
+            sig = f"{uid}|{typ}|{earliest}|{primary.get('place') or ''}|{(primary.get('claim') or '')[:40]}"
+            fid = "f-" + hashlib.sha1(sig.encode()).hexdigest()[:10]
+            while fid in seen_fids:
+                fid += "x"
+            seen_fids.add(fid)
             fact = {
-                "fid": f"f-{len(facts) + 1:06d}",
+                "fid": fid,
                 "type": typ,
                 "date": {"earliest": earliest, "latest": latest},
                 "unitId": uid,

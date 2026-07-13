@@ -52,12 +52,16 @@ def main():
     for line in (REPO / "data/facts/facts.jsonl").read_text(encoding="utf-8").splitlines():
         f = json.loads(line)
         facts[f["fid"]] = f
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from scenario_gen import incarnation_segments
     reg = json.loads((REPO / "data/registry/units.json").read_text(encoding="utf-8"))
-    terminal = {}
+    terminal, segments = {}, {}
     for u in reg["units"]:
         for lc in u.get("lifecycle") or []:
             if lc.get("event") in TERMINAL:
                 terminal[u["id"]] = lc
+        segments[u["id"]] = incarnation_segments(u)
 
     scen = json.loads((REPO / "data/scenarios/quanguo-1945.json").read_text(encoding="utf-8"))
     p_start = date.fromisoformat(scen["period"]["start"]).toordinal()
@@ -90,13 +94,18 @@ def main():
                 "已知记录与出处": known,
             })
 
-    # 僵尸事实：记录日期晚于 registry 终点事件（同名/继承部队或日期抽取错误）
+    # 僵尸事实：记录日期落在"死区"——终点事件之后、下一次重建(created)之前
+    # （同名/继承部队或日期抽取错误；已考证的重建段不再误报）
     for f in facts.values():
         term = terminal.get(f.get("unitId", ""))
         if not term:
             continue
+        segs = segments.get(f["unitId"], [])
+        fd = f["date"]["earliest"]
+        if any((s[0] is None or fd >= s[0]) and (s[1] is None or fd <= s[1]) for s in segs):
+            continue  # inside a known incarnation
         t_ord = date.fromisoformat(term["date"]).toordinal()
-        f_ord = date.fromisoformat(f["date"]["earliest"]).toordinal()
+        f_ord = date.fromisoformat(fd).toordinal()
         if f_ord - t_ord > 30:
             cases.append({
                 "case_id": f"zombie-{f['fid']}", "类型": "僵尸事实·日期或同名待考", "部队/地名": f.get("unitRaw") or f["unitId"],
