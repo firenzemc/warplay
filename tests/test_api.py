@@ -87,6 +87,18 @@ def test_chronicle_people_index_and_detail():
                for f in d["facts"][:20])
 
 
+def test_chronicle_people_no_duplicates_or_orgs():
+    people = {p["name"]: p for p in client.get("/api/chronicle/people").json()["people"]}
+    # "习仲勋等" in an issuer field is 习仲勋, not a second person
+    assert not any(n.endswith("等") for n in people)
+    assert "习仲勋" in people
+    # institutions are not people
+    assert "西野" not in people and "新华社" not in people
+    # cross-side telegrams must not put a person on both sides
+    assert people["毛泽东"]["sides"] == ["pla"]
+    assert people["蒋介石"]["sides"] == ["roc"]
+
+
 def test_chronicle_orders_grouped_by_issuer():
     r = client.get("/api/chronicle/orders")
     assert r.status_code == 200
