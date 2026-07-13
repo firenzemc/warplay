@@ -8,6 +8,8 @@ on:
     types: [opened, assigned]
 jobs:
   claude:
+    # public repo: only the owner may summon the agent
+    if: github.actor == 'firenzemc'
     runs-on: ubuntu-latest
     permissions:
       contents: write

@@ -295,7 +295,7 @@ def main():
         # 层级定位规则：指挥机关的位置=指挥部驻地，不被下属部队的作战地点拖拽
         import re as _re2
         is_organ = (u_kind_hq := (regu and regu.get("echelon") == "front")) or                    _re2.search(r"总部|指挥部|绥靖公署|剿总|行辕|司令部", name)
-        HQ_SIGNAL = _re2.compile(r"驻|进驻|移驻|指挥所|指挥部|司令部|抵达|进至|到达|移至|迁")
+        HQ_SIGNAL = _re2.compile(r"驻|进驻|移驻|指挥所|指挥部|司令部|抵达|进至|到达|移至|迁|转移|召开军事会议")
         kmpd = 1400 if is_naval else 120
         anchor = None if is_naval else home_anchor(name)
         dropped = 0
