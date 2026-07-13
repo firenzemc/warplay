@@ -70,6 +70,8 @@ FACT_KEYS = ("fid", "type", "date", "place", "claim", "status", "action",
 
 # issuer strings that are institutions, not people (person index skips them)
 ORG_ISSUERS = {"中央", "军委", "中央军委", "中共中央", "中共中央军委", "国防部",
+               "边府", "联司", "西野", "新华社", "冀中导报", "西北局", "晋绥分局",
+               "西北军区", "中央工委", "军委总政", "总政治部", "中共代表",
                "统帅部", "国民政府", "东北局", "华东局", "总前委"}
 
 
@@ -93,14 +95,20 @@ def load_chronicle():
         people: dict[str, dict] = {}
 
         def person(name, side=None):
-            p = people.setdefault(name, {"name": name, "sides": set(), "tenures": []})
+            # side here is a vote (the fact's side), not ground truth — cross-side
+            # telegrams attach e.g. 毛泽东 to roc facts. Resolved by majority below;
+            # registry commander tenures set sides authoritatively.
+            p = people.setdefault(name, {"name": name, "sides": set(),
+                                         "side_votes": {}, "tenures": []})
             if side:
-                p["sides"].add(side)
+                p["side_votes"][side] = p["side_votes"].get(side, 0) + 1
             return p
 
         for u in units.values():
             for c in u.get("commanders") or []:
-                p = person(c["name"], u.get("side"))
+                p = person(c["name"])
+                if u.get("side"):
+                    p["sides"].add(u["side"])
                 p["tenures"].append({
                     "unitId": u["id"],
                     "unitName": u.get("nameZh") or (u["names"] or [u["id"]])[0],
@@ -110,6 +118,8 @@ def load_chronicle():
         for fact in all_facts:
             for part in (fact.get("issuer") or "").replace("/", "、").split("、"):
                 part = part.strip()
+                if len(part) >= 3 and part.endswith("等"):
+                    part = part[:-1]  # "习仲勋等" is 习仲勋, not another person
                 if 2 <= len(part) <= 4 and part not in ORG_ISSUERS and not part.isascii():
                     person(part, fact.get("side"))
 
@@ -122,6 +132,10 @@ def load_chronicle():
                 if n in hay:
                     person_fids[n].append(fact["fid"])
         for p in people.values():
+            if not p["sides"] and p["side_votes"]:
+                top = max(p["side_votes"].values())
+                p["sides"] = {s for s, c in p["side_votes"].items() if c == top}
+            del p["side_votes"]
             p["sides"] = sorted(p["sides"])
             p["tenures"].sort(key=lambda t: t.get("from") or "")
 
