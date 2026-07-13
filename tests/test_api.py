@@ -72,3 +72,26 @@ def test_chronicle_unit_detail_has_timeline_material():
 
 def test_chronicle_unknown_unit_is_404():
     assert client.get("/api/chronicle/units/nope").status_code == 404
+
+
+def test_chronicle_people_index_and_detail():
+    r = client.get("/api/chronicle/people")
+    assert r.status_code == 200
+    people = {p["name"]: p for p in r.json()["people"]}
+    assert "粟裕" in people and people["粟裕"]["factCount"] > 0
+    d = client.get("/api/chronicle/people/粟裕").json()
+    assert d["tenures"] and d["facts"]
+    dates = [f["date"]["earliest"] for f in d["facts"]]
+    assert dates == sorted(dates)
+    assert all("粟裕" in (f.get("claim", "") + (f.get("issuer") or "")) or f.get("recipients")
+               for f in d["facts"][:20])
+
+
+def test_chronicle_orders_grouped_by_issuer():
+    r = client.get("/api/chronicle/orders")
+    assert r.status_code == 200
+    data = r.json()
+    assert data["orders"] and data["issuers"]
+    assert any(i["name"] == "毛泽东" for i in data["issuers"])
+    dates = [o["date"] for o in data["orders"]]
+    assert dates == sorted(dates)

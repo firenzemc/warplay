@@ -62,10 +62,15 @@ def get_scenario(scenario_id: str):
 
 # chronicle view: the fact layer (registry + merged facts) as per-unit timelines.
 # Read-only over whatever data files ship with the repo — still scenario-agnostic.
-_chronicle_cache: dict = {"key": None, "units": None, "facts": None}
+_chronicle_cache: dict = {"key": None, "units": None, "facts": None,
+                          "people": None, "person_fids": None}
 
 FACT_KEYS = ("fid", "type", "date", "place", "claim", "status", "action",
              "issuer", "recipients", "docTitle", "numbers", "sources", "conflict")
+
+# issuer strings that are institutions, not people (person index skips them)
+ORG_ISSUERS = {"中央", "军委", "中央军委", "中共中央", "中共中央军委", "国防部",
+               "统帅部", "国民政府", "东北局", "华东局", "总前委"}
 
 
 def load_chronicle():
@@ -74,20 +79,61 @@ def load_chronicle():
         registry = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
         units = {u["id"]: u for u in registry["units"]}
         facts_by_unit: dict[str, list] = {}
+        all_facts = []
         with open(FACTS_PATH, encoding="utf-8") as f:
             for line in f:
                 if line.strip():
                     fact = json.loads(line)
                     facts_by_unit.setdefault(fact["unitId"], []).append(fact)
+                    all_facts.append(fact)
         for facts in facts_by_unit.values():
             facts.sort(key=lambda x: x["date"]["earliest"])
-        _chronicle_cache.update(key=key, units=units, facts=facts_by_unit)
-    return _chronicle_cache["units"], _chronicle_cache["facts"]
+
+        # person universe: registry commanders + person-looking issuer names
+        people: dict[str, dict] = {}
+
+        def person(name, side=None):
+            p = people.setdefault(name, {"name": name, "sides": set(), "tenures": []})
+            if side:
+                p["sides"].add(side)
+            return p
+
+        for u in units.values():
+            for c in u.get("commanders") or []:
+                p = person(c["name"], u.get("side"))
+                p["tenures"].append({
+                    "unitId": u["id"],
+                    "unitName": u.get("nameZh") or (u["names"] or [u["id"]])[0],
+                    "role": c.get("role"), "from": c.get("from"), "to": c.get("to"),
+                    "note": c.get("note"),
+                })
+        for fact in all_facts:
+            for part in (fact.get("issuer") or "").replace("/", "、").split("、"):
+                part = part.strip()
+                if 2 <= len(part) <= 4 and part not in ORG_ISSUERS and not part.isascii():
+                    person(part, fact.get("side"))
+
+        # one pass: person -> related fact fids (issuer, recipients, claim mention)
+        person_fids: dict[str, list] = {n: [] for n in people}
+        names = list(people)
+        for fact in all_facts:
+            hay = f"{fact.get('issuer') or ''}|{'、'.join(fact.get('recipients') or [])}|{fact.get('claim') or ''}"
+            for n in names:
+                if n in hay:
+                    person_fids[n].append(fact["fid"])
+        for p in people.values():
+            p["sides"] = sorted(p["sides"])
+            p["tenures"].sort(key=lambda t: t.get("from") or "")
+
+        _chronicle_cache.update(key=key, units=units, facts=facts_by_unit,
+                                people=people, person_fids=person_fids)
+    return _chronicle_cache
 
 
 @app.get("/api/chronicle/units")
 def chronicle_units():
-    units, facts_by_unit = load_chronicle()
+    ch = load_chronicle()
+    units, facts_by_unit = ch["units"], ch["facts"]
     out = []
     for u in units.values():
         facts = facts_by_unit.get(u["id"], [])
@@ -115,7 +161,8 @@ def chronicle_units():
 
 @app.get("/api/chronicle/units/{unit_id}")
 def chronicle_unit(unit_id: str):
-    units, facts_by_unit = load_chronicle()
+    ch = load_chronicle()
+    units, facts_by_unit = ch["units"], ch["facts"]
     if unit_id not in units:
         raise HTTPException(status_code=404, detail="unit not found")
     u = units[unit_id]
@@ -147,6 +194,76 @@ def chronicle_unit(unit_id: str):
         "subordination": subordination,
         "lifecycle": u.get("lifecycle") or [],
         "facts": facts,
+    }
+
+
+@app.get("/api/chronicle/people")
+def chronicle_people():
+    ch = load_chronicle()
+    out = []
+    for name, p in ch["people"].items():
+        fact_count = len(ch["person_fids"].get(name) or [])
+        if not p["tenures"] and fact_count < 2:
+            continue  # an issuer fragment seen once is noise, not a person
+        out.append({
+            "name": name,
+            "sides": p["sides"],
+            "tenureCount": len(p["tenures"]),
+            "factCount": fact_count,
+        })
+    out.sort(key=lambda x: -(x["factCount"] + 3 * x["tenureCount"]))
+    return {"people": out}
+
+
+@app.get("/api/chronicle/people/{name}")
+def chronicle_person(name: str):
+    ch = load_chronicle()
+    p = ch["people"].get(name)
+    if not p:
+        raise HTTPException(status_code=404, detail="person not found")
+    by_fid = {f["fid"]: f for facts in ch["facts"].values() for f in facts}
+    facts = [by_fid[fid] for fid in ch["person_fids"].get(name) or [] if fid in by_fid]
+    facts.sort(key=lambda f: f["date"]["earliest"])
+    unit_names = {u["id"]: u.get("nameZh") or (u["names"] or [u["id"]])[0]
+                  for u in ch["units"].values()}
+    return {
+        "name": name,
+        "sides": p["sides"],
+        "tenures": p["tenures"],
+        "facts": [{**{k: f[k] for k in FACT_KEYS if f.get(k)},
+                   "unitId": f["unitId"],
+                   "unitName": unit_names.get(f["unitId"], f.get("unitRaw") or "")}
+                  for f in facts],
+    }
+
+
+@app.get("/api/chronicle/orders")
+def chronicle_orders():
+    ch = load_chronicle()
+    unit_names = {u["id"]: u.get("nameZh") or (u["names"] or [u["id"]])[0]
+                  for u in ch["units"].values()}
+    orders, issuers = [], {}
+    for facts in ch["facts"].values():
+        for f in facts:
+            if f["type"] != "command":
+                continue
+            issuer = f.get("issuer") or "（不详）"
+            issuers[issuer] = issuers.get(issuer, 0) + 1
+            orders.append({
+                "fid": f["fid"],
+                "date": f["date"]["earliest"],
+                "issuer": f.get("issuer"),
+                "recipients": f.get("recipients") or [],
+                "docTitle": f.get("docTitle"),
+                "claim": (f.get("claim") or "")[:160],
+                "unitId": f["unitId"],
+                "unitName": unit_names.get(f["unitId"], f.get("unitRaw") or ""),
+            })
+    orders.sort(key=lambda o: o["date"])
+    return {
+        "issuers": sorted(({"name": k, "count": v} for k, v in issuers.items()),
+                          key=lambda x: -x["count"]),
+        "orders": orders,
     }
 
 

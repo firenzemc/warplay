@@ -153,6 +153,24 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .nav-link { display: inline-block; margin-top: 2px; font-size: 11.5px; color: #9a978f; text-decoration: none; }
 .nav-link:hover { color: #e8e6e0; }
 
+#dim-tabs { display: flex; gap: 4px; padding: 8px 12px 0; }
+.dim-tab {
+  flex: 1; padding: 5px 0; font-size: 12px; border-radius: 6px 6px 0 0; cursor: pointer;
+  background: #262c38; color: #9a978f; border: 1px solid #333947; border-bottom: none;
+}
+.dim-tab.dim-on { background: #3a4256; color: #e8e6e0; font-weight: 600; }
+.tree-caret { display: inline-block; width: 14px; color: #6f6c66; }
+#unit-list .ech-head {
+  padding: 5px 4px 3px 10px; font-size: 10.5px; color: #8f8c85; letter-spacing: 1px; cursor: pointer;
+}
+#unit-list .side-head { cursor: pointer; }
+.unit-badge {
+  display: inline-block; padding: 0 6px; border-radius: 4px; font-size: 10.5px;
+  background: #ece7f5; color: #7a5f9e; text-decoration: none; font-weight: 600;
+}
+.unit-badge:hover { background: #ddd3ee; }
+#chron-view a { color: inherit; }
+
 #unit-list { flex: 1; overflow-y: auto; list-style: none; }
 #unit-list .side-head {
   padding: 8px 4px 4px; font-size: 11px; font-weight: 700; letter-spacing: 1px;
