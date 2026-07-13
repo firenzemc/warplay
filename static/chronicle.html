@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warplay · 部队编年史</title>
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<div id="layout">
+  <aside id="sidebar">
+    <header>
+      <h1>Warplay <span class="page-tag">编年史</span></h1>
+      <a class="nav-link" href="./">◂ 返回态势地图</a>
+    </header>
+    <div id="dim-tabs"></div>
+    <section id="events-panel">
+      <input id="unit-search" type="search" placeholder="检索…" autocomplete="off">
+      <ul id="unit-list"></ul>
+    </section>
+  </aside>
+  <main id="chron-wrap">
+    <div id="chron-empty">← 在左侧选择一支部队，查看其完整时间线：隶属沿革、指挥人事、命令往来、战斗与建制变动。</div>
+    <div id="chron-view" hidden>
+      <header id="chron-head">
+        <h2 id="chron-name"></h2>
+        <div id="chron-meta"></div>
+        <div id="chron-aliases"></div>
+      </header>
+      <div id="chron-panels">
+        <section class="chron-panel" id="panel-sub">
+          <h3>隶属沿革</h3>
+          <table id="sub-table"></table>
+        </section>
+        <section class="chron-panel" id="panel-cmd">
+          <h3>指挥序列</h3>
+          <table id="cmd-table"></table>
+        </section>
+      </div>
+      <div id="chron-filters"></div>
+      <ol id="chron-timeline"></ol>
+    </div>
+  </main>
+</div>
+<script src="static/chronicle.js"></script>
+</body>
+</html>

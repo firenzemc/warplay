@@ -263,19 +263,27 @@ project or the user says otherwise.
 <!-- Fill this in on first run. Keep it tight. -->
 
 ### What this is
-(one paragraph)
+Campaign situation visualizer: replays unit movements, status changes, and
+battles of a historical campaign on a modern terrain map over a timeline.
+Engine (backend + frontend) is scenario-agnostic; each campaign is a
+standalone JSON file under `data/scenarios/` (format: `docs/SCENARIO_FORMAT.md`).
+First scenario: Huaihai Campaign 1948-49.
 
 ### Stack
-- Language / runtime:
-- Framework:
-- Key libraries:
+- Language / runtime: Python 3.13
+- Framework: FastAPI + uvicorn (backend), vanilla JS + Leaflet (frontend, no build step)
+- Key libraries: Leaflet 1.9 (CDN), OpenTopoMap/OSM tiles
 
 ### Commands
-- Install:
-- Dev:
-- Test:
-- Lint:
-- Typecheck:
+- Install: (none; uv resolves on the fly)
+- Dev: `uv run --with-requirements requirements.txt uvicorn app.main:app --port 8080`
+- Test: `uv run --with-requirements requirements.txt --with pytest --with httpx pytest -q`
+- Lint: —
+- Typecheck: —
 
 ### Things to know
--
+- `tests/test_scenario_files.py` is the validation contract for scenario
+  files — new AI-authored campaigns must pass it before shipping.
+- Frontend uses relative URLs (`api/…`, `static/…`) so it works under both
+  port routing and path routing.
+- Deployed via vinyard (see `vinyard.toml`): port route 42090, pinned.

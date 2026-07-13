@@ -1,0 +1,459 @@
+{
+  "format": "warplay-scenario",
+  "version": 1,
+  "id": "huaihai-1948",
+  "title": "淮海战役",
+  "titleEn": "Huaihai Campaign",
+  "period": { "start": "1948-11-06", "end": "1949-01-10" },
+  "map": { "center": [33.95, 117.1], "zoom": 8 },
+  "summary": "1948年11月6日至1949年1月10日，华东野战军、中原野战军共约60余万人，在以徐州为中心、东起海州、西至商丘、北起临城、南达淮河的广大地区，对国民党军徐州集团约80万人发起战略决战，分三个阶段先后歼灭黄百韬兵团、黄维兵团和杜聿明集团，共歼灭国民党军55.5万余人，解放长江中下游以北广大地区。",
+  "sources": [
+    "军事科学院军事历史研究部《中国人民解放军全国解放战争史》第四卷（军事科学出版社）",
+    "《淮海战役》丛书（中共党史资料出版社，1988）",
+    "《粟裕战争回忆录》（解放军出版社）",
+    "军事科学院《中国人民解放军战史》第三卷"
+  ],
+  "symbology": "app6-simplified",
+  "sides": [
+    { "id": "pla", "name": "中国人民解放军", "color": "#C8362B" },
+    { "id": "roc", "name": "国民党军（国民革命军）", "color": "#2B5DA8" }
+  ],
+  "units": [
+    {
+      "id": "pla-gqw",
+      "side": "pla",
+      "name": "淮海战役总前委",
+      "shortName": "总前委",
+      "echelon": "front",
+      "kind": "hq",
+      "commander": "邓小平（书记）、刘伯承、陈毅、粟裕、谭震林",
+      "track": [
+        { "date": "1948-11-16", "pos": [33.72, 116.55], "status": "idle", "note": "总前委成立，驻临涣集文昌宫，统一指挥两大野战军" },
+        { "date": "1948-12-17", "pos": [34.17, 116.93], "status": "idle", "note": "移驻萧县蔡洼，召开五前委会议" }
+      ]
+    },
+    {
+      "id": "pla-hy-east",
+      "side": "pla",
+      "name": "华东野战军围歼集团",
+      "shortName": "华野主力",
+      "echelon": "front",
+      "kind": "infantry",
+      "commander": "粟裕（代司令员兼代政委）",
+      "strength": 150000,
+      "track": [
+        { "date": "1948-11-06", "pos": [35.05, 118.35], "status": "moving", "note": "自临沂地区南下，直扑新安镇黄百韬兵团（兵力为约数）" },
+        { "date": "1948-11-08", "pos": [34.68, 118.08], "status": "moving", "note": "跨越陇海路东段，追击西撤之第7兵团" },
+        { "date": "1948-11-11", "pos": [34.40, 117.95], "status": "attacking", "note": "会同各纵队完成对碾庄圩的合围" },
+        { "date": "1948-11-22", "pos": [34.31, 117.90], "status": "attacking", "note": "攻克碾庄圩，全歼第7兵团" },
+        { "date": "1948-11-28", "pos": [34.25, 117.60], "status": "idle", "note": "碾庄地区短暂休整" },
+        { "date": "1948-12-03", "pos": [34.15, 116.95], "status": "moving", "note": "西进追击放弃徐州之杜聿明集团" },
+        { "date": "1948-12-06", "pos": [34.10, 116.70], "status": "attacking", "note": "参加对陈官庄地区的包围" },
+        { "date": "1949-01-06", "pos": [34.07, 116.60], "status": "attacking", "note": "对陈官庄发起总攻" },
+        { "date": "1949-01-10", "pos": [34.06, 116.55], "status": "idle", "note": "战役结束" }
+      ]
+    },
+    {
+      "id": "pla-hy-block",
+      "side": "pla",
+      "name": "华东野战军阻援集团",
+      "shortName": "华野阻援",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "华野前委统一指挥",
+      "strength": 120000,
+      "track": [
+        { "date": "1948-11-06", "pos": [34.76, 117.42], "status": "moving", "note": "自鲁南枣庄以南地区南下（兵力为约数）" },
+        { "date": "1948-11-09", "pos": [34.44, 117.45], "status": "moving", "note": "经贾汪南下——第三绥靖区起义让开运河防线通路" },
+        { "date": "1948-11-12", "pos": [34.26, 117.52], "status": "defending", "note": "于大许家、侯集一线阻击邱清泉、李弥兵团东援" },
+        { "date": "1948-11-22", "pos": [34.26, 117.52], "status": "defending", "note": "徐东阻击战结束，邱李东进不足20公里" },
+        { "date": "1948-12-01", "pos": [34.22, 117.10], "status": "moving", "note": "转入对杜聿明集团的多路追击" },
+        { "date": "1948-12-04", "pos": [34.13, 116.58], "status": "attacking", "note": "从北面合围陈官庄" },
+        { "date": "1949-01-06", "pos": [34.09, 116.55], "status": "attacking", "note": "参加总攻" },
+        { "date": "1949-01-10", "pos": [34.09, 116.55], "status": "idle", "note": "战役结束" }
+      ]
+    },
+    {
+      "id": "pla-hy-south",
+      "side": "pla",
+      "name": "华东野战军苏北兵团",
+      "shortName": "苏北兵团",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "韦国清",
+      "strength": 100000,
+      "track": [
+        { "date": "1948-11-06", "pos": [33.96, 118.28], "status": "moving", "note": "自宿迁地区西进（兵力为约数）" },
+        { "date": "1948-11-09", "pos": [33.92, 117.95], "status": "moving", "note": "经睢宁向徐州东南迂回" },
+        { "date": "1948-11-12", "pos": [34.10, 117.45], "status": "attacking", "note": "进抵徐州东南，切断徐州与碾庄之敌联系" },
+        { "date": "1948-11-23", "pos": [34.05, 117.20], "status": "attacking", "note": "进逼徐州以南，配合围困徐州" },
+        { "date": "1948-12-01", "pos": [34.00, 116.90], "status": "moving", "note": "沿徐州西南方向追击杜聿明集团" },
+        { "date": "1948-12-04", "pos": [33.99, 116.55], "status": "attacking", "note": "从南面合围陈官庄" },
+        { "date": "1949-01-06", "pos": [34.02, 116.53], "status": "attacking", "note": "参加总攻" },
+        { "date": "1949-01-10", "pos": [34.02, 116.53], "status": "idle", "note": "战役结束" }
+      ]
+    },
+    {
+      "id": "pla-zy-main",
+      "side": "pla",
+      "name": "中原野战军主力",
+      "shortName": "中野主力",
+      "echelon": "front",
+      "kind": "infantry",
+      "commander": "刘伯承（司令员）、邓小平（政委）、陈毅（副司令员）",
+      "strength": 150000,
+      "track": [
+        { "date": "1948-11-06", "pos": [34.35, 115.90], "status": "moving", "note": "主力自商丘以东地区东进（兵力为约数，含地方部队）" },
+        { "date": "1948-11-10", "pos": [33.95, 116.40], "status": "moving", "note": "经永城向宿县方向挺进" },
+        { "date": "1948-11-15", "pos": [33.63, 116.98], "status": "attacking", "note": "围攻宿县" },
+        { "date": "1948-11-16", "pos": [33.63, 116.98], "status": "attacking", "note": "攻克宿县，切断徐蚌铁路，完成对徐州的战略包围" },
+        { "date": "1948-11-23", "pos": [33.68, 116.75], "status": "defending", "note": "于南坪集一线迎击东援之黄维兵团，且战且退诱其深入" },
+        { "date": "1948-11-25", "pos": [33.64, 116.78], "status": "attacking", "note": "将黄维兵团合围于双堆集地区" },
+        { "date": "1948-12-15", "pos": [33.62, 116.78], "status": "attacking", "note": "总攻双堆集，全歼第12兵团" },
+        { "date": "1948-12-18", "pos": [33.62, 116.78], "status": "idle", "note": "双堆集地区休整，警戒蚌埠方向" }
+      ]
+    },
+    {
+      "id": "kmt-xzjz",
+      "side": "roc",
+      "name": "徐州剿总前进指挥部",
+      "shortName": "杜聿明部",
+      "echelon": "front",
+      "kind": "hq",
+      "commander": "刘峙（总司令）、杜聿明（副总司令兼前进指挥部主任）",
+      "track": [
+        { "date": "1948-11-06", "pos": [34.26, 117.19], "status": "idle", "note": "刘峙坐镇徐州，所部约80万人分布于陇海、津浦两线" },
+        { "date": "1948-11-10", "pos": [34.26, 117.19], "status": "defending", "note": "杜聿明抵徐州就任前进指挥部主任，主持救援黄百韬" },
+        { "date": "1948-12-01", "pos": [34.20, 116.95], "status": "moving", "note": "率邱清泉、李弥、孙元良三兵团约30万人放弃徐州西撤" },
+        { "date": "1948-12-04", "pos": [34.06, 116.55], "status": "encircled", "note": "被围于陈官庄、青龙集地区" }
+      ],
+      "fate": { "date": "1949-01-10", "type": "destroyed", "note": "指挥部覆灭，杜聿明被俘" }
+    },
+    {
+      "id": "kmt-7bt",
+      "side": "roc",
+      "name": "第7兵团",
+      "shortName": "黄百韬7兵团",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "黄百韬",
+      "strength": 100000,
+      "track": [
+        { "date": "1948-11-06", "pos": [34.37, 118.35], "status": "idle", "note": "集结新安镇，因等待第44军自海州西撤而延误两日" },
+        { "date": "1948-11-07", "pos": [34.36, 118.15], "status": "moving", "note": "向徐州方向西撤，抢渡京杭运河" },
+        { "date": "1948-11-09", "pos": [34.31, 117.90], "status": "defending", "note": "退路（曹八集）被切断，集结碾庄圩就地防御" },
+        { "date": "1948-11-11", "pos": [34.31, 117.90], "status": "encircled", "note": "被华野主力合围于碾庄圩地区" },
+        { "date": "1948-11-19", "pos": [34.31, 117.90], "status": "encircled", "note": "外围阵地逐个被攻克，固守核心村落" }
+      ],
+      "fate": { "date": "1948-11-22", "type": "destroyed", "note": "兵团约10万人被全歼，黄百韬阵亡" }
+    },
+    {
+      "id": "kmt-63a",
+      "side": "roc",
+      "name": "第63军",
+      "shortName": "63军",
+      "echelon": "corps",
+      "kind": "infantry",
+      "commander": "陈章",
+      "strength": 20000,
+      "track": [
+        { "date": "1948-11-06", "pos": [34.34, 118.32], "status": "idle", "note": "第7兵团序列，位于新安镇以南" },
+        { "date": "1948-11-08", "pos": [34.28, 118.09], "status": "moving", "note": "单独经窑湾镇西撤" },
+        { "date": "1948-11-10", "pos": [34.28, 118.09], "status": "encircled", "note": "被华野一部包围于窑湾" }
+      ],
+      "fate": { "date": "1948-11-13", "type": "destroyed", "note": "全军于窑湾被歼，军长陈章战死" }
+    },
+    {
+      "id": "kmt-2bt",
+      "side": "roc",
+      "name": "第2兵团",
+      "shortName": "邱清泉2兵团",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "邱清泉",
+      "strength": 120000,
+      "track": [
+        { "date": "1948-11-06", "pos": [34.40, 116.45], "status": "idle", "note": "位于砀山、黄口地区" },
+        { "date": "1948-11-09", "pos": [34.26, 117.19], "status": "moving", "note": "奉调回防徐州" },
+        { "date": "1948-11-12", "pos": [34.26, 117.40], "status": "attacking", "note": "会同李弥兵团沿陇海路东援黄百韬，在徐东受阻" },
+        { "date": "1948-11-22", "pos": [34.26, 117.35], "status": "idle", "note": "东援失败，退回徐州近郊" },
+        { "date": "1948-12-01", "pos": [34.18, 116.94], "status": "moving", "note": "随杜聿明经萧县向永城方向西撤" },
+        { "date": "1948-12-04", "pos": [34.05, 116.58], "status": "encircled", "note": "被围于陈官庄、青龙集地区" }
+      ],
+      "fate": { "date": "1949-01-10", "type": "destroyed", "note": "兵团覆灭，邱清泉毙命" }
+    },
+    {
+      "id": "kmt-13bt",
+      "side": "roc",
+      "name": "第13兵团",
+      "shortName": "李弥13兵团",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "李弥",
+      "strength": 80000,
+      "track": [
+        { "date": "1948-11-06", "pos": [34.30, 117.62], "status": "idle", "note": "位于碾庄以西曹八集地区" },
+        { "date": "1948-11-08", "pos": [34.26, 117.19], "status": "moving", "note": "奉命向徐州收缩，让出曹八集，黄百韬退路随之暴露" },
+        { "date": "1948-11-12", "pos": [34.26, 117.45], "status": "attacking", "note": "参加徐东攻击，进展甚微" },
+        { "date": "1948-11-22", "pos": [34.26, 117.30], "status": "idle", "note": "退回徐州" },
+        { "date": "1948-12-01", "pos": [34.19, 116.96], "status": "moving", "note": "随杜聿明西撤" },
+        { "date": "1948-12-04", "pos": [34.08, 116.52], "status": "encircled", "note": "被围于陈官庄地区" }
+      ],
+      "fate": { "date": "1949-01-10", "type": "destroyed", "note": "兵团覆灭，李弥化装潜逃" }
+    },
+    {
+      "id": "kmt-16bt",
+      "side": "roc",
+      "name": "第16兵团",
+      "shortName": "孙元良16兵团",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "孙元良",
+      "strength": 40000,
+      "track": [
+        { "date": "1948-11-06", "pos": [33.26, 116.56], "status": "idle", "note": "位于蒙城地区" },
+        { "date": "1948-11-10", "pos": [33.63, 116.98], "status": "moving", "note": "经宿县向徐州收缩" },
+        { "date": "1948-11-14", "pos": [34.26, 117.19], "status": "defending", "note": "抵徐州担任守备" },
+        { "date": "1948-12-01", "pos": [34.20, 116.98], "status": "moving", "note": "随杜聿明西撤" },
+        { "date": "1948-12-04", "pos": [34.03, 116.50], "status": "encircled", "note": "被围于陈官庄以西地区" }
+      ],
+      "fate": { "date": "1948-12-06", "type": "destroyed", "note": "擅自组织突围，大部被歼，孙元良只身逃脱" }
+    },
+    {
+      "id": "kmt-12bt",
+      "side": "roc",
+      "name": "第12兵团",
+      "shortName": "黄维12兵团",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "黄维（司令官）、胡琏（副司令官）",
+      "strength": 120000,
+      "track": [
+        { "date": "1948-11-08", "pos": [32.80, 114.03], "status": "moving", "note": "自驻马店、确山地区出发东援徐州（含第18军等主力及快速纵队）" },
+        { "date": "1948-11-13", "pos": [32.89, 115.81], "status": "moving", "note": "经阜阳继续东进，沿途受中野部队迟滞" },
+        { "date": "1948-11-18", "pos": [33.26, 116.56], "status": "attacking", "note": "强渡涡河，占蒙城" },
+        { "date": "1948-11-23", "pos": [33.68, 116.72], "status": "attacking", "note": "强渡浍河，进抵南坪集，陷入中野预设袋形阵地" },
+        { "date": "1948-11-25", "pos": [33.62, 116.78], "status": "encircled", "note": "被中原野战军合围于双堆集地区" },
+        { "date": "1948-12-12", "pos": [33.62, 116.78], "status": "encircled", "note": "空投补给断绝，核心阵地不断被压缩" }
+      ],
+      "fate": { "date": "1948-12-15", "type": "destroyed", "note": "兵团约12万人覆灭，黄维被俘，胡琏乘战车逃脱" }
+    },
+    {
+      "id": "kmt-6bt",
+      "side": "roc",
+      "name": "第6兵团",
+      "shortName": "李延年6兵团",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "李延年",
+      "strength": 80000,
+      "track": [
+        { "date": "1948-11-15", "pos": [32.92, 117.39], "status": "idle", "note": "以自海州等地撤退部队于蚌埠编成" },
+        { "date": "1948-11-24", "pos": [33.15, 117.36], "status": "attacking", "note": "沿津浦路北援黄维兵团" },
+        { "date": "1948-12-03", "pos": [33.30, 117.32], "status": "attacking", "note": "进至固镇以北，受阻于解放军阻援阵地，进展停滞" }
+      ],
+      "fate": { "date": "1948-12-16", "type": "withdrawn", "note": "黄维兵团覆灭后南撤蚌埠、淮河以南" }
+    },
+    {
+      "id": "kmt-8bt",
+      "side": "roc",
+      "name": "第8兵团",
+      "shortName": "刘汝明8兵团",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "刘汝明",
+      "strength": 50000,
+      "track": [
+        { "date": "1948-11-06", "pos": [32.95, 117.30], "status": "idle", "note": "位于蚌埠以西淮河沿线" },
+        { "date": "1948-11-24", "pos": [33.10, 117.25], "status": "moving", "note": "配合李延年兵团北援，行动迟缓" }
+      ],
+      "fate": { "date": "1948-12-16", "type": "withdrawn", "note": "南撤淮河以南" }
+    },
+    {
+      "id": "kmt-3sq",
+      "side": "roc",
+      "name": "第三绥靖区部队",
+      "shortName": "第三绥区",
+      "echelon": "army-group",
+      "kind": "infantry",
+      "commander": "冯治安（司令官）、何基沣、张克侠（副司令官）",
+      "strength": 23000,
+      "track": [
+        { "date": "1948-11-06", "pos": [34.50, 117.62], "status": "defending", "note": "守备贾汪、台儿庄一线运河防线" }
+      ],
+      "fate": { "date": "1948-11-08", "type": "defected", "note": "何基沣、张克侠率三个半师约2.3万人战场起义，运河防线洞开" }
+    }
+  ],
+  "events": [
+    {
+      "id": "campaign-start",
+      "name": "淮海战役发起",
+      "type": "decision",
+      "start": "1948-11-06",
+      "pos": [34.90, 118.10],
+      "importance": 1,
+      "units": ["pla-hy-east"],
+      "description": "华东野战军按中央军委批准的作战计划提前两天发起战役，主力自山东南下，首歼位于新安镇地区的黄百韬第7兵团。",
+      "result": "各路纵队向新安镇、运河一线急进"
+    },
+    {
+      "id": "jiawang-uprising",
+      "name": "贾汪起义",
+      "type": "defection",
+      "start": "1948-11-08",
+      "pos": [34.44, 117.45],
+      "importance": 2,
+      "units": ["kmt-3sq"],
+      "description": "第三绥靖区副司令官何基沣、张克侠（均为中共秘密党员）率第59军、第77军三个半师约2.3万人在贾汪、台儿庄地区战场起义。",
+      "result": "运河防线洞开，华野阻援部队直插徐州以东，切断黄百韬退路"
+    },
+    {
+      "id": "yaowan",
+      "name": "窑湾战斗",
+      "type": "battle",
+      "start": "1948-11-09",
+      "end": "1948-11-13",
+      "pos": [34.28, 118.09],
+      "importance": 3,
+      "units": ["kmt-63a"],
+      "description": "单独西撤的第63军在窑湾镇被华野追击部队合围歼灭。",
+      "result": "全歼第63军约2万人，军长陈章战死"
+    },
+    {
+      "id": "nianzhuang",
+      "name": "碾庄圩围歼战",
+      "type": "battle",
+      "start": "1948-11-11",
+      "end": "1948-11-22",
+      "pos": [34.31, 117.90],
+      "importance": 1,
+      "units": ["kmt-7bt", "pla-hy-east"],
+      "description": "华野主力对被合围于碾庄圩地区的黄百韬兵团发起围歼，由运动战转为村落攻坚，采取掘壕迫近作业逐村争夺。",
+      "result": "全歼第7兵团约10万人，黄百韬阵亡；战役第一阶段结束"
+    },
+    {
+      "id": "xudong",
+      "name": "徐东阻击战",
+      "type": "battle",
+      "start": "1948-11-12",
+      "end": "1948-11-22",
+      "pos": [34.26, 117.50],
+      "importance": 2,
+      "units": ["pla-hy-block", "kmt-2bt", "kmt-13bt"],
+      "description": "邱清泉、李弥两兵团十余万人在飞机、坦克掩护下沿陇海路东援黄百韬，华野阻援集团于大许家、侯集一线顽强阻击。",
+      "result": "国民党军11天推进不足20公里，救援失败"
+    },
+    {
+      "id": "suxian",
+      "name": "攻克宿县",
+      "type": "battle",
+      "start": "1948-11-15",
+      "end": "1948-11-16",
+      "pos": [33.63, 116.98],
+      "importance": 2,
+      "units": ["pla-zy-main"],
+      "description": "中原野战军攻克徐蚌线上的枢纽宿县，歼守军一个师。",
+      "result": "徐蚌铁路被切断，徐州刘峙集团陆上补给线断绝，战役由此发展为南线战略决战"
+    },
+    {
+      "id": "nanpingji",
+      "name": "南坪集阻击战",
+      "type": "battle",
+      "start": "1948-11-23",
+      "end": "1948-11-25",
+      "pos": [33.68, 116.72],
+      "importance": 3,
+      "units": ["pla-zy-main", "kmt-12bt"],
+      "description": "中野在浍河南坪集一线以运动防御迎击黄维兵团，且战且退，诱其渡河深入预设的袋形阵地。",
+      "result": "黄维兵团被诱入双堆集地区，合围态势形成"
+    },
+    {
+      "id": "shuangduiji",
+      "name": "双堆集围歼战",
+      "type": "battle",
+      "start": "1948-11-25",
+      "end": "1948-12-15",
+      "pos": [33.62, 116.78],
+      "importance": 1,
+      "units": ["kmt-12bt", "pla-zy-main"],
+      "description": "中原野战军将黄维兵团合围于双堆集，采取壕沟迫近作业逐段蚕食；华野抽调部队及炮兵加强攻坚。12月15日发起总攻。",
+      "result": "全歼第12兵团约12万人，黄维被俘；战役第二阶段结束"
+    },
+    {
+      "id": "xuzhou-withdraw",
+      "name": "杜聿明集团放弃徐州",
+      "type": "decision",
+      "start": "1948-11-30",
+      "end": "1948-12-01",
+      "pos": [34.26, 117.19],
+      "importance": 2,
+      "units": ["kmt-xzjz", "kmt-2bt", "kmt-13bt", "kmt-16bt"],
+      "description": "救援黄维无望、徐州孤立，杜聿明奉命率邱清泉、李弥、孙元良三个兵团约30万人放弃徐州，沿萧县、永城公路向西南撤退。",
+      "result": "华野发现后以11个纵队多路追击、平行迂回"
+    },
+    {
+      "id": "chenguanzhuang-encircle",
+      "name": "陈官庄合围",
+      "type": "battle",
+      "start": "1948-12-02",
+      "end": "1948-12-04",
+      "pos": [34.06, 116.55],
+      "importance": 2,
+      "units": ["kmt-xzjz", "kmt-2bt", "kmt-13bt", "kmt-16bt", "pla-hy-east", "pla-hy-block", "pla-hy-south"],
+      "description": "蒋介石空投手令命杜聿明集团转向濉溪口解黄维之围，该集团因此停止西撤转向东南，被华野追击部队合围。",
+      "result": "杜聿明集团约30万人被围于陈官庄、青龙集、李石林地区"
+    },
+    {
+      "id": "sun-breakout",
+      "name": "孙元良兵团突围被歼",
+      "type": "battle",
+      "start": "1948-12-06",
+      "pos": [34.03, 116.50],
+      "importance": 2,
+      "units": ["kmt-16bt"],
+      "description": "孙元良第16兵团擅自组织向西南突围，在包围圈边缘被华野部队截歼。",
+      "result": "第16兵团大部被歼，孙元良只身化装逃脱"
+    },
+    {
+      "id": "guzhen-block",
+      "name": "固镇方向阻援",
+      "type": "battle",
+      "start": "1948-11-24",
+      "end": "1948-12-15",
+      "pos": [33.32, 117.32],
+      "importance": 3,
+      "units": ["kmt-6bt", "kmt-8bt"],
+      "description": "李延年、刘汝明两兵团沿津浦路北援黄维，被华野及中野阻援部队阻于固镇一线。",
+      "result": "北援始终未能接近双堆集；黄维覆灭后南撤淮河以南"
+    },
+    {
+      "id": "political-offensive",
+      "name": "围而不打与政治攻势",
+      "type": "decision",
+      "start": "1948-12-16",
+      "end": "1949-01-05",
+      "pos": [34.06, 116.55],
+      "importance": 3,
+      "units": ["kmt-xzjz"],
+      "description": "为配合平津战役、防止蒋军南线兵力迅速海运撤退，中央军委令华野对陈官庄之敌围而不打，开展战场政治攻势。被围之敌粮弹两缺、冻馁交加。",
+      "result": "两周内约1.4万国民党军官兵陆续投诚"
+    },
+    {
+      "id": "final-assault",
+      "name": "陈官庄总攻",
+      "type": "battle",
+      "start": "1949-01-06",
+      "end": "1949-01-10",
+      "pos": [34.06, 116.55],
+      "importance": 1,
+      "units": ["kmt-xzjz", "kmt-2bt", "kmt-13bt", "pla-hy-east", "pla-hy-block", "pla-hy-south"],
+      "description": "华东野战军对陈官庄地区被围之杜聿明集团发起总攻，四天内全歼残部。",
+      "result": "歼灭邱清泉、李弥两兵团等约20万人，杜聿明被俘，邱清泉毙命，李弥潜逃；淮海战役结束，共歼国民党军55.5万余人"
+    }
+  ],
+  "phases": [
+    { "name": "第一阶段：围歼黄百韬兵团", "start": "1948-11-06", "end": "1948-11-22" },
+    { "name": "第二阶段：围歼黄维兵团", "start": "1948-11-23", "end": "1948-12-15" },
+    { "name": "第三阶段：围歼杜聿明集团", "start": "1948-12-16", "end": "1949-01-10" }
+  ]
+}
