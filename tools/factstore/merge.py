@@ -44,9 +44,35 @@ def load_registry():
     return name_to_id, uid_side
 
 
+_ZH_DIGITS = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5,
+              "六": 6, "七": 7, "八": 8, "九": 9}
+
+
+def _zh_num_to_arabic(m):
+    s = m.group(1)
+    if s == "十":
+        return "10"
+    if "十" in s:
+        tens, _, ones = s.partition("十")
+        return str(_ZH_DIGITS.get(tens, 1) * 10 + (_ZH_DIGITS.get(ones, 0) if ones else 0))
+    return str(_ZH_DIGITS[s])
+
+
+def normalize_designation(name):
+    """第十五军 -> 第15军: Chinese-numeral designations match registry aliases."""
+    import re
+    return re.sub(r"([一二三四五六七八九]?十[一二三四五六七八九]?|[一二三四五六七八九])(?=[军师纵旅团兵])",
+                  _zh_num_to_arabic, name)
+
+
 def resolve_unit(name, name_to_id: dict, side=None, uid_side=None) -> str | None:
     if not name:
         return None
+    norm = normalize_designation(name)
+    if norm != name:
+        got = resolve_unit(norm, name_to_id, side, uid_side)
+        if got:
+            return got
     if side and (name, side) in name_to_id:
         return name_to_id[(name, side)]
 
