@@ -38,12 +38,39 @@ COMPOUND = {"刘邓": ["刘伯承", "邓小平"], "陈粟": ["陈毅", "粟裕"]
             "林罗": ["林彪", "罗荣桓"], "林罗刘": ["林彪", "罗荣桓", "刘亚楼"],
             "刘陈邓": ["刘伯承", "陈毅", "邓小平"], "彭习": ["彭德怀", "习仲勋"],
             "粟张": ["粟裕", "张震"], "谭王": ["谭震林", "王建安"],
+            "陈谢": ["陈赓", "谢富治"], "贺李": ["贺龙", "李井泉"],
+            "贺习": ["贺龙", "习仲勋"], "杨罗": ["杨得志", "罗瑞卿"],
+            "杨罗耿": ["杨得志", "罗瑞卿", "耿飚"],
             # unambiguous single-surname telegram shorthand in this corpus
             "彭": ["彭德怀"], "粟": ["粟裕"], "习": ["习仲勋"], "贺": ["贺龙"],
             "聂": ["聂荣臻"], "林": ["林彪"]}
 
 PURSUANT_WINDOW = 15   # days an action may lag its order
 RELAY_WINDOW = 15      # days a commander may relay an order down
+
+ALIASES = json.loads((Path(__file__).resolve().parent.parent.parent /
+                      "data" / "registry" / "person_aliases.json").read_text(encoding="utf-8"))["aliases"]
+
+# routing words inside recipient strings: 中央转林彪同志并告陈赓 = 3 parts
+import re as _re
+ROUTE_SPLIT = _re.compile(r"并请转陈|并请转|转陈|并转|并告|并|转|及|，|,")
+
+PERSON_STOPWORDS = {"同志", "主席", "司令", "首长", "诸位", "先生"}
+
+
+def canonical_person(name, fullname_pool):
+    """毛主席/德怀同志/少奇 -> canonical full name; None if not person-like."""
+    n = _re.sub(r"(同志|先生)$", "", name.strip()).strip()
+    if n in PERSON_STOPWORDS or not n:
+        return None
+    n = ALIASES.get(n, n)
+    if n in fullname_pool:
+        return n
+    if len(n) == 2:  # given-name-only telegram style: unique match wins
+        hits = [f for f in fullname_pool if len(f) == 3 and f[1:] == n]
+        if len(hits) == 1:
+            return hits[0]
+    return n if 2 <= len(n) <= 4 and not n.isascii() else None
 
 
 def day(d):
@@ -56,15 +83,17 @@ def issuer_kind(name):
     return "person" if not name.isascii() else "org"
 
 
-def issuer_persons(issuer):
+def issuer_persons(issuer, pool=frozenset()):
     """Component person names inside a possibly compound issuer string."""
     out = []
     for part in issuer.replace("/", "、").split("、"):
         part = part.strip()
         if part in COMPOUND:
             out.extend(COMPOUND[part])
-        elif 2 <= len(part) <= 4 and part not in ORG_ISSUERS and not part.isascii():
-            out.append(part)
+        elif part not in ORG_ISSUERS and 2 <= len(part) <= 6:
+            c = canonical_person(part, pool)
+            if c and 2 <= len(c) <= 4:
+                out.append(c)
     return out
 
 
@@ -116,17 +145,56 @@ def main():
             covering = chief or covering
         return covering[0][0] if len(covering) == 1 else None
 
+    # full-name pool for alias/given-name resolution: registry tenures,
+    # compound components, head-figure registry, frequent issuer full names
+    pool = set(tenures_r) | {p for ps in COMPOUND.values() for p in ps}
+    ppl_reg = REPO / "data" / "registry" / "people.json"
+    if ppl_reg.exists():
+        pool |= set(json.loads(ppl_reg.read_text(encoding="utf-8"))["people"])
+    iss_freq = Counter()
+    for f in facts:
+        if f.get("type") == "command":
+            for part in (f.get("issuer") or "").replace("/", "、").split("、"):
+                part = part.strip()
+                if len(part) == 3 and not part.isascii() and part not in ORG_ISSUERS:
+                    iss_freq[part] += 1
+    pool |= {n for n, c in iss_freq.items() if c >= 2}
+    # recipient-side full names recur too (邓子恢 as addressee only)
+    rec_freq = Counter()
+    for f in facts:
+        if f.get("type") == "command":
+            for rr in f.get("recipients") or []:
+                for part in ROUTE_SPLIT.split(rr):
+                    for p in part.split("、"):
+                        p = p.strip()
+                        if len(p) == 3 and not p.isascii():
+                            rec_freq[p] += 1
+    pool |= {n for n, c in rec_freq.items() if c >= 2}
+
     orders, gaps_unresolved = [], Counter()
     for f in facts:
         if f.get("type") != "command" or not f.get("issuer"):
             continue
         recips = []
-        for r in f.get("recipients") or []:
-            r = r.strip()
-            if not r or r in BROADCAST or r.startswith("各"):
-                continue
+        raw_recips = []
+        for rr in f.get("recipients") or []:
+            raw_recips.extend(p.strip() for p in ROUTE_SPLIT.split(rr) if p.strip())
+        expanded = []
+        for r in raw_recips:
+            # 子恢（邓子恢）: the parenthetical is the canonical name
+            m = _re.match(r"^(.+?)（(.{2,4})）$", r)
+            if m and not m.group(2).isascii():
+                r = m.group(2) if m.group(2) in pool or len(m.group(1)) <= 3 else m.group(1)
             if "、" in r and r.replace("、", "") in COMPOUND:
-                r = r.replace("、", "")  # 彭、习 == 彭习
+                expanded.append(r.replace("、", ""))  # 彭、习 == 彭习
+            elif "、" in r:
+                expanded.extend(p.strip() for p in r.split("、") if p.strip())
+            else:
+                expanded.append(r)
+        for r in expanded:
+            if not r or r in BROADCAST or r in PERSON_STOPWORDS or r.startswith("各"):
+                continue
+            r = canonical_person(r, pool) or r  # 毛主席/德怀同志 -> 全名
             uid = resolve_unit(r, name_to_id, f.get("side"), uid_side)
             if uid:
                 recips.append({"name": r, "kind": "unit", "unitId": uid})
@@ -157,7 +225,7 @@ def main():
             recips.append({"name": r, "kind": "unknown", "unitId": None})
         orders.append({
             "fid": f["fid"], "issuer": f["issuer"].strip(),
-            "persons": issuer_persons(f["issuer"]),
+            "persons": issuer_persons(f["issuer"], pool),
             "recipients": recips, "side": f.get("side"),
             "date": f["date"]["earliest"],
             "title": f.get("docTitle"), "claim": f.get("claim") or "",

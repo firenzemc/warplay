@@ -1,0 +1,12 @@
+{
+ "note": "Deterministic person-name variants -> canonical names. Only entries that are unambiguous in this corpus; uncertain forms (彭副司令, 贺司令员, courtesy names 哲生/雪艇...) go through the kimi alias-resolution round instead. 同志/先生 suffixes and given-name-only forms (德怀->彭德怀) are handled in code, data-driven.",
+ "aliases": {
+  "毛主席": "毛泽东",
+  "朱总司令": "朱德",
+  "彭总": "彭德怀",
+  "蒋主席": "蒋介石",
+  "蒋委员长": "蒋介石",
+  "周副主席": "周恩来",
+  "肖克": "萧克"
+ }
+}
