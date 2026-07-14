@@ -158,7 +158,10 @@ def main():
             "persons": issuer_persons(f["issuer"]),
             "recipients": recips, "side": f.get("side"),
             "date": f["date"]["earliest"],
-            "title": f.get("docTitle"), "claim": (f.get("claim") or "")[:120],
+            "title": f.get("docTitle"), "claim": f.get("claim") or "",
+            "sources": [{"doc": s.get("doc"), "page": s.get("page")}
+                        for s in {(s2.get("doc"), s2.get("page")): s2
+                                  for s2 in f.get("sources") or []}.values()][:4],
         })
 
     # pursuant links: action of the recipient unit within the window whose

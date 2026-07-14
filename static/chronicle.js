@@ -448,41 +448,130 @@ function graphOrdersFor(id) {
   return { inbound, outbound };
 }
 
-function nodeGoto(nid) {
-  return `href="#${encodeURIComponent("graph:" + nid)}"`;
+/* incremental force-directed point cloud (obsidian-style).
+   Cycles are safe: nodes dedup by id, so 毛泽东→朱德→毛泽东 renders as a
+   bidirectional edge pair instead of growing the tree forever. */
+const GV = { nodes: new Map(), edges: new Map(), focus: null, W: 860, H: 480 };
+
+function gvCounterparties(id) {
+  const { inbound, outbound } = graphOrdersFor(id);
+  const m = new Map();
+  const bump = (k, dir) => {
+    if (!k || k === id) return;
+    const e = m.get(k) || { in: 0, out: 0 };
+    e[dir]++; m.set(k, e);
+  };
+  for (const o of inbound) bump(o.issuerNode, "in");
+  for (const o of outbound)
+    for (const r of o.recipients || []) {
+      const ns = r.nodes || [];
+      bump(ns[ns.length - 1], "out");
+    }
+  return m;
 }
 
-function drawEgoSvg(node, upC, downC) {
-  const g = state.graph;
-  const byId = new Map(g.nodes.map((n) => [n.id, n]));
-  const ups = [...upC.entries()].sort((a, b) => b[1] - a[1]).slice(0, 14);
-  const downs = [...downC.entries()].sort((a, b) => b[1] - a[1]).slice(0, 14);
-  const rows = Math.max(ups.length, downs.length, 1);
-  const H = Math.max(rows * 30 + 40, 120), W = 860, cy = H / 2;
-  const nameOf = (nid) => (byId.get(nid) || { name: nid.slice(2) }).name;
-  const colorOf = (nid) => {
-    const n = byId.get(nid);
-    return n && n.kind === "unit" ? (SIDE_COLOR[n.sides[0]] || "#5a8a5a") : "#7a5f9e";
+function gvAddNode(id, x, y) {
+  if (GV.nodes.has(id)) return GV.nodes.get(id);
+  const meta = state.graph.nodes.find((n) => n.id === id) ||
+    { id, name: id.slice(2), kind: "org", sides: [] };
+  const n = { id, name: meta.name, kind: meta.kind, unitId: meta.unitId,
+    color: meta.kind === "unit" ? (SIDE_COLOR[meta.sides[0]] || "#5a8a5a") : "#7a5f9e",
+    deg: (meta.in || 0) + (meta.out || 0), x, y, expanded: false };
+  GV.nodes.set(id, n);
+  return n;
+}
+
+function gvExpand(id) {
+  const n = GV.nodes.get(id);
+  if (!n || n.expanded) return false;
+  n.expanded = true;
+  const cps = [...gvCounterparties(id).entries()]
+    .sort((a, b) => (b[1].in + b[1].out) - (a[1].in + a[1].out)).slice(0, 12);
+  cps.forEach(([cid, cnt], i) => {
+    const ang = (i / Math.max(cps.length, 1)) * Math.PI * 2;
+    gvAddNode(cid, n.x + Math.cos(ang) * 95 + (i % 3) * 7, n.y + Math.sin(ang) * 95);
+    const [a, b] = id < cid ? [id, cid] : [cid, id];
+    const e = GV.edges.get(a + "|" + b) || { a, b, ab: 0, ba: 0 };
+    if (a === id) { e.ab += cnt.out; e.ba += cnt.in; } else { e.ab += cnt.in; e.ba += cnt.out; }
+    GV.edges.set(a + "|" + b, e);
+  });
+  return true;
+}
+
+function gvSim(iter = 180) {
+  const ns = [...GV.nodes.values()];
+  const { W, H } = GV;
+  for (let t = 0; t < iter; t++) {
+    const cool = 1 - t / iter;
+    for (const a of ns) { a.fx = (W / 2 - a.x) * 0.004; a.fy = (H / 2 - a.y) * 0.004; }
+    for (let i = 0; i < ns.length; i++)
+      for (let j = i + 1; j < ns.length; j++) {
+        const a = ns[i], b = ns[j];
+        const dx = a.x - b.x, dy = a.y - b.y;
+        const d2 = dx * dx + dy * dy || 1, d = Math.sqrt(d2);
+        const f = 2800 / d2;
+        a.fx += dx / d * f; a.fy += dy / d * f;
+        b.fx -= dx / d * f; b.fy -= dy / d * f;
+      }
+    for (const e of GV.edges.values()) {
+      const a = GV.nodes.get(e.a), b = GV.nodes.get(e.b);
+      const dx = b.x - a.x, dy = b.y - a.y;
+      const d = Math.sqrt(dx * dx + dy * dy) || 1;
+      const f = (d - 115) * 0.025;
+      a.fx += dx / d * f; a.fy += dy / d * f;
+      b.fx -= dx / d * f; b.fy -= dy / d * f;
+    }
+    for (const a of ns) {
+      a.x += Math.max(-9, Math.min(9, a.fx)) * cool * 4;
+      a.y += Math.max(-9, Math.min(9, a.fy)) * cool * 4;
+      a.x = Math.max(56, Math.min(W - 56, a.x));
+      a.y = Math.max(26, Math.min(H - 26, a.y));
+    }
+  }
+}
+
+function gvRender() {
+  const { W, H } = GV;
+  let svg = `<defs><marker id="gv-arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0,0L8,4L0,8z" fill="#b8b09c"/></marker></defs>`;
+  const dirPath = (a, b, cnt, bend) => {
+    const dx = b.x - a.x, dy = b.y - a.y, d = Math.sqrt(dx * dx + dy * dy) || 1;
+    const ra = 7 + Math.min(a.deg, 40) * 0.15, rb = 7 + Math.min(b.deg, 40) * 0.15;
+    const x1 = a.x + dx / d * ra, y1 = a.y + dy / d * ra;
+    const x2 = b.x - dx / d * (rb + 5), y2 = b.y - dy / d * (rb + 5);
+    const mx = (x1 + x2) / 2 - dy / d * bend, my = (y1 + y2) / 2 + dx / d * bend;
+    const w = Math.min(0.8 + cnt * 0.35, 4);
+    return `<path d="M${x1},${y1} Q${mx},${my} ${x2},${y2}" fill="none" stroke="#c9c2b2" stroke-width="${w}" opacity="0.75" marker-end="url(#gv-arr)"/>`;
   };
-  let svg = "";
-  const col = (items, x, anchor, edgeFrom) => {
-    items.forEach(([nid, cnt], i) => {
-      const y = 30 + i * ((H - 60) / Math.max(items.length - 1, 1) || 0);
-      const w = Math.min(1 + cnt * 0.8, 6);
-      const [x1, y1, x2, y2] = edgeFrom === "left" ? [x + 8, y, 430 - 60, cy] : [430 + 60, cy, x - 8, y];
-      svg += `<path d="M${x1},${y1} C${(x1 + x2) / 2},${y1} ${(x1 + x2) / 2},${y2} ${x2},${y2}" fill="none" stroke="#c9c2b2" stroke-width="${w}" opacity="0.7"/>`;
-      svg += `<a ${nodeGoto(nid)}><text x="${x}" y="${y + 4}" text-anchor="${anchor}" fill="${colorOf(nid)}" class="g-label">${esc(nameOf(nid))}<tspan fill="#b0aca2"> ${cnt}</tspan></text></a>`;
+  for (const e of GV.edges.values()) {
+    const a = GV.nodes.get(e.a), b = GV.nodes.get(e.b);
+    const bend = e.ab && e.ba ? 9 : 0;  // 环（互发指令）分成两条弧
+    if (e.ab) svg += dirPath(a, b, e.ab, bend);
+    if (e.ba) svg += dirPath(b, a, e.ba, bend);
+  }
+  for (const n of GV.nodes.values()) {
+    const r = 7 + Math.min(n.deg, 40) * 0.15;
+    const focus = n.id === GV.focus;
+    svg += `<g class="gv-node" data-id="${esc(n.id)}">` +
+      (focus ? `<circle cx="${n.x}" cy="${n.y}" r="${r + 4}" fill="none" stroke="${n.color}" stroke-width="1.2" opacity="0.5"/>` : "") +
+      `<circle cx="${n.x}" cy="${n.y}" r="${r}" fill="${n.expanded ? n.color : "#fff"}" stroke="${n.color}" stroke-width="1.6"/>` +
+      `<text class="gv-label" data-id="${esc(n.id)}" x="${n.x}" y="${n.y + r + 12}" text-anchor="middle" fill="${n.color}">${esc(n.name.slice(0, 10))}</text></g>`;
+  }
+  const box = $("chron-graph");
+  box.innerHTML =
+    `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">${svg}</svg>` +
+    `<div class="gv-hint">点击节点圆点展开其上下游；点击名称切换焦点。实心 = 已展开；箭头 = 指令方向，互发（环）分为两条弧。</div>`;
+  box.hidden = false;
+  box.querySelectorAll(".gv-node circle").forEach((c) => {
+    c.style.cursor = "pointer";
+    c.addEventListener("click", () => {
+      const id = c.parentNode.dataset.id;
+      if (gvExpand(id)) { gvSim(120); gvRender(); }
     });
-  };
-  col(ups, 180, "end", "left");
-  col(downs, 680, "start", "right");
-  svg += `<rect x="${430 - 58}" y="${cy - 16}" width="116" height="32" rx="6" fill="#fff" stroke="${colorOf(node.id)}"/>` +
-    `<text x="430" y="${cy + 4}" text-anchor="middle" fill="${colorOf(node.id)}" class="g-center">${esc(node.name.slice(0, 12))}</text>`;
-  svg += `<text x="180" y="14" text-anchor="end" class="g-colhead">← 向其发令</text>` +
-    `<text x="680" y="14" text-anchor="start" class="g-colhead">其发令对象 →</text>`;
-  $("chron-graph").innerHTML =
-    `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">${svg}</svg>`;
-  $("chron-graph").hidden = false;
+  });
+  box.querySelectorAll(".gv-label").forEach((t) => {
+    t.style.cursor = "pointer";
+    t.addEventListener("click", () => goto("graph:" + t.dataset.id));
+  });
 }
 
 function renderGraph() {
@@ -515,15 +604,13 @@ function renderGraph() {
   $("chron-aliases").textContent =
     "连线粗细 = 指令往来数量；点击节点跳转。承转与依令行动为推断关联（时间窗 + 共享地名），均有标注。";
 
-  const upC = new Map(), downC = new Map();
-  for (const o of inbound) upC.set(o.issuerNode, (upC.get(o.issuerNode) || 0) + 1);
-  for (const o of outbound)
-    for (const r of o.recipients || [])
-      if (r.nodes && r.nodes.length) {
-        const k = r.nodes[r.nodes.length - 1];
-        downC.set(k, (downC.get(k) || 0) + 1);
-      }
-  drawEgoSvg(node, upC, downC);
+  GV.nodes.clear();
+  GV.edges.clear();
+  GV.focus = node.id;
+  gvAddNode(node.id, GV.W / 2, GV.H / 2);
+  gvExpand(node.id);
+  gvSim();
+  gvRender();
 
   // 承转链: orders relayed through / around this node
   const fids = new Set([...inbound, ...outbound].map((o) => o.fid));
@@ -550,20 +637,44 @@ function renderGraph() {
       `<div class="tl-foot">${esc(p.action)}</div></td></tr>`;
   }).join("") || `<tr><td class="tbl-none">（无强信号关联）</td></tr>`;
 
+  // two-sided timeline: 收令 left / 发令 right, one time axis
   $("chron-filters").innerHTML = "";
-  const items = [];
-  for (const o of inbound) items.push({
-    date: o.date, kind: "command",
-    title: `[收] ${o.issuer}${o.title ? `《${o.title}》` : " 令"}`,
-    body: o.claim,
+  const rows = [...inbound.map((o) => ({ o, dir: "recv" })),
+                ...outbound.map((o) => ({ o, dir: "sent" }))]
+    .sort((a, b) => sortKey(a.o.date).localeCompare(sortKey(b.o.date)));
+  const ol = $("chron-timeline");
+  ol.innerHTML = rows.length
+    ? `<li class="gtl-head"><span>◂ 收令</span><span>点击电文卡片展开原文与出处</span><span>发令 ▸</span></li>`
+    : "";
+  let year = null;
+  for (const { o, dir } of rows) {
+    const y = o.date.slice(0, 4);
+    if (y !== year) {
+      year = y;
+      ol.insertAdjacentHTML("beforeend", `<li class="tl-year">${y} 年</li>`);
+    }
+    const who = dir === "recv"
+      ? esc(o.issuer)
+      : `致 ${esc((o.recipients || []).map((r) => r.name).join("、") || "—")}`;
+    const srcs = (o.sources || []).map((s) => `${s.doc}${s.page ? ` p${s.page}` : ""}`).join("；");
+    ol.insertAdjacentHTML("beforeend",
+      `<li class="gtl-row ${dir}"><div class="gtl-card">` +
+      `<span class="gtl-date">${o.date}</span> <b>${who}</b>` +
+      (o.title ? `<span class="gtl-title">《${esc(o.title)}》</span>` : "") +
+      `<div class="tl-foot gtl-brief">${esc(o.claim.slice(0, 72))}${o.claim.length > 72 ? "…" : ""}</div>` +
+      `<div class="gtl-full" hidden>` +
+      (o.title ? `<div class="gtl-doc">《${esc(o.title)}》</div>` : "") +
+      `<div class="gtl-text">${esc(o.claim)}</div>` +
+      (srcs ? `<div class="gtl-src">出处：${esc(srcs)}（考证摘录，非扫描原件）</div>` : "") +
+      `</div></div></li>`);
+  }
+  ol.querySelectorAll(".gtl-card").forEach((card) => {
+    card.addEventListener("click", () => {
+      const full = card.querySelector(".gtl-full"), brief = card.querySelector(".gtl-brief");
+      full.hidden = !full.hidden;
+      brief.hidden = !full.hidden;
+    });
   });
-  for (const o of outbound) items.push({
-    date: o.date, kind: "command", major: true,
-    title: `[发] 致 ${(o.recipients || []).map((r) => r.name).join("、") || "—"}${o.title ? `《${o.title}》` : ""}`,
-    body: o.claim,
-  });
-  items.sort((a, b) => sortKey(a.date).localeCompare(sortKey(b.date)));
-  renderItems(items, false);
 }
 
 /* ---------------- orders view ---------------- */
