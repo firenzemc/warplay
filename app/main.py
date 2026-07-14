@@ -233,6 +233,22 @@ def chronicle_unit(unit_id: str):
     }
 
 
+GRAPH_PATH = ROOT / "data" / "facts" / "command_graph.json"
+_graph_cache: dict = {"key": None, "data": None}
+
+
+@app.get("/api/chronicle/graph")
+def chronicle_graph():
+    """Command graph derived by tools/factstore/command_graph.py."""
+    if not GRAPH_PATH.exists():
+        raise HTTPException(status_code=404, detail="command graph not generated")
+    key = GRAPH_PATH.stat().st_mtime_ns
+    if _graph_cache["key"] != key:
+        _graph_cache["key"] = key
+        _graph_cache["data"] = json.loads(GRAPH_PATH.read_text(encoding="utf-8"))
+    return _graph_cache["data"]
+
+
 @app.get("/api/chronicle/people")
 def chronicle_people():
     ch = load_chronicle()
