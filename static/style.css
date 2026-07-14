@@ -204,14 +204,17 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .tbl-date { text-align: right; color: #8a877f; font-size: 11.5px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .tbl-role { color: #7a5f9e; font-size: 11.5px; }
 .tbl-none { color: #b0aca2; }
-#site-nav { display: flex; gap: 6px; margin: 8px 0 10px; }
-.site-nav-item {
-  flex: 1; text-align: center; padding: 6px 0; font-size: 12.5px;
-  color: #5a574f; text-decoration: none; background: #fff;
-  border: 1px solid #d8d3c6; border-radius: 6px;
+#site-nav {
+  display: flex; margin: 8px 0 10px; background: #fff;
+  border: 1px solid #d8d3c6; border-radius: 7px; overflow: hidden;
 }
-.site-nav-item:hover { border-color: #7a5f9e; color: #7a5f9e; }
-.site-nav-item.nav-on { background: #2a2a28; color: #f4f2ec; border-color: #2a2a28; }
+.site-nav-item {
+  flex: 1; text-align: center; padding: 5px 0; font-size: 12px;
+  color: #8a877f; text-decoration: none;
+}
+.site-nav-item + .site-nav-item { border-left: 1px solid #eee9dd; }
+.site-nav-item:hover { color: #2a2a28; background: #faf8f3; }
+.site-nav-item.nav-on { background: #2a2a28; color: #f4f2ec; font-weight: 500; }
 
 #chron-graph { margin: 6px 0 18px; background: #fff; border: 1px solid #e2ded4; border-radius: 8px; padding: 10px; }
 #chron-graph svg { width: 100%; height: auto; display: block; }
