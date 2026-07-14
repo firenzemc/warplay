@@ -254,15 +254,17 @@ def main():
 
     for o in orders:
         iss, persons = o["issuer"], o["persons"]
-        if len(persons) == 1 and persons[0] == iss:
-            n = node_for("p:" + iss, "person", iss)
+        # compound issuers (彭德怀、习仲勋) decompose into individual person
+        # nodes — a collective telegram counts for each signer
+        if persons:
+            targets = [node_for("p:" + p, "person", p) for p in persons]
         else:
-            n = node_for("o:" + iss, issuer_kind(iss) if not persons else "compound",
-                         iss, {"persons": persons})
-        n["out"] += 1
-        if o.get("side"):
-            n["sides"].add(o["side"])
-        o["issuerNode"] = n["id"]
+            targets = [node_for("o:" + iss, issuer_kind(iss), iss)]
+        for n in targets:
+            n["out"] += 1
+            if o.get("side"):
+                n["sides"].add(o["side"])
+        o["issuerNodes"] = [n["id"] for n in targets]
         for r in o["recipients"]:
             r_nodes = []
             if r["kind"] == "person":

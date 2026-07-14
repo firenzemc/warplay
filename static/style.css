@@ -215,8 +215,18 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 
 #chron-graph { margin: 6px 0 18px; background: #fff; border: 1px solid #e2ded4; border-radius: 8px; padding: 10px; }
 #chron-graph svg { width: 100%; height: auto; display: block; }
-#chron-graph .gv-label { font-size: 11px; }
+#chron-graph .gv-label {
+  font-size: 10.5px; paint-order: stroke; stroke: #fff; stroke-width: 3px;
+  stroke-linejoin: round;
+}
 #chron-graph .gv-label:hover { text-decoration: underline; }
+.gtl-mid {
+  list-style: none; display: flex; justify-content: center; margin: 7px 0;
+  background: linear-gradient(#eee9dd, #eee9dd) center / 1px 100% no-repeat;
+}
+.gtl-mid .gtl-card { width: 72%; border-left: 3px solid #c9a25a; cursor: default; }
+.gtl-mid.act .gtl-card { border-left-color: #5a8a5a; }
+.gtl-tag { font-size: 10.5px; color: #b0aca2; border: 1px solid #e2ded4; border-radius: 3px; padding: 0 4px; margin-right: 5px; }
 .gv-hint { margin-top: 6px; font-size: 11px; color: #b0aca2; }
 
 /* graph view: two-sided order timeline */

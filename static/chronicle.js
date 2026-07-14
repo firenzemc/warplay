@@ -164,7 +164,7 @@ function renderList() {
     const nodes = state.graph?.nodes || [];
     const issuers = nodes.filter((n) => (n.out || 0) > 0);
     const units = nodes.filter((n) => n.kind === "unit" && (n.in || 0) > 0);
-    if (groupHead(list, "g:issuers", `签发者（${issuers.length}）`, "#7a5f9e")) {
+    if (groupHead(list, "g:issuers", `发电者（${issuers.length}）`, "#7a5f9e")) {
       for (const n of issuers) {
         if (q && !n.name.toLowerCase().includes(q)) continue;
         list.appendChild(listItem(
@@ -172,7 +172,7 @@ function renderList() {
           "graph:" + n.id, "#7a5f9e"));
       }
     }
-    if (groupHead(list, "g:units", `受令部队（${units.length}）`, "#5a8a5a")) {
+    if (groupHead(list, "g:units", `收电部队（${units.length}）`, "#5a8a5a")) {
       for (const n of units) {
         if (q && !n.name.toLowerCase().includes(q)) continue;
         list.appendChild(listItem(
@@ -438,7 +438,7 @@ function graphOrdersFor(id) {
   const name = id.slice(2);
   const inbound = [], outbound = [];
   for (const o of state.graph.orders) {
-    const isIssuer = o.issuerNode === id || (isPerson && (o.persons || []).includes(name));
+    const isIssuer = (o.issuerNodes || []).includes(id) || (isPerson && (o.persons || []).includes(name));
     if (isIssuer) outbound.push(o);
     const hit = (o.recipients || []).some((r) =>
       (r.nodes || []).includes(id) ||
@@ -461,7 +461,7 @@ function gvCounterparties(id) {
     const e = m.get(k) || { in: 0, out: 0 };
     e[dir]++; m.set(k, e);
   };
-  for (const o of inbound) bump(o.issuerNode, "in");
+  for (const o of inbound) for (const inid of o.issuerNodes || []) bump(inid, "in");
   for (const o of outbound)
     for (const r of o.recipients || []) {
       const ns = r.nodes || [];
@@ -498,18 +498,18 @@ function gvExpand(id) {
   return true;
 }
 
-function gvSim(iter = 180) {
+function gvSim(iter = 220) {
   const ns = [...GV.nodes.values()];
   const { W, H } = GV;
   for (let t = 0; t < iter; t++) {
     const cool = 1 - t / iter;
-    for (const a of ns) { a.fx = (W / 2 - a.x) * 0.004; a.fy = (H / 2 - a.y) * 0.004; }
+    for (const a of ns) { a.fx = (W / 2 - a.x) * 0.003; a.fy = (H / 2 - a.y) * 0.003; }
     for (let i = 0; i < ns.length; i++)
       for (let j = i + 1; j < ns.length; j++) {
         const a = ns[i], b = ns[j];
         const dx = a.x - b.x, dy = a.y - b.y;
         const d2 = dx * dx + dy * dy || 1, d = Math.sqrt(d2);
-        const f = 2800 / d2;
+        const f = 4200 / d2;
         a.fx += dx / d * f; a.fy += dy / d * f;
         b.fx -= dx / d * f; b.fy -= dy / d * f;
       }
@@ -517,49 +517,51 @@ function gvSim(iter = 180) {
       const a = GV.nodes.get(e.a), b = GV.nodes.get(e.b);
       const dx = b.x - a.x, dy = b.y - a.y;
       const d = Math.sqrt(dx * dx + dy * dy) || 1;
-      const f = (d - 115) * 0.025;
+      const f = (d - 150) * 0.02;
       a.fx += dx / d * f; a.fy += dy / d * f;
       b.fx -= dx / d * f; b.fy -= dy / d * f;
     }
     for (const a of ns) {
       a.x += Math.max(-9, Math.min(9, a.fx)) * cool * 4;
       a.y += Math.max(-9, Math.min(9, a.fy)) * cool * 4;
-      a.x = Math.max(56, Math.min(W - 56, a.x));
-      a.y = Math.max(26, Math.min(H - 26, a.y));
+      a.x = Math.max(64, Math.min(W - 64, a.x));
+      a.y = Math.max(30, Math.min(H - 34, a.y));
     }
   }
 }
 
 function gvRender() {
   const { W, H } = GV;
-  let svg = `<defs><marker id="gv-arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0,0L8,4L0,8z" fill="#b8b09c"/></marker></defs>`;
+  let svg = `<defs><marker id="gv-arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0L8,4L0,8z" fill="#cfc8b6"/></marker></defs>`;
+  const rOf = (n) => 4.5 + Math.min(n.deg, 60) * 0.09;
   const dirPath = (a, b, cnt, bend) => {
     const dx = b.x - a.x, dy = b.y - a.y, d = Math.sqrt(dx * dx + dy * dy) || 1;
-    const ra = 7 + Math.min(a.deg, 40) * 0.15, rb = 7 + Math.min(b.deg, 40) * 0.15;
-    const x1 = a.x + dx / d * ra, y1 = a.y + dy / d * ra;
-    const x2 = b.x - dx / d * (rb + 5), y2 = b.y - dy / d * (rb + 5);
+    const x1 = a.x + dx / d * rOf(a), y1 = a.y + dy / d * rOf(a);
+    const x2 = b.x - dx / d * (rOf(b) + 4), y2 = b.y - dy / d * (rOf(b) + 4);
     const mx = (x1 + x2) / 2 - dy / d * bend, my = (y1 + y2) / 2 + dx / d * bend;
-    const w = Math.min(0.8 + cnt * 0.35, 4);
-    return `<path d="M${x1},${y1} Q${mx},${my} ${x2},${y2}" fill="none" stroke="#c9c2b2" stroke-width="${w}" opacity="0.75" marker-end="url(#gv-arr)"/>`;
+    const w = Math.min(0.6 + cnt * 0.22, 2.6);
+    return `<path d="M${x1},${y1} Q${mx},${my} ${x2},${y2}" fill="none" stroke="#ddd6c4" stroke-width="${w}" opacity="0.85" marker-end="url(#gv-arr)"/>`;
   };
   for (const e of GV.edges.values()) {
     const a = GV.nodes.get(e.a), b = GV.nodes.get(e.b);
-    const bend = e.ab && e.ba ? 9 : 0;  // 环（互发指令）分成两条弧
+    const bend = e.ab && e.ba ? 10 : 0;  // 环（互发）分成两条弧
     if (e.ab) svg += dirPath(a, b, e.ab, bend);
     if (e.ba) svg += dirPath(b, a, e.ba, bend);
   }
   for (const n of GV.nodes.values()) {
-    const r = 7 + Math.min(n.deg, 40) * 0.15;
+    const r = rOf(n);
     const focus = n.id === GV.focus;
     svg += `<g class="gv-node" data-id="${esc(n.id)}">` +
-      (focus ? `<circle cx="${n.x}" cy="${n.y}" r="${r + 4}" fill="none" stroke="${n.color}" stroke-width="1.2" opacity="0.5"/>` : "") +
-      `<circle cx="${n.x}" cy="${n.y}" r="${r}" fill="${n.expanded ? n.color : "#fff"}" stroke="${n.color}" stroke-width="1.6"/>` +
-      `<text class="gv-label" data-id="${esc(n.id)}" x="${n.x}" y="${n.y + r + 12}" text-anchor="middle" fill="${n.color}">${esc(n.name.slice(0, 10))}</text></g>`;
+      `<circle cx="${n.x}" cy="${n.y}" r="${r + 7}" fill="transparent"/>` +
+      (focus ? `<circle cx="${n.x}" cy="${n.y}" r="${r + 3.5}" fill="none" stroke="${n.color}" stroke-width="1" opacity="0.45"/>` : "") +
+      `<circle cx="${n.x}" cy="${n.y}" r="${r}" fill="${n.expanded ? n.color : "#fff"}" fill-opacity="${n.expanded ? 0.85 : 1}" stroke="${n.color}" stroke-width="1.4"/>` +
+      `<text class="gv-label" data-id="${esc(n.id)}" x="${n.x}" y="${n.y + r + 11}" text-anchor="middle"` +
+      `${focus ? ' font-weight="600"' : ""} fill="${focus ? n.color : "#6b675d"}">${esc(n.name.slice(0, 10))}</text></g>`;
   }
   const box = $("chron-graph");
   box.innerHTML =
     `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">${svg}</svg>` +
-    `<div class="gv-hint">点击节点圆点展开其上下游；点击名称切换焦点。实心 = 已展开；箭头 = 指令方向，互发（环）分为两条弧。</div>`;
+    `<div class="gv-hint">点圆点展开上下游 · 点名称切换焦点 · 实心 = 已展开 · 箭头 = 电文方向</div>`;
   box.hidden = false;
   box.querySelectorAll(".gv-node circle").forEach((c) => {
     c.style.cursor = "pointer";
@@ -599,8 +601,8 @@ function renderGraph() {
     : node.kind === "person"
       ? `<a class="unit-badge" href="#${encodeURIComponent("person:" + node.name)}">人物页 ▸</a>` : "";
   $("chron-meta").innerHTML =
-    `<span class="chron-badge dim">受令 ${inbound.length}</span>` +
-    `<span class="chron-badge dim">发令 ${outbound.length}</span>` + crossLink;
+    `<span class="chron-badge dim">收电 ${inbound.length}</span>` +
+    `<span class="chron-badge dim">发电 ${outbound.length}</span>` + crossLink;
   $("chron-aliases").textContent =
     "连线粗细 = 指令往来数量；点击节点跳转。承转与依令行动为推断关联（时间窗 + 共享地名），均有标注。";
 
@@ -612,53 +614,54 @@ function renderGraph() {
   gvSim();
   gvRender();
 
-  // 承转链: orders relayed through / around this node
+  // unified stream: 电文 (收左/发右) + 承转 + 行动 interleaved on one time
+  // axis, with a filter — instead of three separate modules
+  $("chron-panels").hidden = true;
   const fids = new Set([...inbound, ...outbound].map((o) => o.fid));
   const byFid = new Map(g.orders.map((o) => [o.fid, o]));
   const relays = g.relays.filter((r) =>
     fids.has(r.upFid) || fids.has(r.downFid) ||
     (node.kind === "person" && r.via.includes(node.name)));
-  $("chron-panels").hidden = false;
-  $("panel-sub").querySelector("h3").textContent = `承转链（${relays.length}，推断）`;
-  $("sub-table").innerHTML = relays.slice(0, 30).map((r) => {
-    const up = byFid.get(r.upFid), dn = byFid.get(r.downFid);
-    return `<tr><td>${up.date} ${esc(up.issuer)}令 ⇒ +${r.lagDays}天 ${esc(dn.issuer)}下达` +
-      `<span class="tbl-role">经 ${esc(r.via)} · 涉 ${esc(r.places.join("、"))}</span>` +
-      `<div class="tl-foot">${esc(dn.claim.slice(0, 60))}</div></td></tr>`;
-  }).join("") || `<tr><td class="tbl-none">（无）</td></tr>`;
-
-  // 依令行动: strong place-match executions
   const pursuant = g.pursuant.filter((p) =>
     fids.has(p.orderFid) || (node.kind === "unit" && p.unitId === node.unitId));
-  $("panel-cmd").querySelector("h3").textContent = `依令行动（${pursuant.length}，地名吻合）`;
-  $("cmd-table").innerHTML = pursuant.slice(0, 30).map((p) => {
-    const o = byFid.get(p.orderFid);
-    return `<tr><td>${o.date} ${esc(o.issuer)}令 ⇒ +${p.lagDays}天 行动@${esc(p.place)}` +
-      `<div class="tl-foot">${esc(p.action)}</div></td></tr>`;
-  }).join("") || `<tr><td class="tbl-none">（无强信号关联）</td></tr>`;
 
-  // two-sided timeline: 收令 left / 发令 right, one time axis
-  $("chron-filters").innerHTML = "";
-  const rows = [...inbound.map((o) => ({ o, dir: "recv" })),
-                ...outbound.map((o) => ({ o, dir: "sent" }))]
-    .sort((a, b) => sortKey(a.o.date).localeCompare(sortKey(b.o.date)));
+  const rows = [
+    ...inbound.map((o) => ({ t: o.date, kind: "tg", dir: "recv", o })),
+    ...outbound.map((o) => ({ t: o.date, kind: "tg", dir: "sent", o })),
+    ...relays.map((r) => ({ t: byFid.get(r.downFid).date, kind: "relay", r })),
+    ...pursuant.map((p) => ({ t: p.date, kind: "act", p })),
+  ].sort((a, b) => sortKey(a.t).localeCompare(sortKey(b.t)));
+
+  const G_FILTERS = [["全部", null], [`电文 ${inbound.length + outbound.length}`, "tg"],
+                     [`承转 ${relays.length}`, "relay"], [`行动 ${pursuant.length}`, "act"]];
+  if (!state.gfilter) state.gfilter = null;
+  const fbox = $("chron-filters");
+  fbox.innerHTML = "";
+  for (const [label, key] of G_FILTERS) {
+    const b = document.createElement("button");
+    b.className = "lens-btn" + (state.gfilter === key ? " lens-on" : "");
+    b.textContent = label;
+    b.onclick = () => { state.gfilter = key; renderGraphStream(rows); };
+    fbox.appendChild(b);
+  }
+  state._gRowsByFid = byFid;
+  renderGraphStream(rows);
+}
+
+function renderGraphStream(rows, byFidOpt) {
+  const byFid = byFidOpt || state._gRowsByFid;
+  const shown = rows.filter((x) => !state.gfilter || x.kind === state.gfilter);
   const ol = $("chron-timeline");
-  ol.innerHTML = rows.length
-    ? `<li class="gtl-head"><span>◂ 收令</span><span>点击电文卡片展开原文与出处</span><span>发令 ▸</span></li>`
-    : "";
+  ol.innerHTML = shown.length
+    ? `<li class="gtl-head"><span>◂ 收电</span><span>点击电文卡片展开原文与出处 · 承转/行动为推断关联</span><span>发电 ▸</span></li>`
+    : `<li class="tl-year">（无记录）</li>`;
   let year = null;
-  for (const { o, dir } of rows) {
-    const y = o.date.slice(0, 4);
-    if (y !== year) {
-      year = y;
-      ol.insertAdjacentHTML("beforeend", `<li class="tl-year">${y} 年</li>`);
-    }
+  const tgCard = (o, dir) => {
     const who = dir === "recv"
       ? esc(o.issuer)
       : `致 ${esc((o.recipients || []).map((r) => r.name).join("、") || "—")}`;
     const srcs = (o.sources || []).map((s) => `${s.doc}${s.page ? ` p${s.page}` : ""}`).join("；");
-    ol.insertAdjacentHTML("beforeend",
-      `<li class="gtl-row ${dir}"><div class="gtl-card">` +
+    return `<li class="gtl-row ${dir}"><div class="gtl-card gtl-tg">` +
       `<span class="gtl-date">${o.date}</span> <b>${who}</b>` +
       (o.title ? `<span class="gtl-title">《${esc(o.title)}》</span>` : "") +
       `<div class="tl-foot gtl-brief">${esc(o.claim.slice(0, 72))}${o.claim.length > 72 ? "…" : ""}</div>` +
@@ -666,9 +669,33 @@ function renderGraph() {
       (o.title ? `<div class="gtl-doc">《${esc(o.title)}》</div>` : "") +
       `<div class="gtl-text">${esc(o.claim)}</div>` +
       (srcs ? `<div class="gtl-src">出处：${esc(srcs)}（考证摘录，非扫描原件）</div>` : "") +
-      `</div></div></li>`);
+      `</div></div></li>`;
+  };
+  for (const x of shown) {
+    const y = (x.t || "").slice(0, 4);
+    if (y && y !== year) {
+      year = y;
+      ol.insertAdjacentHTML("beforeend", `<li class="tl-year">${y} 年</li>`);
+    }
+    if (x.kind === "tg") {
+      ol.insertAdjacentHTML("beforeend", tgCard(x.o, x.dir));
+    } else if (x.kind === "relay") {
+      const up = byFid.get(x.r.upFid), dn = byFid.get(x.r.downFid);
+      ol.insertAdjacentHTML("beforeend",
+        `<li class="gtl-mid"><div class="gtl-card">` +
+        `<span class="gtl-tag">承转 · 推断</span><span class="gtl-date">${dn.date}</span>` +
+        `${esc(up.issuer)}电（${up.date}）⇒ +${x.r.lagDays}天 经 ${esc(x.r.via)} 下达 · 涉 ${esc(x.r.places.join("、"))}` +
+        `<div class="tl-foot">${esc(dn.claim.slice(0, 80))}</div></div></li>`);
+    } else {
+      const o = byFid.get(x.p.orderFid);
+      ol.insertAdjacentHTML("beforeend",
+        `<li class="gtl-mid act"><div class="gtl-card">` +
+        `<span class="gtl-tag">依电行动 · 地名吻合</span><span class="gtl-date">${x.p.date}</span>` +
+        `${esc(o.issuer)}电（${o.date}）⇒ +${x.p.lagDays}天 行动@${esc(x.p.place)}` +
+        `<div class="tl-foot">${esc(x.p.action)}</div></div></li>`);
+    }
   }
-  ol.querySelectorAll(".gtl-card").forEach((card) => {
+  ol.querySelectorAll(".gtl-tg").forEach((card) => {
     card.addEventListener("click", () => {
       const full = card.querySelector(".gtl-full"), brief = card.querySelector(".gtl-brief");
       full.hidden = !full.hidden;
