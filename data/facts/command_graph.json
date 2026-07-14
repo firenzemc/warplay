@@ -20,8 +20,19 @@
     "pla"
    ],
    "out": 0,
-   "in": 225,
+   "in": 223,
    "unitId": "org-cmc"
+  },
+  {
+   "id": "u:pla-xb-hq",
+   "kind": "unit",
+   "name": "西北野战兵团",
+   "sides": [
+    "pla"
+   ],
+   "out": 0,
+   "in": 190,
+   "unitId": "pla-xb-hq"
   },
   {
    "id": "p:张宗逊",
@@ -32,17 +43,6 @@
    ],
    "out": 137,
    "in": 53
-  },
-  {
-   "id": "u:pla-xb-hq",
-   "kind": "unit",
-   "name": "西北野战兵团",
-   "sides": [
-    "pla"
-   ],
-   "out": 0,
-   "in": 189,
-   "unitId": "pla-xb-hq"
   },
   {
    "id": "p:毛泽东",
@@ -251,6 +251,14 @@
    "unitId": "pla-xb-4z"
   },
   {
+   "id": "p:刘邓",
+   "kind": "person",
+   "name": "刘邓",
+   "sides": [],
+   "out": 0,
+   "in": 12
+  },
+  {
    "id": "p:叶剑英",
    "kind": "person",
    "name": "叶剑英",
@@ -270,14 +278,6 @@
    "out": 0,
    "in": 12,
    "unitId": "pla-hbjq-hq"
-  },
-  {
-   "id": "p:刘邓",
-   "kind": "person",
-   "name": "刘邓",
-   "sides": [],
-   "out": 0,
-   "in": 11
   },
   {
    "id": "p:徐向前",
@@ -414,6 +414,14 @@
    "in": 9
   },
   {
+   "id": "p:彭习",
+   "kind": "person",
+   "name": "彭习",
+   "sides": [],
+   "out": 0,
+   "in": 8
+  },
+  {
    "id": "p:邓小平",
    "kind": "person",
    "name": "邓小平",
@@ -441,14 +449,6 @@
    ],
    "out": 3,
    "in": 5
-  },
-  {
-   "id": "p:各兵团",
-   "kind": "person",
-   "name": "各兵团",
-   "sides": [],
-   "out": 0,
-   "in": 8
   },
   {
    "id": "p:王新亭",
@@ -499,14 +499,6 @@
    "in": 4
   },
   {
-   "id": "p:彭习",
-   "kind": "person",
-   "name": "彭习",
-   "sides": [],
-   "out": 0,
-   "in": 7
-  },
-  {
    "id": "u:pla-hbjq-1bt",
    "kind": "unit",
    "name": "华北军区第1兵团",
@@ -539,14 +531,6 @@
    "id": "p:刘伯承",
    "kind": "person",
    "name": "刘伯承",
-   "sides": [],
-   "out": 0,
-   "in": 7
-  },
-  {
-   "id": "p:各部队",
-   "kind": "person",
-   "name": "各部队",
    "sides": [],
    "out": 0,
    "in": 7
@@ -686,14 +670,6 @@
    "in": 6
   },
   {
-   "id": "p:各军",
-   "kind": "person",
-   "name": "各军",
-   "sides": [],
-   "out": 0,
-   "in": 6
-  },
-  {
    "id": "p:毛主席",
    "kind": "person",
    "name": "毛主席",
@@ -720,14 +696,6 @@
    "in": 2
   },
   {
-   "id": "p:各纵、旅",
-   "kind": "person",
-   "name": "各纵、旅",
-   "sides": [],
-   "out": 0,
-   "in": 6
-  },
-  {
    "id": "o:中共西北野战军前委",
    "kind": "org",
    "name": "中共西北野战军前委",
@@ -741,14 +709,6 @@
    "id": "p:彭",
    "kind": "person",
    "name": "彭",
-   "sides": [],
-   "out": 0,
-   "in": 6
-  },
-  {
-   "id": "p:各纵",
-   "kind": "person",
-   "name": "各纵",
    "sides": [],
    "out": 0,
    "in": 6
@@ -858,14 +818,6 @@
    "in": 5
   },
   {
-   "id": "p:各军首长",
-   "kind": "person",
-   "name": "各军首长",
-   "sides": [],
-   "out": 0,
-   "in": 5
-  },
-  {
    "id": "p:杨罗",
    "kind": "person",
    "name": "杨罗",
@@ -970,14 +922,6 @@
    ],
    "out": 4,
    "in": 0
-  },
-  {
-   "id": "p:各军区",
-   "kind": "person",
-   "name": "各军区",
-   "sides": [],
-   "out": 0,
-   "in": 4
   },
   {
    "id": "p:许朱",
@@ -1474,14 +1418,6 @@
    "unitId": "pla-3fa-10ag"
   },
   {
-   "id": "p:各军分区",
-   "kind": "person",
-   "name": "各军分区",
-   "sides": [],
-   "out": 0,
-   "in": 2
-  },
-  {
    "id": "p:张经武",
    "kind": "person",
    "name": "张经武",
@@ -1532,14 +1468,6 @@
    "in": 2
   },
   {
-   "id": "p:各纵队",
-   "kind": "person",
-   "name": "各纵队",
-   "sides": [],
-   "out": 0,
-   "in": 2
-  },
-  {
    "id": "p:林伯渠",
    "kind": "person",
    "name": "林伯渠",
@@ -1583,14 +1511,6 @@
    "id": "p:郭炳坤",
    "kind": "person",
    "name": "郭炳坤",
-   "sides": [],
-   "out": 0,
-   "in": 2
-  },
-  {
-   "id": "p:各野战军",
-   "kind": "person",
-   "name": "各野战军",
    "sides": [],
    "out": 0,
    "in": 2
@@ -1909,14 +1829,6 @@
    "in": 0
   },
   {
-   "id": "p:各分区",
-   "kind": "person",
-   "name": "各分区",
-   "sides": [],
-   "out": 0,
-   "in": 2
-  },
-  {
    "id": "o:中共察东地委",
    "kind": "org",
    "name": "中共察东地委",
@@ -2029,14 +1941,6 @@
    "in": 0
   },
   {
-   "id": "p:各总分社",
-   "kind": "person",
-   "name": "各总分社",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
    "id": "p:琼委",
    "kind": "person",
    "name": "琼委",
@@ -2114,14 +2018,6 @@
    "id": "p:彭枫",
    "kind": "person",
    "name": "彭枫",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
-   "id": "p:各野",
-   "kind": "person",
-   "name": "各野",
    "sides": [],
    "out": 0,
    "in": 1
@@ -2335,14 +2231,6 @@
    "in": 0
   },
   {
-   "id": "p:各旅",
-   "kind": "person",
-   "name": "各旅",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
    "id": "p:孙定国",
    "kind": "person",
    "name": "孙定国",
@@ -2534,14 +2422,6 @@
    "in": 0
   },
   {
-   "id": "p:各首长",
-   "kind": "person",
-   "name": "各首长",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
    "id": "p:王世泰部",
    "kind": "person",
    "name": "王世泰部",
@@ -2661,14 +2541,6 @@
    "id": "p:王张孙朱",
    "kind": "person",
    "name": "王张孙朱",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
-   "id": "p:各县委",
-   "kind": "person",
-   "name": "各县委",
    "sides": [],
    "out": 0,
    "in": 1
@@ -2814,14 +2686,6 @@
    "in": 0
   },
   {
-   "id": "p:各级政府",
-   "kind": "person",
-   "name": "各级政府",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
    "id": "o:彭德怀, 张宗逊, 赵寿山, 甘泗淇, 张德生, 阎揆要",
    "kind": "org",
    "name": "彭德怀, 张宗逊, 赵寿山, 甘泗淇, 张德生, 阎揆要",
@@ -2918,14 +2782,6 @@
    "in": 1
   },
   {
-   "id": "p:刘、邓",
-   "kind": "person",
-   "name": "刘、邓",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
    "id": "o:中央（毛泽东起草）",
    "kind": "org",
    "name": "中央（毛泽东起草）",
@@ -2954,14 +2810,6 @@
    ],
    "out": 1,
    "in": 0
-  },
-  {
-   "id": "p:李、黄",
-   "kind": "person",
-   "name": "李、黄",
-   "sides": [],
-   "out": 0,
-   "in": 1
   },
   {
    "id": "o:中央宣传部",
@@ -3208,14 +3056,6 @@
    "in": 1
   },
   {
-   "id": "p:各界同胞",
-   "kind": "person",
-   "name": "各界同胞",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
    "id": "o:中华人民共和国中央人民政府",
    "kind": "org",
    "name": "中华人民共和国中央人民政府",
@@ -3224,14 +3064,6 @@
    ],
    "out": 1,
    "in": 0
-  },
-  {
-   "id": "p:各国政府",
-   "kind": "person",
-   "name": "各国政府",
-   "sides": [],
-   "out": 0,
-   "in": 1
   },
   {
    "id": "p:力群",
@@ -3507,14 +3339,6 @@
    "in": 0
   },
   {
-   "id": "p:各县区",
-   "kind": "person",
-   "name": "各县区",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
    "id": "o:冀中军区人民武装部（部长孙发、副部长孟庆山）",
    "kind": "org",
    "name": "冀中军区人民武装部（部长孙发、副部长孟庆山）",
@@ -3757,14 +3581,6 @@
    "in": 0
   },
   {
-   "id": "p:各纵委",
-   "kind": "person",
-   "name": "各纵委",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
    "id": "p:郭王张",
    "kind": "person",
    "name": "郭王张",
@@ -3817,14 +3633,6 @@
    ],
    "out": 1,
    "in": 0
-  },
-  {
-   "id": "p:各县",
-   "kind": "person",
-   "name": "各县",
-   "sides": [],
-   "out": 0,
-   "in": 1
   },
   {
    "id": "o:林彪, 罗荣桓",
@@ -3908,14 +3716,6 @@
    "in": 0
   },
   {
-   "id": "p:各区村",
-   "kind": "person",
-   "name": "各区村",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
    "id": "p:张许李",
    "kind": "person",
    "name": "张许李",
@@ -3932,14 +3732,6 @@
    ],
    "out": 1,
    "in": 0
-  },
-  {
-   "id": "p:各地民兵",
-   "kind": "person",
-   "name": "各地民兵",
-   "sides": [],
-   "out": 0,
-   "in": 1
   },
   {
    "id": "o:冀中军区人民武装部",
@@ -3960,14 +3752,6 @@
    ],
    "out": 1,
    "in": 0
-  },
-  {
-   "id": "p:彭、习",
-   "kind": "person",
-   "name": "彭、习",
-   "sides": [],
-   "out": 0,
-   "in": 1
   },
   {
    "id": "p:吴白高",
@@ -4626,14 +4410,7 @@
    "fid": "f-d9275ca82d",
    "issuer": "毛泽东（中共中央主席）",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各级党委、部队、政府",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1946-01-10",
    "title": "中共中央主席毛泽东颁发的停战命令",
@@ -5097,14 +4874,6 @@
      "kind": "org",
      "unitId": null,
      "nodes": []
-    },
-    {
-     "name": "各总分社",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各总分社"
-     ]
     }
    ],
    "side": "pla",
@@ -6061,18 +5830,6 @@
      "kind": "org",
      "unitId": null,
      "nodes": []
-    },
-    {
-     "name": "各局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "各野前委",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
     }
    ],
    "side": "pla",
@@ -6127,20 +5884,6 @@
      "kind": "org",
      "unitId": null,
      "nodes": []
-    },
-    {
-     "name": "各局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "各野",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各野"
-     ]
     }
    ],
    "side": "pla",
@@ -6287,14 +6030,7 @@
    "fid": "f-f7eb61d881",
    "issuer": "中央军委",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各中央局各军区",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1950-04-02",
    "title": "军委转发华北军区关于纠正军队生产偏向指示电的批语",
@@ -6313,14 +6049,7 @@
    "fid": "f-2dd86a2534",
    "issuer": "军委总政治部",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各军区政治部并转所属军师政治部",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1950-05-11",
    "title": "总政关于三十二军政治部严重违犯外交纪律事件的通报",
@@ -7562,22 +7291,6 @@
    ],
    "recipients": [
     {
-     "name": "各兵团",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各兵团"
-     ]
-    },
-    {
-     "name": "各军",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各军"
-     ]
-    },
-    {
      "name": "总前委",
      "kind": "org",
      "unitId": null,
@@ -7745,22 +7458,6 @@
     "张震"
    ],
    "recipients": [
-    {
-     "name": "各兵团",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各兵团"
-     ]
-    },
-    {
-     "name": "各军",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各军"
-     ]
-    },
     {
      "name": "军委",
      "kind": "unit",
@@ -8154,14 +7851,7 @@
    "fid": "f-11c57d061f",
    "issuer": "中共冀鲁豫区党委",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各县区党组织、游击队",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-04-12",
    "title": "《中共冀鲁豫区党委关于一九四七年二月半至四月半两个月游击战争总结与今后任务》",
@@ -8184,14 +7874,6 @@
     "习仲勋"
    ],
    "recipients": [
-    {
-     "name": "各军分区",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各军分区"
-     ]
-    },
     {
      "name": "军委",
      "kind": "unit",
@@ -8264,24 +7946,7 @@
     "贺龙",
     "习仲勋"
    ],
-   "recipients": [
-    {
-     "name": "各军分区",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各军分区"
-     ]
-    },
-    {
-     "name": "各旅",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各旅"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-10-05",
    "title": "贺龙、习仲勋关于秋季作战给各军分区、各旅电",
@@ -8715,16 +8380,7 @@
    "persons": [
     "林彪"
    ],
-   "recipients": [
-    {
-     "name": "各部队",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各部队"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1946-10-25",
    "title": "关于集中绝对优势兵力歼敌一个团的战术指示",
@@ -8745,16 +8401,7 @@
    "persons": [
     "林彪"
    ],
-   "recipients": [
-    {
-     "name": "各部队",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各部队"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1946-11-15",
    "title": "战术指示",
@@ -9594,14 +9241,6 @@
    ],
    "recipients": [
     {
-     "name": "各纵队",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各纵队"
-     ]
-    },
-    {
      "name": "军委",
      "kind": "unit",
      "unitId": "org-cmc",
@@ -10013,16 +9652,7 @@
     "彭德怀",
     "习仲勋"
    ],
-   "recipients": [
-    {
-     "name": "各纵、旅",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各纵、旅"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-04-06",
    "title": "彭德怀、习仲勋关于歼敌第十二旅给各纵、旅电",
@@ -10405,14 +10035,6 @@
     "习仲勋"
    ],
    "recipients": [
-    {
-     "name": "各纵、旅",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各纵、旅"
-     ]
-    },
     {
      "name": "军委",
      "kind": "unit",
@@ -10944,16 +10566,7 @@
     "彭德怀",
     "习仲勋"
    ],
-   "recipients": [
-    {
-     "name": "各纵、旅",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各纵、旅"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-05-30",
    "title": "彭德怀、习仲勋关于攻击曲子、合水等地给各纵、旅的命令",
@@ -12024,16 +11637,7 @@
    "fid": "f-0883fe140d",
    "issuer": "中共西北野战军前委",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各部队",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各部队"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-08-31",
    "title": "中共西北野战军前委关于在蒋管区作战中几个问题的决定",
@@ -12089,16 +11693,7 @@
    "persons": [
     "彭德怀"
    ],
-   "recipients": [
-    {
-     "name": "各兵团",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各兵团"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-08-31",
    "title": "彭德怀关于西北野战军行动的命令",
@@ -12189,12 +11784,6 @@
     "彭德怀"
    ],
    "recipients": [
-    {
-     "name": "各纵队旅团",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    },
     {
      "name": "军委",
      "kind": "unit",
@@ -12362,16 +11951,7 @@
    "persons": [
     "彭德怀"
    ],
-   "recipients": [
-    {
-     "name": "各纵、旅",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各纵、旅"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-09-13",
    "title": "彭德怀关于追歼敌第二十九军的命令",
@@ -12422,16 +12002,7 @@
    "persons": [
     "彭德怀"
    ],
-   "recipients": [
-    {
-     "name": "各纵、旅",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各纵、旅"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-09-16",
    "title": "彭德怀关于追歼退敌给各纵、旅的命令",
@@ -13421,16 +12992,7 @@
    "persons": [
     "毛泽东"
    ],
-   "recipients": [
-    {
-     "name": "各首长",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各首长"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-10-11",
    "title": "中央军委关于西北战场的情况与经验的通报",
@@ -14756,28 +14318,6 @@
      "nodes": []
     },
     {
-     "name": "各中央分局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "各军区",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各军区"
-     ]
-    },
-    {
-     "name": "各野战军",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各野战军"
-     ]
-    },
-    {
      "name": "中后委",
      "kind": "person",
      "unitId": null,
@@ -15000,14 +14540,6 @@
      "kind": "org",
      "unitId": null,
      "nodes": []
-    },
-    {
-     "name": "各野战军",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各野战军"
-     ]
     }
    ],
    "side": "pla",
@@ -15283,16 +14815,7 @@
     "张文舟",
     "王政柱"
    ],
-   "recipients": [
-    {
-     "name": "各纵、联司、军委",
-     "kind": "unit",
-     "unitId": "org-cmc",
-     "nodes": [
-      "u:org-cmc"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-04-23",
    "title": "张文舟、王政柱关于我收复延安致各纵、联司、军委电",
@@ -15882,16 +15405,7 @@
     "张宗逊",
     "赵寿山"
    ],
-   "recipients": [
-    {
-     "name": "各纵",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各纵"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-08-12",
    "title": "彭德怀、张宗逊、赵寿山关于部队在合阳、澄城地区整训的命令",
@@ -16022,14 +15536,7 @@
    "persons": [
     "彭德怀"
    ],
-   "recipients": [
-    {
-     "name": "各纵队司令员",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-09-22",
    "title": "关于作战方针和军队建设",
@@ -16457,16 +15964,7 @@
     "彭德怀",
     "张宗逊"
    ],
-   "recipients": [
-    {
-     "name": "各纵",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各纵"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-11-17",
    "title": "彭德怀、张宗逊关于作战部署及敌军动向给各纵队电",
@@ -16618,16 +16116,7 @@
     "彭德怀",
     "张宗逊"
    ],
-   "recipients": [
-    {
-     "name": "各纵、旅",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各纵、旅"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-11-30",
    "title": "彭德怀、张宗逊关于冬季战役战况及冬训准备给各纵、旅电",
@@ -16679,14 +16168,7 @@
    "fid": "f-374008967d",
    "issuer": "中共西北野战军前委",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各纵旅党委、黄龙地委、各县委",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-12-06",
    "title": "中共西北野战军前委关于冬季群众工作指示",
@@ -16974,14 +16456,6 @@
     "赵寿山"
    ],
    "recipients": [
-    {
-     "name": "各军首长",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各军首长"
-     ]
-    },
     {
      "name": "郭宝珊、李宗傲、白寿康",
      "kind": "unknown",
@@ -17400,24 +16874,10 @@
    "persons": [],
    "recipients": [
     {
-     "name": "各军党委",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
      "name": "关中、东府地委",
      "kind": "unknown",
      "unitId": null,
      "nodes": []
-    },
-    {
-     "name": "各县委",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各县委"
-     ]
     },
     {
      "name": "西北局",
@@ -18153,14 +17613,6 @@
    ],
    "recipients": [
     {
-     "name": "各军首长",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各军首长"
-     ]
-    },
-    {
      "name": "徐周王陈",
      "kind": "person",
      "unitId": null,
@@ -18227,14 +17679,6 @@
    ],
    "recipients": [
     {
-     "name": "各军首长",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各军首长"
-     ]
-    },
-    {
      "name": "徐周王陈",
      "kind": "person",
      "unitId": null,
@@ -18290,14 +17734,6 @@
     "阎揆要"
    ],
    "recipients": [
-    {
-     "name": "各军首长",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各军首长"
-     ]
-    },
     {
      "name": "徐周王",
      "kind": "person",
@@ -18650,14 +18086,6 @@
     "李夫克"
    ],
    "recipients": [
-    {
-     "name": "各军首长",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各军首长"
-     ]
-    },
     {
      "name": "徐周王陈",
      "kind": "person",
@@ -19228,16 +18656,7 @@
     "张宗逊",
     "赵寿山"
    ],
-   "recipients": [
-    {
-     "name": "各兵团、各军首长并报军委",
-     "kind": "unit",
-     "unitId": "org-cmc",
-     "nodes": [
-      "u:org-cmc"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1949-06-16",
    "title": "彭德怀、张宗逊、赵寿山关于胡、马军动态及我军部署给各兵团、各军并军委电",
@@ -19262,16 +18681,7 @@
     "张宗逊",
     "赵寿山"
    ],
-   "recipients": [
-    {
-     "name": "各军",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各军"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1949-06-17",
    "title": "第一野战军关于编成第一、第二兵团及干部任职的命令",
@@ -19642,22 +19052,7 @@
    "fid": "f-0f725cb803",
    "issuer": "陕甘宁边区政府、第一野战军政治部",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各兵团、军、师、团政治部",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "各级政府",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各级政府"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1949-07-01",
    "title": "陕甘宁边区政府、第一野战军政治部通令",
@@ -19676,16 +19071,7 @@
    "fid": "f-aea55e4aa1",
    "issuer": "第一野战军政治部",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各部队",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各部队"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1949-07-01",
    "title": "第一野战军政治部关于对西北回民及国民党军的宣传口号",
@@ -20021,16 +19407,7 @@
    "fid": "f-fdad551691",
    "issuer": "第一野战军司令部",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各部队",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各部队"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1949-07-18",
    "title": "第一野战军司令部战役补充指示",
@@ -20472,22 +19849,6 @@
    ],
    "recipients": [
     {
-     "name": "各兵团",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各兵团"
-     ]
-    },
-    {
-     "name": "各军",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各军"
-     ]
-    },
-    {
      "name": "骑旅",
      "kind": "person",
      "unitId": null,
@@ -20588,22 +19949,6 @@
     "阎揆要"
    ],
    "recipients": [
-    {
-     "name": "各兵团",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各兵团"
-     ]
-    },
-    {
-     "name": "各军",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各军"
-     ]
-    },
     {
      "name": "骑旅首长",
      "kind": "person",
@@ -20844,12 +20189,6 @@
     "阎揆要"
    ],
    "recipients": [
-    {
-     "name": "各兵团、各军首长",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    },
     {
      "name": "刘金轩、汪锋",
      "kind": "unknown",
@@ -21533,16 +20872,7 @@
    "fid": "f-be7dd58532",
    "issuer": "第一野战军政治部",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各部队",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各部队"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1949-10-21",
    "title": "第一野战军政治部关于向甘肃进军中对新区群众宣传工作指示",
@@ -21598,12 +20928,6 @@
     },
     {
      "name": "一野前委",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "各中央局、分局前委",
      "kind": "org",
      "unitId": null,
      "nodes": []
@@ -22246,20 +21570,7 @@
    "fid": "f-88a8ebddfe",
    "issuer": "中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "各区党委",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1945-08-26",
    "title": "中央关于日本投降后的形势、任务和方针的指示",
@@ -22356,12 +21667,6 @@
      "kind": "org",
      "unitId": null,
      "nodes": []
-    },
-    {
-     "name": "各区党委",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
     }
    ],
    "side": "pla",
@@ -22403,20 +21708,7 @@
    "fid": "f-7b76a71b86",
    "issuer": "中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "各区党委",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1945-10-01",
    "title": "中央关于和国民党谈判及目前时局的通知",
@@ -22456,14 +21748,7 @@
    "fid": "f-004454982c",
    "issuer": "中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各局并转区党委",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1945-10-12",
    "title": "中央关于双十协定后我党任务与方针的指示",
@@ -22482,14 +21767,7 @@
    "fid": "f-7315d522da",
    "issuer": "中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各中央局并转各区党委、各兵团首长",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1945-10-20",
    "title": "中央关于和平建设过渡阶段的形势和任务的指示",
@@ -22568,11 +21846,15 @@
    "persons": [],
    "recipients": [
     {
-     "name": "刘、邓",
+     "name": "刘邓",
      "kind": "person",
+     "persons": [
+      "刘伯承",
+      "邓小平"
+     ],
      "unitId": null,
      "nodes": [
-      "p:刘、邓"
+      "p:刘邓"
      ]
     }
    ],
@@ -22650,14 +21932,7 @@
    "fid": "f-31f0bcb3b4",
    "issuer": "中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各局、各区党委，各级政治部",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1945-11-12",
    "title": "中央关于扩大邯郸起义宣传的指示",
@@ -23010,14 +22285,7 @@
    "fid": "f-083de81574",
    "issuer": "中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各局、各区党委、各纵队首长",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1946-02-01",
    "title": "中央关于目前形势与任务的指示",
@@ -23064,14 +22332,7 @@
    "fid": "f-c7696af80a",
    "issuer": "中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各局、各区党委、各纵队首长",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1946-02-07",
    "title": "中央关于争取蒋介石国民党向民主方面转变暂时停止宣传攻势的指示",
@@ -23142,14 +22403,7 @@
    "fid": "f-3c7c2281da",
    "issuer": "中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各中央局、分局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1946-02-25",
    "title": "中央关于对国民党反动派发动宣传反攻中应注意的事项的指示",
@@ -23169,12 +22423,6 @@
    "issuer": "中央",
    "persons": [],
    "recipients": [
-    {
-     "name": "各中央局、分局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
     {
      "name": "转省委区党委纵队首长",
      "kind": "unknown",
@@ -23314,14 +22562,7 @@
    "fid": "f-1a978e40d9",
    "issuer": "中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各局、各区党委、省委",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1946-03-28",
    "title": "中央关于解放区经济建设问题的指示",
@@ -23479,12 +22720,6 @@
    "persons": [],
    "recipients": [
     {
-     "name": "各局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
      "name": "周、叶、罗、饶、李、伍",
      "kind": "unknown",
      "unitId": null,
@@ -23577,14 +22812,7 @@
    "fid": "f-d7a9ad6a0d",
    "issuer": "中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1946-07-02",
    "title": "中央关于对付蒋介石边打边谈政策的对策的指示",
@@ -23608,11 +22836,9 @@
    "recipients": [
     {
      "name": "李、黄",
-     "kind": "person",
+     "kind": "unknown",
      "unitId": null,
-     "nodes": [
-      "p:李、黄"
-     ]
+     "nodes": []
     }
    ],
    "side": "pla",
@@ -23689,14 +22915,7 @@
    "fid": "f-0001738118",
    "issuer": "中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各中央局、各分局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1946-07-19",
    "title": "中央关于要求各地答复制定土地政策中的几个重要问题的指示",
@@ -23719,14 +22938,7 @@
    "fid": "f-b07b1daefb",
    "issuer": "中央宣传部",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各中央局、分局区党委各兵团",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1946-07-21",
    "title": "中央宣传部关于对美宣传斗争的指示",
@@ -24307,12 +23519,6 @@
    "persons": [],
    "recipients": [
     {
-     "name": "各分局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
      "name": "区党委",
      "kind": "org",
      "unitId": null,
@@ -24650,12 +23856,6 @@
      "nodes": []
     },
     {
-     "name": "各局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
      "name": "邯郸局并转承志",
      "kind": "unknown",
      "unitId": null,
@@ -24836,12 +24036,6 @@
      "kind": "org",
      "unitId": null,
      "nodes": []
-    },
-    {
-     "name": "各前委",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
     }
    ],
    "side": "pla",
@@ -24929,12 +24123,6 @@
     },
     {
      "name": "中原局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "各野战前委",
      "kind": "org",
      "unitId": null,
      "nodes": []
@@ -25158,12 +24346,6 @@
      "kind": "org",
      "unitId": null,
      "nodes": []
-    },
-    {
-     "name": "各前委",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
     }
    ],
    "side": "pla",
@@ -25352,12 +24534,6 @@
    "recipients": [
     {
      "name": "中央分局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "各前委",
      "kind": "org",
      "unitId": null,
      "nodes": []
@@ -26113,14 +25289,6 @@
      "kind": "unknown",
      "unitId": null,
      "nodes": []
-    },
-    {
-     "name": "各界同胞",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各界同胞"
-     ]
     }
    ],
    "side": "pla",
@@ -26343,14 +25511,6 @@
      "unitId": null,
      "nodes": [
       "p:全国"
-     ]
-    },
-    {
-     "name": "各国政府",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各国政府"
      ]
     }
    ],
@@ -27214,14 +26374,7 @@
    "fid": "f-5c9d679475",
    "issuer": "中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各负责同志",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1949-11-19",
    "title": "中央转发贵州新区工作策略问题电报的批语",
@@ -27577,14 +26730,7 @@
    "persons": [
     "毛泽东"
    ],
-   "recipients": [
-    {
-     "name": "各中央局、分局、前委、军区",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1949-12-01",
    "title": "在中央同意华中局关于纠正乡村干部不良作风的决定上加写的一段话",
@@ -28036,14 +27182,7 @@
    "fid": "f-a85daf40ea",
    "issuer": "中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各中央局、分局、前委",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1950-02-13",
    "title": "关于各地对新中苏条约和协定表态时应注意的问题的电报",
@@ -28714,18 +27853,6 @@
      "nodes": [
       "p:浙江省委"
      ]
-    },
-    {
-     "name": "各中央局、分局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "各省委、区党委、地委",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
     }
    ],
    "side": "pla",
@@ -29514,16 +28641,7 @@
    "fid": "f-b82a420a06",
    "issuer": "第一野战军",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各部队",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各部队"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1950-02-05",
    "title": "第一野战军关于一月份剿匪情况的通报",
@@ -30036,16 +29154,7 @@
    "fid": "f-7cbcfcf42c",
    "issuer": "主席毛泽东",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各军区",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各军区"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1949-12-05",
    "title": "军委关于一九五○年军队参加生产建设工作的指示",
@@ -30190,14 +29299,7 @@
    "fid": "f-3618db6443",
    "issuer": "中共中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各中央局并转各区党委，各兵团首长",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1945-10-20",
    "title": "中共中央关于目前时局及今后六个月的任务的指示",
@@ -30216,20 +29318,7 @@
    "fid": "f-44a0cf7bb5",
    "issuer": "中共中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各区党委",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "各兵团首长",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1946-07-20",
    "title": "中共中央关于以自卫战争粉碎蒋介石进攻的指示",
@@ -30248,26 +29337,7 @@
    "fid": "f-0f7e6855df",
    "issuer": "中共中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "各区党委",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "各纵队首长",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1946-11-18",
    "title": "中共中央关于蒋介石召开伪国大和进攻延安的指示",
@@ -30286,14 +29356,7 @@
    "fid": "f-706f623144",
    "issuer": "中共中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1946-05-01",
    "title": "中共中央关于练兵问题的指示",
@@ -30570,14 +29633,7 @@
    "fid": "f-2ab3bc65b2",
    "issuer": "中央军委、总政治部",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各军区各野战军",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-01-05",
    "title": "中央军委、总政治部批转西北野战军政治部《关于处理俘虏军官经验的报告》",
@@ -30598,14 +29654,7 @@
    "persons": [
     "毛泽东"
    ],
-   "recipients": [
-    {
-     "name": "各野战军前委及各军区",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-03-20",
    "title": "毛泽东关于政策与策略是我党我军的生命的指示",
@@ -30625,12 +29674,6 @@
    "issuer": "中央军委",
    "persons": [],
    "recipients": [
-    {
-     "name": "各前委、各军区",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    },
     {
      "name": "西北野战军前委",
      "kind": "unit",
@@ -30658,14 +29701,7 @@
    "fid": "f-d54ccc5b37",
    "issuer": "中央军委",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各中央局、分局、工委、军分会、军区、前委",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-11-01",
    "title": "中央军委关于统一全军组织及部队番号的规定",
@@ -30684,28 +29720,7 @@
    "fid": "f-e69f79a8c7",
    "issuer": "中共中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各中央局、分局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "各前委",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "各军区",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各军区"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1949-12-05",
    "title": "中共中央关于实施军队参加生产建设工作指示的通知",
@@ -30724,14 +29739,7 @@
    "fid": "f-af33b23ba3",
    "issuer": "中共中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各战略区领导人",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-04-15",
    "title": "中共中央关于羊马河战役胜利的通报",
@@ -30872,14 +29880,7 @@
    "fid": "f-30c1510e26",
    "issuer": "冀中七分区武委会",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各县区干部",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1946-01-10",
    "title": "《冀中七分区武委会关于学习樊庄地道战经验的通知》",
@@ -30898,14 +29899,7 @@
    "fid": "f-9a8b160e5d",
    "issuer": "冀中十一分区武委会",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各县军训股长",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1946-10-31",
    "title": "《冀中十一分区武委会关于民兵军工建筑问题的报告》",
@@ -30924,14 +29918,7 @@
    "fid": "f-a4c559dc22",
    "issuer": "冀中十一分区武委会",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各县军训股长",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1946-11-16",
    "title": "《冀中十一分区武委会关于民兵作战与战术的报告（节录）》",
@@ -30976,16 +29963,7 @@
    "fid": "f-1395391baa",
    "issuer": "中共冀中十地委",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各县区",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各县区"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-03-25",
    "title": "《中共冀中十地委关于两个月反“扫荡”中的几点主要经验》",
@@ -31030,14 +30008,7 @@
    "fid": "f-6bf27387e2",
    "issuer": "冀中军区人民武装部（部长孙发、副部长孟庆山）",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各边沿区县",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-06-02",
    "title": "《冀中军区人民武装部关于介绍十分区津武县村落地道战经验的通知》",
@@ -31056,14 +30027,7 @@
    "fid": "f-b7a04aa052",
    "issuer": "冀南区第五专员公署",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各县长、区长",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1946-04-11",
    "title": "《冀南区第五专员公署关于抓紧修补地道地洞的决定》",
@@ -31134,14 +30098,7 @@
    "fid": "f-9a73a4f1c4",
    "issuer": "中共冀热察五地委",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各县党组织",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-04-22",
    "title": "《中共冀热察五地委关于挖秘密洞的通知》",
@@ -31160,14 +30117,7 @@
    "fid": "f-de401f08da",
    "issuer": "中共冀热察五地委",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各县区干部",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-04-28",
    "title": "《中共冀热察五地委关于介绍顺义县开展地道的几点经验》",
@@ -31218,14 +30168,7 @@
    "persons": [
     "张学宗"
    ],
-   "recipients": [
-    {
-     "name": "各地民兵武装工作者",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-01-25",
    "title": "《村落地道战中的几个战术问题》",
@@ -31568,16 +30511,7 @@
     "贺龙",
     "习仲勋"
    ],
-   "recipients": [
-    {
-     "name": "各分区",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各分区"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-04-24",
    "title": "贺龙、习仲勋关于部队行动给各分区的指示",
@@ -31597,14 +30531,7 @@
    "fid": "f-03a1fc53cd",
    "issuer": "中央军委",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各军区首长",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1946-05-29",
    "title": "中央军委关于充分准备对付国民党大举进攻给各军区首长电",
@@ -31847,16 +30774,7 @@
     "彭德怀",
     "赵寿山"
    ],
-   "recipients": [
-    {
-     "name": "各纵",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各纵"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-03-12",
    "title": "彭德怀、赵寿山关于作战部署给各纵电",
@@ -31876,16 +30794,7 @@
    "fid": "f-4304c46c72",
    "issuer": "中共西北野战军前委",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各纵委",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各纵委"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-03-14",
    "title": "中共西北野战军前委关于加强黄龙区游击队领导给各纵委电",
@@ -31907,16 +30816,7 @@
     "彭德怀",
     "赵寿山"
    ],
-   "recipients": [
-    {
-     "name": "各纵",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各纵"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-03-23",
    "title": "彭德怀、赵寿山关于攻洛川打援部署给各纵队电",
@@ -31940,16 +30840,7 @@
     "张宗逊",
     "赵寿山"
    ],
-   "recipients": [
-    {
-     "name": "各纵",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各纵"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-04-14",
    "title": "彭德怀、张宗逊、赵寿山关于速夺西府各县形成包围西安态势给各纵队的命令",
@@ -32032,16 +30923,7 @@
     "张宗逊",
     "赵寿山"
    ],
-   "recipients": [
-    {
-     "name": "各纵队",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各纵队"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-04-30",
    "title": "彭德怀、张宗逊、赵寿山关于向陇东行动部署给各纵队的命令",
@@ -32178,14 +31060,7 @@
    "fid": "f-51f8b4fa7c",
    "issuer": "中共中央",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各局并转区党委",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1945-10-12",
    "title": "中共中央关于“双十协定”公布后应注意问题的指示",
@@ -32204,14 +31079,7 @@
    "fid": "f-38910396e7",
    "issuer": "中央军委",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各军区、各野战军",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1949-01-15",
    "title": "中央军委关于各野战军番号改为按序数排列的决定",
@@ -32523,14 +31391,7 @@
    "fid": "f-4e16934b8a",
    "issuer": "中共察东地委",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各县区党组织及党员",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-11-17",
    "title": "《中共察东地委关于大力打开地道战的决定》",
@@ -32549,16 +31410,7 @@
    "fid": "f-9f0c53dceb",
    "issuer": "中共察东地委",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各县",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各县"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-01-07",
    "title": "《中共察东地委关于挖地道的通知》",
@@ -33004,16 +31856,7 @@
    "fid": "f-0bcd246533",
    "issuer": "晋县县政府（县长蔡志杰）",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各区村",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各区村"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-07-30",
    "title": "《晋县县政府关于保护地道的指示》",
@@ -33345,16 +32188,7 @@
    "fid": "f-dcedfcce3c",
    "issuer": "冀中十分区武装部",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各地民兵",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各地民兵"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-10-09",
    "title": "《冀中十分区武装部关于里郎城民兵村落地道战的通报》",
@@ -33570,11 +32404,16 @@
    ],
    "recipients": [
     {
-     "name": "彭、习",
+     "name": "彭习",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "彭德怀",
+      "习仲勋"
+     ],
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:彭、习"
+      "p:彭习",
+      "u:pla-xb-hq"
      ]
     }
    ],
@@ -34274,14 +33113,6 @@
       "p:张宗逊",
       "u:pla-xb-1z"
      ]
-    },
-    {
-     "name": "各纵",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各纵"
-     ]
     }
    ],
    "side": "pla",
@@ -34795,14 +33626,6 @@
      "kind": "org",
      "unitId": null,
      "nodes": []
-    },
-    {
-     "name": "各兵团",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各兵团"
-     ]
     },
     {
      "name": "党委",
@@ -37954,14 +36777,7 @@
    "fid": "f-04636dd93a",
    "issuer": "军委",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各野战军前委、各大军区",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1949-10-29",
    "title": "军委关于攻击金门岛失利的教训的通报",
@@ -38687,16 +37503,7 @@
     "贺龙",
     "习仲勋"
    ],
-   "recipients": [
-    {
-     "name": "各分区",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各分区"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-07-21",
    "title": "贺龙、习仲勋关于配合主力歼胡宗南部给各分区电",
@@ -39091,32 +37898,7 @@
    "fid": "f-d475b7a391",
    "issuer": "中共第一野战军前委",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各兵团",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各兵团"
-     ]
-    },
-    {
-     "name": "各军区",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各军区"
-     ]
-    },
-    {
-     "name": "各军",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各军"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1949-12-27",
    "title": "中共第一野战军前委关于一九五〇年参加生产建设的指示",
@@ -39687,14 +38469,7 @@
    "fid": "f-705a40dae0",
    "issuer": "西北局",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各纵旅、各军分区、地委",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-04-17",
    "title": "西北局关于青化砭、羊马河歼敌胜利给各纵旅、各军分区、地委的通报",
@@ -39713,16 +38488,7 @@
    "fid": "f-b0092cb9af",
    "issuer": "中央革命军事委员会主席毛泽东",
    "persons": [],
-   "recipients": [
-    {
-     "name": "各兵团",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:各兵团"
-     ]
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-03-16",
    "title": "中央革命军事委员会主席毛泽东关于保卫延安的命令",
@@ -40993,8 +39759,8 @@
    "via": "彭德怀",
    "lagDays": 11,
    "places": [
-    "西安",
-    "宝鸡"
+    "宝鸡",
+    "西安"
    ],
    "inferred": true
   },
@@ -41014,8 +39780,8 @@
    "via": "周士第、王新亭、陈漫远",
    "lagDays": 3,
    "places": [
-    "灵石",
-    "西安"
+    "西安",
+    "灵石"
    ],
    "inferred": true
   },
@@ -41141,9 +39907,9 @@
   },
   {
    "upFid": "f-1a8dbbd011",
-   "downFid": "f-79603d2e2f",
-   "via": "朱德、毛泽东",
-   "lagDays": 7,
+   "downFid": "f-0774e0dc12",
+   "via": "毛泽东",
+   "lagDays": 5,
    "places": [
     "新疆"
    ],
@@ -41151,9 +39917,9 @@
   },
   {
    "upFid": "f-1a8dbbd011",
-   "downFid": "f-0774e0dc12",
-   "via": "毛泽东",
-   "lagDays": 5,
+   "downFid": "f-79603d2e2f",
+   "via": "朱德、毛泽东",
+   "lagDays": 7,
    "places": [
     "新疆"
    ],
@@ -41205,8 +39971,8 @@
    "via": "彭德怀",
    "lagDays": 1,
    "places": [
-    "宁夏",
-    "宝鸡"
+    "宝鸡",
+    "宁夏"
    ],
    "inferred": true
   },

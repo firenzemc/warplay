@@ -123,8 +123,10 @@ def main():
         recips = []
         for r in f.get("recipients") or []:
             r = r.strip()
-            if not r or r in BROADCAST:
+            if not r or r in BROADCAST or r.startswith("各"):
                 continue
+            if "、" in r and r.replace("、", "") in COMPOUND:
+                r = r.replace("、", "")  # 彭、习 == 彭习
             uid = resolve_unit(r, name_to_id, f.get("side"), uid_side)
             if uid:
                 recips.append({"name": r, "kind": "unit", "unitId": uid})
@@ -145,7 +147,7 @@ def main():
                 continue
             # orders are mostly addressed to commanders — map person to the
             # unit they command at the order date
-            if 2 <= len(r) <= 4 and not r.isascii():
+            if 2 <= len(r) <= 4 and not r.isascii() and "、" not in r:
                 uid = unit_of_person(r, f["date"]["earliest"])
                 recips.append({"name": r, "kind": "person", "unitId": uid})
                 if uid is None:
