@@ -86,41 +86,71 @@ def batch_g_designations(facts):
 
 
 def batch_h_roc_armies(facts):
+    # every case ships with our own records as a starting point (底稿原则:
+    # a case generated from counting facts must quote those facts back)
     import re
-    cand = Counter()
+    cand = defaultdict(list)
     for f in facts:
         uid = f.get("unitId") or ""
         if uid.startswith("raw:") and f.get("side") == "roc":
             m = re.fullmatch(r"(国民党军?|国军)?(第\d+(军|兵团))", uid[4:])
             if m:
-                cand[m.group(2)] += 1
+                cand[m.group(2)].append(f)
     rows = []
-    for name, count in cand.most_common():
-        if count < 2:
+    for name, fs in sorted(cand.items(), key=lambda x: -len(x[1])):
+        if len(fs) < 2:
             continue
+        fs_sorted = sorted(fs, key=lambda x: x["date"]["earliest"])
+        picks = [fs_sorted[0], fs_sorted[len(fs_sorted) // 2], fs_sorted[-1]][:len(fs_sorted)]
+        seen_c = set()
+        ctx_parts = []
+        for f in picks:
+            c = (f.get("claim") or "")[:70]
+            if c in seen_c:
+                continue
+            seen_c.add(c)
+            src = next((s.get("doc") for s in f.get("sources") or [] if s.get("doc")), "")
+            pl = (f.get("place") or {}).get("name") or ""
+            ctx_parts.append(f"[{f['date']['earliest']}]{('@' + pl) if pl else ''} {c}"
+                             + (f"（{src}）" if src else ""))
+        ctx = " ‖ ".join(ctx_parts)
         rows.append({
-            "case_id": f"roc-{len(rows)+1:03d}", "番号": f"国民党军{name}", "无主记载数": count,
+            "case_id": f"roc-{len(rows)+1:03d}", "番号": f"国民党军{name}", "无主记载数": len(fs),
             "问题": f"请给出国民党军{name}（非解放军同号部队）在 1945-1950 年间的完整沿革卡：组建/整编时间与来源部队、"
                     f"历任军长/司令官（起止年月）、隶属的兵团/绥靖区/剿总（各时段）、主要驻区变迁、"
-                    f"最终结局（被歼/起义/撤台，时间地点）。{FRAME}",
+                    f"最终结局（被歼/起义/撤台，时间地点）。"
+                    f"我方已掌握的零散记载（仅作起点与溯源）：{ctx} "
+                    f"⚠ 方向检查：凡「攻克/解放/歼灭该部」的行动主体是解放军；「整编」需区分国民党自身整编"
+                    f"（如整编师）与被解放军改编，两者性质相反。{FRAME}",
             "答复_沿革卡": "", "答复_依据": "",
         })
     write_csv("batchH_国民党军建档.csv", ["case_id", "番号", "无主记载数", "问题", "答复_沿革卡", "答复_依据"], rows)
 
 
 def batch_i_broken_chains():
-    gaps = json.loads((REPO / "data" / "facts" / "graph_gaps.json").read_text(encoding="utf-8"))
+    graph = json.loads((REPO / "data" / "facts" / "command_graph.json").read_text(encoding="utf-8"))
+    linked = {p["orderFid"] for p in graph["pursuant"]}
     rows = []
-    for o in gaps["ordersWithoutPursuantAction"]:
+    for o in graph["orders"]:
+        resolved = [r for r in o["recipients"]
+                    if r.get("unitId") and not r["unitId"].startswith("raw:")]
+        if not resolved or o["fid"] in linked:
+            continue
+        # multi-recipient telegrams: track the primary (first resolved)
+        # addressee; the rest are named as 并告 context only
+        primary = resolved[0]["name"]
+        others = [r["name"] for r in o["recipients"] if r["name"] != primary]
         rows.append({
             "case_id": f"chain-{len(rows)+1:03d}", "日期": o["date"], "签发者": o["issuer"],
-            "受令方": "、".join(o["recipients"]),
-            "问题": f"{o['date']}，{o['issuer']}致电{('、'.join(o['recipients']))}：「{o['claim']}」。"
-                    f"请查明受令部队随后 1 个月内的实际执行情况：执行了→给出行动（日期+地点+内容）；"
-                    f"计划变更或命令撤销→给出变更电文；未执行→注明依据。{FRAME}",
+            "主受令方": primary,
+            "问题": f"{o['date']}，{o['issuer']}致电{primary}"
+                    f"{('（并告 ' + '、'.join(others[:5]) + '）') if others else ''}：「{o['claim']}」。"
+                    f"只需追踪主受令方「{primary}」（及其所指挥部队）随后 1 个月内的实际执行情况："
+                    f"执行了→给出行动（日期+地点+内容）；计划变更或命令撤销→给出变更电文；"
+                    f"未执行→注明依据。{FRAME}",
             "答复_执行情况": "", "答复_依据": "",
         })
-    write_csv("batchI_断链命令考.csv", ["case_id", "日期", "签发者", "受令方", "问题", "答复_执行情况", "答复_依据"], rows)
+    write_csv("batchI_断链命令考.csv", ["case_id", "日期", "签发者", "主受令方", "问题", "答复_执行情况", "答复_依据"], rows)
 
 
 def batch_j_hq_seats():
@@ -180,6 +210,61 @@ def batch_k_unreachable():
     write_csv("batchK_不可达帧考.csv", ["case_id", "单位", "日期", "地名", "问题", "答复_判定", "答复_依据"], rows)
 
 
+def batch_e_aliases():
+    sys.path.insert(0, str(Path(__file__).parent))
+    from command_graph import COMPOUND, ORG_ISSUERS
+    from scenario_gen import GENERIC_PLACES
+    import re
+    graph = json.loads((REPO / "data" / "facts" / "command_graph.json").read_text(encoding="utf-8"))
+    reg = json.loads((REPO / "data" / "registry" / "units.json").read_text(encoding="utf-8"))
+    pool = {c["name"] for u in reg["units"] for c in (u.get("commanders") or [])}
+    pool |= {p for ps in COMPOUND.values() for p in ps}
+    pool |= set(json.loads((REPO / "data" / "registry" / "people.json").read_text(encoding="utf-8"))["people"])
+    for o in graph["orders"]:
+        pool |= set(o.get("persons") or [])
+        for r in o["recipients"]:
+            if r["kind"] == "person" and r.get("unitId"):
+                pool.add(r["name"])
+
+    # mechanical pre-filter (kimi round-0 feedback): don't spend quota on
+    # deterministic non-persons
+    NON_PERSON = {"全国", "第一", "记者", "地委", "党内", "所属", "区长", "党员",
+                  "民兵", "同志", "首长", "军区", "前委", "分局"}
+    REGIONISH = GENERIC_PLACES | {"太行", "太岳", "三边", "关中", "甘肃", "青海",
+                                  "晋绥", "华中", "冀东", "冀南", "冀中", "皖西"}
+    UNIT_SHORTHAND = re.compile(r"^[一二三四五六七八九十\d]{1,3}(旅|纵|纵队|军|师|团|野|兵团)$|^骑旅$|^[一二三]野$")
+    SURNAMES = set("王李张刘陈杨黄赵周吴徐孙马朱胡郭何罗高林郑谢宋唐韩冯邓曹彭萧蒋贺粟聂叶习")
+
+    ctx = defaultdict(list)
+    for o in graph["orders"]:
+        for r in o["recipients"]:
+            n = r["name"]
+            if (r.get("unitId") or r["kind"] == "org" or n in pool or n in COMPOUND
+                    or n in ORG_ISSUERS or n in NON_PERSON or n in REGIONISH
+                    or UNIT_SHORTHAND.match(n)
+                    or n.endswith(("军区", "兵团", "纵队", "党委", "政府", "部队", "分局", "局", "前委", "委员会"))):
+                continue
+            titleish = any(t in n for t in ("司令", "主席", "委员长", "副", "总", "老"))
+            compoundish = 2 <= len(n) <= 4 and all(c in SURNAMES for c in n)
+            codename = len(n) == 2 and not any(c in SURNAMES for c in n)
+            oddform = "（" in n or "同志" in n or len(n) >= 6
+            if titleish or compoundish or codename or oddform:
+                ctx[n].append(o)
+    rows = []
+    for name, occ in sorted(ctx.items(), key=lambda x: -len(x[1])):
+        ctx_txt = " ‖ ".join(
+            f"{o['date']} {o['issuer']}致电" + (f"《{o['title']}》" if o.get("title") else "")
+            + f"：{(o['claim'] or '')[:100]}" for o in occ[:3])
+        rows.append({
+            "case_id": f"alias-{len(rows)+1:03d}", "variant": name, "occurrences": len(occ),
+            "问题": f"下列电文的受令方称谓「{name}」指谁？请给全名；若系多人合称（如「彭张赵」=彭德怀+张宗逊+赵寿山），"
+                    f"请结合电文内容逐人展开；若系代号/化名，给本名与依据；若非人名（部队/机构/泛称），注明即可。"
+                    f"电文：{ctx_txt} {FRAME}",
+            "答复_全名": "", "答复_依据": "",
+        })
+    write_csv("batchE_人名同义考.csv", ["case_id", "variant", "occurrences", "问题", "答复_全名", "答复_依据"], rows)
+
+
 def sweep_sheets():
     (OUT / "batchL_清单式问卷.md").write_text("""# batchL 清单式问卷（P6-P9，非逐案）
 
@@ -218,6 +303,7 @@ def sweep_sheets():
 
 def main():
     facts = load_facts()
+    batch_e_aliases()
     batch_f_tenures()
     batch_g_designations(facts)
     batch_h_roc_armies(facts)
