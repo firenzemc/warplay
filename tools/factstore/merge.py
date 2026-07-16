@@ -146,13 +146,56 @@ def main():
                 continue
             if r.get("pos") and doc.startswith(PACIFIC_DOCS) and r["pos"][1] < 0:
                 r["pos"] = [r["pos"][0], r["pos"][1] + 360]  # dateline-continuous
+            # month-precision dates pad to a full day so every consumer can
+            # parse (earliest -> 15th, mid-month convention)
+            for k in ("earliest", "latest"):
+                if len(d.get(k) or "") == 7:
+                    d[k] = d[k] + "-15"
             records.append(r)
+
+    # kimi-adjudicated designation overrides: (raw designation, fact date) ->
+    # concrete unit. Applied before generic resolution so ambiguous bare
+    # numbers (第四纵队...) land on the adjudicated unit for that date.
+    desig_overrides = {}
+    ov_path = REPO / "data" / "facts" / "designation_overrides.jsonl"
+    if ov_path.exists():
+        for line in ov_path.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                o = json.loads(line)
+                desig_overrides[(o["raw"], o["date"])] = (o["unit"], o.get("side"))
+    # kimi-adjudicated subject corrections (主体张冠李戴): a fact that landed
+    # on the wrong unit, keyed by where it landed + when + where
+    subj_overrides = {}
+    sp = REPO / "data" / "facts" / "subject_overrides.jsonl"
+    if sp.exists():
+        for line in sp.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                o = json.loads(line)
+                subj_overrides[(o["fromUnitId"], o["date"], o.get("place"))] = o["unit"]
 
     # bucket by (unitId, type); then cluster by date-overlap + place proximity
     buckets = defaultdict(list)
     unmatched_units = defaultdict(int)
     for r in records:
-        uid = resolve_unit(r.get("unit") or r.get("issuer") or "", name_to_id, r.get("side"), uid_side)
+        raw_name = r.get("unit") or r.get("issuer") or ""
+        ov = desig_overrides.get((raw_name, r["date"]["earliest"]))
+        if ov:
+            uid = resolve_unit(ov[0], name_to_id, ov[1] or r.get("side"), uid_side)
+            if uid:
+                if uid_side.get(uid):
+                    r["side"] = uid_side[uid]  # adjudicated subject defines the side
+                r["_uid"] = uid
+                r["_pos"] = r.get("pos") or (places.get(r.get("place", "")) or {}).get("pos")
+                buckets[(uid, r.get("type", "movement"))].append(r)
+                continue
+        uid = resolve_unit(raw_name, name_to_id, r.get("side"), uid_side)
+        so = subj_overrides.get((uid, r["date"]["earliest"], (r.get("place") or "").strip() or None))
+        if so:
+            fixed = resolve_unit(so, name_to_id, None, uid_side)
+            if fixed:
+                uid = fixed
+                if uid_side.get(uid):
+                    r["side"] = uid_side[uid]
         if uid is None:
             unmatched_units[r.get("unit", "")] += 1
         r["_uid"] = uid or f"raw:{r.get('unit', '')}"

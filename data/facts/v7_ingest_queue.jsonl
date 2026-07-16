@@ -1,0 +1,677 @@
+{"kind": "f-unresolved-unit", "person": "林彪", "unit": "平津前线", "role": "司令员兼总前委书记", "frm": "1948-11", "to": "1949-02", "src": "百度百科/林彪; 1948年11月任平津前线司令员和中共平津前线总前委书记"}
+{"kind": "f-unresolved-unit", "person": "邓子恢", "unit": "华中分局", "role": "书记", "frm": "1945-09", "to": "1946-12", "src": "百度百科/邓子恢; 1945年9月任华中分局书记"}
+{"kind": "f-unresolved-unit", "person": "邓子恢", "unit": "华东局", "role": "副书记", "frm": "1946-12", "to": "1948-05", "src": "百度百科/邓子恢; 1946年底任华东局副书记"}
+{"kind": "f-unresolved-unit", "person": "邓子恢", "unit": "中原局", "role": "第三书记", "frm": "1948-05", "to": "1949-05", "src": "百度百科/邓子恢; 1948年5月9日任中原局第三书记兼中原军区副政委"}
+{"kind": "f-unresolved-unit", "person": "邓子恢", "unit": "华中局", "role": "第三书记", "frm": "1949-05", "to": "1950-12", "src": "百度百科/邓子恢; 1949年5月12日任华中局第三书记"}
+{"kind": "f-unresolved-unit", "person": "刘少奇", "unit": "中国人民解放军总政治部", "role": "主任", "frm": "1945-08", "to": "1950-12", "src": "中国军网; 抗日战争胜利后任中央军委副主席兼总政治部主任"}
+{"kind": "f-unresolved-unit", "person": "刘少奇", "unit": "中央人民政府人民革命军事委员会", "role": "副主席", "frm": "1949-10", "to": "1954-09", "src": "百度百科/中国共产党中央军事委员会"}
+{"kind": "f-unresolved-unit", "person": "叶剑英", "unit": "军事调处执行部", "role": "中共代表(首席)", "frm": "1946-01", "to": "1947-02", "src": "百度百科/叶剑英; 1946年1月赴北平任军事调处执行部中共代表"}
+{"kind": "f-unresolved-unit", "person": "叶剑英", "unit": "华北军政大学", "role": "校长兼政治委员", "frm": "1948-05", "to": "1949-02", "src": "百度百科/叶剑英; 1948年5月任华北军政大学校长兼政委"}
+{"kind": "f-unresolved-unit", "person": "叶剑英", "unit": "北平市军事管制委员会", "role": "主任", "frm": "1948-12", "to": "1949-08", "src": "百度百科/叶剑英; 1948年12月任北平市军事管制委员会主任兼市长"}
+{"kind": "f-unresolved-unit", "person": "叶剑英", "unit": "北平市", "role": "市长", "frm": "1948-12", "to": "1949-08", "src": "百度百科/叶剑英"}
+{"kind": "f-unresolved-unit", "person": "叶剑英", "unit": "中国人民解放军总参谋长", "role": "总参谋长", "frm": "1945-08", "to": "1949-10", "src": "百度百科/叶剑英; 解放战争时期历任中国人民解放军总参谋长"}
+{"kind": "f-unresolved-unit", "person": "王恩茂", "unit": "晋绥野战军第二纵队", "role": "政治部主任", "frm": "1946-11", "to": "1948-10", "src": "吉安市人民政府/王恩茂"}
+{"kind": "f-unresolved-unit", "person": "王恩茂", "unit": "晋绥野战军第二纵队", "role": "副政治委员", "frm": "1948-10", "to": "1949-02", "src": "中国人民解放军第二军/百度百科; 1948年10月任副政委"}
+{"kind": "f-unresolved-unit", "person": "邓小平", "unit": "中原局", "role": "第一书记", "frm": "1948-05", "to": "1949-05", "src": "红色文化网; 1948年5月中原局第一书记"}
+{"kind": "f-unresolved-unit", "person": "董必武", "unit": "华北军政大学", "role": "校长", "frm": "1948-05", "to": "1949-10", "src": "董必武在解放战争时期主要在华北工作,1948年5月华北军政大学成立时相关任职"}
+{"kind": "f-unresolved-unit", "person": "董必武", "unit": "中央人民政府人民革命军事委员会", "role": "委员", "frm": "1949-10", "to": "1950-12", "src": "董必武1949年后任中央人民政府委员、军委委员"}
+{"kind": "f-unresolved-unit", "person": "饶漱石", "unit": "华东军政委员会", "role": "主席", "frm": "1949-10", "to": "1950-12", "src": "百度百科/饶漱石"}
+{"kind": "f-unresolved-unit", "person": "饶漱石", "unit": "中央人民政府人民革命军事委员会", "role": "委员", "frm": "1949-10", "to": "1950-12", "src": "百度百科/饶漱石"}
+{"kind": "g-target-unresolved", "raw": "第28军", "date": "1949-02-01", "unit": "国民党军第28军", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "第28军", "date": "1949-04-20", "unit": "国民党军第28军", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "总前委", "date": "1948-11-10", "unit": "淮海战役总前委", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "总前委", "date": "1948-11-16", "unit": "淮海战役总前委", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "总前委", "date": "1948-12-01", "unit": "淮海战役总前委", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "总前委", "date": "1949-02-09", "unit": "渡江战役总前委", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "总前委", "date": "1949-02-11", "unit": "渡江战役总前委", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "总前委", "date": "1949-03-21", "unit": "渡江战役总前委", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "大同前线指挥部部队", "date": "1946-07-31", "unit": "解放军大同前线指挥部所属部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "大同前线指挥部部队", "date": "1946-08-01", "unit": "解放军大同前线指挥部所属部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "大同前线指挥部部队", "date": "1946-08-02", "unit": "解放军大同前线指挥部所属部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "大同前线指挥部部队", "date": "1946-08-04", "unit": "解放军大同前线指挥部所属部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "大同前线指挥部部队", "date": "1946-08-15", "unit": "解放军大同前线指挥部所属部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "大同前线指挥部部队", "date": "1946-09-05", "unit": "解放军大同前线指挥部所属部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "杜聿明集团", "date": "1948-12-16", "unit": "国民党军杜聿明集团", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "杜聿明集团", "date": "1948-12-16", "unit": "国民党军杜聿明集团", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "杜聿明集团", "date": "1948-12-16", "unit": "国民党军杜聿明集团", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "杜聿明集团", "date": "1948-12-17", "unit": "国民党军杜聿明集团", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "杜聿明集团", "date": "1948-12-19", "unit": "国民党军杜聿明集团", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "杜聿明集团", "date": "1948-12-20", "unit": "国民党军杜聿明集团", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "江汉军区部队", "date": "1946-07-01", "unit": "解放军江汉军区部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "江汉军区部队", "date": "1946-07-07", "unit": "解放军江汉军区部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "江汉军区部队", "date": "1946-08-27", "unit": "解放军江汉军区部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "江汉军区部队", "date": "1947-12-14", "unit": "解放军江汉军区部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "江汉军区部队", "date": "1947-12-15", "unit": "解放军江汉军区部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "江汉军区部队", "date": "1947-12-20", "unit": "解放军江汉军区部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第十九兵团", "date": "1949-05-20", "unit": "解放军第十九兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第十九兵团", "date": "1949-05-23", "unit": "解放军第十九兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第十九兵团", "date": "1949-06-13", "unit": "解放军第十九兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第十九兵团", "date": "1949-07-03", "unit": "解放军第十九兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第十九兵团", "date": "1949-07-05", "unit": "解放军第十九兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第十九兵团", "date": "1949-09-01", "unit": "解放军第十九兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "彭德怀", "date": "1949-03-28", "unit": "解放军副总司令彭德怀", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "整编第3军", "date": "1947-09-01", "unit": "豫陕鄂第3军分区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "整编第3军", "date": "1947-09-01", "unit": "豫陕鄂第3军分区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "新四军", "date": "1945-08-01", "unit": "新四军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "新四军", "date": "1945-08-01", "unit": "新四军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "新四军", "date": "1945-08-10", "unit": "新四军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "新四军", "date": "1945-08-26", "unit": "新四军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "新四军", "date": "1945-11-11", "unit": "新四军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "新四军", "date": "1946-04-01", "unit": "新四军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "新疆军区", "date": "1949-01-01", "unit": "国民党军新疆警备总司令部", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "新疆军区", "date": "1949-10-12", "unit": "解放军新疆分局", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "新疆军区", "date": "1949-12-17", "unit": "解放军新疆军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "新疆军区", "date": "1950-01-21", "unit": "解放军新疆军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "新疆军区", "date": "1950-03-01", "unit": "解放军新疆军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "新疆军区", "date": "1950-04-01", "unit": "解放军新疆军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "江汉军区第3军分区部队", "date": "1948-04-16", "unit": "解放军江汉军区部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "江汉军区第3军分区部队", "date": "1948-04-16", "unit": "解放军江汉军区部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "淮北支队", "date": "1946-12-26", "unit": "解放军淮北支队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "淮北支队", "date": "1947-01-01", "unit": "解放军淮北支队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "淮北支队", "date": "1947-01-11", "unit": "解放军淮北支队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "淮北支队", "date": "1947-02-01", "unit": "解放军淮北支队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "淮北支队", "date": "1947-03-01", "unit": "解放军淮北支队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "淮北支队", "date": "1947-11-01", "unit": "解放军淮北支队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "湖北军区", "date": "1949-05-01", "unit": "解放军湖北军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "湖北军区", "date": "1949-07-27", "unit": "解放军湖北军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "湖北军区", "date": "1949-07-30", "unit": "解放军湖北军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "湖北军区", "date": "1949-07-30", "unit": "解放军湖北军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "湖北军区", "date": "1950-01-01", "unit": "解放军湖北军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "湖北军区", "date": "1950-01-01", "unit": "解放军湖北军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "独立第五旅", "date": "1947-05-09", "unit": "解放军独立第5旅", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "独立第五旅", "date": "1947-05-12", "unit": "解放军独立第5旅", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "独立第五旅", "date": "1947-05-23", "unit": "解放军独立第5旅", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "独立第五旅", "date": "1947-05-29", "unit": "解放军独立第5旅", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "独立第五旅", "date": "1947-05-30", "unit": "解放军独立第5旅", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "独立第五旅", "date": "1947-06-13", "unit": "解放军独立第5旅", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第21军第230师", "date": "1949-05-27", "unit": "国民党军第21军第230师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "第21军第230师", "date": "1949-05-27", "unit": "国民党军第21军第230师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "第5军", "date": "1950-01-10", "unit": "解放军第5军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第5军", "date": "1950-03-01", "unit": "解放军第5军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第61军", "date": "1949-06-13", "unit": "解放军第61军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第61军", "date": "1949-07-10", "unit": "解放军第61军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第61军", "date": "1949-08-27", "unit": "解放军第61军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第61军", "date": "1949-08-30", "unit": "解放军第61军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第61军", "date": "1949-12-03", "unit": "解放军第61军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第61军", "date": "1949-12-15", "unit": "解放军第61军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "粤赣湘边纵队", "date": "1949-01-01", "unit": "解放军粤赣湘边纵队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "粤赣湘边纵队", "date": "1949-02-20", "unit": "解放军粤赣湘边纵队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "粤赣湘边纵队", "date": "1949-04-01", "unit": "解放军粤赣湘边纵队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "粤赣湘边纵队", "date": "1949-05-01", "unit": "解放军粤赣湘边纵队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "粤赣湘边纵队", "date": "1949-08-01", "unit": "解放军粤赣湘边纵队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "粤赣湘边纵队", "date": "1949-09-01", "unit": "解放军粤赣湘边纵队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "豫皖苏军区", "date": "1946-07-01", "unit": "解放军豫皖苏军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "豫皖苏军区", "date": "1946-11-08", "unit": "解放军豫皖苏军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "豫皖苏军区", "date": "1946-11-08", "unit": "解放军豫皖苏军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "豫皖苏军区", "date": "1946-12-01", "unit": "解放军豫皖苏军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "豫皖苏军区", "date": "1947-11-20", "unit": "解放军豫皖苏军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "豫皖苏军区", "date": "1948-07-01", "unit": "解放军豫皖苏军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "一支人民的军队（一支军）", "date": "1948-03-21", "unit": "一支人民的军队(一支军)", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "一支人民的军队（一支军）", "date": "1948-04-01", "unit": "一支人民的军队(一支军)", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "一支人民的军队（一支军）", "date": "1948-05-11", "unit": "一支人民的军队(一支军)", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "一支人民的军队（一支军）", "date": "1948-05-28", "unit": "一支人民的军队(一支军)", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "一支人民的军队（一支军）", "date": "1948-06-01", "unit": "一支人民的军队(一支军)", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "傅作义", "date": "1949-02-08", "unit": "傅作义起义部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "傅作义", "date": "1949-07-14", "unit": "傅作义起义部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "傅作义", "date": "1949-08-25", "unit": "傅作义起义部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "傅作义", "date": "1949-09-11", "unit": "傅作义起义部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "傅作义部", "date": "1946-09-03", "unit": "国民党军傅作义部", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "傅作义部", "date": "1946-09-05", "unit": "国民党军傅作义部", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "傅作义部", "date": "1946-10-07", "unit": "国民党军傅作义部", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "傅作义部", "date": "1946-10-10", "unit": "国民党军傅作义部", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "傅作义部", "date": "1949-01-21", "unit": "傅作义起义部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "国民党军整编第9师", "date": "1947-09-01", "unit": "国民党军整编第9师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军整编第9师", "date": "1947-09-08", "unit": "国民党军整编第9师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军整编第9师", "date": "1947-09-18", "unit": "国民党军整编第9师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军整编第9师", "date": "1947-11-06", "unit": "国民党军整编第9师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军整编第9师", "date": "1947-11-13", "unit": "国民党军整编第9师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军整编第9师", "date": "1947-09-01", "unit": "国民党军整编第9师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军整编第9师", "date": "1947-09-08", "unit": "国民党军整编第9师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军整编第9师", "date": "1947-09-18", "unit": "国民党军整编第9师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军整编第9师", "date": "1947-11-06", "unit": "国民党军整编第9师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军整编第9师", "date": "1947-11-13", "unit": "国民党军整编第9师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军第10军", "date": "1945-09-01", "unit": "解放军冀南纵队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "国民党军西进兵团", "date": "1948-09-28", "unit": "国民党军西进兵团", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军西进兵团", "date": "1948-10-05", "unit": "国民党军西进兵团(廖耀湘兵团)", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军西进兵团", "date": "1948-10-13", "unit": "国民党军西进兵团(廖耀湘兵团)", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军西进兵团", "date": "1948-10-14", "unit": "国民党军西进兵团(廖耀湘兵团)", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军西进兵团", "date": "1948-10-16", "unit": "国民党军西进兵团(廖耀湘兵团)", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党整编第47军", "date": "1947-12-20", "unit": "国民党军整编第47师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党整编第47军", "date": "1948-04-13", "unit": "国民党军整编第47师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党整编第47军", "date": "1948-09-21", "unit": "国民党军整编第47师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党第104军", "date": "1948-12-08", "unit": "国民党军第104军", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党第104军", "date": "1948-12-08", "unit": "国民党军第104军", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党第104军", "date": "1948-12-09", "unit": "国民党军第104军", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党第104军", "date": "1948-12-09", "unit": "国民党军第104军", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党第104军", "date": "1948-12-11", "unit": "国民党军第104军", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "整编第20师", "date": "1947-02-20", "unit": "国民党军整编第20师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "整编第20师", "date": "1947-05-15", "unit": "国民党军整编第20师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "整编第20师", "date": "1947-10-11", "unit": "国民党军整编第20师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "整编第20师", "date": "1947-11-23", "unit": "国民党军整编第20师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "整编第20师", "date": "1947-12-27", "unit": "国民党军整编第20师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "江汉军区", "date": "1945-08-01", "unit": "解放军江汉军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "江汉军区", "date": "1947-12-06", "unit": "解放军江汉军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "江汉军区", "date": "1947-12-06", "unit": "解放军江汉军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "江汉军区", "date": "1948-04-15", "unit": "解放军江汉军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "江汉军区", "date": "1948-06-01", "unit": "解放军江汉军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "淮海前线总前委", "date": "1948-11-16", "unit": "解放军淮海战役总前委", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "淮海前线总前委", "date": "1948-11-19", "unit": "解放军淮海战役总前委", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "淮海前线总前委", "date": "1948-11-23", "unit": "解放军淮海战役总前委", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "淮海前线总前委", "date": "1948-12-01", "unit": "解放军淮海战役总前委", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "淮海前线总前委", "date": "1948-12-17", "unit": "解放军淮海战役总前委", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "湖南军区", "date": "1949-08-01", "unit": "解放军湖南军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "湖南军区", "date": "1949-08-01", "unit": "解放军湖南军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "湖南军区", "date": "1950-01-01", "unit": "解放军湖南军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "湖南军区", "date": "1950-01-01", "unit": "解放军湖南军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "湖南军区", "date": "1950-04-01", "unit": "解放军湖南军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "白崇禧部", "date": "1949-07-13", "unit": "国民党军白崇禧部", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "白崇禧部", "date": "1949-08-04", "unit": "国民党军白崇禧部", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "白崇禧部", "date": "1949-09-21", "unit": "国民党军白崇禧部", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "白崇禧部", "date": "1949-10-01", "unit": "国民党军白崇禧部", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "白崇禧部", "date": "1949-10-06", "unit": "国民党军白崇禧部", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "皖南游击队", "date": "1947-05-30", "unit": "解放军皖南游击队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "皖南游击队", "date": "1947-10-31", "unit": "解放军皖南游击队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "皖南游击队", "date": "1948-10-01", "unit": "解放军皖南游击队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "皖南游击队", "date": "1948-11-10", "unit": "解放军皖南游击队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "皖南游击队", "date": "1949-05-01", "unit": "解放军皖南游击队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第18军", "date": "1949-05-05", "unit": "解放军第18军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第18军", "date": "1949-11-03", "unit": "解放军第18军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第18军", "date": "1949-12-01", "unit": "解放军第18军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第18军", "date": "1949-12-13", "unit": "解放军第18军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第18军", "date": "1950-01-01", "unit": "解放军第18军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第20兵团", "date": "1949-04-24", "unit": "解放军第20兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第20兵团", "date": "1949-04-25", "unit": "解放军第20兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第20兵团", "date": "1949-05-28", "unit": "解放军第20兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第21军、第99师", "date": "1949-05-15", "unit": "国民党军第21军、国民党军第99师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "第26军", "date": "1949-04-26", "unit": "解放军第26军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第26军", "date": "1949-05-12", "unit": "解放军第26军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第26军", "date": "1949-05-26", "unit": "解放军第26军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第26军", "date": "1949-07-11", "unit": "解放军第26军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第26军", "date": "1949-12-21", "unit": "国民党军第26军", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "第3兵团", "date": "1949-02-21", "unit": "解放军第3兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第3兵团", "date": "1949-03-31", "unit": "解放军第3兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第3兵团", "date": "1949-05-07", "unit": "解放军第3兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第3兵团", "date": "1950-04-01", "unit": "解放军第3兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第5兵团", "date": "1949-02-21", "unit": "解放军第5兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第5兵团", "date": "1949-03-31", "unit": "解放军第5兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第5兵团", "date": "1949-05-07", "unit": "解放军第5兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第5兵团", "date": "1950-04-01", "unit": "解放军第5兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "国军第七兵团", "date": "1948-11-05", "unit": "国民党军第7兵团", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国军第七兵团", "date": "1948-11-05", "unit": "国民党军第7兵团", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国军第七兵团", "date": "1948-11-06", "unit": "国民党军第7兵团", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国军第七兵团", "date": "1948-11-09", "unit": "国民党军第7兵团", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军李仙洲集团", "date": "1947-02-04", "unit": "国民党军李仙洲集团", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军李仙洲集团", "date": "1947-02-04", "unit": "国民党军李仙洲集团", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军李仙洲集团", "date": "1947-02-17", "unit": "国民党军李仙洲集团", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军李仙洲集团", "date": "1947-02-23", "unit": "国民党军李仙洲集团", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军第21军", "date": "1945-10-01", "unit": "解放军新四军第2纵队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "国民党军第21军", "date": "1946-01-13", "unit": "国民党军第21军", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军第43军", "date": "1945-09-01", "unit": "国民党军第43军", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党军第43军", "date": "1946-01-13", "unit": "国民党军第43军", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党空军", "date": "1948-06-20", "unit": "国民党空军", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党空军", "date": "1948-09-23", "unit": "国民党空军", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党空军", "date": "1948-12-11", "unit": "国民党空军", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "国民党空军", "date": "1948-12-13", "unit": "国民党空军", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "太岳纵队", "date": "1945-09-13", "unit": "解放军太岳纵队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "太岳纵队", "date": "1945-09-19", "unit": "解放军太岳纵队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "太岳纵队", "date": "1945-10-21", "unit": "解放军太岳纵队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "川南军区", "date": "1950-01-01", "unit": "解放军川南军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "川南军区", "date": "1950-01-01", "unit": "解放军川南军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "川南军区", "date": "1950-02-01", "unit": "解放军川南军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "川南军区", "date": "1950-02-22", "unit": "解放军川南军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "整编第36师", "date": "1947-08-14", "unit": "国民党军整编第36师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "整编第36师", "date": "1947-08-15", "unit": "国民党军整编第36师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "整编第36师", "date": "1948-08-24", "unit": "国民党军整编第36师残部", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "整编第36师", "date": "1948-10-16", "unit": "国民党军整编第36师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "整编第48师", "date": "1947-02-20", "unit": "国民党军整编第48师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "整编第48师", "date": "1947-04-10", "unit": "国民党军整编第48师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "整编第48师", "date": "1947-05-10", "unit": "国民党军整编第48师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "整编第48师", "date": "1947-05-15", "unit": "国民党军整编第48师", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "新四军第3师", "date": "1945-08-13", "unit": "解放军新四军第3师", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "新四军第3师", "date": "1945-09-13", "unit": "解放军新四军第3师", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "新四军第3师", "date": "1945-09-23", "unit": "解放军新四军第3师", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "新四军第3师", "date": "1945-09-28", "unit": "解放军新四军第3师", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "晋北野战军", "date": "1946-06-01", "unit": "解放军晋北野战军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "晋北野战军", "date": "1946-07-20", "unit": "解放军晋北野战军", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "晋北野战军", "date": "1946-07-30", "unit": "解放军晋北野战军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "晋北野战军", "date": "1946-08-15", "unit": "解放军晋北野战军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "晋绥野战军", "date": "1945-08-10", "unit": "解放军晋绥野战军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "晋绥野战军", "date": "1945-09-01", "unit": "解放军晋绥野战军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "晋绥野战军", "date": "1945-12-02", "unit": "解放军晋绥野战军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "晋绥野战军", "date": "1946-07-01", "unit": "解放军晋绥野战军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "桂滇边前委主力", "date": "1948-10-18", "unit": "解放军桂滇边纵队(桂滇边前委主力)", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "桂滇边前委主力", "date": "1948-10-21", "unit": "解放军桂滇边纵队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "桂滇边前委主力", "date": "1948-12-01", "unit": "解放军桂滇边纵队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "桂滇边前委主力", "date": "1948-12-14", "unit": "解放军桂滇边纵队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "江西军区", "date": "1949-01-01", "unit": "解放军江西军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "江西军区", "date": "1949-06-01", "unit": "解放军江西军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "江西军区", "date": "1949-07-07", "unit": "解放军江西军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "江西军区", "date": "1949-07-15", "unit": "解放军江西军区剿匪部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "海军", "date": "1950-01-01", "unit": "解放军海军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "海军", "date": "1950-01-01", "unit": "解放军海军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "海军", "date": "1950-04-14", "unit": "解放军海军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "海军", "date": "1950-05-01", "unit": "解放军海军", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "淮海战役总前委", "date": "1948-11-16", "unit": "中共淮海战役总前委", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "淮海战役总前委", "date": "1948-11-16", "unit": "中共淮海战役总前委", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "淮海战役总前委", "date": "1948-12-12", "unit": "中共淮海战役总前委", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "淮海战役总前委", "date": "1948-12-17", "unit": "中共淮海战役总前委", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "皖西军区部队", "date": "1947-12-01", "unit": "解放军皖西军区部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "皖西军区部队", "date": "1948-01-01", "unit": "解放军皖西军区部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "皖西军区部队", "date": "1948-06-01", "unit": "解放军皖西军区部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "皖西军区部队", "date": "1948-06-01", "unit": "解放军皖西军区部队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第12兵团", "date": "1950-04-01", "unit": "解放军第12兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第12兵团", "date": "1950-04-14", "unit": "解放军第12兵团(兵团部改为海军司令部)", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "第13兵团", "date": "1950-05-01", "unit": "解放军第13兵团", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "胡宗南", "date": "1950-03-26", "unit": "国民党军胡宗南", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "董其武部", "date": "1949-06-24", "unit": "国民党军绥远省政府主席董其武所部", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "董其武部", "date": "1949-07-21", "unit": "国民党军董其武部", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "董其武部", "date": "1949-10-29", "unit": "解放军绥远起义部队(董其武部)", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "董其武部", "date": "1949-11-11", "unit": "解放军第23兵团(董其武部)", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "西南军政长官公署", "date": "1949-10-01", "unit": "国民党军西南军政长官公署", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "西南军政长官公署", "date": "1949-11-15", "unit": "国民党军西南军政长官公署", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "西南军政长官公署", "date": "1949-12-08", "unit": "国民党军西南军政长官公署", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "西南军政长官公署", "date": "1949-12-15", "unit": "国民党军西南军政长官公署", "side": "roc"}
+{"kind": "g-target-unresolved", "raw": "西康军区", "date": "1950-01-01", "unit": "解放军西康军区(第62军兼)", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "西康军区", "date": "1950-01-01", "unit": "解放军西康军区(第62军兼)", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "西康军区", "date": "1950-02-08", "unit": "解放军西康军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "西康军区", "date": "1950-02-22", "unit": "解放军西康军区", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "闽浙赣游击纵队", "date": "1947-04-01", "unit": "解放军闽浙赣游击纵队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "闽浙赣游击纵队", "date": "1948-04-01", "unit": "解放军闽浙赣游击纵队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "闽浙赣游击纵队", "date": "1948-09-01", "unit": "解放军闽浙赣游击纵队", "side": "pla"}
+{"kind": "g-target-unresolved", "raw": "闽浙赣游击纵队", "date": "1948-12-31", "unit": "解放军闽浙赣游击纵队", "side": "pla"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1947-05-05", "desc": "陈谢（陈赓、谢富治）部队在晋南地区执行外线作战任务。蟠龙战斗已于5月3日胜利结束，西北野战兵团三战三"}
+{"kind": "i-subject-unresolved", "subject": "彭习", "date": "1947-05-14", "desc": "彭德怀、习仲勋指挥西北野战兵团继续执行蘑菇战术，在陕北与胡宗南部周旋。蒋介石驱我军至黄河以北歼灭的方"}
+{"kind": "i-subject-unresolved", "subject": "贺龙", "date": "1948-02-24", "desc": "贺龙组织从河东（晋绥地区）筹粮运至延长、宜川地区。西北野战军在宜川战役中取得大捷（2月24日发起，3"}
+{"kind": "i-subject-unresolved", "subject": "林彪", "date": "1949-04-01", "desc": "林彪作为中共代表团成员参与北平和谈。4月1日起，南京政府和平商谈代表团（张治中、邵力子等）与中共代表"}
+{"kind": "i-subject-unresolved", "subject": "林彪", "date": "1949-08-04", "desc": "林彪按中央军委指示极力争取程潜和平解决湖南问题。8月4日，程潜、陈明仁联名发布起义通电，宣布率部7万"}
+{"kind": "i-subject-unresolved", "subject": "林彪", "date": "1949-08-04", "desc": "林彪按中央指示与程潜谈判。程潜部队暂用国民党人民解放军名义，后于8月4日和平起义。起义部队后改编为中"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1947-03-25", "desc": "张宗逊按中央军委指示不要出动太早，让敌深入。3月25日，西北野战兵团在青化砭设伏全歼敌整编第31旅近"}
+{"kind": "i-subject-unresolved", "subject": "张鼎丞", "date": "1947-02-20", "desc": "华东野战军发起莱芜战役，歼敌5.6万余人，创解放战争以来空前大捷。此前未担任战斗任务的兵团按粟裕要求"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-10-14", "desc": "第四野战军第十五兵团在邓华指挥下解放广州"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-10-29", "desc": "广东战役结束，共歼国民党军6.2万余人，邓华兵团负责镇守广州地区防务"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-11-01", "desc": "刘邓正式下令发起西南战役，二野主力从湘西入川"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-11-06", "desc": "刘邓大军先头部队攻占洪茶渡口，从湖南茶洞入川，进入川东重镇洪安"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-12-08", "desc": "第十九军与第十八兵团在汉中会师，配合完成汉中陇南战役"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-12-30", "desc": "成都解放，西南战役取得决定性胜利，二野主力及配属部队完成入川作战"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-10-20", "desc": "第三军于10月20日后南移天水集结待命入川，准备配合二野解放西南"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-12-30", "desc": "第三军配合二野及十八兵团完成成都战役，西南战役取得决定性胜利"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-05-20", "desc": "西安已于5月20日解放，十八兵团先头部队接替第六军西安卫戍任务，第六军向宝鸡集中"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-05-29", "desc": "十八兵团先头部队由陕州附近渡河，迅速赶至潼关，再车运至西安户县，第七军等向礼泉前进"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-04-14", "desc": "王震率西北野战军第二纵队执行歼敌第135旅任务，参加羊马河伏击战，二纵与其他部队协同全歼该旅4700"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-04-14", "desc": "王震率第二纵队按部署在瓦蟠大道东西地区待机，参加羊马河战役全歼国民党军第135旅4700余人"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-04-15", "desc": "王震率第二纵队按彭德怀指示在羊马河战后争取休息三天，隐蔽休整于瓦窑堡附近地区"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-04-17", "desc": "王震率部执行查明瓦窑堡敌动态任务，发现敌第135旅已南下进入伏击圈（已于4月14日被全歼）"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-06-02", "desc": "王震率第二纵队、教导旅向曲子镇地区前进，准备歼敌骑二旅直及四团。"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-06-09", "desc": "各纵、旅从曲子镇地区出动，向环县进发，准备围攻环县。"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-07-07", "desc": "西北野战兵团教导旅会同第一纵队、新编第四旅向盐池宁夏马鸿逵骑兵团发起进攻，歼敌后占领盐池县城。三边战"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1947-09-25", "desc": "9月23日，西北野战军在延长县安家渠决定分兵内外线配合作战。第二、四纵队南下黄龙山。9月25日第四纵"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1947-09-14", "desc": "9月14日，西北野战军在关庄地区突然发起进攻，15日调整部署，16日展开追击。14-16日岔口关庄追"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1947-09-23", "desc": "执行了推迟南下的指示。彭德怀于9月23日在延长县西北安家渠召开纵队干部会议，决定内外线配合作战：内线"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-09-27", "desc": "执行了阻敌后南进的命令。王震率第二纵队从延安以东甘谷驿等地出发，经甘泉、富县、洛川一线节节击敌，向黄"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1947-10-18", "desc": "选择了北上方案。10月13日彭德怀致电中央军委决定集中六个旅北上打榆林、神木。10月14日毛泽东复电"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-12-04", "desc": "王震率第二纵队集结至米脂、绥德、清涧、安塞地区，开始冬季整训（诉苦三查），准备南进"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1948-02-23", "desc": "王震率第二纵队由山西禹门口强渡黄河，向宜川以南圪台街地区开进，参加宜川战役"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1948-03-01", "desc": "王震率第二纵队参加瓦子街围歼战，宜川战役全歼国民党整编第29军2.9万余人"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-03-05", "desc": "第一野战军因胡宗南、马步芳联合反扑，暂时难获各个歼敌机会，主动撤出部分县城，转移至黄陵、宜君、白水、"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-03-11", "desc": "第四军第十师在淳化以北墓坳地区给国民党八十二军以沉重打击，毙伤二四八师师长马德胜以下1000余人"}
+{"kind": "i-subject-unresolved", "subject": "杨罗耿", "date": "1949-05-17", "desc": "第二军占领泾阳，在泾阳塔地区歼灭敌第53师约两个团。18日第二军渡过泾河，进占咸阳，在行进间歼敌第5"}
+{"kind": "i-subject-unresolved", "subject": "杨罗耿", "date": "1949-05-18", "desc": "第三军渡泾河追击；第四军攻克醴泉（礼泉），19日解放乾县。第一军抢渡泾河后经咸阳、武功攻击前进。20"}
+{"kind": "i-subject-unresolved", "subject": "杨罗耿", "date": "1949-05-18", "desc": "第四军攻克醴泉（礼泉），俘敌原自卫团300余人。19日第四军解放乾县，占领监军镇，沿途消灭敌大批地方"}
+{"kind": "i-subject-unresolved", "subject": "杨罗耿", "date": "1949-05-19", "desc": "第二军解放兴平、武功；武功县自卫团起义。第四军解放乾县。敌90军53师残部继续西逃。第一军、第三军进"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-05-18", "desc": "第一军、第四军协同，18日进占咸阳西北，第一军沿武功、崇正寺方向追击，20日解放岐山和横水镇。第六军"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-05-20", "desc": "第六军从咸阳强渡渭河，11时进入西安。守敌南逃，西安解放。在中共地下党策应下，西安民众自卫总队副队长"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-05-22", "desc": "彭德怀指示第18兵团速运一两个师至灵石下车，经风陵渡过黄河接替第六军西安卫戍。第六十一军先头部队于6"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-06-07", "desc": "第18兵团第61军先头部队到达西安，接替第六军西安卫戍任务。第六军随即西进到阻敌地区，准备抗击胡马联"}
+{"kind": "i-subject-unresolved", "subject": "杨罗耿", "date": "1949-05-24", "desc": "第一野战军和地方武装解放临潼、渭南。25日解放华县、华阴、潼关，26日解放蓝田。敌投诚，缴获飞机21"}
+{"kind": "i-subject-unresolved", "subject": "杨罗耿", "date": "1949-05-26", "desc": "至26日，第一野战军和大荔分区地方武装解放了临潼、渭南、华县、华阴、潼关、蓝田等6座县城。同时渡过渭"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1947-03", "desc": "陈谢纵队在晋南发起局部反攻，配合陕北战场。由于战局变化，原定渡河袭占陇海洛线计划推迟。"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1947-05", "desc": "陈谢纵队参加晋南反攻，歼敌1.8万余人，为后续挺进豫西创造条件。"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1947-08-22", "desc": "陈谢集团强渡黄河，挺进豫西，切断陇海路潼洛段，配合刘邓大军南下和西北战场作战。"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1947-08-22", "desc": "1947年8月22日，陈谢集团（陈赓、谢富治）率晋冀鲁豫野战军第四纵队、第九纵队及第38军等部共8万"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1947-08-22", "desc": "1947年8月，陈谢兵团奉命南渡黄河，挺进豫西，与刘邓大军、陈粟大军并称为中央经略中原的三支主力部队"}
+{"kind": "i-subject-unresolved", "subject": "林", "date": "1946-02-1946-04", "desc": "林彪按照中央指示，在东北做好战斗准备，同时争取谈判。1946年2月，东北民主联军进行秀水河子战斗取得"}
+{"kind": "i-subject-unresolved", "subject": "林", "date": "1946-03", "desc": "林彪按中央指示做好战斗准备。1946年3月，苏联从东北撤军后，国共双方立即展开对沈阳、长春、四平等大"}
+{"kind": "i-subject-unresolved", "subject": "林", "date": "1946-12-31", "desc": "1946年12月31日，周恩来审定的《中共中央关于在各大城市组织响应北平学生运动的指示》发出。从19"}
+{"kind": "i-subject-unresolved", "subject": "彭习", "date": "1947-05-14", "desc": "1947年5月14日，周恩来、陆定一到真武洞马王庙滩，出席有5万多军民参加的庆祝陕北三战三捷（青化砭"}
+{"kind": "i-subject-unresolved", "subject": "林罗", "date": "1948-12-19", "desc": "1948年12月19日，中共中央发出《关于吸收平津地区知识分子问题给林彪等的指示》：在华北军政大学设"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1949-10-15", "desc": "中央电示新疆三区代表暂不另派代表去酒泉，待赛福鼎与彭德怀会谈"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1949-10-23", "desc": "赛福鼎、阿里木江、涂治乘机飞酒泉与彭德怀会谈后回新疆"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1949-10-15", "desc": "赛福鼎向中共中央递交入党申请书，毛泽东亲自批准"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1949-12-27", "desc": "赛福鼎正式加入中国共产党，成为新疆第一个维吾尔族共产党员"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-12-04", "desc": "中央人民政府第四次会议决定成立中南军政委员会（由华中改称）"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1950-02-05", "desc": "中南军政委员会成立大会在武汉举行，林彪为主席，邓子恢、叶剑英、程潜、张难先为副主席"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-11-01", "desc": "西蒙诺夫以《真理报》记者身份南下访问徐州、汉口、长沙等地"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-11-11", "desc": "毛泽东电示林彪、黄克诚妥为招待及护送西蒙诺夫到广西前线参观"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-11-14", "desc": "西蒙诺夫随军上前线，在桂林战役中亲身体验行军作战"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1950-01-17", "desc": "毛泽东致电彭德怀、习仲勋：陕甘宁三省今冬只在部分地区进行土改取得经验，推迟至明冬普遍进行"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1950-06-30", "desc": "《中华人民共和国土地改革法》公布施行，土改在新解放区全面展开"}
+{"kind": "i-subject-unresolved", "subject": "彭德怀", "date": "1950-05-13", "desc": "彭德怀回复西北局关于春耕、土改干部准备及整训工作情况（具体执行情况在西北局落实）"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1950-07-24", "desc": "西北军区执行报告方案：1950年3月组建第一军骑兵支队（680人）承担进藏任务。骑支在西宁整训后，6"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1950-02-19", "desc": "刘邓执行电示：滇南战役中，第38军第114、151师直插河口、靖边切断中越边境；第13军抢占蒙自机场"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-12-17", "desc": "张宗逊/西北军区执行报告：1949年12月第二军、六军到达指定防区。第一兵团团部驻迪化；第二军军部及"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1948-03-03", "desc": "王震率西北野战军第二纵队参加宜川战役，于3月3日攻克宜川城。整个宜川战役歼敌2.9万余人，击毙敌29"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1947-03-03", "desc": "张宗逊率陕甘宁野战集团军（辖第1纵队、新4旅等）出击陇东，3月3日晚向西华池胡宗南部第48旅发起攻击"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1946-11-20", "desc": "陈赓、谢富治率晋冀鲁豫野战军第4纵队（陈谢纵队）与晋绥野战军2纵举行吕梁战役，西渡汾河西进吕梁山区，"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-03-08", "desc": "王震率独立第4旅、359旅从延水关西渡黄河，隐蔽集结于延长附近，配合教导旅在临真镇、金盆湾地区各个歼"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-03-08", "desc": "王震率第四、第九两旅（独四旅、359旅）从延水关渡河，隐蔽集结延长附近，配合教导旅在临真、金盆湾地区"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1946-11-20", "desc": "陈赓率陈谢纵队与晋绥部队联合作战，举行吕梁战役（11月20日-1947年1月1日）。共歼敌2万余人，"}
+{"kind": "i-subject-unresolved", "subject": "彭习", "date": "1949-10-19", "desc": "毛泽东同意高凌云师与陕北伊盟部队合编。1949年5月29日左协中在《榆林局部和谈协议》签字，6月1日"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1947-05-12", "desc": "中央军委令独立第五旅到绥德后隐蔽休息，配合警区部队打击十一旅，相机收复波罗、响水、横山。独立第五旅1"}
+{"kind": "i-subject-unresolved", "subject": "彭习", "date": "1950-03-13", "desc": "中央军委同意彭习（彭德怀、习仲勋）所部第一野战军第三军第九师进军玉门剿匪布置。1950年3月，第三军"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1949-06-12", "desc": "第一野战军第三、第四军在泾阳、咸阳地区抗击马步芳、马鸿逵'二马'联合反扑。6月10日青宁二马大军压境"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-09-23", "desc": "王震率西北野战军第二纵队由大小劳山出发，经南泥湾、九龙泉、旧县等地南下黄龙山。10月3日黄龙行动委员"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-10-19", "desc": "王震率第二纵队与第四纵队联合包围宜川。10月19日晚形成包围，20日夜攻击凤翅山，21日下午攻克宜川"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-11-02", "desc": "王震率第二纵队在山西河津、稷山地区休整，进行诉苦和三查运动，补充新兵。休整期间开展新式整军运动，克服"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-10-21", "desc": "中央军委批准王震攻取宜川。10月19-21日，王震率第二纵队与第四纵队联合攻克宜川，全歼守敌新编第9"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-11-06", "desc": "王震率第二纵队在山西河津、稷山地区加紧整补。1948年1月16日至2月15日在河津、稷山休整，领导开"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-12-17", "desc": "王震率第二纵队参加运城战役。12月17日至28日，二纵与晋冀鲁豫第八纵队、吕梁军区独三旅等发起第三次"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1948-02-23", "desc": "王震率第二纵队从晋南出发，由禹门口强渡黄河，进至黄龙圪台、石台寺、杨家湾地区，准备侧击援敌。这是宜瓦"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1948-02-27", "desc": "王震率第二纵队集结圪台街，28日由南向北侧击援敌。3月1日二纵与兄弟部队在瓦子街地区发起总攻，全歼国"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1948-03-10", "desc": "宜瓦战役后，第二纵队参与扩大战果。1948年3月西北野战军继续出击，王震纵队参与了白水等地的作战行动"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-06-07", "desc": "杨罗（杨得志、罗瑞卿）率第十九兵团第六十一军从太原急速南下。5月26日自太原出发，强行军11天，先头"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-06-07", "desc": "第六十一军先头部队从风陵渡渡河后赶到西安/咸阳地区，接替第六军防务卫戍西安，第六军西进阻敌。胡马军于"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-06-11", "desc": "第六十一军向西安南山子午镇地区敌人进攻，守敌十二师向南逃跑被歼千余人。"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-06-11", "desc": "胡宗南与青宁二马自南北两方向向解放军发起全面反扑，解放军在咸阳、兴平、终南镇、王曲镇一线节节抗击。"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-06-13", "desc": "胡宗南集团第三十六军第一六五师被第二军包围歼灭于金渠镇地区，进攻西安外围的国民党军被击退。"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-06-16", "desc": "马继援集团死伤2000余人后被迫撤退，解放军未组织追击，陕中战役结束。"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-05-29", "desc": "第十八兵团原计划从灵宝渡河，后改从风陵渡河。5月29日潼关解放当天，风陵渡太岳军渡河司令部即派员到潼"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-06-06", "desc": "第十八兵团先头部队第六十一军从风陵渡渡河，然后乘火车进驻西安，参加陕中战役阻击胡马反扑。"}
+{"kind": "i-subject-unresolved", "subject": "贺龙", "date": "1949-11-27", "desc": "第十八兵团在贺龙统率下向秦岭以南追歼胡宗南部，先头部队先后解放凤县、留坝及秦岭主脉上的老君岭、旧佛坪"}
+{"kind": "i-subject-unresolved", "subject": "贺龙", "date": "1949-12-06", "desc": "第十八兵团配合第十九军解放汉中，12月11日贺龙率兵团前指由宝鸡出发向四川挺进。"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-11-27", "desc": "第十八兵团在贺龙统率下入川，配合第七军、第十九军等部，11月27日先头部队解放凤县、留坝等地，跟踪追"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-12-11", "desc": "贺龙率第十八兵团前指由陕西宝鸡出发，沿川陕公路向四川挺进。"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-11-07", "desc": "中共中央决定成立川西北军政委员会（后称川西北临时军政委员会），贺龙为主任，统一领导军事、政治、党务、"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-11-22", "desc": "中共中央同意川西北临时军政委员会名单：贺龙为主任，王维舟、李井泉为副主任，周士第、王新亭等为委员。"}
+{"kind": "i-subject-unresolved", "subject": "彭习", "date": "1947-08-22", "desc": "陈谢兵团（陈赓、谢富治）于8月22日渡过黄河进军豫西，而非先到陕北。兵团渡过黄河后在陇海路洛阳至潼关"}
+{"kind": "i-subject-unresolved", "subject": "彭习", "date": "1947-09-02", "desc": "陈谢兵团继续南下，攻占卢氏、灵宝、陕县等地，威胁潼关，配合刘邓大军挺进大别山。"}
+{"kind": "i-subject-unresolved", "subject": "彭习", "date": "1947-05-30", "desc": "吕梁战役中解放军解放乡宁、吉县、大宁、蒲县等县城。乡宁、吉县、大宁均于1947年5月解放，蒲县于19"}
+{"kind": "i-subject-unresolved", "subject": "彭习", "date": "1947-05-26", "desc": "晋绥军区部队发起吕梁战役，攻占乡宁、吉县、蒲县、大宁等地，控制马头关渡口，保卫延安侧翼安全"}
+{"kind": "i-subject-unresolved", "subject": "彭习", "date": "1947-06", "desc": "西北野战兵团挥师陇东，北进三边，收复环县、定边、安边、靖边等地"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1947-03-06", "desc": "陈谢纵队接命准备渡河攻占阌乡、陕县等地，破坏陇海路潼洛段"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1947-03-19", "desc": "陈谢率五个旅渡河袭占陇海潼洛线，配合内线保卫延安"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-11-27", "desc": "中央军委决定贺李所部（十八兵团及其他）应受刘邓张李指挥，协同歼灭川康各敌"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-12", "desc": "贺龙率十八兵团由陕入川，配合二野解放西南、四川"}
+{"kind": "k-subject-unresolved", "subject": "国民党军何思源部/李先良部", "date": "1945-09-01", "place": "即墨"}
+{"kind": "k-subject-unresolved", "subject": "国民党军第89师", "date": "1946-02-08", "place": "辽宁阜新、彰武"}
+{"kind": "k-subject-unresolved", "subject": "冀热辽军区第15军分区部队（1945年9月进军东北）", "date": "1945-09-01", "place": "赤峰"}
+{"kind": "k-subject-unresolved", "subject": "国民党军第9绥靖区/李延年部", "date": "1948-11-05", "place": "海州"}
+{"kind": "l1-unresolved", "unit": "国民党军新编第11旅", "date": "1945-10-25"}
+{"kind": "l1-unresolved", "unit": "国民党军第6路军", "date": "1946-01-09"}
+{"kind": "l1-unresolved", "unit": "国民党军第38军第55师等部", "date": "1946-05-15"}
+{"kind": "l1-unresolved", "unit": "国民党军第184师", "date": "1946-05-30"}
+{"kind": "l1-unresolved", "unit": "国民党军陕北保安指挥部等部", "date": "1946-10-13"}
+{"kind": "l1-unresolved", "unit": "国民党军东北保安第3支队", "date": "1947-05-01"}
+{"kind": "l1-unresolved", "unit": "国民党军暂编第58师", "date": "1948-02-25"}
+{"kind": "l1-unresolved", "unit": "国民党军暂编第53师", "date": "1948-11-01"}
+{"kind": "l1-unresolved", "unit": "国民党军第110师", "date": "1948-11-27"}
+{"kind": "l1-unresolved", "unit": "国民党军第4兵团部", "date": "1949-01-21"}
+{"kind": "l1-unresolved", "unit": "国民党海军重庆号巡洋舰", "date": "1949-02-25"}
+{"kind": "l1-unresolved", "unit": "国民党军空军伞兵第3团", "date": "1949-04-15"}
+{"kind": "l1-unresolved", "unit": "国民党军江阴要塞", "date": "1949-04-21"}
+{"kind": "l1-unresolved", "unit": "国民党海军第二舰队", "date": "1949-04-23"}
+{"kind": "l1-unresolved", "unit": "国民党军第51军兼淞沪警备副司令部", "date": "1949-05-26"}
+{"kind": "l1-unresolved", "unit": "国民党军长沙绥靖公署", "date": "1949-08-04"}
+{"kind": "l1-unresolved", "unit": "国民党军第173师等部", "date": "1949-09-11"}
+{"kind": "l1-unresolved", "unit": "国民党军绥远部队", "date": "1949-09-19"}
+{"kind": "l1-unresolved", "unit": "国民党军新疆警备总司令部", "date": "1949-09-25"}
+{"kind": "l1-unresolved", "unit": "国民党军成都警备司令部", "date": "1949-12-09"}
+{"kind": "l1-unresolved", "unit": "国民党军贵州独立第2师", "date": "1949-12-18"}
+{"kind": "l1-unresolved", "unit": "国民党军贵州独立第3师", "date": "1949-12-19"}
+{"kind": "l1-unresolved", "unit": "国民党军西南第1路游击总司令部", "date": "1949-12-22"}
+{"kind": "l1-unresolved", "unit": "国民党军独立第263师", "date": "1949-12-22"}
+{"kind": "l1-unresolved", "unit": "国民党军第361师等部", "date": "1949-12-22"}
+{"kind": "l1-unresolved", "unit": "国民党军联勤第4补给区", "date": "1949-12-23"}
+{"kind": "l2-no-geocode", "city": "自贡", "date": "1949-12-05"}
+{"kind": "l2-no-geocode", "city": "广元", "date": "1949-12-14"}
+{"kind": "l2-no-geocode", "city": "内江", "date": "1949-12-12"}
+{"kind": "l2-no-geocode", "city": "达州", "date": "1949-12-28"}
+{"kind": "l2-no-geocode", "city": "攀枝花", "date": "1950-03-27"}
+{"kind": "l2-no-geocode", "city": "泸定", "date": "1950-03-22"}
+{"kind": "l2-no-geocode", "city": "铜仁", "date": "1949-11-11"}
+{"kind": "l2-no-geocode", "city": "六盘水", "date": "1949-11-15"}
+{"kind": "l2-no-geocode", "city": "大理", "date": "1950-02-24"}
+{"kind": "l2-no-geocode", "city": "楚雄", "date": "1950-02-24"}
+{"kind": "l2-no-geocode", "city": "丽江", "date": "1950-02-24"}
+{"kind": "l2-no-geocode", "city": "个旧", "date": "1950-01-17"}
+{"kind": "l2-no-geocode", "city": "开远", "date": "1950-01-18"}
+{"kind": "l2-no-geocode", "city": "普洱", "date": "1950-02-24"}
+{"kind": "l2-no-geocode", "city": "临沧", "date": "1950-02-24"}
+{"kind": "l2-no-geocode", "city": "德宏", "date": "1950-04-21"}
+{"kind": "l2-no-geocode", "city": "怒江", "date": "1950-04-21"}
+{"kind": "l2-no-geocode", "city": "迪庆", "date": "1950-02-24"}
+{"kind": "l2-no-geocode", "city": "西双版纳", "date": "1950-02-24"}
+{"kind": "l2-no-geocode", "city": "红河", "date": "1950-01-16"}
+{"kind": "l2-no-geocode", "city": "思茅", "date": "1950-02-24"}
+{"kind": "l2-no-geocode", "city": "景洪", "date": "1950-02-24"}
+{"kind": "l2-no-geocode", "city": "吴忠", "date": "1949-09-22"}
+{"kind": "l2-no-geocode", "city": "灵武", "date": "1949-09-23"}
+{"kind": "l2-no-geocode", "city": "阿拉善旗", "date": "1949-09-23"}
+{"kind": "l2-no-geocode", "city": "永宁", "date": "1949-09-27"}
+{"kind": "l2-no-geocode", "city": "平罗", "date": "1949-09-28"}
+{"kind": "l2-no-geocode", "city": "贺兰", "date": "1949-09-28"}
+{"kind": "l2-no-geocode", "city": "河源", "date": "1949-09-19"}
+{"kind": "l2-no-geocode", "city": "乳源", "date": "1949-10-09"}
+{"kind": "l2-no-geocode", "city": "海丰", "date": "1949-10-11"}
+{"kind": "l2-no-geocode", "city": "博罗", "date": "1949-10-13"}
+{"kind": "l2-no-geocode", "city": "花县", "date": "1949-10-13"}
+{"kind": "l2-no-geocode", "city": "番禺", "date": "1949-10-14"}
+{"kind": "l2-no-geocode", "city": "宝安", "date": "1949-10-16"}
+{"kind": "l2-no-geocode", "city": "汕尾", "date": "1949-10-17"}
+{"kind": "l2-no-geocode", "city": "肇庆", "date": "1949-10-18"}
+{"kind": "l2-no-geocode", "city": "德庆", "date": "1949-10-18"}
+{"kind": "l2-no-geocode", "city": "封开", "date": "1949-10-18"}
+{"kind": "l2-no-geocode", "city": "高要", "date": "1949-10-18"}
+{"kind": "l2-no-geocode", "city": "深圳镇", "date": "1949-10-19"}
+{"kind": "l2-no-geocode", "city": "揭阳", "date": "1949-10-19"}
+{"kind": "l2-no-geocode", "city": "顺德", "date": "1949-10-28"}
+{"kind": "l2-no-geocode", "city": "电白", "date": "1949-11-02"}
+{"kind": "l2-no-geocode", "city": "宜北", "date": "1949-11-20"}
+{"kind": "l2-no-geocode", "city": "阳朔", "date": "1949-11-22"}
+{"kind": "l2-no-geocode", "city": "罗城", "date": "1949-11-23"}
+{"kind": "l2-no-geocode", "city": "思恩", "date": "1949-11-24"}
+{"kind": "l2-no-geocode", "city": "南丹", "date": "1949-11-25"}
+{"kind": "l2-no-geocode", "city": "忻城", "date": "1949-11-27"}
+{"kind": "l2-no-geocode", "city": "东兰", "date": "1949-11-29"}
+{"kind": "l2-no-geocode", "city": "凤山", "date": "1949-11-29"}
+{"kind": "l2-no-geocode", "city": "象县", "date": "1949-11-29"}
+{"kind": "l2-no-geocode", "city": "玉林", "date": "1949-11-29"}
+{"kind": "l2-no-geocode", "city": "北流", "date": "1949-11-29"}
+{"kind": "l2-no-geocode", "city": "迁江", "date": "1949-12-01"}
+{"kind": "l2-no-geocode", "city": "兴业", "date": "1949-12-01"}
+{"kind": "l2-no-geocode", "city": "宜山", "date": "1949-12-02"}
+{"kind": "l2-no-geocode", "city": "平南", "date": "1949-12-03"}
+{"kind": "l2-no-geocode", "city": "贵县", "date": "1949-12-04"}
+{"kind": "l2-no-geocode", "city": "武鸣", "date": "1949-12-05"}
+{"kind": "l2-no-geocode", "city": "邕宁", "date": "1949-12-05"}
+{"kind": "l2-no-geocode", "city": "上思", "date": "1949-12-08"}
+{"kind": "l2-no-geocode", "city": "镇南关", "date": "1949-12-11"}
+{"kind": "l2-no-geocode", "city": "温宿", "date": "1949-11-29"}
+{"kind": "l2-no-geocode", "city": "灵台", "date": "1949-07-25"}
+{"kind": "l2-no-geocode", "city": "泾川", "date": "1949-07-27"}
+{"kind": "l2-no-geocode", "city": "隆德", "date": "1949-08-03"}
+{"kind": "l2-no-geocode", "city": "秦安", "date": "1949-08-04"}
+{"kind": "l2-no-geocode", "city": "甘谷", "date": "1949-08-05"}
+{"kind": "l2-no-geocode", "city": "通渭", "date": "1949-08-06"}
+{"kind": "l2-no-geocode", "city": "静宁", "date": "1949-08-06"}
+{"kind": "l2-no-geocode", "city": "武山", "date": "1949-08-10"}
+{"kind": "l2-no-geocode", "city": "海原", "date": "1949-08-11"}
+{"kind": "l2-no-geocode", "city": "会宁", "date": "1949-08-12"}
+{"kind": "l2-no-geocode", "city": "西吉", "date": "1949-08-13"}
+{"kind": "l2-no-geocode", "city": "漳县", "date": "1949-08-13"}
+{"kind": "l2-no-geocode", "city": "定西", "date": "1949-08-14"}
+{"kind": "l2-no-geocode", "city": "临洮", "date": "1949-08-16"}
+{"kind": "l2-no-geocode", "city": "礼县", "date": "1949-08-17"}
+{"kind": "l2-no-geocode", "city": "康乐", "date": "1949-08-20"}
+{"kind": "l2-no-geocode", "city": "和政", "date": "1949-08-21"}
+{"kind": "l2-no-geocode", "city": "宁定", "date": "1949-08-22"}
+{"kind": "l2-no-geocode", "city": "永登", "date": "1949-09-03"}
+{"kind": "l2-no-geocode", "city": "古浪", "date": "1949-09-13"}
+{"kind": "l2-no-geocode", "city": "永昌", "date": "1949-09-19"}
+{"kind": "l2-no-geocode", "city": "临泽", "date": "1949-09-22"}
+{"kind": "l2-no-geocode", "city": "民勤", "date": "1949-09-22"}
+{"kind": "l2-no-geocode", "city": "高台", "date": "1949-09-24"}
+{"kind": "l2-no-geocode", "city": "金塔", "date": "1949-09-26"}
+{"kind": "l2-no-geocode", "city": "安西", "date": "1949-09-28"}
+{"kind": "l2-no-geocode", "city": "敦煌", "date": "1949-09-28"}
+{"kind": "l2-no-geocode", "city": "宕昌", "date": "1949-11-11"}
+{"kind": "l2-no-geocode", "city": "两当", "date": "1949-12-04"}
+{"kind": "l2-no-geocode", "city": "徽县", "date": "1949-12-04"}
+{"kind": "l2-no-geocode", "city": "康县", "date": "1949-12-09"}
+{"kind": "l2-no-geocode", "city": "文县", "date": "1949-12-11"}
+{"kind": "l2-no-geocode", "city": "连江", "date": "1949-08-16"}
+{"kind": "l2-no-geocode", "city": "长乐", "date": "1949-08-16"}
+{"kind": "l2-no-geocode", "city": "闽侯", "date": "1949-08-17"}
+{"kind": "l2-no-geocode", "city": "惠安", "date": "1949-08-23"}
+{"kind": "l2-no-geocode", "city": "仙游", "date": "1949-08-25"}
+{"kind": "l2-no-geocode", "city": "晋江", "date": "1949-08-31"}
+{"kind": "l2-no-geocode", "city": "永春", "date": "1949-08-31"}
+{"kind": "l2-no-geocode", "city": "长泰", "date": "1949-09-19"}
+{"kind": "l2-no-geocode", "city": "南靖", "date": "1949-09-19"}
+{"kind": "l2-no-geocode", "city": "漳浦", "date": "1949-09-30"}
+{"kind": "l2-no-geocode", "city": "云霄", "date": "1949-09-30"}
+{"kind": "l2-no-geocode", "city": "角屿", "date": "1949-10-09"}
+{"kind": "l2-no-geocode", "city": "德化", "date": "1949-11-24"}
+{"kind": "l2-no-geocode", "city": "民和", "date": "1949-09-02"}
+{"kind": "l2-no-geocode", "city": "湟源", "date": "1949-09-09"}
+{"kind": "l2-no-geocode", "city": "互助", "date": "1949-09-12"}
+{"kind": "l2-no-geocode", "city": "湟中", "date": "1949-09-12"}
+{"kind": "l2-no-geocode", "city": "贵德", "date": "1949-09-18"}
+{"kind": "l2-no-geocode", "city": "同仁", "date": "1949-09-22"}
+{"kind": "l2-no-geocode", "city": "共和", "date": "1949-09-23"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1947-05-05", "desc": "陈谢（陈赓、谢富治）部队在晋南地区执行外线作战任务。蟠龙战斗已于5月3日胜利结束，西北野战兵团三战三"}
+{"kind": "i-subject-unresolved", "subject": "彭习", "date": "1947-05-14", "desc": "彭德怀、习仲勋指挥西北野战兵团继续执行蘑菇战术，在陕北与胡宗南部周旋。蒋介石驱我军至黄河以北歼灭的方"}
+{"kind": "i-subject-unresolved", "subject": "贺龙", "date": "1948-02-24", "desc": "贺龙组织从河东（晋绥地区）筹粮运至延长、宜川地区。西北野战军在宜川战役中取得大捷（2月24日发起，3"}
+{"kind": "i-subject-unresolved", "subject": "林彪", "date": "1949-04-01", "desc": "林彪作为中共代表团成员参与北平和谈。4月1日起，南京政府和平商谈代表团（张治中、邵力子等）与中共代表"}
+{"kind": "i-subject-unresolved", "subject": "林彪", "date": "1949-08-04", "desc": "林彪按中央军委指示极力争取程潜和平解决湖南问题。8月4日，程潜、陈明仁联名发布起义通电，宣布率部7万"}
+{"kind": "i-subject-unresolved", "subject": "林彪", "date": "1949-08-04", "desc": "林彪按中央指示与程潜谈判。程潜部队暂用国民党人民解放军名义，后于8月4日和平起义。起义部队后改编为中"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1947-03-25", "desc": "张宗逊按中央军委指示不要出动太早，让敌深入。3月25日，西北野战兵团在青化砭设伏全歼敌整编第31旅近"}
+{"kind": "i-subject-unresolved", "subject": "张鼎丞", "date": "1947-02-20", "desc": "华东野战军发起莱芜战役，歼敌5.6万余人，创解放战争以来空前大捷。此前未担任战斗任务的兵团按粟裕要求"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-10-14", "desc": "第四野战军第十五兵团在邓华指挥下解放广州"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-10-29", "desc": "广东战役结束，共歼国民党军6.2万余人，邓华兵团负责镇守广州地区防务"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-11-01", "desc": "刘邓正式下令发起西南战役，二野主力从湘西入川"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-11-06", "desc": "刘邓大军先头部队攻占洪茶渡口，从湖南茶洞入川，进入川东重镇洪安"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-12-08", "desc": "第十九军与第十八兵团在汉中会师，配合完成汉中陇南战役"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-12-30", "desc": "成都解放，西南战役取得决定性胜利，二野主力及配属部队完成入川作战"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-10-20", "desc": "第三军于10月20日后南移天水集结待命入川，准备配合二野解放西南"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-12-30", "desc": "第三军配合二野及十八兵团完成成都战役，西南战役取得决定性胜利"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-05-20", "desc": "西安已于5月20日解放，十八兵团先头部队接替第六军西安卫戍任务，第六军向宝鸡集中"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-05-29", "desc": "十八兵团先头部队由陕州附近渡河，迅速赶至潼关，再车运至西安户县，第七军等向礼泉前进"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-04-14", "desc": "王震率西北野战军第二纵队执行歼敌第135旅任务，参加羊马河伏击战，二纵与其他部队协同全歼该旅4700"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-04-14", "desc": "王震率第二纵队按部署在瓦蟠大道东西地区待机，参加羊马河战役全歼国民党军第135旅4700余人"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-04-15", "desc": "王震率第二纵队按彭德怀指示在羊马河战后争取休息三天，隐蔽休整于瓦窑堡附近地区"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-04-17", "desc": "王震率部执行查明瓦窑堡敌动态任务，发现敌第135旅已南下进入伏击圈（已于4月14日被全歼）"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-06-02", "desc": "王震率第二纵队、教导旅向曲子镇地区前进，准备歼敌骑二旅直及四团。"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-06-09", "desc": "各纵、旅从曲子镇地区出动，向环县进发，准备围攻环县。"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-07-07", "desc": "西北野战兵团教导旅会同第一纵队、新编第四旅向盐池宁夏马鸿逵骑兵团发起进攻，歼敌后占领盐池县城。三边战"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1947-09-25", "desc": "9月23日，西北野战军在延长县安家渠决定分兵内外线配合作战。第二、四纵队南下黄龙山。9月25日第四纵"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1947-09-14", "desc": "9月14日，西北野战军在关庄地区突然发起进攻，15日调整部署，16日展开追击。14-16日岔口关庄追"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1947-09-23", "desc": "执行了推迟南下的指示。彭德怀于9月23日在延长县西北安家渠召开纵队干部会议，决定内外线配合作战：内线"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-09-27", "desc": "执行了阻敌后南进的命令。王震率第二纵队从延安以东甘谷驿等地出发，经甘泉、富县、洛川一线节节击敌，向黄"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1947-10-18", "desc": "选择了北上方案。10月13日彭德怀致电中央军委决定集中六个旅北上打榆林、神木。10月14日毛泽东复电"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-12-04", "desc": "王震率第二纵队集结至米脂、绥德、清涧、安塞地区，开始冬季整训（诉苦三查），准备南进"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1948-02-23", "desc": "王震率第二纵队由山西禹门口强渡黄河，向宜川以南圪台街地区开进，参加宜川战役"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1948-03-01", "desc": "王震率第二纵队参加瓦子街围歼战，宜川战役全歼国民党整编第29军2.9万余人"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-03-05", "desc": "第一野战军因胡宗南、马步芳联合反扑，暂时难获各个歼敌机会，主动撤出部分县城，转移至黄陵、宜君、白水、"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-03-11", "desc": "第四军第十师在淳化以北墓坳地区给国民党八十二军以沉重打击，毙伤二四八师师长马德胜以下1000余人"}
+{"kind": "i-subject-unresolved", "subject": "杨罗耿", "date": "1949-05-17", "desc": "第二军占领泾阳，在泾阳塔地区歼灭敌第53师约两个团。18日第二军渡过泾河，进占咸阳，在行进间歼敌第5"}
+{"kind": "i-subject-unresolved", "subject": "杨罗耿", "date": "1949-05-18", "desc": "第三军渡泾河追击；第四军攻克醴泉（礼泉），19日解放乾县。第一军抢渡泾河后经咸阳、武功攻击前进。20"}
+{"kind": "i-subject-unresolved", "subject": "杨罗耿", "date": "1949-05-18", "desc": "第四军攻克醴泉（礼泉），俘敌原自卫团300余人。19日第四军解放乾县，占领监军镇，沿途消灭敌大批地方"}
+{"kind": "i-subject-unresolved", "subject": "杨罗耿", "date": "1949-05-19", "desc": "第二军解放兴平、武功；武功县自卫团起义。第四军解放乾县。敌90军53师残部继续西逃。第一军、第三军进"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-05-18", "desc": "第一军、第四军协同，18日进占咸阳西北，第一军沿武功、崇正寺方向追击，20日解放岐山和横水镇。第六军"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-05-20", "desc": "第六军从咸阳强渡渭河，11时进入西安。守敌南逃，西安解放。在中共地下党策应下，西安民众自卫总队副队长"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-05-22", "desc": "彭德怀指示第18兵团速运一两个师至灵石下车，经风陵渡过黄河接替第六军西安卫戍。第六十一军先头部队于6"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-06-07", "desc": "第18兵团第61军先头部队到达西安，接替第六军西安卫戍任务。第六军随即西进到阻敌地区，准备抗击胡马联"}
+{"kind": "i-subject-unresolved", "subject": "杨罗耿", "date": "1949-05-24", "desc": "第一野战军和地方武装解放临潼、渭南。25日解放华县、华阴、潼关，26日解放蓝田。敌投诚，缴获飞机21"}
+{"kind": "i-subject-unresolved", "subject": "杨罗耿", "date": "1949-05-26", "desc": "至26日，第一野战军和大荔分区地方武装解放了临潼、渭南、华县、华阴、潼关、蓝田等6座县城。同时渡过渭"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1947-03", "desc": "陈谢纵队在晋南发起局部反攻，配合陕北战场。由于战局变化，原定渡河袭占陇海洛线计划推迟。"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1947-05", "desc": "陈谢纵队参加晋南反攻，歼敌1.8万余人，为后续挺进豫西创造条件。"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1947-08-22", "desc": "陈谢集团强渡黄河，挺进豫西，切断陇海路潼洛段，配合刘邓大军南下和西北战场作战。"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1947-08-22", "desc": "1947年8月22日，陈谢集团（陈赓、谢富治）率晋冀鲁豫野战军第四纵队、第九纵队及第38军等部共8万"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1947-08-22", "desc": "1947年8月，陈谢兵团奉命南渡黄河，挺进豫西，与刘邓大军、陈粟大军并称为中央经略中原的三支主力部队"}
+{"kind": "i-subject-unresolved", "subject": "林", "date": "1946-03", "desc": "林彪按中央指示做好战斗准备。1946年3月，苏联从东北撤军后，国共双方立即展开对沈阳、长春、四平等大"}
+{"kind": "i-subject-unresolved", "subject": "林", "date": "1946-12-31", "desc": "1946年12月31日，周恩来审定的《中共中央关于在各大城市组织响应北平学生运动的指示》发出。从19"}
+{"kind": "i-subject-unresolved", "subject": "彭习", "date": "1947-05-14", "desc": "1947年5月14日，周恩来、陆定一到真武洞马王庙滩，出席有5万多军民参加的庆祝陕北三战三捷（青化砭"}
+{"kind": "i-subject-unresolved", "subject": "林罗", "date": "1948-12-19", "desc": "1948年12月19日，中共中央发出《关于吸收平津地区知识分子问题给林彪等的指示》：在华北军政大学设"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1949-10-15", "desc": "中央电示新疆三区代表暂不另派代表去酒泉，待赛福鼎与彭德怀会谈"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1949-10-23", "desc": "赛福鼎、阿里木江、涂治乘机飞酒泉与彭德怀会谈后回新疆"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1949-10-15", "desc": "赛福鼎向中共中央递交入党申请书，毛泽东亲自批准"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1949-12-27", "desc": "赛福鼎正式加入中国共产党，成为新疆第一个维吾尔族共产党员"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-12-04", "desc": "中央人民政府第四次会议决定成立中南军政委员会（由华中改称）"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1950-02-05", "desc": "中南军政委员会成立大会在武汉举行，林彪为主席，邓子恢、叶剑英、程潜、张难先为副主席"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-11-01", "desc": "西蒙诺夫以《真理报》记者身份南下访问徐州、汉口、长沙等地"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-11-11", "desc": "毛泽东电示林彪、黄克诚妥为招待及护送西蒙诺夫到广西前线参观"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-11-14", "desc": "西蒙诺夫随军上前线，在桂林战役中亲身体验行军作战"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1950-01-17", "desc": "毛泽东致电彭德怀、习仲勋：陕甘宁三省今冬只在部分地区进行土改取得经验，推迟至明冬普遍进行"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1950-06-30", "desc": "《中华人民共和国土地改革法》公布施行，土改在新解放区全面展开"}
+{"kind": "i-subject-unresolved", "subject": "彭德怀", "date": "1950-05-13", "desc": "彭德怀回复西北局关于春耕、土改干部准备及整训工作情况（具体执行情况在西北局落实）"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1950-07-24", "desc": "西北军区执行报告方案：1950年3月组建第一军骑兵支队（680人）承担进藏任务。骑支在西宁整训后，6"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1950-02-19", "desc": "刘邓执行电示：滇南战役中，第38军第114、151师直插河口、靖边切断中越边境；第13军抢占蒙自机场"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-12-17", "desc": "张宗逊/西北军区执行报告：1949年12月第二军、六军到达指定防区。第一兵团团部驻迪化；第二军军部及"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1948-03-03", "desc": "王震率西北野战军第二纵队参加宜川战役，于3月3日攻克宜川城。整个宜川战役歼敌2.9万余人，击毙敌29"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1947-03-03", "desc": "张宗逊率陕甘宁野战集团军（辖第1纵队、新4旅等）出击陇东，3月3日晚向西华池胡宗南部第48旅发起攻击"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1946-11-20", "desc": "陈赓、谢富治率晋冀鲁豫野战军第4纵队（陈谢纵队）与晋绥野战军2纵举行吕梁战役，西渡汾河西进吕梁山区，"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-03-08", "desc": "王震率独立第4旅、359旅从延水关西渡黄河，隐蔽集结于延长附近，配合教导旅在临真镇、金盆湾地区各个歼"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-03-08", "desc": "王震率第四、第九两旅（独四旅、359旅）从延水关渡河，隐蔽集结延长附近，配合教导旅在临真、金盆湾地区"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1946-11-20", "desc": "陈赓率陈谢纵队与晋绥部队联合作战，举行吕梁战役（11月20日-1947年1月1日）。共歼敌2万余人，"}
+{"kind": "i-subject-unresolved", "subject": "彭习", "date": "1949-10-19", "desc": "毛泽东同意高凌云师与陕北伊盟部队合编。1949年5月29日左协中在《榆林局部和谈协议》签字，6月1日"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1947-05-12", "desc": "中央军委令独立第五旅到绥德后隐蔽休息，配合警区部队打击十一旅，相机收复波罗、响水、横山。独立第五旅1"}
+{"kind": "i-subject-unresolved", "subject": "彭习", "date": "1950-03-13", "desc": "中央军委同意彭习（彭德怀、习仲勋）所部第一野战军第三军第九师进军玉门剿匪布置。1950年3月，第三军"}
+{"kind": "i-subject-unresolved", "subject": "彭", "date": "1949-06-12", "desc": "第一野战军第三、第四军在泾阳、咸阳地区抗击马步芳、马鸿逵'二马'联合反扑。6月10日青宁二马大军压境"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-09-23", "desc": "王震率西北野战军第二纵队由大小劳山出发，经南泥湾、九龙泉、旧县等地南下黄龙山。10月3日黄龙行动委员"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-10-19", "desc": "王震率第二纵队与第四纵队联合包围宜川。10月19日晚形成包围，20日夜攻击凤翅山，21日下午攻克宜川"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-11-02", "desc": "王震率第二纵队在山西河津、稷山地区休整，进行诉苦和三查运动，补充新兵。休整期间开展新式整军运动，克服"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-10-21", "desc": "中央军委批准王震攻取宜川。10月19-21日，王震率第二纵队与第四纵队联合攻克宜川，全歼守敌新编第9"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-11-06", "desc": "王震率第二纵队在山西河津、稷山地区加紧整补。1948年1月16日至2月15日在河津、稷山休整，领导开"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1947-12-17", "desc": "王震率第二纵队参加运城战役。12月17日至28日，二纵与晋冀鲁豫第八纵队、吕梁军区独三旅等发起第三次"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1948-02-23", "desc": "王震率第二纵队从晋南出发，由禹门口强渡黄河，进至黄龙圪台、石台寺、杨家湾地区，准备侧击援敌。这是宜瓦"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1948-02-27", "desc": "王震率第二纵队集结圪台街，28日由南向北侧击援敌。3月1日二纵与兄弟部队在瓦子街地区发起总攻，全歼国"}
+{"kind": "i-subject-unresolved", "subject": "王震", "date": "1948-03-10", "desc": "宜瓦战役后，第二纵队参与扩大战果。1948年3月西北野战军继续出击，王震纵队参与了白水等地的作战行动"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-06-07", "desc": "杨罗（杨得志、罗瑞卿）率第十九兵团第六十一军从太原急速南下。5月26日自太原出发，强行军11天，先头"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-06-07", "desc": "第六十一军先头部队从风陵渡渡河后赶到西安/咸阳地区，接替第六军防务卫戍西安，第六军西进阻敌。胡马军于"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-06-11", "desc": "第六十一军向西安南山子午镇地区敌人进攻，守敌十二师向南逃跑被歼千余人。"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-06-11", "desc": "胡宗南与青宁二马自南北两方向向解放军发起全面反扑，解放军在咸阳、兴平、终南镇、王曲镇一线节节抗击。"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-06-13", "desc": "胡宗南集团第三十六军第一六五师被第二军包围歼灭于金渠镇地区，进攻西安外围的国民党军被击退。"}
+{"kind": "i-subject-unresolved", "subject": "杨罗", "date": "1949-06-16", "desc": "马继援集团死伤2000余人后被迫撤退，解放军未组织追击，陕中战役结束。"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-05-29", "desc": "第十八兵团原计划从灵宝渡河，后改从风陵渡河。5月29日潼关解放当天，风陵渡太岳军渡河司令部即派员到潼"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-06-06", "desc": "第十八兵团先头部队第六十一军从风陵渡渡河，然后乘火车进驻西安，参加陕中战役阻击胡马反扑。"}
+{"kind": "i-subject-unresolved", "subject": "贺龙", "date": "1949-11-27", "desc": "第十八兵团在贺龙统率下向秦岭以南追歼胡宗南部，先头部队先后解放凤县、留坝及秦岭主脉上的老君岭、旧佛坪"}
+{"kind": "i-subject-unresolved", "subject": "贺龙", "date": "1949-12-06", "desc": "第十八兵团配合第十九军解放汉中，12月11日贺龙率兵团前指由宝鸡出发向四川挺进。"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-11-27", "desc": "第十八兵团在贺龙统率下入川，配合第七军、第十九军等部，11月27日先头部队解放凤县、留坝等地，跟踪追"}
+{"kind": "i-subject-unresolved", "subject": "张宗逊", "date": "1949-12-11", "desc": "贺龙率第十八兵团前指由陕西宝鸡出发，沿川陕公路向四川挺进。"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-11-07", "desc": "中共中央决定成立川西北军政委员会（后称川西北临时军政委员会），贺龙为主任，统一领导军事、政治、党务、"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-11-22", "desc": "中共中央同意川西北临时军政委员会名单：贺龙为主任，王维舟、李井泉为副主任，周士第、王新亭等为委员。"}
+{"kind": "i-subject-unresolved", "subject": "彭习", "date": "1947-08-22", "desc": "陈谢兵团（陈赓、谢富治）于8月22日渡过黄河进军豫西，而非先到陕北。兵团渡过黄河后在陇海路洛阳至潼关"}
+{"kind": "i-subject-unresolved", "subject": "彭习", "date": "1947-09-02", "desc": "陈谢兵团继续南下，攻占卢氏、灵宝、陕县等地，威胁潼关，配合刘邓大军挺进大别山。"}
+{"kind": "i-subject-unresolved", "subject": "彭习", "date": "1947-05-30", "desc": "吕梁战役中解放军解放乡宁、吉县、大宁、蒲县等县城。乡宁、吉县、大宁均于1947年5月解放，蒲县于19"}
+{"kind": "i-subject-unresolved", "subject": "彭习", "date": "1947-05-26", "desc": "晋绥军区部队发起吕梁战役，攻占乡宁、吉县、蒲县、大宁等地，控制马头关渡口，保卫延安侧翼安全"}
+{"kind": "i-subject-unresolved", "subject": "彭习", "date": "1947-06", "desc": "西北野战兵团挥师陇东，北进三边，收复环县、定边、安边、靖边等地"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1947-03-06", "desc": "陈谢纵队接命准备渡河攻占阌乡、陕县等地，破坏陇海路潼洛段"}
+{"kind": "i-subject-unresolved", "subject": "陈谢", "date": "1947-03-19", "desc": "陈谢率五个旅渡河袭占陇海潼洛线，配合内线保卫延安"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-11-27", "desc": "中央军委决定贺李所部（十八兵团及其他）应受刘邓张李指挥，协同歼灭川康各敌"}
+{"kind": "i-subject-unresolved", "subject": "刘邓", "date": "1949-12", "desc": "贺龙率十八兵团由陕入川，配合二野解放西南、四川"}
+{"kind": "l1-unresolved", "unit": "国民党军新编第11旅", "date": "1945-10-25"}
+{"kind": "l1-unresolved", "unit": "国民党军第6路军", "date": "1946-01-09"}
+{"kind": "l1-unresolved", "unit": "国民党军第38军第55师等部", "date": "1946-05-15"}
+{"kind": "l1-unresolved", "unit": "国民党军第184师", "date": "1946-05-30"}
+{"kind": "l1-unresolved", "unit": "国民党军陕北保安指挥部等部", "date": "1946-10-13"}
+{"kind": "l1-unresolved", "unit": "国民党军东北保安第3支队", "date": "1947-05-01"}
+{"kind": "l1-unresolved", "unit": "国民党军暂编第58师", "date": "1948-02-25"}
+{"kind": "l1-unresolved", "unit": "国民党军暂编第53师", "date": "1948-11-01"}
+{"kind": "l1-unresolved", "unit": "国民党军第110师", "date": "1948-11-27"}
+{"kind": "l1-unresolved", "unit": "国民党军第4兵团部", "date": "1949-01-21"}
+{"kind": "l1-unresolved", "unit": "国民党海军重庆号巡洋舰", "date": "1949-02-25"}
+{"kind": "l1-unresolved", "unit": "国民党军空军伞兵第3团", "date": "1949-04-15"}
+{"kind": "l1-unresolved", "unit": "国民党军江阴要塞", "date": "1949-04-21"}
+{"kind": "l1-unresolved", "unit": "国民党海军第二舰队", "date": "1949-04-23"}
+{"kind": "l1-unresolved", "unit": "国民党军第51军兼淞沪警备副司令部", "date": "1949-05-26"}
+{"kind": "l1-unresolved", "unit": "国民党军长沙绥靖公署", "date": "1949-08-04"}
+{"kind": "l1-unresolved", "unit": "国民党军第173师等部", "date": "1949-09-11"}
+{"kind": "l1-unresolved", "unit": "国民党军绥远部队", "date": "1949-09-19"}
+{"kind": "l1-unresolved", "unit": "国民党军新疆警备总司令部", "date": "1949-09-25"}
+{"kind": "l1-unresolved", "unit": "国民党军成都警备司令部", "date": "1949-12-09"}
+{"kind": "l1-unresolved", "unit": "国民党军贵州独立第2师", "date": "1949-12-18"}
+{"kind": "l1-unresolved", "unit": "国民党军贵州独立第3师", "date": "1949-12-19"}
+{"kind": "l1-unresolved", "unit": "国民党军西南第1路游击总司令部", "date": "1949-12-22"}
+{"kind": "l1-unresolved", "unit": "国民党军独立第263师", "date": "1949-12-22"}
+{"kind": "l1-unresolved", "unit": "国民党军第361师等部", "date": "1949-12-22"}
+{"kind": "l1-unresolved", "unit": "国民党军联勤第4补给区", "date": "1949-12-23"}

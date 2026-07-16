@@ -13,17 +13,6 @@
    "in": 130
   },
   {
-   "id": "u:pla-xb-hq",
-   "kind": "unit",
-   "name": "西北野战兵团",
-   "sides": [
-    "pla"
-   ],
-   "out": 0,
-   "in": 252,
-   "unitId": "pla-xb-hq"
-  },
-  {
    "id": "u:org-cmc",
    "kind": "unit",
    "name": "中国共产党中央军事委员会",
@@ -31,7 +20,7 @@
     "pla"
    ],
    "out": 0,
-   "in": 239,
+   "in": 272,
    "unitId": "org-cmc"
   },
   {
@@ -42,7 +31,18 @@
     "pla"
    ],
    "out": 137,
-   "in": 75
+   "in": 76
+  },
+  {
+   "id": "u:pla-xb-hq",
+   "kind": "unit",
+   "name": "西北野战兵团",
+   "sides": [
+    "pla"
+   ],
+   "out": 0,
+   "in": 197,
+   "unitId": "pla-xb-hq"
   },
   {
    "id": "p:毛泽东",
@@ -72,7 +72,7 @@
    "sides": [
     "pla"
    ],
-   "out": 107,
+   "out": 106,
    "in": 0
   },
   {
@@ -93,7 +93,18 @@
     "pla"
    ],
    "out": 20,
-   "in": 68
+   "in": 69
+  },
+  {
+   "id": "u:pla-jq-v7-2",
+   "kind": "unit",
+   "name": "陕甘宁晋绥联防军",
+   "sides": [
+    "pla"
+   ],
+   "out": 0,
+   "in": 69,
+   "unitId": "pla-jq-v7-2"
   },
   {
    "id": "p:赵寿山",
@@ -103,7 +114,7 @@
     "pla"
    ],
    "out": 54,
-   "in": 14
+   "in": 15
   },
   {
    "id": "p:王震",
@@ -157,6 +168,17 @@
    "in": 14
   },
   {
+   "id": "u:pla-jq-xb",
+   "kind": "unit",
+   "name": "西北军区",
+   "sides": [
+    "pla"
+   ],
+   "out": 0,
+   "in": 41,
+   "unitId": "pla-jq-xb"
+  },
+  {
    "id": "p:粟裕",
    "kind": "person",
    "name": "粟裕",
@@ -177,15 +199,25 @@
    "in": 8
   },
   {
-   "id": "u:pla-xb-2z",
+   "id": "u:pla-nena-hq",
    "kind": "unit",
-   "name": "西北野战军第2纵队",
+   "name": "东北人民自治军总部",
    "sides": [
     "pla"
    ],
    "out": 0,
-   "in": 26,
-   "unitId": "pla-xb-2z"
+   "in": 27,
+   "unitId": "pla-nena-hq"
+  },
+  {
+   "id": "p:王世泰",
+   "kind": "person",
+   "name": "王世泰",
+   "sides": [
+    "pla"
+   ],
+   "out": 7,
+   "in": 18
   },
   {
    "id": "u:pla-bt-4",
@@ -197,27 +229,6 @@
    "out": 0,
    "in": 24,
    "unitId": "pla-bt-4"
-  },
-  {
-   "id": "p:王世泰",
-   "kind": "person",
-   "name": "王世泰",
-   "sides": [
-    "pla"
-   ],
-   "out": 7,
-   "in": 17
-  },
-  {
-   "id": "u:pla-jq-xb",
-   "kind": "unit",
-   "name": "西北军区",
-   "sides": [
-    "pla"
-   ],
-   "out": 0,
-   "in": 22,
-   "unitId": "pla-jq-xb"
   },
   {
    "id": "p:刘邓",
@@ -246,6 +257,16 @@
    "in": 5
   },
   {
+   "id": "p:刘少奇",
+   "kind": "person",
+   "name": "刘少奇",
+   "sides": [
+    "pla"
+   ],
+   "out": 1,
+   "in": 17
+  },
+  {
    "id": "u:pla-hbjq-hq",
    "kind": "unit",
    "name": "华北军区",
@@ -265,6 +286,17 @@
    "in": 17
   },
   {
+   "id": "u:pla-xb-4z",
+   "kind": "unit",
+   "name": "西北野战军第4纵队",
+   "sides": [
+    "pla"
+   ],
+   "out": 0,
+   "in": 17,
+   "unitId": "pla-xb-4z"
+  },
+  {
    "id": "p:朱德",
    "kind": "person",
    "name": "朱德",
@@ -276,14 +308,15 @@
    "in": 6
   },
   {
-   "id": "p:刘少奇",
-   "kind": "person",
-   "name": "刘少奇",
+   "id": "u:pla-zy-hq",
+   "kind": "unit",
+   "name": "晋冀鲁豫野战军指挥部",
    "sides": [
     "pla"
    ],
-   "out": 1,
-   "in": 16
+   "out": 0,
+   "in": 16,
+   "unitId": "pla-zy-hq"
   },
   {
    "id": "u:pla-hbjq-2bt",
@@ -317,17 +350,6 @@
    "in": 14
   },
   {
-   "id": "u:pla-xb-4z",
-   "kind": "unit",
-   "name": "西北野战军第4纵队",
-   "sides": [
-    "pla"
-   ],
-   "out": 0,
-   "in": 15,
-   "unitId": "pla-xb-4z"
-  },
-  {
    "id": "p:王恩茂",
    "kind": "person",
    "name": "王恩茂",
@@ -338,15 +360,14 @@
    "in": 13
   },
   {
-   "id": "u:pla-nena-hq",
-   "kind": "unit",
-   "name": "东北人民自治军总部",
+   "id": "p:周士第",
+   "kind": "person",
+   "name": "周士第",
    "sides": [
     "pla"
    ],
-   "out": 0,
-   "in": 13,
-   "unitId": "pla-nena-hq"
+   "out": 4,
+   "in": 9
   },
   {
    "id": "p:王维舟",
@@ -357,16 +378,6 @@
    ],
    "out": 3,
    "in": 10
-  },
-  {
-   "id": "p:周士第",
-   "kind": "person",
-   "name": "周士第",
-   "sides": [
-    "pla"
-   ],
-   "out": 4,
-   "in": 9
   },
   {
    "id": "p:贺习",
@@ -411,17 +422,6 @@
    "in": 12
   },
   {
-   "id": "u:pla-zy-hq",
-   "kind": "unit",
-   "name": "晋冀鲁豫野战军指挥部",
-   "sides": [
-    "pla"
-   ],
-   "out": 0,
-   "in": 12,
-   "unitId": "pla-zy-hq"
-  },
-  {
    "id": "p:张希钦",
    "kind": "person",
    "name": "张希钦",
@@ -438,17 +438,6 @@
    "sides": [],
    "out": 0,
    "in": 11
-  },
-  {
-   "id": "u:pla-jq-sgnsj",
-   "kind": "unit",
-   "name": "陕甘宁晋绥联防军区",
-   "sides": [
-    "pla"
-   ],
-   "out": 0,
-   "in": 11,
-   "unitId": "pla-jq-sgnsj"
   },
   {
    "id": "p:董必武",
@@ -487,6 +476,17 @@
    "sides": [],
    "out": 0,
    "in": 10
+  },
+  {
+   "id": "u:pla-jq-hd",
+   "kind": "unit",
+   "name": "华东军区",
+   "sides": [
+    "pla"
+   ],
+   "out": 0,
+   "in": 10,
+   "unitId": "pla-jq-hd"
   },
   {
    "id": "o:军委",
@@ -529,16 +529,6 @@
    "in": 1
   },
   {
-   "id": "p:刘金轩",
-   "kind": "person",
-   "name": "刘金轩",
-   "sides": [
-    "pla"
-   ],
-   "out": 1,
-   "in": 9
-  },
-  {
    "id": "p:李井泉",
    "kind": "person",
    "name": "李井泉",
@@ -549,12 +539,33 @@
    "in": 9
   },
   {
+   "id": "u:pla-xb-2z",
+   "kind": "unit",
+   "name": "西北野战军第2纵队",
+   "sides": [
+    "pla"
+   ],
+   "out": 0,
+   "in": 10,
+   "unitId": "pla-xb-2z"
+  },
+  {
    "id": "p:彭",
    "kind": "person",
    "name": "彭",
    "sides": [],
    "out": 0,
    "in": 10
+  },
+  {
+   "id": "p:刘金轩",
+   "kind": "person",
+   "name": "刘金轩",
+   "sides": [
+    "pla"
+   ],
+   "out": 1,
+   "in": 9
   },
   {
    "id": "p:彭习",
@@ -571,17 +582,6 @@
    "sides": [],
    "out": 0,
    "in": 9
-  },
-  {
-   "id": "u:pla-jq-hd",
-   "kind": "unit",
-   "name": "华东军区",
-   "sides": [
-    "pla"
-   ],
-   "out": 0,
-   "in": 9,
-   "unitId": "pla-jq-hd"
   },
   {
    "id": "p:谭震林",
@@ -633,6 +633,17 @@
    "in": 4
   },
   {
+   "id": "u:pla-60j",
+   "kind": "unit",
+   "name": "中国人民解放军第60军",
+   "sides": [
+    "pla"
+   ],
+   "out": 0,
+   "in": 8,
+   "unitId": "pla-60j"
+  },
+  {
    "id": "p:各军区",
    "kind": "person",
    "name": "各军区",
@@ -641,12 +652,34 @@
    "in": 8
   },
   {
+   "id": "u:pla-jq-v7-6",
+   "kind": "unit",
+   "name": "吕梁军区",
+   "sides": [
+    "pla"
+   ],
+   "out": 0,
+   "in": 8,
+   "unitId": "pla-jq-v7-6"
+  },
+  {
    "id": "p:彭真",
    "kind": "person",
    "name": "彭真",
    "sides": [],
    "out": 0,
    "in": 7
+  },
+  {
+   "id": "u:pla-hd-hq",
+   "kind": "unit",
+   "name": "华东野战军总部",
+   "sides": [
+    "pla"
+   ],
+   "out": 0,
+   "in": 7,
+   "unitId": "pla-hd-hq"
   },
   {
    "id": "p:刘伯承",
@@ -677,22 +710,6 @@
    "in": 3
   },
   {
-   "id": "p:周王陈",
-   "kind": "person",
-   "name": "周王陈",
-   "sides": [],
-   "out": 0,
-   "in": 7
-  },
-  {
-   "id": "p:汪锋",
-   "kind": "person",
-   "name": "汪锋",
-   "sides": [],
-   "out": 0,
-   "in": 7
-  },
-  {
    "id": "p:贺炳炎",
    "kind": "person",
    "name": "贺炳炎",
@@ -711,6 +728,14 @@
    "in": 2
   },
   {
+   "id": "p:汪锋",
+   "kind": "person",
+   "name": "汪锋",
+   "sides": [],
+   "out": 0,
+   "in": 7
+  },
+  {
    "id": "p:杨得志",
    "kind": "person",
    "name": "杨得志",
@@ -719,6 +744,14 @@
    ],
    "out": 1,
    "in": 6
+  },
+  {
+   "id": "p:周王陈",
+   "kind": "person",
+   "name": "周王陈",
+   "sides": [],
+   "out": 0,
+   "in": 7
   },
   {
    "id": "p:蒋介石",
@@ -731,15 +764,14 @@
    "in": 5
   },
   {
-   "id": "u:pla-jq-db",
-   "kind": "unit",
-   "name": "东北军区",
+   "id": "p:罗瑞卿",
+   "kind": "person",
+   "name": "罗瑞卿",
    "sides": [
     "pla"
    ],
-   "out": 0,
-   "in": 6,
-   "unitId": "pla-jq-db"
+   "out": 3,
+   "in": 3
   },
   {
    "id": "p:丙丁",
@@ -786,14 +818,12 @@
    "in": 0
   },
   {
-   "id": "p:罗瑞卿",
+   "id": "p:丙丁（重庆代表团）",
    "kind": "person",
-   "name": "罗瑞卿",
-   "sides": [
-    "pla"
-   ],
-   "out": 3,
-   "in": 3
+   "name": "丙丁（重庆代表团）",
+   "sides": [],
+   "out": 0,
+   "in": 6
   },
   {
    "id": "p:全国",
@@ -802,6 +832,17 @@
    "sides": [],
    "out": 0,
    "in": 5
+  },
+  {
+   "id": "u:pla-jq-v7-4",
+   "kind": "unit",
+   "name": "中原军区",
+   "sides": [
+    "pla"
+   ],
+   "out": 0,
+   "in": 5,
+   "unitId": "pla-jq-v7-4"
   },
   {
    "id": "p:第四纵队",
@@ -828,14 +869,6 @@
    ],
    "out": 4,
    "in": 1
-  },
-  {
-   "id": "p:杨罗",
-   "kind": "person",
-   "name": "杨罗",
-   "sides": [],
-   "out": 0,
-   "in": 5
   },
   {
    "id": "o:中央军委（毛泽东）",
@@ -870,6 +903,14 @@
    "id": "p:王智",
    "kind": "person",
    "name": "王智",
+   "sides": [],
+   "out": 0,
+   "in": 5
+  },
+  {
+   "id": "p:杨罗",
+   "kind": "person",
+   "name": "杨罗",
    "sides": [],
    "out": 0,
    "in": 5
@@ -949,6 +990,17 @@
    "in": 4
   },
   {
+   "id": "u:pla-jq-hz",
+   "kind": "unit",
+   "name": "华中军区",
+   "sides": [
+    "pla"
+   ],
+   "out": 0,
+   "in": 4,
+   "unitId": "pla-jq-hz"
+  },
+  {
    "id": "p:陈士榘",
    "kind": "person",
    "name": "陈士榘",
@@ -1018,6 +1070,14 @@
    "out": 0,
    "in": 4,
    "unitId": "pla-xb-6z"
+  },
+  {
+   "id": "p:张贤约",
+   "kind": "person",
+   "name": "张贤约",
+   "sides": [],
+   "out": 0,
+   "in": 4
   },
   {
    "id": "p:许朱",
@@ -1102,23 +1162,22 @@
    "in": 3
   },
   {
+   "id": "p:李富春",
+   "kind": "person",
+   "name": "李富春",
+   "sides": [
+    "pla"
+   ],
+   "out": 1,
+   "in": 2
+  },
+  {
    "id": "p:赵尔陆",
    "kind": "person",
    "name": "赵尔陆",
    "sides": [],
    "out": 0,
    "in": 3
-  },
-  {
-   "id": "u:pla-jq-hz",
-   "kind": "unit",
-   "name": "华中军区",
-   "sides": [
-    "pla"
-   ],
-   "out": 0,
-   "in": 3,
-   "unitId": "pla-jq-hz"
   },
   {
    "id": "p:张云逸",
@@ -1147,9 +1206,9 @@
    "in": 1
   },
   {
-   "id": "p:吉洛",
+   "id": "p:姬鹏飞",
    "kind": "person",
-   "name": "吉洛",
+   "name": "姬鹏飞",
    "sides": [],
    "out": 0,
    "in": 3
@@ -1190,6 +1249,35 @@
    "in": 3
   },
   {
+   "id": "o:西北局",
+   "kind": "org",
+   "name": "西北局",
+   "sides": [
+    "pla"
+   ],
+   "out": 3,
+   "in": 0
+  },
+  {
+   "id": "p:刘邓贺",
+   "kind": "person",
+   "name": "刘邓贺",
+   "sides": [],
+   "out": 0,
+   "in": 3
+  },
+  {
+   "id": "u:pla-jq-v7-7",
+   "kind": "unit",
+   "name": "广东军区",
+   "sides": [
+    "pla"
+   ],
+   "out": 0,
+   "in": 3,
+   "unitId": "pla-jq-v7-7"
+  },
+  {
    "id": "o:西北军区",
    "kind": "org",
    "name": "西北军区",
@@ -1216,22 +1304,6 @@
    "in": 3
   },
   {
-   "id": "p:彭孙",
-   "kind": "person",
-   "name": "彭孙",
-   "sides": [],
-   "out": 0,
-   "in": 3
-  },
-  {
-   "id": "p:冼恒汉",
-   "kind": "person",
-   "name": "冼恒汉",
-   "sides": [],
-   "out": 0,
-   "in": 3
-  },
-  {
    "id": "p:张黄程",
    "kind": "person",
    "name": "张黄程",
@@ -1251,14 +1323,6 @@
    "id": "p:林伯渠",
    "kind": "person",
    "name": "林伯渠",
-   "sides": [],
-   "out": 0,
-   "in": 3
-  },
-  {
-   "id": "p:张贤约",
-   "kind": "person",
-   "name": "张贤约",
    "sides": [],
    "out": 0,
    "in": 3
@@ -1296,6 +1360,14 @@
    "in": 3
   },
   {
+   "id": "p:彭孙",
+   "kind": "person",
+   "name": "彭孙",
+   "sides": [],
+   "out": 0,
+   "in": 3
+  },
+  {
    "id": "o:第一野战军司令部",
    "kind": "org",
    "name": "第一野战军司令部",
@@ -1314,14 +1386,6 @@
    ],
    "out": 1,
    "in": 2
-  },
-  {
-   "id": "p:刘邓贺",
-   "kind": "person",
-   "name": "刘邓贺",
-   "sides": [],
-   "out": 0,
-   "in": 3
   },
   {
    "id": "p:陆定一",
@@ -1400,14 +1464,12 @@
    "in": 3
   },
   {
-   "id": "o:西北局",
-   "kind": "org",
-   "name": "西北局",
-   "sides": [
-    "pla"
-   ],
-   "out": 3,
-   "in": 0
+   "id": "p:冼恒汉",
+   "kind": "person",
+   "name": "冼恒汉",
+   "sides": [],
+   "out": 0,
+   "in": 3
   },
   {
    "id": "p:陈谢韩",
@@ -1490,16 +1552,6 @@
    "in": 2
   },
   {
-   "id": "p:李富春",
-   "kind": "person",
-   "name": "李富春",
-   "sides": [
-    "pla"
-   ],
-   "out": 1,
-   "in": 1
-  },
-  {
    "id": "o:中共中央西北局",
    "kind": "org",
    "name": "中共中央西北局",
@@ -1518,17 +1570,6 @@
    ],
    "out": 2,
    "in": 0
-  },
-  {
-   "id": "u:pla-grp-sgnlyjj",
-   "kind": "unit",
-   "name": "陕甘宁野战集团军",
-   "sides": [
-    "pla"
-   ],
-   "out": 0,
-   "in": 2,
-   "unitId": "pla-grp-sgnlyjj"
   },
   {
    "id": "p:黎玉",
@@ -1596,6 +1637,14 @@
    ],
    "out": 1,
    "in": 1
+  },
+  {
+   "id": "p:聂刘",
+   "kind": "person",
+   "name": "聂刘",
+   "sides": [],
+   "out": 0,
+   "in": 2
   },
   {
    "id": "p:中南军区",
@@ -1681,6 +1730,14 @@
    "id": "p:彭副司令",
    "kind": "person",
    "name": "彭副司令",
+   "sides": [],
+   "out": 0,
+   "in": 2
+  },
+  {
+   "id": "p:黄振棠",
+   "kind": "person",
+   "name": "黄振棠",
    "sides": [],
    "out": 0,
    "in": 2
@@ -1841,17 +1898,6 @@
    "sides": [],
    "out": 0,
    "in": 2
-  },
-  {
-   "id": "u:pla-60j",
-   "kind": "unit",
-   "name": "中国人民解放军第60军",
-   "sides": [
-    "pla"
-   ],
-   "out": 0,
-   "in": 2,
-   "unitId": "pla-60j"
   },
   {
    "id": "p:李夫克",
@@ -2121,14 +2167,6 @@
    "in": 0
   },
   {
-   "id": "p:聂刘",
-   "kind": "person",
-   "name": "聂刘",
-   "sides": [],
-   "out": 0,
-   "in": 2
-  },
-  {
    "id": "o:独立第五旅",
    "kind": "org",
    "name": "独立第五旅",
@@ -2350,17 +2388,6 @@
    "in": 1
   },
   {
-   "id": "u:pla-hd-hq",
-   "kind": "unit",
-   "name": "华东野战军总部",
-   "sides": [
-    "pla"
-   ],
-   "out": 0,
-   "in": 1,
-   "unitId": "pla-hd-hq"
-  },
-  {
    "id": "p:第六纵队",
    "kind": "person",
    "name": "第六纵队",
@@ -2485,6 +2512,16 @@
    "in": 1
   },
   {
+   "id": "o:第十八兵团",
+   "kind": "org",
+   "name": "第十八兵团",
+   "sides": [
+    "pla"
+   ],
+   "out": 1,
+   "in": 0
+  },
+  {
    "id": "p:贺叶杨",
    "kind": "person",
    "name": "贺叶杨",
@@ -2519,12 +2556,77 @@
    "in": 1
   },
   {
-   "id": "p:西南军区",
+   "id": "p:张许李",
    "kind": "person",
-   "name": "西南军区",
+   "name": "张许李",
    "sides": [],
    "out": 0,
    "in": 1
+  },
+  {
+   "id": "p:地方兵团",
+   "kind": "person",
+   "name": "地方兵团",
+   "sides": [],
+   "out": 0,
+   "in": 1
+  },
+  {
+   "id": "p:郑位三",
+   "kind": "person",
+   "name": "郑位三",
+   "sides": [],
+   "out": 0,
+   "in": 1
+  },
+  {
+   "id": "p:李先念",
+   "kind": "person",
+   "name": "李先念",
+   "sides": [],
+   "out": 0,
+   "in": 1
+  },
+  {
+   "id": "u:pla-jq-zy1945",
+   "kind": "unit",
+   "name": "中原军区（1945-1946）",
+   "sides": [
+    "pla"
+   ],
+   "out": 0,
+   "in": 1,
+   "unitId": "pla-jq-zy1945"
+  },
+  {
+   "id": "p:十五兵团",
+   "kind": "person",
+   "name": "十五兵团",
+   "sides": [],
+   "out": 0,
+   "in": 1
+  },
+  {
+   "id": "u:pla-jq-v7-3",
+   "kind": "unit",
+   "name": "西南军区",
+   "sides": [
+    "pla"
+   ],
+   "out": 0,
+   "in": 1,
+   "unitId": "pla-jq-v7-3"
+  },
+  {
+   "id": "u:pla-jq-db",
+   "kind": "unit",
+   "name": "东北军区",
+   "sides": [
+    "pla"
+   ],
+   "out": 0,
+   "in": 1,
+   "unitId": "pla-jq-db"
   },
   {
    "id": "p:东北部队",
@@ -2641,14 +2743,6 @@
    "id": "p:范昌标",
    "kind": "person",
    "name": "范昌标",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
-   "id": "p:黄振棠",
-   "kind": "person",
-   "name": "黄振棠",
    "sides": [],
    "out": 0,
    "in": 1
@@ -3070,6 +3164,17 @@
    "in": 1
   },
   {
+   "id": "u:pla-jq-jjly",
+   "kind": "unit",
+   "name": "晋冀鲁豫军区",
+   "sides": [
+    "pla"
+   ],
+   "out": 0,
+   "in": 1,
+   "unitId": "pla-jq-jjly"
+  },
+  {
    "id": "o:中央（毛泽东起草）",
    "kind": "org",
    "name": "中央（毛泽东起草）",
@@ -3390,14 +3495,6 @@
    "in": 1
   },
   {
-   "id": "p:富春",
-   "kind": "person",
-   "name": "富春",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
    "id": "p:市委",
    "kind": "person",
    "name": "市委",
@@ -3690,33 +3787,6 @@
    "in": 0
   },
   {
-   "id": "p:郑位三",
-   "kind": "person",
-   "name": "郑位三",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
-   "id": "p:李先念",
-   "kind": "person",
-   "name": "李先念",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
-   "id": "u:pla-jq-zy1945",
-   "kind": "unit",
-   "name": "中原军区（1945-1946）",
-   "sides": [
-    "pla"
-   ],
-   "out": 0,
-   "in": 1,
-   "unitId": "pla-jq-zy1945"
-  },
-  {
    "id": "p:卢汉）",
    "kind": "person",
    "name": "卢汉）",
@@ -3809,30 +3879,6 @@
    "in": 0
   },
   {
-   "id": "p:津武",
-   "kind": "person",
-   "name": "津武",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
-   "id": "p:安次",
-   "kind": "person",
-   "name": "安次",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
-   "id": "p:永清",
-   "kind": "person",
-   "name": "永清",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
    "id": "p:武工队",
    "kind": "person",
    "name": "武工队",
@@ -3907,82 +3953,6 @@
    "in": 0
   },
   {
-   "id": "p:左协中",
-   "kind": "person",
-   "name": "左协中",
-   "sides": [
-    "roc"
-   ],
-   "out": 1,
-   "in": 0
-  },
-  {
-   "id": "p:张之因",
-   "kind": "person",
-   "name": "张之因",
-   "sides": [
-    "roc"
-   ],
-   "out": 1,
-   "in": 0
-  },
-  {
-   "id": "p:张博学",
-   "kind": "person",
-   "name": "张博学",
-   "sides": [
-    "roc"
-   ],
-   "out": 1,
-   "in": 0
-  },
-  {
-   "id": "p:黄镇威",
-   "kind": "person",
-   "name": "黄镇威",
-   "sides": [
-    "roc"
-   ],
-   "out": 1,
-   "in": 0
-  },
-  {
-   "id": "p:高凌云",
-   "kind": "person",
-   "name": "高凌云",
-   "sides": [
-    "roc"
-   ],
-   "out": 1,
-   "in": 0
-  },
-  {
-   "id": "p:董正谊",
-   "kind": "person",
-   "name": "董正谊",
-   "sides": [
-    "roc"
-   ],
-   "out": 1,
-   "in": 0
-  },
-  {
-   "id": "p:贺司令员",
-   "kind": "person",
-   "name": "贺司令员",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
-   "id": "p:习政委",
-   "kind": "person",
-   "name": "习政委",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
    "id": "p:德怀仲勋",
    "kind": "person",
    "name": "德怀仲勋",
@@ -4007,9 +3977,25 @@
    "in": 1
   },
   {
+   "id": "p:小平伯承贺龙",
+   "kind": "person",
+   "name": "小平伯承贺龙",
+   "sides": [],
+   "out": 0,
+   "in": 1
+  },
+  {
    "id": "p:一波澜涛",
    "kind": "person",
    "name": "一波澜涛",
+   "sides": [],
+   "out": 0,
+   "in": 1
+  },
+  {
+   "id": "p:高岗富春林枫",
+   "kind": "person",
+   "name": "高岗富春林枫",
    "sides": [],
    "out": 0,
    "in": 1
@@ -4174,25 +4160,17 @@
    "unitId": "roc-hb-hq"
   },
   {
-   "id": "p:广东军区",
-   "kind": "person",
-   "name": "广东军区",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
-   "id": "p:十五兵团",
-   "kind": "person",
-   "name": "十五兵团",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
    "id": "p:罗饶",
    "kind": "person",
    "name": "罗饶",
+   "sides": [],
+   "out": 0,
+   "in": 1
+  },
+  {
+   "id": "p:阎高陈牛张黄李郭张黄",
+   "kind": "person",
+   "name": "阎高陈牛张黄李郭张黄",
    "sides": [],
    "out": 0,
    "in": 1
@@ -4224,14 +4202,6 @@
    "in": 0
   },
   {
-   "id": "p:黄副政委",
-   "kind": "person",
-   "name": "黄副政委",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
    "id": "o:晋县县政府（县长蔡志杰）",
    "kind": "org",
    "name": "晋县县政府（县长蔡志杰）",
@@ -4240,14 +4210,6 @@
    ],
    "out": 1,
    "in": 0
-  },
-  {
-   "id": "p:张许李",
-   "kind": "person",
-   "name": "张许李",
-   "sides": [],
-   "out": 0,
-   "in": 1
   },
   {
    "id": "o:冀中十分区武装部",
@@ -4647,16 +4609,6 @@
    "in": 1
   },
   {
-   "id": "o:第十八兵团",
-   "kind": "org",
-   "name": "第十八兵团",
-   "sides": [
-    "pla"
-   ],
-   "out": 1,
-   "in": 0
-  },
-  {
    "id": "p:十兵团",
    "kind": "person",
    "name": "十兵团",
@@ -4684,6 +4636,14 @@
    "id": "p:王彭罗",
    "kind": "person",
    "name": "王彭罗",
+   "sides": [],
+   "out": 0,
+   "in": 1
+  },
+  {
+   "id": "p:政治委员张仲良和警备第四旅",
+   "kind": "person",
+   "name": "政治委员张仲良和警备第四旅",
    "sides": [],
    "out": 0,
    "in": 1
@@ -4767,6 +4727,17 @@
    "in": 1
   },
   {
+   "id": "u:pla-jq-sgnsj",
+   "kind": "unit",
+   "name": "陕甘宁晋绥联防军区",
+   "sides": [
+    "pla"
+   ],
+   "out": 0,
+   "in": 1,
+   "unitId": "pla-jq-sgnsj"
+  },
+  {
    "id": "o:中共中央西北局委员会",
    "kind": "org",
    "name": "中共中央西北局委员会",
@@ -4801,14 +4772,6 @@
    "in": 1
   },
   {
-   "id": "p:地方兵团",
-   "kind": "person",
-   "name": "地方兵团",
-   "sides": [],
-   "out": 0,
-   "in": 1
-  },
-  {
    "id": "o:西北局、边府、联司",
    "kind": "org",
    "name": "西北局、边府、联司",
@@ -4827,6 +4790,74 @@
    ],
    "out": 1,
    "in": 0
+  },
+  {
+   "id": "p:左协中",
+   "kind": "person",
+   "name": "左协中",
+   "sides": [
+    "roc"
+   ],
+   "out": 1,
+   "in": 0
+  },
+  {
+   "id": "p:张之因",
+   "kind": "person",
+   "name": "张之因",
+   "sides": [
+    "roc"
+   ],
+   "out": 1,
+   "in": 0
+  },
+  {
+   "id": "p:张博学",
+   "kind": "person",
+   "name": "张博学",
+   "sides": [
+    "roc"
+   ],
+   "out": 1,
+   "in": 0
+  },
+  {
+   "id": "p:黄镇威",
+   "kind": "person",
+   "name": "黄镇威",
+   "sides": [
+    "roc"
+   ],
+   "out": 1,
+   "in": 0
+  },
+  {
+   "id": "p:高凌云",
+   "kind": "person",
+   "name": "高凌云",
+   "sides": [
+    "roc"
+   ],
+   "out": 1,
+   "in": 0
+  },
+  {
+   "id": "p:董正谊",
+   "kind": "person",
+   "name": "董正谊",
+   "sides": [
+    "roc"
+   ],
+   "out": 1,
+   "in": 0
+  },
+  {
+   "id": "p:习政委",
+   "kind": "person",
+   "name": "习政委",
+   "sides": [],
+   "out": 0,
+   "in": 1
   }
  ],
  "orders": [
@@ -4929,6 +4960,27 @@
    ],
    "issuerNodes": [
     "o:中共中央"
+   ]
+  },
+  {
+   "fid": "f-2e172eac3c",
+   "issuer": "毛泽东",
+   "persons": [
+    "毛泽东"
+   ],
+   "recipients": [],
+   "side": "pla",
+   "date": "1945-08-28",
+   "title": "毛泽东在重庆机场发表的谈话",
+   "claim": "表示愿与蒋介石商谈团结建国，强调和平、民主、团结是当前最迫切任务。",
+   "sources": [
+    {
+     "doc": "sandazhanyi-tzx",
+     "page": 32
+    }
+   ],
+   "issuerNodes": [
+    "p:毛泽东"
    ]
   },
   {
@@ -5367,10 +5419,9 @@
       "彭德怀",
       "习仲勋"
      ],
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:彭习",
-      "u:pla-xb-hq"
+      "p:彭习"
      ]
     }
    ],
@@ -5424,19 +5475,18 @@
     {
      "name": "贺龙",
      "kind": "person",
-     "unitId": "pla-jq-sgnsj",
+     "unitId": null,
      "nodes": [
-      "p:贺龙",
-      "u:pla-jq-sgnsj"
+      "p:贺龙"
      ]
     },
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     },
     {
@@ -5737,9 +5787,10 @@
     {
      "name": "邓子恢",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-4",
      "nodes": [
-      "p:邓子恢"
+      "p:邓子恢",
+      "u:pla-jq-v7-4"
      ]
     }
    ],
@@ -6161,9 +6212,10 @@
     {
      "name": "饶漱石",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-hd",
      "nodes": [
-      "p:饶漱石"
+      "p:饶漱石",
+      "u:pla-jq-hd"
      ]
     },
     {
@@ -6214,10 +6266,9 @@
     {
      "name": "林彪",
      "kind": "person",
-     "unitId": "pla-jq-db",
+     "unitId": null,
      "nodes": [
-      "p:林彪",
-      "u:pla-jq-db"
+      "p:林彪"
      ]
     },
     {
@@ -6407,18 +6458,18 @@
     {
      "name": "林彪",
      "kind": "person",
-     "unitId": "pla-jq-db",
+     "unitId": null,
      "nodes": [
-      "p:林彪",
-      "u:pla-jq-db"
+      "p:林彪"
      ]
     },
     {
      "name": "邓子恢",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-nena-hq",
      "nodes": [
-      "p:邓子恢"
+      "p:邓子恢",
+      "u:pla-nena-hq"
      ]
     },
     {
@@ -6460,18 +6511,18 @@
     {
      "name": "林彪",
      "kind": "person",
-     "unitId": "pla-jq-db",
+     "unitId": null,
      "nodes": [
-      "p:林彪",
-      "u:pla-jq-db"
+      "p:林彪"
      ]
     },
     {
      "name": "邓子恢",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-nena-hq",
      "nodes": [
-      "p:邓子恢"
+      "p:邓子恢",
+      "u:pla-nena-hq"
      ]
     },
     {
@@ -7017,10 +7068,9 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-grp-sgnlyjj",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-grp-sgnlyjj"
+      "p:张宗逊"
      ]
     },
     {
@@ -7352,10 +7402,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -7873,11 +7923,11 @@
      ]
     },
     {
-     "name": "吉洛",
+     "name": "姬鹏飞",
      "kind": "person",
      "unitId": null,
      "nodes": [
-      "p:吉洛"
+      "p:姬鹏飞"
      ]
     }
    ],
@@ -8075,9 +8125,10 @@
     {
      "name": "邓小平",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-zy-hq",
      "nodes": [
-      "p:邓小平"
+      "p:邓小平",
+      "u:pla-zy-hq"
      ]
     }
    ],
@@ -8211,11 +8262,11 @@
      ]
     },
     {
-     "name": "吉洛",
+     "name": "姬鹏飞",
      "kind": "person",
      "unitId": null,
      "nodes": [
-      "p:吉洛"
+      "p:姬鹏飞"
      ]
     },
     {
@@ -8350,11 +8401,11 @@
      ]
     },
     {
-     "name": "吉洛",
+     "name": "姬鹏飞",
      "kind": "person",
      "unitId": null,
      "nodes": [
-      "p:吉洛"
+      "p:姬鹏飞"
      ]
     },
     {
@@ -8723,6 +8774,223 @@
    ]
   },
   {
+   "fid": "f-a6c25544b6",
+   "issuer": "徐向前、周士第、罗瑞卿、陈漫远",
+   "persons": [
+    "徐向前",
+    "周士第",
+    "罗瑞卿",
+    "陈漫远"
+   ],
+   "recipients": [
+    {
+     "name": "张宗逊",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:张宗逊"
+     ]
+    },
+    {
+     "name": "赵寿山",
+     "kind": "person",
+     "unitId": "pla-xb-hq",
+     "nodes": [
+      "p:赵寿山",
+      "u:pla-xb-hq"
+     ]
+    },
+    {
+     "name": "中央军委",
+     "kind": "unit",
+     "unitId": "org-cmc",
+     "nodes": [
+      "u:org-cmc"
+     ]
+    }
+   ],
+   "side": "pla",
+   "date": "1949-05-03",
+   "title": "徐向前等关于第十八兵团西进给张宗逊、赵寿山并军委电",
+   "claim": "传达彭总指示：十八兵团由陕州附近渡河，先消灭潼关以西敌人，再向西向南发展。",
+   "sources": [
+    {
+     "doc": "yiye-wenxuan-2",
+     "page": 343
+    }
+   ],
+   "issuerNodes": [
+    "p:徐向前",
+    "p:周士第",
+    "p:罗瑞卿",
+    "p:陈漫远"
+   ]
+  },
+  {
+   "fid": "f-7f79689a35",
+   "issuer": "徐向前、周士第、罗瑞卿、陈漫远",
+   "persons": [
+    "徐向前",
+    "周士第",
+    "罗瑞卿",
+    "陈漫远"
+   ],
+   "recipients": [
+    {
+     "name": "中央军委",
+     "kind": "unit",
+     "unitId": "org-cmc",
+     "nodes": [
+      "u:org-cmc"
+     ]
+    },
+    {
+     "name": "彭德怀",
+     "kind": "person",
+     "unitId": "pla-xb-hq",
+     "nodes": [
+      "p:彭德怀",
+      "u:pla-xb-hq"
+     ]
+    },
+    {
+     "name": "聂荣臻",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:聂荣臻"
+     ]
+    },
+    {
+     "name": "薄一波",
+     "kind": "person",
+     "unitId": "pla-hbjq-hq",
+     "nodes": [
+      "p:薄一波",
+      "u:pla-hbjq-hq"
+     ]
+    },
+    {
+     "name": "张宗逊",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:张宗逊"
+     ]
+    },
+    {
+     "name": "赵寿山",
+     "kind": "person",
+     "unitId": "pla-xb-hq",
+     "nodes": [
+      "p:赵寿山",
+      "u:pla-xb-hq"
+     ]
+    }
+   ],
+   "side": "pla",
+   "date": "1949-05-04",
+   "title": "徐向前等关于第十八兵团西进致军委、彭德怀等电",
+   "claim": "报告十八兵团西进计划：从会兴镇、陕州、灵宝渡河，组成先遣队；建议民工由河南解决，调集船只。",
+   "sources": [
+    {
+     "doc": "yiye-wenxuan-2",
+     "page": 345
+    }
+   ],
+   "issuerNodes": [
+    "p:徐向前",
+    "p:周士第",
+    "p:罗瑞卿",
+    "p:陈漫远"
+   ]
+  },
+  {
+   "fid": "f-388f46fc6f",
+   "issuer": "周士第、王新亭、陈漫远",
+   "persons": [
+    "周士第",
+    "王新亭",
+    "陈漫远"
+   ],
+   "recipients": [
+    {
+     "name": "第一野战军司令部",
+     "kind": "unit",
+     "unitId": "pla-xb-hq",
+     "nodes": [
+      "u:pla-xb-hq"
+     ]
+    }
+   ],
+   "side": "pla",
+   "date": "1949-05-25",
+   "title": "周士第等关于第六十一军先乘车西进致第一野战军司令部电",
+   "claim": "决定六十一军先乘车西进，先头27日到灵石，9日到风陵渡，请西安准备火车接运。",
+   "sources": [
+    {
+     "doc": "yiye-wenxuan-2",
+     "page": 393
+    }
+   ],
+   "issuerNodes": [
+    "p:周士第",
+    "p:王新亭",
+    "p:陈漫远"
+   ]
+  },
+  {
+   "fid": "f-90dbc5f803",
+   "issuer": "第十八兵团",
+   "persons": [],
+   "recipients": [],
+   "side": "pla",
+   "date": "1949-07-08",
+   "title": "第十八兵团关于敌军位置的通报",
+   "claim": "通报胡马匪军位置。",
+   "sources": [
+    {
+     "doc": "yiye-wenxuan-2",
+     "page": 474
+    }
+   ],
+   "issuerNodes": [
+    "o:第十八兵团"
+   ]
+  },
+  {
+   "fid": "f-b639deadd9",
+   "issuer": "西北局",
+   "persons": [],
+   "recipients": [
+    {
+     "name": "陕南区党委",
+     "kind": "org",
+     "unitId": null,
+     "nodes": []
+    },
+    {
+     "name": "中央",
+     "kind": "org",
+     "unitId": null,
+     "nodes": []
+    }
+   ],
+   "side": "pla",
+   "date": "1949-09-27",
+   "title": "西北局关于进军汉中准备工作致陕南区党委并报中央电",
+   "claim": "十八兵团11月初进军汉中，歼灭胡宗南匪；搞好支前，保护财产；在保守秘密原则下布置。",
+   "sources": [
+    {
+     "doc": "yiye-wenxuan-2",
+     "page": 663
+    }
+   ],
+   "issuerNodes": [
+    "o:西北局"
+   ]
+  },
+  {
    "fid": "f-e4fc421e0f",
    "issuer": "中央军委",
    "persons": [],
@@ -8914,10 +9182,9 @@
     {
      "name": "贺龙",
      "kind": "person",
-     "unitId": "pla-jq-sgnsj",
+     "unitId": null,
      "nodes": [
-      "p:贺龙",
-      "u:pla-jq-sgnsj"
+      "p:贺龙"
      ]
     }
    ],
@@ -8996,6 +9263,413 @@
    ]
   },
   {
+   "fid": "f-34a695ec2b",
+   "issuer": "中央军委",
+   "persons": [],
+   "recipients": [
+    {
+     "name": "贺李",
+     "kind": "person",
+     "persons": [
+      "贺龙",
+      "李井泉"
+     ],
+     "unitId": null,
+     "nodes": [
+      "p:贺李"
+     ]
+    },
+    {
+     "name": "聂刘",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:聂刘"
+     ]
+    },
+    {
+     "name": "张许李",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:张许李"
+     ]
+    },
+    {
+     "name": "陈谢",
+     "kind": "person",
+     "persons": [
+      "陈赓",
+      "谢富治"
+     ],
+     "unitId": "pla-bt-4",
+     "nodes": [
+      "p:陈谢",
+      "u:pla-bt-4"
+     ]
+    },
+    {
+     "name": "滕薄王",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:滕薄王"
+     ]
+    }
+   ],
+   "side": "pla",
+   "date": "1946-10-19",
+   "title": "中央军委关于保卫延安的部署",
+   "claim": "破坏胡宗南进攻延安阴谋，发展吕梁全区，夺取石楼、隰县等，肃清残余，创造根据地，使陕北、太岳、晋西北联成一片；张宗逊率两个旅开延安。",
+   "sources": [
+    {
+     "doc": "yiye-wenxuan-3",
+     "page": 84
+    }
+   ],
+   "issuerNodes": [
+    "o:中央军委"
+   ]
+  },
+  {
+   "fid": "f-8a8a35fd64",
+   "issuer": "中央军委",
+   "persons": [],
+   "recipients": [
+    {
+     "name": "贺龙",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:贺龙"
+     ]
+    },
+    {
+     "name": "李井泉",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:李井泉"
+     ]
+    }
+   ],
+   "side": "pla",
+   "date": "1947-03-07",
+   "title": "中央军委关于尽量运送炮弹、掷弹给贺龙、李井泉电",
+   "claim": "望尽量帮助迫击炮弹、掷弹，用汽车送军渡，十天内送出数量盼告。",
+   "sources": [
+    {
+     "doc": "yiye-wenxuan-3",
+     "page": 131
+    }
+   ],
+   "issuerNodes": [
+    "o:中央军委"
+   ]
+  },
+  {
+   "fid": "f-75c7fa695e",
+   "issuer": "彭德怀",
+   "persons": [
+    "彭德怀"
+   ],
+   "recipients": [
+    {
+     "name": "毛泽东",
+     "kind": "person",
+     "unitId": "org-cmc",
+     "nodes": [
+      "p:毛泽东",
+      "u:org-cmc"
+     ]
+    },
+    {
+     "name": "中央",
+     "kind": "org",
+     "unitId": null,
+     "nodes": []
+    }
+   ],
+   "side": "pla",
+   "date": "1947-03-23",
+   "title": "彭德怀关于独二旅应准备西渡打邓宝珊致毛泽东、中央电",
+   "claim": "建议晋绥独二旅集中柳林、离石，准备随时西渡打邓宝珊，保卫瓦窑堡安全。",
+   "sources": [
+    {
+     "doc": "yiye-wenxuan-3",
+     "page": 152
+    }
+   ],
+   "issuerNodes": [
+    "p:彭德怀"
+   ]
+  },
+  {
+   "fid": "f-6736743d18",
+   "issuer": "中共中央",
+   "persons": [],
+   "recipients": [
+    {
+     "name": "贺龙",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:贺龙"
+     ]
+    },
+    {
+     "name": "李井泉",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:李井泉"
+     ]
+    }
+   ],
+   "side": "pla",
+   "date": "1947-03-27",
+   "title": "中共中央关于只要打破胡宗南军即可改变陕北局面给贺龙李井泉等电",
+   "claim": "指示贺李以现有兵力支持北线，中央在陕北不动",
+   "sources": [
+    {
+     "doc": "yiye-wenxuan-3",
+     "page": 168
+    }
+   ],
+   "issuerNodes": [
+    "o:中共中央"
+   ]
+  },
+  {
+   "fid": "f-3533edf8ea",
+   "issuer": "贺龙、习仲勋",
+   "persons": [
+    "贺龙",
+    "习仲勋"
+   ],
+   "recipients": [
+    {
+     "name": "陕北各分区",
+     "kind": "unknown",
+     "unitId": null,
+     "nodes": []
+    },
+    {
+     "name": "地方兵团",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:地方兵团"
+     ]
+    }
+   ],
+   "side": "pla",
+   "date": "1947-08-21",
+   "title": "贺龙、习仲勋关于配合野战军作战问题给陕北各分区、地方兵团的指示",
+   "claim": "要求各分区积极打击敌人，配合主力反攻",
+   "sources": [
+    {
+     "doc": "yiye-wenxuan-3",
+     "page": 423
+    }
+   ],
+   "issuerNodes": [
+    "p:贺龙",
+    "p:习仲勋"
+   ]
+  },
+  {
+   "fid": "f-d3d64404db",
+   "issuer": "贺龙、习仲勋",
+   "persons": [
+    "贺龙",
+    "习仲勋"
+   ],
+   "recipients": [
+    {
+     "name": "报军委",
+     "kind": "unit",
+     "unitId": "org-cmc",
+     "nodes": [
+      "u:org-cmc"
+     ]
+    }
+   ],
+   "side": "pla",
+   "date": "1947-10-22",
+   "title": "贺龙、习仲勋关于胡宗南作战方案及我之对策致军委电",
+   "claim": "报告胡敌方案：以裴昌会兵团守陕北，陶峙岳兵团守陕东，钟松为中央兵团清剿黄龙山，我应如何对策。",
+   "sources": [
+    {
+     "doc": "yiye-wenxuan-3",
+     "page": 545
+    }
+   ],
+   "issuerNodes": [
+    "p:贺龙",
+    "p:习仲勋"
+   ]
+  },
+  {
+   "fid": "f-65fbd43ee4",
+   "issuer": "贺龙",
+   "persons": [
+    "贺龙"
+   ],
+   "recipients": [],
+   "side": "pla",
+   "date": "1948-02-04",
+   "title": "贺龙在陕甘宁晋绥联防军参谋会议上的讲话",
+   "claim": "总结十个月军事工作，批评各分区对敌斗争问题，强调建军中党的领导、发动群众、发扬民主等。",
+   "sources": [
+    {
+     "doc": "yiye-wenxuan-1",
+     "page": 68
+    }
+   ],
+   "issuerNodes": [
+    "p:贺龙"
+   ]
+  },
+  {
+   "fid": "f-2926812116",
+   "issuer": "毛泽东",
+   "persons": [
+    "毛泽东"
+   ],
+   "recipients": [
+    {
+     "name": "中央",
+     "kind": "org",
+     "unitId": null,
+     "nodes": []
+    },
+    {
+     "name": "刘邓贺",
+     "kind": "person",
+     "persons": [
+      "刘伯承",
+      "邓小平",
+      "贺龙"
+     ],
+     "unitId": "pla-zy-hq",
+     "nodes": [
+      "p:刘邓贺",
+      "u:pla-zy-hq"
+     ]
+    },
+    {
+     "name": "西北局",
+     "kind": "org",
+     "unitId": null,
+     "nodes": []
+    }
+   ],
+   "side": "pla",
+   "date": "1950-01-10",
+   "title": "毛泽东关于进军和经营西藏问题致中共中央等电",
+   "claim": "完全同意刘邓一月七日电之进军西藏计划，要求成立党的领导机关，限于三个半月内完成准备。",
+   "sources": [
+    {
+     "doc": "yiye-wenxuan-2",
+     "page": 739
+    }
+   ],
+   "issuerNodes": [
+    "p:毛泽东"
+   ]
+  },
+  {
+   "fid": "f-d814bdcbea",
+   "issuer": "中共中央",
+   "persons": [],
+   "recipients": [
+    {
+     "name": "郑位三",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:郑位三"
+     ]
+    },
+    {
+     "name": "李先念",
+     "kind": "person",
+     "unitId": "pla-jq-zy1945",
+     "nodes": [
+      "p:李先念",
+      "u:pla-jq-zy1945"
+     ]
+    },
+    {
+     "name": "王震",
+     "kind": "person",
+     "unitId": "pla-jq-v7-4",
+     "nodes": [
+      "p:王震",
+      "u:pla-jq-v7-4"
+     ]
+    }
+   ],
+   "side": "pla",
+   "date": "1946-05-01",
+   "title": "中共中央关于中原军区突围方向问题给郑位三、李先念等的指示",
+   "claim": "准备突围，主力向西至豫西、鄂西、陕南、川东地区作长期游击战争，以少数部队向东迷惑敌人。",
+   "sources": [
+    {
+     "doc": "yiye-wenxuan-3",
+     "page": 55
+    }
+   ],
+   "issuerNodes": [
+    "o:中共中央"
+   ]
+  },
+  {
+   "fid": "f-ffd39532b5",
+   "issuer": "军委",
+   "persons": [],
+   "recipients": [
+    {
+     "name": "广东军区",
+     "kind": "unit",
+     "unitId": "pla-jq-v7-7",
+     "nodes": [
+      "u:pla-jq-v7-7"
+     ]
+    },
+    {
+     "name": "十五兵团",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:十五兵团"
+     ]
+    },
+    {
+     "name": "中南军区",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:中南军区"
+     ]
+    }
+   ],
+   "side": "pla",
+   "date": "1950-05-18",
+   "title": "军委转发粟裕关于占领舟山群岛后的处置意见的电报",
+   "claim": "转发粟裕处置意见，要求海南岛等地照此处置，保护设施和工事",
+   "sources": [
+    {
+     "doc": "mao-1949",
+     "page": 400
+    }
+   ],
+   "issuerNodes": [
+    "o:军委"
+   ]
+  },
+  {
    "fid": "f-4782c0342a",
    "issuer": "贺龙、习仲勋、王维舟",
    "persons": [
@@ -9045,10 +9719,9 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:习仲勋",
-      "u:pla-xb-hq"
+      "p:习仲勋"
      ]
     },
     {
@@ -9270,9 +9943,10 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:张宗逊"
+      "p:张宗逊",
+      "u:pla-xb-hq"
      ]
     },
     {
@@ -9301,10 +9975,10 @@
     },
     {
      "name": "西南军区",
-     "kind": "person",
-     "unitId": null,
+     "kind": "unit",
+     "unitId": "pla-jq-v7-3",
      "nodes": [
-      "p:西南军区"
+      "u:pla-jq-v7-3"
      ]
     },
     {
@@ -9654,9 +10328,10 @@
     {
      "name": "邓子恢",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-nena-hq",
      "nodes": [
-      "p:邓子恢"
+      "p:邓子恢",
+      "u:pla-nena-hq"
      ]
     },
     {
@@ -9743,9 +10418,10 @@
     {
      "name": "邓子恢",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-nena-hq",
      "nodes": [
-      "p:邓子恢"
+      "p:邓子恢",
+      "u:pla-nena-hq"
      ]
     },
     {
@@ -9872,17 +10548,19 @@
     {
      "name": "邓子恢",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-nena-hq",
      "nodes": [
-      "p:邓子恢"
+      "p:邓子恢",
+      "u:pla-nena-hq"
      ]
     },
     {
      "name": "叶剑英",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-7",
      "nodes": [
-      "p:叶剑英"
+      "p:叶剑英",
+      "u:pla-jq-v7-7"
      ]
     },
     {
@@ -10135,18 +10813,18 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
      "name": "张希钦",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-2z",
      "nodes": [
-      "p:张希钦"
+      "p:张希钦",
+      "u:pla-xb-2z"
      ]
     },
     {
@@ -10160,10 +10838,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     },
     {
@@ -10200,18 +10878,18 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
      "name": "张希钦",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-2z",
      "nodes": [
-      "p:张希钦"
+      "p:张希钦",
+      "u:pla-xb-2z"
      ]
     }
    ],
@@ -10248,9 +10926,10 @@
     {
      "name": "王恩茂",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-2z",
      "nodes": [
-      "p:王恩茂"
+      "p:王恩茂",
+      "u:pla-xb-2z"
      ]
     },
     {
@@ -10295,17 +10974,19 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:王震"
+      "p:王震",
+      "u:pla-xb-hq"
      ]
     },
     {
      "name": "张希钦",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:张希钦"
+      "p:张希钦",
+      "u:pla-xb-hq"
      ]
     }
    ],
@@ -10345,9 +11026,10 @@
     {
      "name": "王恩茂",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-2z",
      "nodes": [
-      "p:王恩茂"
+      "p:王恩茂",
+      "u:pla-xb-2z"
      ]
     },
     {
@@ -10362,10 +11044,9 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     }
    ],
@@ -10384,37 +11065,6 @@
     "p:徐立清",
     "p:张希钦",
     "p:曾涤"
-   ]
-  },
-  {
-   "fid": "f-70e156a750",
-   "issuer": "彭德怀",
-   "persons": [
-    "彭德怀"
-   ],
-   "recipients": [
-    {
-     "name": "张宗逊",
-     "kind": "person",
-     "unitId": "pla-xb-hq",
-     "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
-     ]
-    }
-   ],
-   "side": "pla",
-   "date": "1949-10-10",
-   "title": "彭德怀关于第三军南移、骑二师接防临夏、第十八师接防西安给张宗逊电",
-   "claim": "第三军于10月20日后南移天水集结待命入川；骑二师10月底到临夏、临洮接替一八六师防务；一八一师防务11月底交十八师接替。",
-   "sources": [
-    {
-     "doc": "yiye-wenxuan-2",
-     "page": 672
-    }
-   ],
-   "issuerNodes": [
-    "p:彭德怀"
    ]
   },
   {
@@ -10507,18 +11157,18 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     },
     {
      "name": "阎揆要",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:阎揆要"
+      "p:阎揆要",
+      "u:pla-xb-hq"
      ]
     }
    ],
@@ -10565,18 +11215,19 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-xb",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-xb"
      ]
     },
     {
      "name": "王维舟",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-xb",
      "nodes": [
-      "p:王维舟"
+      "p:王维舟",
+      "u:pla-jq-xb"
      ]
     },
     {
@@ -10618,157 +11269,6 @@
    "issuerNodes": [
     "p:张宗逊",
     "p:赵寿山"
-   ]
-  },
-  {
-   "fid": "f-fdadee12a0",
-   "issuer": "彭德怀、张宗逊、赵寿山",
-   "persons": [
-    "彭德怀",
-    "张宗逊",
-    "赵寿山"
-   ],
-   "recipients": [
-    {
-     "name": "周王陈",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:周王陈"
-     ]
-    },
-    {
-     "name": "杨罗",
-     "kind": "person",
-     "persons": [
-      "杨得志",
-      "罗瑞卿"
-     ],
-     "unitId": "pla-hbjq-2bt",
-     "nodes": [
-      "p:杨罗",
-      "u:pla-hbjq-2bt"
-     ]
-    },
-    {
-     "name": "彭孙",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:彭孙"
-     ]
-    }
-   ],
-   "side": "pla",
-   "date": "1949-05-29",
-   "title": "彭德怀、张宗逊、赵寿山关于对付敌军反击给第十八、十九兵团和第七军电",
-   "claim": "要求十八兵团先头部队迅速赶至关，七军等迅速向礼泉前进，每日行程不少于七十里。",
-   "sources": [
-    {
-     "doc": "yiye-wenxuan-2",
-     "page": 404
-    }
-   ],
-   "issuerNodes": [
-    "p:彭德怀",
-    "p:张宗逊",
-    "p:赵寿山"
-   ]
-  },
-  {
-   "fid": "f-ffacf35089",
-   "issuer": "彭德怀、张宗逊",
-   "persons": [
-    "彭德怀",
-    "张宗逊"
-   ],
-   "recipients": [
-    {
-     "name": "刘金轩",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:刘金轩"
-     ]
-    },
-    {
-     "name": "汪锋",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:汪锋"
-     ]
-    },
-    {
-     "name": "许光达",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:许光达"
-     ]
-    },
-    {
-     "name": "彭绍辉",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:彭绍辉"
-     ]
-    },
-    {
-     "name": "冼恒汉",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:冼恒汉"
-     ]
-    },
-    {
-     "name": "贺龙",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:贺龙"
-     ]
-    },
-    {
-     "name": "李井泉",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:李井泉"
-     ]
-    },
-    {
-     "name": "周士第",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:周士第"
-     ]
-    },
-    {
-     "name": "报军委",
-     "kind": "unit",
-     "unitId": "org-cmc",
-     "nodes": [
-      "u:org-cmc"
-     ]
-    }
-   ],
-   "side": "pla",
-   "date": "1949-11-24",
-   "title": "彭德怀、张宗逊关于陕南部队及第七军暂归西南军区指挥给刘金轩等电",
-   "claim": "陕南刘汪部及七军自11月26日起暂归西南军区指挥，配合十八兵团完成汉中陇南战役",
-   "sources": [
-    {
-     "doc": "yiye-wenxuan-2",
-     "page": 718
-    }
-   ],
-   "issuerNodes": [
-    "p:彭德怀",
-    "p:张宗逊"
    ]
   },
   {
@@ -11023,9 +11523,14 @@
     {
      "name": "丙丁",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "周恩来",
+      "朱德"
+     ],
+     "unitId": "org-cmc",
      "nodes": [
-      "p:丙丁"
+      "p:丙丁",
+      "u:org-cmc"
      ]
     },
     {
@@ -11268,9 +11773,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:习仲勋"
+      "p:习仲勋",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -11411,9 +11917,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:习仲勋"
+      "p:习仲勋",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -11503,9 +12010,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:习仲勋"
+      "p:习仲勋",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -11534,10 +12042,9 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
@@ -11579,10 +12086,9 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
@@ -11624,10 +12130,9 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
@@ -11701,10 +12206,9 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
@@ -12004,9 +12508,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:习仲勋"
+      "p:习仲勋",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -12043,9 +12548,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:习仲勋"
+      "p:习仲勋",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -12164,10 +12670,9 @@
       "彭德怀",
       "习仲勋"
      ],
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:彭习",
-      "u:pla-xb-hq"
+      "p:彭习"
      ]
     },
     {
@@ -12291,9 +12796,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:习仲勋"
+      "p:习仲勋",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -12466,10 +12972,9 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
@@ -12581,9 +13086,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:习仲勋"
+      "p:习仲勋",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -12722,9 +13228,10 @@
     {
      "name": "王维舟",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:王维舟"
+      "p:王维舟",
+      "u:pla-jq-v7-2"
      ]
     },
     {
@@ -12812,9 +13319,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:习仲勋"
+      "p:习仲勋",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -12851,9 +13359,10 @@
     {
      "name": "王维舟",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:王维舟"
+      "p:王维舟",
+      "u:pla-jq-v7-2"
      ]
     },
     {
@@ -12912,9 +13421,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:习仲勋"
+      "p:习仲勋",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -12985,9 +13495,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:习仲勋"
+      "p:习仲勋",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -13056,9 +13567,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:习仲勋"
+      "p:习仲勋",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -13087,10 +13599,9 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
@@ -13136,10 +13647,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -13315,35 +13826,6 @@
    ],
    "issuerNodes": [
     "p:彭德怀"
-   ]
-  },
-  {
-   "fid": "f-5f28333c8a",
-   "issuer": "中央军委",
-   "persons": [],
-   "recipients": [
-    {
-     "name": "彭德怀",
-     "kind": "person",
-     "unitId": "pla-xb-hq",
-     "nodes": [
-      "p:彭德怀",
-      "u:pla-xb-hq"
-     ]
-    }
-   ],
-   "side": "pla",
-   "date": "1947-08-17",
-   "title": "中央军委关于同意在柏中石地区待机等问题致彭德怀电",
-   "claim": "同意在柏中石地区待机三至四天，准备十天携粮",
-   "sources": [
-    {
-     "doc": "yiye-wenxuan-3",
-     "page": 416
-    }
-   ],
-   "issuerNodes": [
-    "o:中央军委"
    ]
   },
   {
@@ -13650,10 +14132,10 @@
       "贺龙",
       "习仲勋"
      ],
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:贺习",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -13693,10 +14175,10 @@
       "贺龙",
       "习仲勋"
      ],
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:贺习",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -13798,10 +14280,9 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
@@ -13828,10 +14309,10 @@
       "贺龙",
       "习仲勋"
      ],
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:贺习",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -13971,10 +14452,10 @@
       "贺龙",
       "习仲勋"
      ],
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:贺习",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -14012,10 +14493,9 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     }
    ],
@@ -14059,10 +14539,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     },
     {
@@ -14296,10 +14776,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     },
     {
@@ -14477,10 +14957,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -14523,9 +15003,10 @@
     {
      "name": "刘少奇",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:刘少奇"
+      "p:刘少奇",
+      "u:org-cmc"
      ]
     },
     {
@@ -14539,10 +15020,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     },
     {
@@ -14561,10 +15042,9 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     }
    ],
@@ -14663,10 +15143,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -14878,10 +15358,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -14926,10 +15406,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -15180,10 +15660,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -15238,10 +15718,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -15291,10 +15771,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -15378,10 +15858,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -15427,10 +15907,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -15546,10 +16026,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     },
     {
@@ -15610,10 +16090,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -15683,10 +16163,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -15777,10 +16257,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -15939,10 +16419,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -16014,10 +16494,9 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
@@ -16235,19 +16714,18 @@
     {
      "name": "贺龙",
      "kind": "person",
-     "unitId": "pla-jq-sgnsj",
+     "unitId": null,
      "nodes": [
-      "p:贺龙",
-      "u:pla-jq-sgnsj"
+      "p:贺龙"
      ]
     },
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -16467,19 +16945,18 @@
     {
      "name": "贺龙",
      "kind": "person",
-     "unitId": "pla-jq-sgnsj",
+     "unitId": null,
      "nodes": [
-      "p:贺龙",
-      "u:pla-jq-sgnsj"
+      "p:贺龙"
      ]
     },
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -16709,19 +17186,18 @@
     {
      "name": "贺龙",
      "kind": "person",
-     "unitId": "pla-jq-sgnsj",
+     "unitId": null,
      "nodes": [
-      "p:贺龙",
-      "u:pla-jq-sgnsj"
+      "p:贺龙"
      ]
     },
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -16800,9 +17276,10 @@
       "贺龙",
       "习仲勋"
      ],
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:贺习"
+      "p:贺习",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -16848,9 +17325,10 @@
       "贺龙",
       "习仲勋"
      ],
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:贺习"
+      "p:贺习",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -16878,6 +17356,11 @@
     {
      "name": "彭张赵",
      "kind": "person",
+     "persons": [
+      "彭德怀",
+      "张宗逊",
+      "赵寿山"
+     ],
      "unitId": null,
      "nodes": [
       "p:彭张赵"
@@ -16921,9 +17404,10 @@
       "贺龙",
       "习仲勋"
      ],
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:贺习"
+      "p:贺习",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -16965,9 +17449,10 @@
       "贺龙",
       "习仲勋"
      ],
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:贺习"
+      "p:贺习",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -17079,9 +17564,10 @@
       "贺龙",
       "习仲勋"
      ],
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:贺习"
+      "p:贺习",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -17122,9 +17608,10 @@
       "贺龙",
       "习仲勋"
      ],
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:贺习"
+      "p:贺习",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -17178,6 +17665,11 @@
     {
      "name": "彭张赵",
      "kind": "person",
+     "persons": [
+      "彭德怀",
+      "张宗逊",
+      "赵寿山"
+     ],
      "unitId": null,
      "nodes": [
       "p:彭张赵"
@@ -17190,9 +17682,10 @@
       "贺龙",
       "习仲勋"
      ],
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:贺习"
+      "p:贺习",
+      "u:pla-jq-v7-2"
      ]
     },
     {
@@ -17203,9 +17696,10 @@
       "陈毅",
       "邓小平"
      ],
-     "unitId": null,
+     "unitId": "pla-zy-hq",
      "nodes": [
-      "p:刘陈邓"
+      "p:刘陈邓",
+      "u:pla-zy-hq"
      ]
     }
    ],
@@ -17250,9 +17744,10 @@
       "贺龙",
       "习仲勋"
      ],
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:贺习"
+      "p:贺习",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -17294,9 +17789,10 @@
       "贺龙",
       "习仲勋"
      ],
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:贺习"
+      "p:贺习",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -17768,6 +18264,11 @@
     {
      "name": "罗徐张",
      "kind": "person",
+     "persons": [
+      "罗瑞卿",
+      "徐向前",
+      "张际春"
+     ],
      "unitId": null,
      "nodes": [
       "p:罗徐张"
@@ -17921,19 +18422,18 @@
     {
      "name": "贺龙",
      "kind": "person",
-     "unitId": "pla-jq-sgnsj",
+     "unitId": null,
      "nodes": [
-      "p:贺龙",
-      "u:pla-jq-sgnsj"
+      "p:贺龙"
      ]
     },
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -18107,19 +18607,18 @@
     {
      "name": "贺龙",
      "kind": "person",
-     "unitId": "pla-jq-sgnsj",
+     "unitId": null,
      "nodes": [
-      "p:贺龙",
-      "u:pla-jq-sgnsj"
+      "p:贺龙"
      ]
     },
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -18474,19 +18973,18 @@
     {
      "name": "贺龙",
      "kind": "person",
-     "unitId": "pla-jq-sgnsj",
+     "unitId": null,
      "nodes": [
-      "p:贺龙",
-      "u:pla-jq-sgnsj"
+      "p:贺龙"
      ]
     },
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -18595,10 +19093,9 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
@@ -18845,10 +19342,9 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:习仲勋",
-      "u:pla-xb-hq"
+      "p:习仲勋"
      ]
     }
    ],
@@ -18987,10 +19483,9 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:习仲勋",
-      "u:pla-xb-hq"
+      "p:习仲勋"
      ]
     },
     {
@@ -19275,10 +19770,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-xb",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-xb"
      ]
     }
    ],
@@ -19369,10 +19864,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-xb",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-xb"
      ]
     },
     {
@@ -19552,10 +20047,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-xb",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-xb"
      ]
     },
     {
@@ -19591,10 +20086,9 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     },
     {
@@ -19609,9 +20103,10 @@
     {
      "name": "阎揆要",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:阎揆要"
+      "p:阎揆要",
+      "u:pla-xb-hq"
      ]
     },
     {
@@ -20066,9 +20561,15 @@
     {
      "name": "彭张赵",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "彭德怀",
+      "张宗逊",
+      "赵寿山"
+     ],
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:彭张赵"
+      "p:彭张赵",
+      "u:pla-xb-hq"
      ]
     }
    ],
@@ -20098,6 +20599,12 @@
     {
      "name": "徐周王陈",
      "kind": "person",
+     "persons": [
+      "徐向前",
+      "周士第",
+      "王新亭",
+      "陈漫远"
+     ],
      "unitId": null,
      "nodes": [
       "p:徐周王陈"
@@ -20170,6 +20677,12 @@
     {
      "name": "徐周王陈",
      "kind": "person",
+     "persons": [
+      "徐向前",
+      "周士第",
+      "王新亭",
+      "陈漫远"
+     ],
      "unitId": null,
      "nodes": [
       "p:徐周王陈"
@@ -20327,10 +20840,9 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     },
     {
@@ -20472,9 +20984,10 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-2z",
      "nodes": [
-      "p:王震"
+      "p:王震",
+      "u:pla-xb-2z"
      ]
     },
     {
@@ -20488,9 +21001,10 @@
     {
      "name": "王恩茂",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-2z",
      "nodes": [
-      "p:王恩茂"
+      "p:王恩茂",
+      "u:pla-xb-2z"
      ]
     },
     {
@@ -20590,6 +21104,12 @@
     {
      "name": "徐周王陈",
      "kind": "person",
+     "persons": [
+      "徐向前",
+      "周士第",
+      "王新亭",
+      "陈漫远"
+     ],
      "unitId": null,
      "nodes": [
       "p:徐周王陈"
@@ -20925,9 +21445,15 @@
     {
      "name": "周王陈",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "周士第",
+      "王新亭",
+      "陈漫远"
+     ],
+     "unitId": "pla-60j",
      "nodes": [
-      "p:周王陈"
+      "p:周王陈",
+      "u:pla-60j"
      ]
     },
     {
@@ -20946,9 +21472,14 @@
     {
      "name": "彭孙",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "彭德怀",
+      "孙志远"
+     ],
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:彭孙"
+      "p:彭孙",
+      "u:pla-xb-hq"
      ]
     },
     {
@@ -20988,9 +21519,15 @@
     {
      "name": "周王陈",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "周士第",
+      "王新亭",
+      "陈漫远"
+     ],
+     "unitId": "pla-60j",
      "nodes": [
-      "p:周王陈"
+      "p:周王陈",
+      "u:pla-60j"
      ]
     },
     {
@@ -21141,6 +21678,11 @@
     {
      "name": "罗徐张",
      "kind": "person",
+     "persons": [
+      "罗瑞卿",
+      "徐向前",
+      "张际春"
+     ],
      "unitId": null,
      "nodes": [
       "p:罗徐张"
@@ -21230,9 +21772,15 @@
     {
      "name": "彭张赵",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "彭德怀",
+      "张宗逊",
+      "赵寿山"
+     ],
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:彭张赵"
+      "p:彭张赵",
+      "u:pla-xb-hq"
      ]
     }
    ],
@@ -21295,10 +21843,9 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     },
     {
@@ -21457,9 +22004,15 @@
     {
      "name": "周王陈",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "周士第",
+      "王新亭",
+      "陈漫远"
+     ],
+     "unitId": "pla-60j",
      "nodes": [
-      "p:周王陈"
+      "p:周王陈",
+      "u:pla-60j"
      ]
     },
     {
@@ -21534,9 +22087,15 @@
     {
      "name": "周王陈",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "周士第",
+      "王新亭",
+      "陈漫远"
+     ],
+     "unitId": "pla-60j",
      "nodes": [
-      "p:周王陈"
+      "p:周王陈",
+      "u:pla-60j"
      ]
     },
     {
@@ -21667,6 +22226,11 @@
     {
      "name": "周王陈",
      "kind": "person",
+     "persons": [
+      "周士第",
+      "王新亭",
+      "陈漫远"
+     ],
      "unitId": null,
      "nodes": [
       "p:周王陈"
@@ -21791,10 +22355,9 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     },
     {
@@ -21841,10 +22404,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-xb",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-xb"
      ]
     },
     {
@@ -21925,10 +22488,9 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     },
     {
@@ -21990,10 +22552,9 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     },
     {
@@ -22032,9 +22593,10 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:王震"
+      "p:王震",
+      "u:pla-xb-hq"
      ]
     },
     {
@@ -22276,10 +22838,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-xb",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-xb"
      ]
     }
    ],
@@ -22602,18 +23164,18 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     },
     {
      "name": "阎揆要",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:阎揆要"
+      "p:阎揆要",
+      "u:pla-xb-hq"
      ]
     }
    ],
@@ -22641,17 +23203,19 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:王震"
+      "p:王震",
+      "u:pla-xb-hq"
      ]
     },
     {
      "name": "张希钦",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:张希钦"
+      "p:张希钦",
+      "u:pla-xb-hq"
      ]
     },
     {
@@ -22745,10 +23309,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-xb",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-xb"
      ]
     }
    ],
@@ -22777,17 +23341,19 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:王震"
+      "p:王震",
+      "u:pla-xb-hq"
      ]
     },
     {
      "name": "张希钦",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:张希钦"
+      "p:张希钦",
+      "u:pla-xb-hq"
      ]
     }
    ],
@@ -22891,17 +23457,19 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:王震"
+      "p:王震",
+      "u:pla-xb-hq"
      ]
     },
     {
      "name": "张希钦",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:张希钦"
+      "p:张希钦",
+      "u:pla-xb-hq"
      ]
     }
    ],
@@ -22948,10 +23516,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-xb",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-xb"
      ]
     }
    ],
@@ -23103,10 +23671,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-xb",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-xb"
      ]
     }
    ],
@@ -23134,9 +23702,10 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:王震"
+      "p:王震",
+      "u:pla-xb-hq"
      ]
     },
     {
@@ -23159,10 +23728,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-xb",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-xb"
      ]
     }
    ],
@@ -23231,10 +23800,9 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     }
    ],
@@ -23363,10 +23931,9 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     },
     {
@@ -23423,10 +23990,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-xb",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-xb"
      ]
     }
    ],
@@ -23680,9 +24247,15 @@
     {
      "name": "刘邓贺",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "刘伯承",
+      "邓小平",
+      "贺龙"
+     ],
+     "unitId": "pla-zy-hq",
      "nodes": [
-      "p:刘邓贺"
+      "p:刘邓贺",
+      "u:pla-zy-hq"
      ]
     },
     {
@@ -23985,10 +24558,9 @@
       "彭德怀",
       "习仲勋"
      ],
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:彭习",
-      "u:pla-xb-hq"
+      "p:彭习"
      ]
     }
    ],
@@ -24337,27 +24909,6 @@
    ]
   },
   {
-   "fid": "f-f5a1b2886a",
-   "issuer": "毛泽东",
-   "persons": [
-    "毛泽东"
-   ],
-   "recipients": [],
-   "side": "pla",
-   "date": "1945-08-28",
-   "title": "毛泽东在重庆机场发表的谈话",
-   "claim": "表示愿与蒋介石商谈团结建国，强调和平、民主、团结是当前最迫切任务。",
-   "sources": [
-    {
-     "doc": "sandazhanyi-tzx",
-     "page": 32
-    }
-   ],
-   "issuerNodes": [
-    "p:毛泽东"
-   ]
-  },
-  {
    "fid": "f-fa9fe360ad",
    "issuer": "中共代表团",
    "persons": [],
@@ -24610,9 +25161,10 @@
       "刘伯承",
       "邓小平"
      ],
-     "unitId": null,
+     "unitId": "pla-jq-jjly",
      "nodes": [
-      "p:刘邓"
+      "p:刘邓",
+      "u:pla-jq-jjly"
      ]
     }
    ],
@@ -24637,9 +25189,16 @@
    "recipients": [
     {
      "name": "丙丁（重庆代表团）",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
+     "kind": "person",
+     "persons": [
+      "周恩来",
+      "董必武"
+     ],
+     "unitId": "org-cmc",
+     "nodes": [
+      "p:丙丁（重庆代表团）",
+      "u:org-cmc"
+     ]
     }
    ],
    "side": "pla",
@@ -24827,9 +25386,16 @@
    "recipients": [
     {
      "name": "丙丁（重庆代表团）",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
+     "kind": "person",
+     "persons": [
+      "周恩来",
+      "董必武"
+     ],
+     "unitId": "org-cmc",
+     "nodes": [
+      "p:丙丁（重庆代表团）",
+      "u:org-cmc"
+     ]
     }
    ],
    "side": "pla",
@@ -24907,9 +25473,16 @@
    "recipients": [
     {
      "name": "丙丁（重庆代表团）",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
+     "kind": "person",
+     "persons": [
+      "周恩来",
+      "董必武"
+     ],
+     "unitId": "org-cmc",
+     "nodes": [
+      "p:丙丁（重庆代表团）",
+      "u:org-cmc"
+     ]
     }
    ],
    "side": "pla",
@@ -24937,9 +25510,16 @@
    "recipients": [
     {
      "name": "丙丁（重庆代表团）",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
+     "kind": "person",
+     "persons": [
+      "周恩来",
+      "董必武"
+     ],
+     "unitId": "org-cmc",
+     "nodes": [
+      "p:丙丁（重庆代表团）",
+      "u:org-cmc"
+     ]
     }
    ],
    "side": "pla",
@@ -24963,9 +25543,16 @@
    "recipients": [
     {
      "name": "丙丁（重庆代表团）",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
+     "kind": "person",
+     "persons": [
+      "周恩来",
+      "董必武"
+     ],
+     "unitId": "org-cmc",
+     "nodes": [
+      "p:丙丁（重庆代表团）",
+      "u:org-cmc"
+     ]
     },
     {
      "name": "东北局",
@@ -25064,9 +25651,16 @@
    "recipients": [
     {
      "name": "丙丁（重庆代表团）",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
+     "kind": "person",
+     "persons": [
+      "周恩来",
+      "董必武"
+     ],
+     "unitId": "org-cmc",
+     "nodes": [
+      "p:丙丁（重庆代表团）",
+      "u:org-cmc"
+     ]
     }
    ],
    "side": "pla",
@@ -25146,9 +25740,10 @@
     {
      "name": "邓子恢",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-hz",
      "nodes": [
-      "p:邓子恢"
+      "p:邓子恢",
+      "u:pla-jq-hz"
      ]
     }
    ],
@@ -25339,9 +25934,14 @@
     {
      "name": "丙丁",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "周恩来",
+      "朱德"
+     ],
+     "unitId": "org-cmc",
      "nodes": [
-      "p:丙丁"
+      "p:丙丁",
+      "u:org-cmc"
      ]
     }
    ],
@@ -25536,9 +26136,14 @@
     {
      "name": "丙丁",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "周恩来",
+      "朱德"
+     ],
+     "unitId": "org-cmc",
      "nodes": [
-      "p:丙丁"
+      "p:丙丁",
+      "u:org-cmc"
      ]
     }
    ],
@@ -25634,9 +26239,14 @@
     {
      "name": "丙丁",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "周恩来",
+      "朱德"
+     ],
+     "unitId": "org-cmc",
      "nodes": [
-      "p:丙丁"
+      "p:丙丁",
+      "u:org-cmc"
      ]
     }
    ],
@@ -25716,9 +26326,14 @@
     {
      "name": "丙丁",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "周恩来",
+      "朱德"
+     ],
+     "unitId": "org-cmc",
      "nodes": [
-      "p:丙丁"
+      "p:丙丁",
+      "u:org-cmc"
      ]
     }
    ],
@@ -25823,9 +26438,14 @@
     {
      "name": "丙丁",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "周恩来",
+      "朱德"
+     ],
+     "unitId": "org-cmc",
      "nodes": [
-      "p:丙丁"
+      "p:丙丁",
+      "u:org-cmc"
      ]
     }
    ],
@@ -26831,9 +27451,10 @@
     {
      "name": "刘少奇",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:刘少奇"
+      "p:刘少奇",
+      "u:org-cmc"
      ]
     },
     {
@@ -26848,9 +27469,10 @@
     {
      "name": "叶剑英",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:叶剑英"
+      "p:叶剑英",
+      "u:org-cmc"
      ]
     },
     {
@@ -26946,10 +27568,9 @@
       "彭德怀",
       "习仲勋"
      ],
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:彭习",
-      "u:pla-xb-hq"
+      "p:彭习"
      ]
     }
    ],
@@ -26978,9 +27599,10 @@
     {
      "name": "阎揆要",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:阎揆要"
+      "p:阎揆要",
+      "u:pla-xb-hq"
      ]
     },
     {
@@ -27015,9 +27637,10 @@
     {
      "name": "叶剑英",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:叶剑英"
+      "p:叶剑英",
+      "u:org-cmc"
      ]
     },
     {
@@ -27052,9 +27675,10 @@
     {
      "name": "刘少奇",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:刘少奇"
+      "p:刘少奇",
+      "u:org-cmc"
      ]
     }
    ],
@@ -27080,9 +27704,10 @@
     {
      "name": "叶剑英",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:叶剑英"
+      "p:叶剑英",
+      "u:org-cmc"
      ]
     },
     {
@@ -27981,11 +28606,11 @@
      ]
     },
     {
-     "name": "富春",
+     "name": "李富春",
      "kind": "person",
      "unitId": null,
      "nodes": [
-      "p:富春"
+      "p:李富春"
      ]
     },
     {
@@ -28859,10 +29484,9 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     },
     {
@@ -29476,9 +30100,10 @@
     {
      "name": "邓子恢",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-nena-hq",
      "nodes": [
-      "p:邓子恢"
+      "p:邓子恢",
+      "u:pla-nena-hq"
      ]
     },
     {
@@ -29525,9 +30150,10 @@
     {
      "name": "饶漱石",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-hd-hq",
      "nodes": [
-      "p:饶漱石"
+      "p:饶漱石",
+      "u:pla-hd-hq"
      ]
     },
     {
@@ -30369,9 +30995,10 @@
     {
      "name": "刘少奇",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:刘少奇"
+      "p:刘少奇",
+      "u:org-cmc"
      ]
     },
     {
@@ -30451,9 +31078,10 @@
      "persons": [
       "习仲勋"
      ],
-     "unitId": null,
+     "unitId": "pla-jq-xb",
      "nodes": [
-      "p:习"
+      "p:习",
+      "u:pla-jq-xb"
      ]
     }
    ],
@@ -30481,9 +31109,10 @@
     {
      "name": "刘少奇",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:刘少奇"
+      "p:刘少奇",
+      "u:org-cmc"
      ]
     }
    ],
@@ -30519,9 +31148,10 @@
     {
      "name": "刘少奇",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:刘少奇"
+      "p:刘少奇",
+      "u:org-cmc"
      ]
     },
     {
@@ -30555,9 +31185,10 @@
     {
      "name": "刘少奇",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:刘少奇"
+      "p:刘少奇",
+      "u:org-cmc"
      ]
     }
    ],
@@ -30589,9 +31220,10 @@
     {
      "name": "刘少奇",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:刘少奇"
+      "p:刘少奇",
+      "u:org-cmc"
      ]
     }
    ],
@@ -30648,9 +31280,10 @@
     {
      "name": "刘少奇",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:刘少奇"
+      "p:刘少奇",
+      "u:org-cmc"
      ]
     }
    ],
@@ -30679,9 +31312,10 @@
     {
      "name": "刘少奇",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:刘少奇"
+      "p:刘少奇",
+      "u:org-cmc"
      ]
     }
    ],
@@ -30709,9 +31343,10 @@
     {
      "name": "刘少奇",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:刘少奇"
+      "p:刘少奇",
+      "u:org-cmc"
      ]
     }
    ],
@@ -30771,9 +31406,10 @@
     {
      "name": "刘少奇",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:刘少奇"
+      "p:刘少奇",
+      "u:org-cmc"
      ]
     },
     {
@@ -30808,9 +31444,10 @@
     {
      "name": "刘少奇",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:刘少奇"
+      "p:刘少奇",
+      "u:org-cmc"
      ]
     }
    ],
@@ -30903,9 +31540,10 @@
     {
      "name": "邓子恢",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-nena-hq",
      "nodes": [
-      "p:邓子恢"
+      "p:邓子恢",
+      "u:pla-nena-hq"
      ]
     },
     {
@@ -30954,9 +31592,10 @@
     {
      "name": "饶漱石",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-hd-hq",
      "nodes": [
-      "p:饶漱石"
+      "p:饶漱石",
+      "u:pla-hd-hq"
      ]
     },
     {
@@ -31170,6 +31809,11 @@
     {
      "name": "刘邓贺",
      "kind": "person",
+     "persons": [
+      "刘伯承",
+      "邓小平",
+      "贺龙"
+     ],
      "unitId": null,
      "nodes": [
       "p:刘邓贺"
@@ -31291,17 +31935,19 @@
     {
      "name": "饶漱石",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-hd-hq",
      "nodes": [
-      "p:饶漱石"
+      "p:饶漱石",
+      "u:pla-hd-hq"
      ]
     },
     {
      "name": "邓子恢",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-nena-hq",
      "nodes": [
-      "p:邓子恢"
+      "p:邓子恢",
+      "u:pla-nena-hq"
      ]
     },
     {
@@ -31354,9 +32000,10 @@
     {
      "name": "刘少奇",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:刘少奇"
+      "p:刘少奇",
+      "u:org-cmc"
      ]
     }
    ],
@@ -31384,9 +32031,10 @@
     {
      "name": "饶漱石",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-hd-hq",
      "nodes": [
-      "p:饶漱石"
+      "p:饶漱石",
+      "u:pla-hd-hq"
      ]
     }
    ],
@@ -31414,17 +32062,19 @@
     {
      "name": "邓子恢",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-nena-hq",
      "nodes": [
-      "p:邓子恢"
+      "p:邓子恢",
+      "u:pla-nena-hq"
      ]
     },
     {
      "name": "饶漱石",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-hd-hq",
      "nodes": [
-      "p:饶漱石"
+      "p:饶漱石",
+      "u:pla-hd-hq"
      ]
     }
    ],
@@ -31534,9 +32184,10 @@
     {
      "name": "邓子恢",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-nena-hq",
      "nodes": [
-      "p:邓子恢"
+      "p:邓子恢",
+      "u:pla-nena-hq"
      ]
     }
    ],
@@ -31596,17 +32247,19 @@
     {
      "name": "邓子恢",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-nena-hq",
      "nodes": [
-      "p:邓子恢"
+      "p:邓子恢",
+      "u:pla-nena-hq"
      ]
     },
     {
      "name": "叶剑英",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-7",
      "nodes": [
-      "p:叶剑英"
+      "p:叶剑英",
+      "u:pla-jq-v7-7"
      ]
     },
     {
@@ -32065,10 +32718,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-xb",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-xb"
      ]
     },
     {
@@ -32213,6 +32866,11 @@
     {
      "name": "罗徐张",
      "kind": "person",
+     "persons": [
+      "罗瑞卿",
+      "徐向前",
+      "张际春"
+     ],
      "unitId": null,
      "nodes": [
       "p:罗徐张"
@@ -32579,51 +33237,6 @@
    ]
   },
   {
-   "fid": "f-914a3ee01a",
-   "issuer": "中共中央",
-   "persons": [],
-   "recipients": [
-    {
-     "name": "郑位三",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:郑位三"
-     ]
-    },
-    {
-     "name": "李先念",
-     "kind": "person",
-     "unitId": "pla-jq-zy1945",
-     "nodes": [
-      "p:李先念",
-      "u:pla-jq-zy1945"
-     ]
-    },
-    {
-     "name": "王震",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:王震"
-     ]
-    }
-   ],
-   "side": "pla",
-   "date": "1946-05-01",
-   "title": "中共中央关于中原军区突围方向问题给郑位三、李先念等的指示",
-   "claim": "准备突围，主力向西至豫西、鄂西、陕南、川东地区作长期游击战争，以少数部队向东迷惑敌人。",
-   "sources": [
-    {
-     "doc": "yiye-wenxuan-3",
-     "page": 55
-    }
-   ],
-   "issuerNodes": [
-    "o:中共中央"
-   ]
-  },
-  {
    "fid": "f-455824d95c",
    "issuer": "毛泽东",
    "persons": [
@@ -32642,9 +33255,10 @@
     {
      "name": "刘少奇",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:刘少奇"
+      "p:刘少奇",
+      "u:org-cmc"
      ]
     }
    ],
@@ -32732,10 +33346,13 @@
    ],
    "recipients": [
     {
-     "name": "少奇同志（",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
+     "name": "刘少奇",
+     "kind": "person",
+     "unitId": "org-cmc",
+     "nodes": [
+      "p:刘少奇",
+      "u:org-cmc"
+     ]
     },
     {
      "name": "刘邓",
@@ -32840,14 +33457,7 @@
     "毛泽东",
     "朱德"
    ],
-   "recipients": [
-    {
-     "name": "长治号全体起义官兵",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": null,
    "date": "1949-10-10",
    "title": "毛泽东、朱德给“长治”号舰全体起义人员的电报",
@@ -32946,14 +33556,7 @@
    "fid": "f-0ad4219774",
    "issuer": "太行一分区武委会",
    "persons": [],
-   "recipients": [
-    {
-     "name": "边地各县武委会",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-06-09",
    "title": "《太行一分区武委会关于表扬大红、宋曹民兵开展地下冷枪战的通报》",
@@ -32999,18 +33602,18 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     },
     {
      "name": "阎揆要",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:阎揆要"
+      "p:阎揆要",
+      "u:pla-xb-hq"
      ]
     }
    ],
@@ -33142,9 +33745,10 @@
     {
      "name": "刘少奇",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:刘少奇"
+      "p:刘少奇",
+      "u:org-cmc"
      ]
     },
     {
@@ -33208,10 +33812,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     },
     {
@@ -33292,9 +33896,10 @@
     {
      "name": "叶剑英",
      "kind": "person",
-     "unitId": null,
+     "unitId": "org-cmc",
      "nodes": [
-      "p:叶剑英"
+      "p:叶剑英",
+      "u:org-cmc"
      ]
     },
     {
@@ -33593,9 +34198,10 @@
     {
      "name": "王维舟",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:王维舟"
+      "p:王维舟",
+      "u:pla-jq-v7-2"
      ]
     },
     {
@@ -33757,30 +34363,6 @@
    "persons": [],
    "recipients": [
     {
-     "name": "津武",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:津武"
-     ]
-    },
-    {
-     "name": "安次",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:安次"
-     ]
-    },
-    {
-     "name": "永清",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:永清"
-     ]
-    },
-    {
      "name": "霸县等区县",
      "kind": "unknown",
      "unitId": null,
@@ -33907,14 +34489,7 @@
    "fid": "f-b45e3e56e7",
    "issuer": "冀晋三专区人民武装委员会",
    "persons": [],
-   "recipients": [
-    {
-     "name": "下属各县武委会",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-06-25",
    "title": "《冀晋三专区人民武装委员会关于四五六月份工作总结》",
@@ -33933,14 +34508,7 @@
    "fid": "f-b8278a343e",
    "issuer": "冀晋区人民武装委员会",
    "persons": [],
-   "recipients": [
-    {
-     "name": "冀晋区所属民兵武装",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1945-12-01",
    "title": "《冀晋区人民武装委员会关于一九四五年人民武装全年来的工作总结（节录）》",
@@ -34046,90 +34614,6 @@
    ]
   },
   {
-   "fid": "f-3c3de65196",
-   "issuer": "左协中、张之因、张博学、黄镇威、高凌云、董正谊",
-   "persons": [
-    "左协中",
-    "张之因",
-    "张博学",
-    "黄镇威",
-    "高凌云",
-    "董正谊"
-   ],
-   "recipients": [
-    {
-     "name": "彭副总司令",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "贺司令员",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:贺司令员"
-     ]
-    },
-    {
-     "name": "习政委",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:习政委"
-     ]
-    },
-    {
-     "name": "张副司令员",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "赵副司令员",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "毛泽东",
-     "kind": "person",
-     "unitId": "org-cmc",
-     "nodes": [
-      "p:毛泽东",
-      "u:org-cmc"
-     ]
-    },
-    {
-     "name": "朱德",
-     "kind": "person",
-     "unitId": "org-cmc",
-     "nodes": [
-      "p:朱德",
-      "u:org-cmc"
-     ]
-    }
-   ],
-   "side": "roc",
-   "date": "1949-06-14",
-   "title": "左协中等起义通电",
-   "claim": "宣布率部接受八项和平条件，脱离国民党，参加人民解放军。",
-   "sources": [
-    {
-     "doc": "yiye-wenxuan-2",
-     "page": 425
-    }
-   ],
-   "issuerNodes": [
-    "p:左协中",
-    "p:张之因",
-    "p:张博学",
-    "p:黄镇威",
-    "p:高凌云",
-    "p:董正谊"
-   ]
-  },
-  {
    "fid": "f-c8f0a78c80",
    "issuer": "毛泽东",
    "persons": [
@@ -34162,9 +34646,16 @@
     },
     {
      "name": "小平伯承贺龙",
-     "kind": "unknown",
+     "kind": "person",
+     "persons": [
+      "邓小平",
+      "刘伯承",
+      "贺龙"
+     ],
      "unitId": null,
-     "nodes": []
+     "nodes": [
+      "p:小平伯承贺龙"
+     ]
     },
     {
      "name": "一波澜涛",
@@ -34176,9 +34667,16 @@
     },
     {
      "name": "高岗富春林枫",
-     "kind": "unknown",
+     "kind": "person",
+     "persons": [
+      "高岗",
+      "李富春",
+      "林枫"
+     ],
      "unitId": null,
-     "nodes": []
+     "nodes": [
+      "p:高岗富春林枫"
+     ]
     },
     {
      "name": "康生",
@@ -34213,17 +34711,19 @@
     {
      "name": "饶漱石",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-hd-hq",
      "nodes": [
-      "p:饶漱石"
+      "p:饶漱石",
+      "u:pla-hd-hq"
      ]
     },
     {
      "name": "邓子恢",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-nena-hq",
      "nodes": [
-      "p:邓子恢"
+      "p:邓子恢",
+      "u:pla-nena-hq"
      ]
     },
     {
@@ -34439,18 +34939,18 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
      "name": "王恩茂",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-6",
      "nodes": [
-      "p:王恩茂"
+      "p:王恩茂",
+      "u:pla-jq-v7-6"
      ]
     },
     {
@@ -34553,10 +35053,9 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
@@ -34566,12 +35065,6 @@
      "nodes": [
       "p:二纵委"
      ]
-    },
-    {
-     "name": "一三四六纵委",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
     }
    ],
    "side": "pla",
@@ -34768,6 +35261,11 @@
     {
      "name": "罗徐张",
      "kind": "person",
+     "persons": [
+      "罗瑞卿",
+      "徐向前",
+      "张际春"
+     ],
      "unitId": null,
      "nodes": [
       "p:罗徐张"
@@ -34836,9 +35334,15 @@
     {
      "name": "郭王张",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "郭鹏",
+      "王恩茂",
+      "张仲翰"
+     ],
+     "unitId": "pla-jq-v7-6",
      "nodes": [
-      "p:郭王张"
+      "p:郭王张",
+      "u:pla-jq-v7-6"
      ]
     },
     {
@@ -34917,6 +35421,11 @@
     {
      "name": "罗徐张",
      "kind": "person",
+     "persons": [
+      "罗瑞卿",
+      "徐向前",
+      "张际春"
+     ],
      "unitId": null,
      "nodes": [
       "p:罗徐张"
@@ -35039,10 +35548,9 @@
     {
      "name": "林彪",
      "kind": "person",
-     "unitId": "pla-jq-db",
+     "unitId": null,
      "nodes": [
-      "p:林彪",
-      "u:pla-jq-db"
+      "p:林彪"
      ]
     },
     {
@@ -35154,10 +35662,9 @@
     {
      "name": "林彪",
      "kind": "person",
-     "unitId": "pla-jq-db",
+     "unitId": null,
      "nodes": [
-      "p:林彪",
-      "u:pla-jq-db"
+      "p:林彪"
      ]
     },
     {
@@ -35257,12 +35764,6 @@
    "persons": [],
    "recipients": [
     {
-     "name": "定县全县村庄",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    },
-    {
      "name": "民兵",
      "kind": "person",
      "unitId": null,
@@ -35343,9 +35844,10 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:王震"
+      "p:王震",
+      "u:pla-xb-hq"
      ]
     }
    ],
@@ -35394,50 +35896,6 @@
    ]
   },
   {
-   "fid": "f-9ecc4e3157",
-   "issuer": "军委",
-   "persons": [],
-   "recipients": [
-    {
-     "name": "广东军区",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:广东军区"
-     ]
-    },
-    {
-     "name": "十五兵团",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:十五兵团"
-     ]
-    },
-    {
-     "name": "中南军区",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:中南军区"
-     ]
-    }
-   ],
-   "side": "pla",
-   "date": "1950-05-18",
-   "title": "军委转发粟裕关于占领舟山群岛后的处置意见的电报",
-   "claim": "转发粟裕处置意见，要求海南岛等地照此处置，保护设施和工事",
-   "sources": [
-    {
-     "doc": "mao-1949",
-     "page": 400
-    }
-   ],
-   "issuerNodes": [
-    "o:军委"
-   ]
-  },
-  {
    "fid": "f-a1de634244",
    "issuer": "中央军委",
    "persons": [],
@@ -35445,10 +35903,9 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-grp-sgnlyjj",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-grp-sgnlyjj"
+      "p:张宗逊"
      ]
     },
     {
@@ -35554,9 +36011,24 @@
    "recipients": [
     {
      "name": "阎高陈牛张黄李郭张黄",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
+     "kind": "person",
+     "persons": [
+      "阎揆要",
+      "高锦纯",
+      "陈国栋",
+      "牛书申",
+      "张贤约",
+      "黄振棠",
+      "李合邦",
+      "郭炳坤",
+      "张仲良",
+      "黄罗斌"
+     ],
+     "unitId": "pla-jq-v7-2",
+     "nodes": [
+      "p:阎高陈牛张黄李郭张黄",
+      "u:pla-jq-v7-2"
+     ]
     }
    ],
    "side": "pla",
@@ -35676,10 +36148,9 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     }
    ],
@@ -35772,17 +36243,19 @@
    ],
    "recipients": [
     {
-     "name": "新四旅张旅长",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "黄副政委",
+     "name": "张贤约",
      "kind": "person",
      "unitId": null,
      "nodes": [
-      "p:黄副政委"
+      "p:张贤约"
+     ]
+    },
+    {
+     "name": "黄振棠",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:黄振棠"
      ]
     }
    ],
@@ -35822,184 +36295,6 @@
    ]
   },
   {
-   "fid": "f-faabfb4c89",
-   "issuer": "中央军委",
-   "persons": [],
-   "recipients": [
-    {
-     "name": "贺龙",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:贺龙"
-     ]
-    },
-    {
-     "name": "李井泉",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:李井泉"
-     ]
-    }
-   ],
-   "side": "pla",
-   "date": "1947-03-07",
-   "title": "中央军委关于尽量运送炮弹、掷弹给贺龙、李井泉电",
-   "claim": "望尽量帮助迫击炮弹、掷弹，用汽车送军渡，十天内送出数量盼告。",
-   "sources": [
-    {
-     "doc": "yiye-wenxuan-3",
-     "page": 131
-    }
-   ],
-   "issuerNodes": [
-    "o:中央军委"
-   ]
-  },
-  {
-   "fid": "f-1ce2c28f50",
-   "issuer": "中共中央",
-   "persons": [],
-   "recipients": [
-    {
-     "name": "贺龙",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:贺龙"
-     ]
-    },
-    {
-     "name": "李井泉",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:李井泉"
-     ]
-    }
-   ],
-   "side": "pla",
-   "date": "1947-03-27",
-   "title": "中共中央关于只要打破胡宗南军即可改变陕北局面给贺龙李井泉等电",
-   "claim": "指示贺李以现有兵力支持北线，中央在陕北不动",
-   "sources": [
-    {
-     "doc": "yiye-wenxuan-3",
-     "page": 168
-    }
-   ],
-   "issuerNodes": [
-    "o:中共中央"
-   ]
-  },
-  {
-   "fid": "f-4fe7f918e3",
-   "issuer": "彭德怀",
-   "persons": [
-    "彭德怀"
-   ],
-   "recipients": [
-    {
-     "name": "毛泽东",
-     "kind": "person",
-     "unitId": "org-cmc",
-     "nodes": [
-      "p:毛泽东",
-      "u:org-cmc"
-     ]
-    },
-    {
-     "name": "中央",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
-   "side": "pla",
-   "date": "1947-03-23",
-   "title": "彭德怀关于独二旅应准备西渡打邓宝珊致毛泽东、中央电",
-   "claim": "建议晋绥独二旅集中柳林、离石，准备随时西渡打邓宝珊，保卫瓦窑堡安全。",
-   "sources": [
-    {
-     "doc": "yiye-wenxuan-3",
-     "page": 152
-    }
-   ],
-   "issuerNodes": [
-    "p:彭德怀"
-   ]
-  },
-  {
-   "fid": "f-f486b089ee",
-   "issuer": "中央军委",
-   "persons": [],
-   "recipients": [
-    {
-     "name": "贺李",
-     "kind": "person",
-     "persons": [
-      "贺龙",
-      "李井泉"
-     ],
-     "unitId": null,
-     "nodes": [
-      "p:贺李"
-     ]
-    },
-    {
-     "name": "聂刘",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:聂刘"
-     ]
-    },
-    {
-     "name": "张许李",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:张许李"
-     ]
-    },
-    {
-     "name": "陈谢",
-     "kind": "person",
-     "persons": [
-      "陈赓",
-      "谢富治"
-     ],
-     "unitId": "pla-bt-4",
-     "nodes": [
-      "p:陈谢",
-      "u:pla-bt-4"
-     ]
-    },
-    {
-     "name": "滕薄王",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:滕薄王"
-     ]
-    }
-   ],
-   "side": "pla",
-   "date": "1946-10-19",
-   "title": "中央军委关于保卫延安的部署",
-   "claim": "破坏胡宗南进攻延安阴谋，发展吕梁全区，夺取石楼、隰县等，肃清残余，创造根据地，使陕北、太岳、晋西北联成一片；张宗逊率两个旅开延安。",
-   "sources": [
-    {
-     "doc": "yiye-wenxuan-3",
-     "page": 84
-    }
-   ],
-   "issuerNodes": [
-    "o:中央军委"
-   ]
-  },
-  {
    "fid": "f-9c32709738",
    "issuer": "中央军委",
    "persons": [],
@@ -36007,10 +36302,9 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
@@ -36061,10 +36355,9 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     }
    ],
@@ -36213,14 +36506,7 @@
    "fid": "f-b73c8c3c58",
    "issuer": "冀中军区人民武装部",
    "persons": [],
-   "recipients": [
-    {
-     "name": "清苑六区护麦民兵",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1948-06-12",
    "title": "《冀中军区人民武装部通令嘉奖清苑六区护麦民兵》",
@@ -36239,14 +36525,7 @@
    "fid": "f-fe3de7bdf6",
    "issuer": "分区司令部、专署武委会",
    "persons": [],
-   "recipients": [
-    {
-     "name": "清苑民兵八连",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1945-12-23",
    "title": "（樊庄战斗嘉奖决定，附于樊庄地道战总结）",
@@ -36426,10 +36705,9 @@
       "彭德怀",
       "习仲勋"
      ],
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:彭习",
-      "u:pla-xb-hq"
+      "p:彭习"
      ]
     }
    ],
@@ -36532,10 +36810,9 @@
       "彭德怀",
       "习仲勋"
      ],
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:彭习",
-      "u:pla-xb-hq"
+      "p:彭习"
      ]
     },
     {
@@ -36665,6 +36942,10 @@
     {
      "name": "李王",
      "kind": "person",
+     "persons": [
+      "李井泉",
+      "王世泰"
+     ],
      "unitId": null,
      "nodes": [
       "p:李王"
@@ -36949,9 +37230,10 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-4",
      "nodes": [
-      "p:王震"
+      "p:王震",
+      "u:pla-jq-v7-4"
      ]
     }
    ],
@@ -36977,9 +37259,10 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-4",
      "nodes": [
-      "p:王震"
+      "p:王震",
+      "u:pla-jq-v7-4"
      ]
     }
    ],
@@ -37081,10 +37364,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -37157,19 +37440,18 @@
     {
      "name": "贺龙",
      "kind": "person",
-     "unitId": "pla-jq-sgnsj",
+     "unitId": null,
      "nodes": [
-      "p:贺龙",
-      "u:pla-jq-sgnsj"
+      "p:贺龙"
      ]
     },
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -37479,9 +37761,10 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:王震"
+      "p:王震",
+      "u:pla-xb-hq"
      ]
     }
    ],
@@ -37512,17 +37795,19 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:王震"
+      "p:王震",
+      "u:pla-xb-hq"
      ]
     },
     {
      "name": "张希钦",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:张希钦"
+      "p:张希钦",
+      "u:pla-xb-hq"
      ]
     },
     {
@@ -37540,12 +37825,6 @@
      "nodes": [
       "p:二军"
      ]
-    },
-    {
-     "name": "六十二军首长",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
     }
    ],
    "side": "pla",
@@ -37600,17 +37879,19 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:王震"
+      "p:王震",
+      "u:pla-xb-hq"
      ]
     },
     {
      "name": "张希钦",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:张希钦"
+      "p:张希钦",
+      "u:pla-xb-hq"
      ]
     },
     {
@@ -37624,9 +37905,10 @@
     {
      "name": "王恩茂",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-2z",
      "nodes": [
-      "p:王恩茂"
+      "p:王恩茂",
+      "u:pla-xb-2z"
      ]
     },
     {
@@ -37713,9 +37995,10 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:王震"
+      "p:王震",
+      "u:pla-xb-hq"
      ]
     },
     {
@@ -37753,9 +38036,10 @@
     {
      "name": "王恩茂",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-2z",
      "nodes": [
-      "p:王恩茂"
+      "p:王恩茂",
+      "u:pla-xb-2z"
      ]
     },
     {
@@ -37966,6 +38250,36 @@
    ]
   },
   {
+   "fid": "f-ef2e647241",
+   "issuer": "彭德怀",
+   "persons": [
+    "彭德怀"
+   ],
+   "recipients": [
+    {
+     "name": "张宗逊",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:张宗逊"
+     ]
+    }
+   ],
+   "side": "pla",
+   "date": "1949-10-10",
+   "title": "彭德怀关于第三军南移、骑二师接防临夏、第十八师接防西安给张宗逊电",
+   "claim": "第三军于10月20日后南移天水集结待命入川；骑二师10月底到临夏、临洮接替一八六师防务；一八一师防务11月底交十八师接替。",
+   "sources": [
+    {
+     "doc": "yiye-wenxuan-2",
+     "page": 672
+    }
+   ],
+   "issuerNodes": [
+    "p:彭德怀"
+   ]
+  },
+  {
    "fid": "f-21532508cd",
    "issuer": "彭德怀、张宗逊",
    "persons": [
@@ -38046,12 +38360,6 @@
      "kind": "org",
      "unitId": null,
      "nodes": []
-    },
-    {
-     "name": "第三纵队全体指战员",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
     }
    ],
    "side": "pla",
@@ -38080,10 +38388,9 @@
       "彭德怀",
       "习仲勋"
      ],
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:彭习",
-      "u:pla-xb-hq"
+      "p:彭习"
      ]
     }
    ],
@@ -38187,9 +38494,10 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-4",
      "nodes": [
-      "p:王震"
+      "p:王震",
+      "u:pla-jq-v7-4"
      ]
     }
    ],
@@ -38235,6 +38543,11 @@
     {
      "name": "罗徐张",
      "kind": "person",
+     "persons": [
+      "罗瑞卿",
+      "徐向前",
+      "张际春"
+     ],
      "unitId": null,
      "nodes": [
       "p:罗徐张"
@@ -38295,10 +38608,9 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
@@ -38336,10 +38648,9 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
@@ -38394,18 +38705,19 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     },
     {
      "name": "王维舟",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:王维舟"
+      "p:王维舟",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -38451,18 +38763,19 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     },
     {
      "name": "王维舟",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:王维舟"
+      "p:王维舟",
+      "u:pla-jq-v7-2"
      ]
     },
     {
@@ -38515,10 +38828,9 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
@@ -38596,18 +38908,18 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     },
     {
      "name": "阎揆要",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:阎揆要"
+      "p:阎揆要",
+      "u:pla-xb-hq"
      ]
     },
     {
@@ -38641,9 +38953,10 @@
     {
      "name": "邓子恢",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-nena-hq",
      "nodes": [
-      "p:邓子恢"
+      "p:邓子恢",
+      "u:pla-nena-hq"
      ]
     },
     {
@@ -38693,10 +39006,9 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     }
    ],
@@ -38740,18 +39052,19 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     },
     {
      "name": "王维舟",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:王维舟"
+      "p:王维舟",
+      "u:pla-jq-v7-2"
      ]
     },
     {
@@ -38814,18 +39127,18 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
      "name": "王恩茂",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-6",
      "nodes": [
-      "p:王恩茂"
+      "p:王恩茂",
+      "u:pla-jq-v7-6"
      ]
     }
    ],
@@ -38888,10 +39201,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     },
     {
@@ -38933,15 +39246,19 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
      "name": "徐滕薄（",
      "kind": "person",
+     "persons": [
+      "徐向前",
+      "滕代远",
+      "薄一波"
+     ],
      "unitId": null,
      "nodes": [
       "p:徐滕薄（"
@@ -39013,18 +39330,18 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
      "name": "王恩茂",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-6",
      "nodes": [
-      "p:王恩茂"
+      "p:王恩茂",
+      "u:pla-jq-v7-6"
      ]
     }
    ],
@@ -39054,18 +39371,18 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
      "name": "王恩茂",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-6",
      "nodes": [
-      "p:王恩茂"
+      "p:王恩茂",
+      "u:pla-jq-v7-6"
      ]
     }
    ],
@@ -39095,18 +39412,18 @@
     {
      "name": "王震",
      "kind": "person",
-     "unitId": "pla-xb-2z",
+     "unitId": null,
      "nodes": [
-      "p:王震",
-      "u:pla-xb-2z"
+      "p:王震"
      ]
     },
     {
      "name": "王恩茂",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-6",
      "nodes": [
-      "p:王恩茂"
+      "p:王恩茂",
+      "u:pla-jq-v7-6"
      ]
     }
    ],
@@ -39168,17 +39485,19 @@
     {
      "name": "王恩茂",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-6",
      "nodes": [
-      "p:王恩茂"
+      "p:王恩茂",
+      "u:pla-jq-v7-6"
      ]
     },
     {
      "name": "张希钦",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-2z",
      "nodes": [
-      "p:张希钦"
+      "p:张希钦",
+      "u:pla-xb-2z"
      ]
     }
    ],
@@ -39250,17 +39569,19 @@
     {
      "name": "王恩茂",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-v7-6",
      "nodes": [
-      "p:王恩茂"
+      "p:王恩茂",
+      "u:pla-jq-v7-6"
      ]
     },
     {
      "name": "张希钦",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-2z",
      "nodes": [
-      "p:张希钦"
+      "p:张希钦",
+      "u:pla-xb-2z"
      ]
     }
    ],
@@ -39331,9 +39652,15 @@
     {
      "name": "周王陈",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "周士第",
+      "王新亭",
+      "陈漫远"
+     ],
+     "unitId": "pla-60j",
      "nodes": [
-      "p:周王陈"
+      "p:周王陈",
+      "u:pla-60j"
      ]
     },
     {
@@ -39352,9 +39679,14 @@
     {
      "name": "彭孙",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "彭德怀",
+      "孙志远"
+     ],
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:彭孙"
+      "p:彭孙",
+      "u:pla-xb-hq"
      ]
     }
    ],
@@ -39394,18 +39726,19 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-xb",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-xb"
      ]
     },
     {
      "name": "王维舟",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-xb",
      "nodes": [
-      "p:王维舟"
+      "p:王维舟",
+      "u:pla-jq-xb"
      ]
     }
    ],
@@ -39444,33 +39777,29 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-xb",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-xb"
      ]
     },
     {
      "name": "王维舟",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-jq-xb",
      "nodes": [
-      "p:王维舟"
+      "p:王维舟",
+      "u:pla-jq-xb"
      ]
     },
     {
      "name": "王震",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:王震"
+      "p:王震",
+      "u:pla-xb-hq"
      ]
-    },
-    {
-     "name": "六十四军首长",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
     }
    ],
    "side": "pla",
@@ -39509,10 +39838,9 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     },
     {
@@ -39527,9 +39855,10 @@
     {
      "name": "阎揆要",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:阎揆要"
+      "p:阎揆要",
+      "u:pla-xb-hq"
      ]
     },
     {
@@ -39683,10 +40012,9 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     }
    ],
@@ -40028,10 +40356,9 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     },
     {
@@ -40127,9 +40454,15 @@
     {
      "name": "彭张赵",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "彭德怀",
+      "张宗逊",
+      "赵寿山"
+     ],
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:彭张赵"
+      "p:彭张赵",
+      "u:pla-xb-hq"
      ]
     }
    ],
@@ -40151,222 +40484,69 @@
    ]
   },
   {
-   "fid": "f-98e4aa4803",
-   "issuer": "徐向前、周士第、罗瑞卿、陈漫远",
+   "fid": "f-8fecb091cf",
+   "issuer": "彭德怀、张宗逊、赵寿山",
    "persons": [
-    "徐向前",
-    "周士第",
-    "罗瑞卿",
-    "陈漫远"
+    "彭德怀",
+    "张宗逊",
+    "赵寿山"
    ],
    "recipients": [
     {
-     "name": "张宗逊",
+     "name": "周王陈",
      "kind": "person",
+     "persons": [
+      "周士第",
+      "王新亭",
+      "陈漫远"
+     ],
+     "unitId": "pla-60j",
+     "nodes": [
+      "p:周王陈",
+      "u:pla-60j"
+     ]
+    },
+    {
+     "name": "杨罗",
+     "kind": "person",
+     "persons": [
+      "杨得志",
+      "罗瑞卿"
+     ],
+     "unitId": "pla-hbjq-2bt",
+     "nodes": [
+      "p:杨罗",
+      "u:pla-hbjq-2bt"
+     ]
+    },
+    {
+     "name": "彭孙",
+     "kind": "person",
+     "persons": [
+      "彭德怀",
+      "孙志远"
+     ],
      "unitId": "pla-xb-hq",
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
-     ]
-    },
-    {
-     "name": "赵寿山",
-     "kind": "person",
-     "unitId": "pla-xb-hq",
-     "nodes": [
-      "p:赵寿山",
-      "u:pla-xb-hq"
-     ]
-    },
-    {
-     "name": "中央军委",
-     "kind": "unit",
-     "unitId": "org-cmc",
-     "nodes": [
-      "u:org-cmc"
-     ]
-    }
-   ],
-   "side": "pla",
-   "date": "1949-05-03",
-   "title": "徐向前等关于第十八兵团西进给张宗逊、赵寿山并军委电",
-   "claim": "传达彭总指示：十八兵团由陕州附近渡河，先消灭潼关以西敌人，再向西向南发展。",
-   "sources": [
-    {
-     "doc": "yiye-wenxuan-2",
-     "page": 343
-    }
-   ],
-   "issuerNodes": [
-    "p:徐向前",
-    "p:周士第",
-    "p:罗瑞卿",
-    "p:陈漫远"
-   ]
-  },
-  {
-   "fid": "f-daea75115d",
-   "issuer": "徐向前、周士第、罗瑞卿、陈漫远",
-   "persons": [
-    "徐向前",
-    "周士第",
-    "罗瑞卿",
-    "陈漫远"
-   ],
-   "recipients": [
-    {
-     "name": "中央军委",
-     "kind": "unit",
-     "unitId": "org-cmc",
-     "nodes": [
-      "u:org-cmc"
-     ]
-    },
-    {
-     "name": "彭德怀",
-     "kind": "person",
-     "unitId": "pla-xb-hq",
-     "nodes": [
-      "p:彭德怀",
-      "u:pla-xb-hq"
-     ]
-    },
-    {
-     "name": "聂荣臻",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:聂荣臻"
-     ]
-    },
-    {
-     "name": "薄一波",
-     "kind": "person",
-     "unitId": "pla-hbjq-hq",
-     "nodes": [
-      "p:薄一波",
-      "u:pla-hbjq-hq"
-     ]
-    },
-    {
-     "name": "张宗逊",
-     "kind": "person",
-     "unitId": "pla-xb-hq",
-     "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
-     ]
-    },
-    {
-     "name": "赵寿山",
-     "kind": "person",
-     "unitId": "pla-xb-hq",
-     "nodes": [
-      "p:赵寿山",
+      "p:彭孙",
       "u:pla-xb-hq"
      ]
     }
    ],
    "side": "pla",
-   "date": "1949-05-04",
-   "title": "徐向前等关于第十八兵团西进致军委、彭德怀等电",
-   "claim": "报告十八兵团西进计划：从会兴镇、陕州、灵宝渡河，组成先遣队；建议民工由河南解决，调集船只。",
+   "date": "1949-05-29",
+   "title": "彭德怀、张宗逊、赵寿山关于对付敌军反击给第十八、十九兵团和第七军电",
+   "claim": "要求十八兵团先头部队迅速赶至关，七军等迅速向礼泉前进，每日行程不少于七十里。",
    "sources": [
     {
      "doc": "yiye-wenxuan-2",
-     "page": 345
+     "page": 404
     }
    ],
    "issuerNodes": [
-    "p:徐向前",
-    "p:周士第",
-    "p:罗瑞卿",
-    "p:陈漫远"
-   ]
-  },
-  {
-   "fid": "f-b9c5d1c18a",
-   "issuer": "周士第、王新亭、陈漫远",
-   "persons": [
-    "周士第",
-    "王新亭",
-    "陈漫远"
-   ],
-   "recipients": [
-    {
-     "name": "第一野战军司令部",
-     "kind": "unit",
-     "unitId": "pla-xb-hq",
-     "nodes": [
-      "u:pla-xb-hq"
-     ]
-    }
-   ],
-   "side": "pla",
-   "date": "1949-05-25",
-   "title": "周士第等关于第六十一军先乘车西进致第一野战军司令部电",
-   "claim": "决定六十一军先乘车西进，先头27日到灵石，9日到风陵渡，请西安准备火车接运。",
-   "sources": [
-    {
-     "doc": "yiye-wenxuan-2",
-     "page": 393
-    }
-   ],
-   "issuerNodes": [
-    "p:周士第",
-    "p:王新亭",
-    "p:陈漫远"
-   ]
-  },
-  {
-   "fid": "f-1a436864fa",
-   "issuer": "第十八兵团",
-   "persons": [],
-   "recipients": [],
-   "side": "pla",
-   "date": "1949-07-08",
-   "title": "第十八兵团关于敌军位置的通报",
-   "claim": "通报胡马匪军位置。",
-   "sources": [
-    {
-     "doc": "yiye-wenxuan-2",
-     "page": 474
-    }
-   ],
-   "issuerNodes": [
-    "o:第十八兵团"
-   ]
-  },
-  {
-   "fid": "f-19b87d052d",
-   "issuer": "西北局",
-   "persons": [],
-   "recipients": [
-    {
-     "name": "陕南区党委",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "中央",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
-   "side": "pla",
-   "date": "1949-09-27",
-   "title": "西北局关于进军汉中准备工作致陕南区党委并报中央电",
-   "claim": "十八兵团11月初进军汉中，歼灭胡宗南匪；搞好支前，保护财产；在保守秘密原则下布置。",
-   "sources": [
-    {
-     "doc": "yiye-wenxuan-2",
-     "page": 663
-    }
-   ],
-   "issuerNodes": [
-    "o:西北局"
+    "p:彭德怀",
+    "p:张宗逊",
+    "p:赵寿山"
    ]
   },
   {
@@ -40410,10 +40590,9 @@
     {
      "name": "张宗逊",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:张宗逊",
-      "u:pla-xb-hq"
+      "p:张宗逊"
      ]
     },
     {
@@ -40772,10 +40951,9 @@
       "彭德怀",
       "习仲勋"
      ],
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:彭习",
-      "u:pla-xb-hq"
+      "p:彭习"
      ]
     }
    ],
@@ -40813,10 +40991,9 @@
       "彭德怀",
       "习仲勋"
      ],
-     "unitId": "pla-xb-hq",
+     "unitId": null,
      "nodes": [
-      "p:彭习",
-      "u:pla-xb-hq"
+      "p:彭习"
      ]
     }
    ],
@@ -40870,10 +41047,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -41076,10 +41253,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -41193,9 +41370,15 @@
     {
      "name": "王彭罗",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "王震",
+      "彭德怀",
+      "罗元发"
+     ],
+     "unitId": "pla-xb-hq",
      "nodes": [
-      "p:王彭罗"
+      "p:王彭罗",
+      "u:pla-xb-hq"
      ]
     }
    ],
@@ -41221,16 +41404,25 @@
    ],
    "recipients": [
     {
-     "name": "第四纵队司令员王世泰",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
+     "name": "王世泰",
+     "kind": "person",
+     "unitId": "pla-xb-4z",
+     "nodes": [
+      "p:王世泰",
+      "u:pla-xb-4z"
+     ]
     },
     {
      "name": "政治委员张仲良和警备第四旅",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
+     "kind": "person",
+     "persons": [
+      "张仲良"
+     ],
+     "unitId": "pla-xb-4z",
+     "nodes": [
+      "p:政治委员张仲良和警备第四旅",
+      "u:pla-xb-4z"
+     ]
     }
    ],
    "side": "pla",
@@ -41289,14 +41481,7 @@
    "persons": [
     "贺龙"
    ],
-   "recipients": [
-    {
-     "name": "绥德分区县委书记们",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-08-10",
    "title": "贺龙在绥德分区县委书记联席会议上的报告",
@@ -41330,6 +41515,11 @@
     {
      "name": "彭张赵",
      "kind": "person",
+     "persons": [
+      "彭德怀",
+      "张宗逊",
+      "赵寿山"
+     ],
      "unitId": null,
      "nodes": [
       "p:彭张赵"
@@ -41359,9 +41549,16 @@
     {
      "name": "贺习王张",
      "kind": "person",
-     "unitId": null,
+     "persons": [
+      "贺龙",
+      "习仲勋",
+      "王维舟",
+      "张经武"
+     ],
+     "unitId": "pla-jq-v7-2",
      "nodes": [
-      "p:贺习王张"
+      "p:贺习王张",
+      "u:pla-jq-v7-2"
      ]
     }
    ],
@@ -41571,10 +41768,9 @@
     {
      "name": "贺龙",
      "kind": "person",
-     "unitId": "pla-jq-sgnsj",
+     "unitId": null,
      "nodes": [
-      "p:贺龙",
-      "u:pla-jq-sgnsj"
+      "p:贺龙"
      ]
     },
     {
@@ -41588,10 +41784,10 @@
     {
      "name": "习仲勋",
      "kind": "person",
-     "unitId": "pla-xb-hq",
+     "unitId": "pla-jq-v7-2",
      "nodes": [
       "p:习仲勋",
-      "u:pla-xb-hq"
+      "u:pla-jq-v7-2"
      ]
     },
     {
@@ -41610,12 +41806,6 @@
      "nodes": [
       "p:赵寿山诸"
      ]
-    },
-    {
-     "name": "西北人民解放军全体同志们",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
     }
    ],
    "side": "pla",
@@ -41666,14 +41856,7 @@
    "fid": "f-ce92a7b84e",
    "issuer": "中共中央西北局委员会",
    "persons": [],
-   "recipients": [
-    {
-     "name": "西北各地党组织",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1949-11-22",
    "title": "关于若干问题的决议",
@@ -41885,48 +42068,6 @@
    ],
    "issuerNodes": [
     "p:彭德怀"
-   ]
-  },
-  {
-   "fid": "f-ab909fb395",
-   "issuer": "毛泽东",
-   "persons": [
-    "毛泽东"
-   ],
-   "recipients": [
-    {
-     "name": "中央",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "刘邓贺",
-     "kind": "person",
-     "unitId": null,
-     "nodes": [
-      "p:刘邓贺"
-     ]
-    },
-    {
-     "name": "西北局",
-     "kind": "org",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
-   "side": "pla",
-   "date": "1950-01-10",
-   "title": "毛泽东关于进军和经营西藏问题致中共中央等电",
-   "claim": "完全同意刘邓一月七日电之进军西藏计划，要求成立党的领导机关，限于三个半月内完成准备。",
-   "sources": [
-    {
-     "doc": "yiye-wenxuan-2",
-     "page": 739
-    }
-   ],
-   "issuerNodes": [
-    "p:毛泽东"
    ]
   },
   {
@@ -42230,9 +42371,10 @@
     {
      "name": "邓子恢",
      "kind": "person",
-     "unitId": null,
+     "unitId": "pla-nena-hq",
      "nodes": [
-      "p:邓子恢"
+      "p:邓子恢",
+      "u:pla-nena-hq"
      ]
     }
    ],
@@ -42251,51 +42393,77 @@
    ]
   },
   {
-   "fid": "f-75eaea511e",
-   "issuer": "贺龙、习仲勋",
+   "fid": "f-3d42f4e589",
+   "issuer": "彭德怀、张宗逊",
    "persons": [
-    "贺龙",
-    "习仲勋"
+    "彭德怀",
+    "张宗逊"
    ],
    "recipients": [
     {
-     "name": "陕北各分区",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    },
-    {
-     "name": "地方兵团",
+     "name": "刘金轩",
      "kind": "person",
      "unitId": null,
      "nodes": [
-      "p:地方兵团"
+      "p:刘金轩"
      ]
-    }
-   ],
-   "side": "pla",
-   "date": "1947-08-21",
-   "title": "贺龙、习仲勋关于配合野战军作战问题给陕北各分区、地方兵团的指示",
-   "claim": "要求各分区积极打击敌人，配合主力反攻",
-   "sources": [
+    },
     {
-     "doc": "yiye-wenxuan-3",
-     "page": 423
-    }
-   ],
-   "issuerNodes": [
-    "p:贺龙",
-    "p:习仲勋"
-   ]
-  },
-  {
-   "fid": "f-c4cefbd9ce",
-   "issuer": "贺龙、习仲勋",
-   "persons": [
-    "贺龙",
-    "习仲勋"
-   ],
-   "recipients": [
+     "name": "汪锋",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:汪锋"
+     ]
+    },
+    {
+     "name": "许光达",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:许光达"
+     ]
+    },
+    {
+     "name": "彭绍辉",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:彭绍辉"
+     ]
+    },
+    {
+     "name": "冼恒汉",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:冼恒汉"
+     ]
+    },
+    {
+     "name": "贺龙",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:贺龙"
+     ]
+    },
+    {
+     "name": "李井泉",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:李井泉"
+     ]
+    },
+    {
+     "name": "周士第",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:周士第"
+     ]
+    },
     {
      "name": "报军委",
      "kind": "unit",
@@ -42306,60 +42474,25 @@
     }
    ],
    "side": "pla",
-   "date": "1947-10-22",
-   "title": "贺龙、习仲勋关于胡宗南作战方案及我之对策致军委电",
-   "claim": "报告胡敌方案：以裴昌会兵团守陕北，陶峙岳兵团守陕东，钟松为中央兵团清剿黄龙山，我应如何对策。",
+   "date": "1949-11-24",
+   "title": "彭德怀、张宗逊关于陕南部队及第七军暂归西南军区指挥给刘金轩等电",
+   "claim": "陕南刘汪部及七军自11月26日起暂归西南军区指挥，配合十八兵团完成汉中陇南战役",
    "sources": [
     {
-     "doc": "yiye-wenxuan-3",
-     "page": 545
+     "doc": "yiye-wenxuan-2",
+     "page": 718
     }
    ],
    "issuerNodes": [
-    "p:贺龙",
-    "p:习仲勋"
-   ]
-  },
-  {
-   "fid": "f-c4c1b24e37",
-   "issuer": "贺龙",
-   "persons": [
-    "贺龙"
-   ],
-   "recipients": [
-    {
-     "name": "陕甘宁晋绥联防军参谋会议",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
-   "side": "pla",
-   "date": "1948-02-04",
-   "title": "贺龙在陕甘宁晋绥联防军参谋会议上的讲话",
-   "claim": "总结十个月军事工作，批评各分区对敌斗争问题，强调建军中党的领导、发动群众、发扬民主等。",
-   "sources": [
-    {
-     "doc": "yiye-wenxuan-1",
-     "page": 68
-    }
-   ],
-   "issuerNodes": [
-    "p:贺龙"
+    "p:彭德怀",
+    "p:张宗逊"
    ]
   },
   {
    "fid": "f-ae61943799",
    "issuer": "西北局、边府、联司",
    "persons": [],
-   "recipients": [
-    {
-     "name": "全体党政军民",
-     "kind": "unknown",
-     "unitId": null,
-     "nodes": []
-    }
-   ],
+   "recipients": [],
    "side": "pla",
    "date": "1947-04-05",
    "title": "西北局、边府、联司关于对敌方针和密切军民关系的指示",
@@ -42472,6 +42605,99 @@
    ]
   },
   {
+   "fid": "f-19ac874bec",
+   "issuer": "左协中、张之因、张博学、黄镇威、高凌云、董正谊",
+   "persons": [
+    "左协中",
+    "张之因",
+    "张博学",
+    "黄镇威",
+    "高凌云",
+    "董正谊"
+   ],
+   "recipients": [
+    {
+     "name": "彭德怀",
+     "kind": "person",
+     "unitId": "pla-xb-hq",
+     "nodes": [
+      "p:彭德怀",
+      "u:pla-xb-hq"
+     ]
+    },
+    {
+     "name": "贺龙",
+     "kind": "person",
+     "unitId": "pla-jq-xb",
+     "nodes": [
+      "p:贺龙",
+      "u:pla-jq-xb"
+     ]
+    },
+    {
+     "name": "习政委",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:习政委"
+     ]
+    },
+    {
+     "name": "张宗逊",
+     "kind": "person",
+     "unitId": null,
+     "nodes": [
+      "p:张宗逊"
+     ]
+    },
+    {
+     "name": "赵寿山",
+     "kind": "person",
+     "unitId": "pla-xb-hq",
+     "nodes": [
+      "p:赵寿山",
+      "u:pla-xb-hq"
+     ]
+    },
+    {
+     "name": "毛泽东",
+     "kind": "person",
+     "unitId": "org-cmc",
+     "nodes": [
+      "p:毛泽东",
+      "u:org-cmc"
+     ]
+    },
+    {
+     "name": "朱德",
+     "kind": "person",
+     "unitId": "org-cmc",
+     "nodes": [
+      "p:朱德",
+      "u:org-cmc"
+     ]
+    }
+   ],
+   "side": "roc",
+   "date": "1949-06-14",
+   "title": "左协中等起义通电",
+   "claim": "宣布率部接受八项和平条件，脱离国民党，参加人民解放军。",
+   "sources": [
+    {
+     "doc": "yiye-wenxuan-2",
+     "page": 425
+    }
+   ],
+   "issuerNodes": [
+    "p:左协中",
+    "p:张之因",
+    "p:张博学",
+    "p:黄镇威",
+    "p:高凌云",
+    "p:董正谊"
+   ]
+  },
+  {
    "fid": "f-486fa715b1",
    "issuer": "蒋介石",
    "persons": [
@@ -42530,6 +42756,126 @@
  ],
  "pursuant": [
   {
+   "orderFid": "f-b7f5eca937",
+   "actionFid": "f-d9c05602d2",
+   "unitId": "pla-nena-hq",
+   "lagDays": 11,
+   "signal": "place-match",
+   "place": "北平",
+   "action": "罗荣桓参与接待南京方面和平代表团。2月14日至27日，颜惠庆、章士钊、江庸受李宗仁委托，以'上海人民和平代表团'名义访问北平，邵力子以私人资格同行。罗荣桓等与代",
+   "date": "1949-02-14"
+  },
+  {
+   "orderFid": "f-b7f5eca937",
+   "actionFid": "f-a7773bcc63",
+   "unitId": "pla-nena-hq",
+   "lagDays": 15,
+   "signal": "place-match",
+   "place": "北平",
+   "action": "中共中央指示对李宗仁等采取缓和态度，但揭露和平攻势。罗荣桓等按照中央指示，继续与南京方面接触，同时向民主人士说明中共八条立场，为后续正式和谈创造条件。",
+   "date": "1949-02-18"
+  },
+  {
+   "orderFid": "f-b967297f48",
+   "actionFid": "f-a7773bcc63",
+   "unitId": "pla-nena-hq",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "北平",
+   "action": "中共中央指示对李宗仁等采取缓和态度，但揭露和平攻势。罗荣桓等按照中央指示，继续与南京方面接触，同时向民主人士说明中共八条立场，为后续正式和谈创造条件。",
+   "date": "1949-02-18"
+  },
+  {
+   "orderFid": "f-967ec5024e",
+   "actionFid": "f-2d54193897",
+   "unitId": "pla-jq-hd",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "上海",
+   "action": "陈毅按中央指示，在解放上海前后注意吸收民主建国会等党外人士参加工作。1949年5月27日上海解放后，陈毅任上海市市长，吸收黄炎培等民主人士为顾问，参与接管上海工",
+   "date": "1949-04-07"
+  },
+  {
+   "orderFid": "f-967ec5024e",
+   "actionFid": "f-2d54193897",
+   "unitId": "pla-jq-hd",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "上海",
+   "action": "陈毅按中央指示，在解放上海前后注意吸收民主建国会等党外人士参加工作。1949年5月27日上海解放后，陈毅任上海市市长，吸收黄炎培等民主人士为顾问，参与接管上海工",
+   "date": "1949-04-07"
+  },
+  {
+   "orderFid": "f-3e041b9d98",
+   "actionFid": "f-8088902174",
+   "unitId": "pla-xb-hq",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "兰州",
+   "action": "中央同意曹力如为新疆省政府第一副主席，要求上报各省市政府及西北军政委员会名单",
+   "date": "1949-11-06"
+  },
+  {
+   "orderFid": "f-3e041b9d98",
+   "actionFid": "f-6b42ab6873",
+   "unitId": "pla-xb-hq",
+   "lagDays": 11,
+   "signal": "place-match",
+   "place": "兰州",
+   "action": "彭德怀按中央指示，在兰州主持西北局扩大会议（11月17日至22日），讨论西北地区形势和任务，包括贺龙及十八兵团离开西北进入四川问题、西北军政委员会名单及各省政府",
+   "date": "1949-11-17"
+  },
+  {
+   "orderFid": "f-df40490204",
+   "actionFid": "f-c9a1b35892",
+   "unitId": "pla-xb-hq",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "兰州",
+   "action": "彭德怀按军委指示迎接张治中。张治中于11月22日上午9时由北京起飞，下午4时左右到达兰州。彭德怀亲自迎接。11月下旬，彭德怀、张治中等从兰州到达迪化（乌鲁木齐）",
+   "date": "1949-11-22"
+  },
+  {
+   "orderFid": "f-df40490204",
+   "actionFid": "f-4634c2548b",
+   "unitId": "pla-xb-hq",
+   "lagDays": 4,
+   "signal": "place-match",
+   "place": "兰州",
+   "action": "张治中飞抵兰州，彭德怀率贺龙、习仲勋等迎接",
+   "date": "1949-11-26"
+  },
+  {
+   "orderFid": "f-b71aa759e9",
+   "actionFid": "f-fde68d6095",
+   "unitId": "pla-jq-hz",
+   "lagDays": 4,
+   "signal": "place-match",
+   "place": "高邮",
+   "action": "华中军区按粟裕建议发起高邮战役。12月19日发起，26日胜利结束，攻克高邮、邵伯等城镇，歼日军1100余人、伪军8000余人。1946年1月11日至13日发起陇",
+   "date": "1945-12-19"
+  },
+  {
+   "orderFid": "f-1d71eb9b81",
+   "actionFid": "f-ada9b0cd63",
+   "unitId": "pla-xb-1z",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "延安",
+   "action": "廖汉生率新四旅（西北野战兵团新四旅）立即开往延安。3月10日胡宗南开始攻延安，新四旅参加延安保卫战。廖汉生率第1纵队与数倍敌人激战7昼夜，掩护中央机关撤离。3月",
+   "date": "1947-03-10"
+  },
+  {
+   "orderFid": "f-73754c3699",
+   "actionFid": "f-79851ac883",
+   "unitId": "pla-xb-hq",
+   "lagDays": 2,
+   "signal": "place-match",
+   "place": "运城",
+   "action": "王震、王新亭指挥晋冀鲁豫军区第8纵队、西北野战军第2纵队等发起第三次运城战役，12月28日攻克运城，歼敌1.3万人",
+   "date": "1947-12-17"
+  },
+  {
    "orderFid": "f-314450445b",
    "actionFid": "f-93b4d29c11",
    "unitId": "pla-hd-hq",
@@ -42560,6 +42906,186 @@
    "date": "1947-02-23"
   },
   {
+   "orderFid": "f-df88680b9b",
+   "actionFid": "f-a8b6eee1ae",
+   "unitId": "org-cmc",
+   "lagDays": 6,
+   "signal": "place-match",
+   "place": "鲁西南",
+   "action": "中央军委复电粟裕，认为其意见\"极为正确\"，批准华野西兵团在鲁西南及陇海线上行动，南下豫皖苏一带寻机歼敌，策应刘邓大军",
+   "date": "1947-08-24"
+  },
+  {
+   "orderFid": "f-b157f708dc",
+   "actionFid": "f-d3a684dc03",
+   "unitId": "org-cmc",
+   "lagDays": 3,
+   "signal": "place-match",
+   "place": "济南",
+   "action": "中央军委批准华野集全军之力攻济打援，苏北兵团北上参加济南战役。9月16日至24日攻克济南，全歼守敌10万余人，活捉王耀武",
+   "date": "1948-09-16"
+  },
+  {
+   "orderFid": "f-f3362c5334",
+   "actionFid": "f-1142e819c0",
+   "unitId": "org-cmc",
+   "lagDays": 4,
+   "signal": "place-match",
+   "place": "吴兴",
+   "action": "三野各兵团沿京杭国道向南猛进，截击逃敌，27军与28军会师吴兴，封闭合围口，将南京、镇江南逃之敌包围于郎溪、广德山区",
+   "date": "1949-04-28"
+  },
+  {
+   "orderFid": "f-f3362c5334",
+   "actionFid": "f-c78738a100",
+   "unitId": "org-cmc",
+   "lagDays": 9,
+   "signal": "place-match",
+   "place": "长兴",
+   "action": "三野各兵团在郎广围歼战后肃清皖南浙西残敌，规定各部集结位置，准备下一步上海战役",
+   "date": "1949-05-03"
+  },
+  {
+   "orderFid": "f-bf13e5b37d",
+   "actionFid": "f-c0cd71b4a8",
+   "unitId": "org-cmc",
+   "lagDays": 6,
+   "signal": "place-match",
+   "place": "杭州",
+   "action": "第7兵团占领杭州。郎广围歼战后，七兵团迅速向杭州挺进，在浙东、浙南游击部队配合下解放浙江大陆",
+   "date": "1949-05-03"
+  },
+  {
+   "orderFid": "f-3448e5d5a2",
+   "actionFid": "f-7d9063b17d",
+   "unitId": "pla-3fa-9ag",
+   "lagDays": 1,
+   "signal": "place-match",
+   "place": "高桥",
+   "action": "九兵团司令员宋时轮令第20、30、31军夺取高桥，抢占黄浦江东岸阵地",
+   "date": "1949-05-16"
+  },
+  {
+   "orderFid": "f-3448e5d5a2",
+   "actionFid": "f-4e7aa0caa6",
+   "unitId": "pla-3fa-9ag",
+   "lagDays": 10,
+   "signal": "place-match",
+   "place": "高桥",
+   "action": "第30军攻克高桥，占领敌12军军部承园，至26日中午肃清浦东地区守军残部",
+   "date": "1949-05-25"
+  },
+  {
+   "orderFid": "f-3448e5d5a2",
+   "actionFid": "f-8a88d0c864",
+   "unitId": "pla-3fa-10ag",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "月浦",
+   "action": "第10兵团15日攻入月浦，17日肃清刘行残敌，19日攻下国际无线电台，俘守军1500余人",
+   "date": "1949-05-15"
+  },
+  {
+   "orderFid": "f-3448e5d5a2",
+   "actionFid": "f-706a21642d",
+   "unitId": "pla-3fa-10ag",
+   "lagDays": 8,
+   "signal": "place-match",
+   "place": "月浦",
+   "action": "第29军夜攻占月浦南郊制高点，次日晨击退国民党军4次坦克掩护反扑",
+   "date": "1949-05-23"
+  },
+  {
+   "orderFid": "f-f648e9216a",
+   "actionFid": "f-c4aa001429",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "苏州",
+   "action": "粟裕、张震向军委报告上海战役浦东战线进展，第9兵团正在进攻高桥，第30军控制汤镇至高桥镇以南地区",
+   "date": "1949-05-18"
+  },
+  {
+   "orderFid": "f-388f46fc6f",
+   "actionFid": "f-f14e14f492",
+   "unitId": "pla-xb-hq",
+   "lagDays": 12,
+   "signal": "place-match",
+   "place": "风陵渡",
+   "action": "第十九兵团先头部队从山西出发，十万人全靠两条腿行军750里，于6月6日赶到风陵渡，开始渡河进入陕西。",
+   "date": "1949-06-06"
+  },
+  {
+   "orderFid": "f-388f46fc6f",
+   "actionFid": "f-afb340dace",
+   "unitId": "pla-xb-hq",
+   "lagDays": 12,
+   "signal": "place-match",
+   "place": "风陵渡",
+   "action": "第十九兵团十万人从山西出发，行军750里全靠两条腿，6月6日先头部队赶到风陵渡，主力随后陆续到达陕西。",
+   "date": "1949-06-06"
+  },
+  {
+   "orderFid": "f-75c7fa695e",
+   "actionFid": "f-b9e450b1b1",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "柳林",
+   "action": "毛泽东/中央采纳彭德怀建议，晋绥独二旅集中柳林、离石地区，准备西渡打击邓宝珊部，保卫瓦窑堡和晋绥边区安全。",
+   "date": "1947-03-23"
+  },
+  {
+   "orderFid": "f-10dc9de1c9",
+   "actionFid": "f-9973812538",
+   "unitId": "pla-nena-hq",
+   "lagDays": 5,
+   "signal": "place-match",
+   "place": "北平",
+   "action": "第四野战军41军奉命从西直门、德胜门、复兴门入城接管北平防务，北平和平解放",
+   "date": "1949-01-31"
+  },
+  {
+   "orderFid": "f-d2584387d4",
+   "actionFid": "f-3c7c9d95df",
+   "unitId": "pla-xb-1z",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "青化砭",
+   "action": "彭德怀、习仲勋部署伏击三十一旅，廖汉生率一纵主力经安塞开至青化砭以西设伏",
+   "date": "1947-03-22"
+  },
+  {
+   "orderFid": "f-d2584387d4",
+   "actionFid": "f-3b6f1fece1",
+   "unitId": "pla-xb-1z",
+   "lagDays": 3,
+   "signal": "place-match",
+   "place": "青化砭",
+   "action": "青化砭战役打响，西北野战军以6个旅全歼敌31旅2900余人，活捉旅长李纪云，廖汉生率一纵参战",
+   "date": "1947-03-25"
+  },
+  {
+   "orderFid": "f-d2584387d4",
+   "actionFid": "f-79464bd52e",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "青化砭",
+   "action": "彭德怀、习仲勋致电军委报告拟伏击三十一旅部署，一纵、教导旅归王震指挥集结青化砭以东，新四旅集结青化砭以北",
+   "date": "1947-03-22"
+  },
+  {
+   "orderFid": "f-d2584387d4",
+   "actionFid": "f-f8c3062b61",
+   "unitId": "org-cmc",
+   "lagDays": 1,
+   "signal": "place-match",
+   "place": "青化砭",
+   "action": "彭德怀、习仲勋致电军委，决于24日以待伏动作消灭敌三十一旅，各部队进入伏击阵地",
+   "date": "1947-03-23"
+  },
+  {
    "orderFid": "f-3dffd21097",
    "actionFid": "f-6d73413d2a",
    "unitId": "pla-xb-2z",
@@ -42580,64 +43106,294 @@
    "date": "1947-10-04"
   },
   {
-   "orderFid": "f-ddc740a9c8",
-   "actionFid": "f-bd80e9d19b",
+   "orderFid": "f-e16aa03944",
+   "actionFid": "f-8912a6e2ee",
+   "unitId": "pla-xb-2z",
+   "lagDays": 3,
+   "signal": "place-match",
+   "place": "张掖",
+   "action": "五师攻占张掖，全歼敌二四五师七三三、七三四团，俘敌四百余，敌士气低落。",
+   "date": "1949-09-19"
+  },
+  {
+   "orderFid": "f-eaf46b105b",
+   "actionFid": "f-0ffd62e8da",
    "unitId": "pla-xb-hq",
+   "lagDays": 7,
+   "signal": "place-match",
+   "place": "喀什",
+   "action": "二军五师一个团进驻和田，军部率四、五师进驻喀什，完成南疆防务部署",
+   "date": "1949-11-01"
+  },
+  {
+   "orderFid": "f-e27e076c4f",
+   "actionFid": "f-8e3e36d3ac",
+   "unitId": "pla-jq-xb",
+   "lagDays": 7,
+   "signal": "place-match",
+   "place": "蒲城",
+   "action": "第一野战军主力按5月14日决定从蒲富地区出动。一野各部前卫至口头镇、石桥镇、三原、永乐店、高陵一线，对西安形成半包围态势。胡宗南主力开始分三路向宝鸡、汉中撤退",
+   "date": "1949-05-16"
+  },
+  {
+   "orderFid": "f-e27e076c4f",
+   "actionFid": "f-8451c414bc",
+   "unitId": "pla-jq-xb",
+   "lagDays": 11,
+   "signal": "place-match",
+   "place": "禹门口",
+   "action": "第七军于5月20日前从禹门口渡河完毕，在蒲城以东孙家庄地区集结，配合十八兵团进军关中",
+   "date": "1949-05-20"
+  },
+  {
+   "orderFid": "f-e27e076c4f",
+   "actionFid": "f-cc418deb31",
+   "unitId": "pla-jq-xb",
+   "lagDays": 11,
+   "signal": "place-match",
+   "place": "孙家庄",
+   "action": "第七军在蒲城以东孙家庄地区集结完毕，准备配合主力解放关中",
+   "date": "1949-05-20"
+  },
+  {
+   "orderFid": "f-e27e076c4f",
+   "actionFid": "f-8e3e36d3ac",
+   "unitId": "pla-jq-xb",
+   "lagDays": 7,
+   "signal": "place-match",
+   "place": "蒲城",
+   "action": "第一野战军主力按5月14日决定从蒲富地区出动。一野各部前卫至口头镇、石桥镇、三原、永乐店、高陵一线，对西安形成半包围态势。胡宗南主力开始分三路向宝鸡、汉中撤退",
+   "date": "1949-05-16"
+  },
+  {
+   "orderFid": "f-e27e076c4f",
+   "actionFid": "f-8451c414bc",
+   "unitId": "pla-jq-xb",
+   "lagDays": 11,
+   "signal": "place-match",
+   "place": "禹门口",
+   "action": "第七军于5月20日前从禹门口渡河完毕，在蒲城以东孙家庄地区集结，配合十八兵团进军关中",
+   "date": "1949-05-20"
+  },
+  {
+   "orderFid": "f-e27e076c4f",
+   "actionFid": "f-cc418deb31",
+   "unitId": "pla-jq-xb",
+   "lagDays": 11,
+   "signal": "place-match",
+   "place": "孙家庄",
+   "action": "第七军在蒲城以东孙家庄地区集结完毕，准备配合主力解放关中",
+   "date": "1949-05-20"
+  },
+  {
+   "orderFid": "f-b5efad8e06",
+   "actionFid": "f-1545256a11",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "梁村",
+   "action": "彭德怀、张文舟致电军委报告胡宗南占延安情况，第二纵队隐蔽于甘谷驿以北及东北",
+   "date": "1947-03-20"
+  },
+  {
+   "orderFid": "f-b5efad8e06",
+   "actionFid": "f-162d243232",
+   "unitId": "org-cmc",
+   "lagDays": 1,
+   "signal": "place-match",
+   "place": "延安",
+   "action": "彭德怀、习仲勋、张文舟致电军委报告敌占延安后兵力分布，胡宗南22日来延安，各部休息七天",
+   "date": "1947-03-21"
+  },
+  {
+   "orderFid": "f-b5efad8e06",
+   "actionFid": "f-79464bd52e",
+   "unitId": "org-cmc",
    "lagDays": 2,
+   "signal": "place-match",
+   "place": "青化砭",
+   "action": "彭德怀、习仲勋致电军委报告拟伏击三十一旅部署，一纵、教导旅归王震指挥集结青化砭以东，新四旅集结青化砭以北",
+   "date": "1947-03-22"
+  },
+  {
+   "orderFid": "f-b5efad8e06",
+   "actionFid": "f-f8c3062b61",
+   "unitId": "org-cmc",
+   "lagDays": 3,
+   "signal": "place-match",
+   "place": "青化砭",
+   "action": "彭德怀、习仲勋致电军委，决于24日以待伏动作消灭敌三十一旅，各部队进入伏击阵地",
+   "date": "1947-03-23"
+  },
+  {
+   "orderFid": "f-8f003a84f6",
+   "actionFid": "f-162d243232",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "延安",
+   "action": "彭德怀、习仲勋、张文舟致电军委报告敌占延安后兵力分布，胡宗南22日来延安，各部休息七天",
+   "date": "1947-03-21"
+  },
+  {
+   "orderFid": "f-522c5ae20e",
+   "actionFid": "f-79464bd52e",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "青化砭",
+   "action": "彭德怀、习仲勋致电军委报告拟伏击三十一旅部署，一纵、教导旅归王震指挥集结青化砭以东，新四旅集结青化砭以北",
+   "date": "1947-03-22"
+  },
+  {
+   "orderFid": "f-522c5ae20e",
+   "actionFid": "f-f8c3062b61",
+   "unitId": "org-cmc",
+   "lagDays": 1,
+   "signal": "place-match",
+   "place": "青化砭",
+   "action": "彭德怀、习仲勋致电军委，决于24日以待伏动作消灭敌三十一旅，各部队进入伏击阵地",
+   "date": "1947-03-23"
+  },
+  {
+   "orderFid": "f-2f78cb83fa",
+   "actionFid": "f-f8c3062b61",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "青化砭",
+   "action": "彭德怀、习仲勋致电军委，决于24日以待伏动作消灭敌三十一旅，各部队进入伏击阵地",
+   "date": "1947-03-23"
+  },
+  {
+   "orderFid": "f-d4e785ee5e",
+   "actionFid": "f-64a3ecd467",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "蟠龙",
+   "action": "青化砭战后彭德怀、习仲勋致电军委部署，左兵团位蟠龙附近，二纵位青化砭蟠龙间，新四旅位青化砭以东，一纵位许家沟等地",
+   "date": "1947-03-25"
+  },
+  {
+   "orderFid": "f-d4e785ee5e",
+   "actionFid": "f-64a3ecd467",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "蟠龙",
+   "action": "青化砭战后彭德怀、习仲勋致电军委部署，左兵团位蟠龙附近，二纵位青化砭蟠龙间，新四旅位青化砭以东，一纵位许家沟等地",
+   "date": "1947-03-25"
+  },
+  {
+   "orderFid": "f-65e4e16dc0",
+   "actionFid": "f-ba003a796a",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "蟠龙西北",
+   "action": "中央军委收到彭德怀、习仲勋电报：因敌采取'方形战术'密集前进，停止伏击，隐蔽撤至蟠龙西北地区集结",
+   "date": "1947-04-02"
+  },
+  {
+   "orderFid": "f-e767a492a1",
+   "actionFid": "f-d59529b2f7",
+   "unitId": "org-cmc",
+   "lagDays": 14,
+   "signal": "place-match",
+   "place": "延安",
+   "action": "1947年4月29日，中共中央发出《中央关于中央城工部的工作方针及各地城工部工作办法的规定》，要求各解放区中央局、分局下设城工部，划分管区范围。1947年5月2",
+   "date": "1947-04-29"
+  },
+  {
+   "orderFid": "f-886e678d87",
+   "actionFid": "f-6bd20fa887",
+   "unitId": "org-cmc",
+   "lagDays": 12,
+   "signal": "place-match",
+   "place": "绥德",
+   "action": "贺龙、李井泉报军委请示独立第五旅西渡后归何人指挥。独立第五旅原属晋绥军区第三纵队，1947年5月中旬奉命进至陕西绥德地区，配合西北野战部队作战。1947年8月初",
+   "date": "1947-05-09"
+  },
+  {
+   "orderFid": "f-ddc740a9c8",
+   "actionFid": "f-e2bd0fe7de",
+   "unitId": "pla-xb-hq",
+   "lagDays": 4,
    "signal": "place-match",
    "place": "蟠龙",
    "action": "蟠龙攻坚战全歼国民党军整编第167旅旅部及第499团等共6700余人，俘旅长李昆岗，缴获大量军用物资，西北野战兵团伤亡1549人",
-   "date": "1947-05-02"
+   "date": "1947-05-04"
   },
   {
-   "orderFid": "f-aca717397b",
-   "actionFid": "f-db1dbde467",
+   "orderFid": "f-bd0b56ac1b",
+   "actionFid": "f-e2bd0fe7de",
    "unitId": "pla-xb-hq",
    "lagDays": 0,
    "signal": "place-match",
-   "place": "陇东",
-   "action": "同意六月作战方针：全军出陇东，先打新一旅，再打一百旅；陈谢部主力休整待命渡河。",
-   "date": "1947-05-14"
+   "place": "蟠龙",
+   "action": "蟠龙攻坚战全歼国民党军整编第167旅旅部及第499团等共6700余人，俘旅长李昆岗，缴获大量军用物资，西北野战兵团伤亡1549人",
+   "date": "1947-05-04"
   },
   {
-   "orderFid": "f-aca717397b",
-   "actionFid": "f-3565059405",
-   "unitId": "pla-xb-hq",
-   "lagDays": 5,
+   "orderFid": "f-c8777ae5f8",
+   "actionFid": "f-8e587f64ba",
+   "unitId": "org-cmc",
+   "lagDays": 7,
    "signal": "place-match",
-   "place": "陇东",
-   "action": "决心消灭侵占陇东之敌八十二师及骑二旅全部，收复庆阳，夺取西峰、平凉，扩大解放区。",
-   "date": "1947-05-19"
+   "place": "曲子镇",
+   "action": "西北野战军各纵、旅从曲子镇地区出动，向环县进发。",
+   "date": "1947-06-09"
   },
   {
-   "orderFid": "f-aca717397b",
-   "actionFid": "f-19d44ae145",
-   "unitId": "pla-xb-hq",
-   "lagDays": 9,
+   "orderFid": "f-c97a813f25",
+   "actionFid": "f-4253ccbb06",
+   "unitId": "org-cmc",
+   "lagDays": 8,
    "signal": "place-match",
-   "place": "陇东",
-   "action": "西北野战兵团由安塞西进陇东，28、29日相继到达怀安、悦乐、合水一线",
-   "date": "1947-05-23"
+   "place": "环县",
+   "action": "部队抵达环县城附近，进行攻击准备。",
+   "date": "1947-06-12"
   },
   {
-   "orderFid": "f-aca717397b",
-   "actionFid": "f-92d5802f3c",
-   "unitId": "pla-xb-hq",
+   "orderFid": "f-c97a813f25",
+   "actionFid": "f-48744eeaf5",
+   "unitId": "org-cmc",
+   "lagDays": 10,
+   "signal": "place-match",
+   "place": "环县",
+   "action": "开始进攻环县外围骑兵部队。",
+   "date": "1947-06-14"
+  },
+  {
+   "orderFid": "f-c97a813f25",
+   "actionFid": "f-2602446762",
+   "unitId": "org-cmc",
    "lagDays": 12,
    "signal": "place-match",
-   "place": "陇东",
-   "action": "告诫要吸取五旅攻波罗教训，必须事先详细侦察、充分准备，确有把握才攻击。",
-   "date": "1947-05-26"
+   "place": "环县",
+   "action": "攻克环县，全歼守敌，陇东战役至此胜利结束。",
+   "date": "1947-06-16"
   },
   {
-   "orderFid": "f-aca717397b",
-   "actionFid": "f-b68e14d276",
-   "unitId": "pla-xb-hq",
-   "lagDays": 14,
+   "orderFid": "f-c97a813f25",
+   "actionFid": "f-b8d8ad10a4",
+   "unitId": "org-cmc",
+   "lagDays": 13,
    "signal": "place-match",
-   "place": "陇东",
-   "action": "报告陇东敌情，拟定三十日开始作战：新四旅歼击悦乐、沙石沟之敌，一纵队歼蒋台之敌，二纵队、教导旅歼合水之敌。",
-   "date": "1947-05-28"
+   "place": "环县",
+   "action": "彭德怀、习仲勋报告准备在悦乐、元城等地歼敌，或打八十二师，威胁陕甘公路。",
+   "date": "1947-06-17"
+  },
+  {
+   "orderFid": "f-c97a813f25",
+   "actionFid": "f-a73a6fdcca",
+   "unitId": "org-cmc",
+   "lagDays": 15,
+   "signal": "place-match",
+   "place": "环县",
+   "action": "报告环县战果：攻克环县，歼敌整编八十一师三十五旅等部1100余人，俘敌旅长、团长以下多人。",
+   "date": "1947-06-19"
   },
   {
    "orderFid": "f-5371d43709",
@@ -42660,64 +43416,164 @@
    "date": "1947-06-15"
   },
   {
-   "orderFid": "f-1cf993dda1",
-   "actionFid": "f-bfb55cc9b2",
+   "orderFid": "f-5371d43709",
+   "actionFid": "f-04fc8852ba",
    "unitId": "pla-xb-hq",
-   "lagDays": 4,
+   "lagDays": 12,
    "signal": "place-match",
-   "place": "清涧",
-   "action": "1、3纵队分路向清涧发起攻击,至7日攻克外围据点10余处",
-   "date": "1947-10-06"
+   "place": "环县",
+   "action": "中央军委建议打分散较弱之敌，避开董刘及青马、宁马主力。",
+   "date": "1947-06-17"
   },
   {
-   "orderFid": "f-1cf993dda1",
-   "actionFid": "f-0ad4e864c0",
+   "orderFid": "f-5371d43709",
+   "actionFid": "f-039d891489",
    "unitId": "pla-xb-hq",
-   "lagDays": 8,
+   "lagDays": 15,
    "signal": "place-match",
-   "place": "清涧",
-   "action": "1、3纵队炸开东北门攻入清涧,全歼守敌,俘整编76师师长廖昂",
-   "date": "1947-10-10"
+   "place": "环县",
+   "action": "彭德怀部先攻环县（已攻克），后改变计划北上三边。6月25日出发。",
+   "date": "1947-06-20"
   },
   {
-   "orderFid": "f-7140b185ef",
-   "actionFid": "f-bfb55cc9b2",
-   "unitId": "pla-xb-hq",
+   "orderFid": "f-297b8ae4bb",
+   "actionFid": "f-48744eeaf5",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "环县",
+   "action": "开始进攻环县外围骑兵部队。",
+   "date": "1947-06-14"
+  },
+  {
+   "orderFid": "f-297b8ae4bb",
+   "actionFid": "f-2602446762",
+   "unitId": "org-cmc",
+   "lagDays": 2,
+   "signal": "place-match",
+   "place": "环县",
+   "action": "攻克环县，全歼守敌，陇东战役至此胜利结束。",
+   "date": "1947-06-16"
+  },
+  {
+   "orderFid": "f-297b8ae4bb",
+   "actionFid": "f-b8d8ad10a4",
+   "unitId": "org-cmc",
    "lagDays": 3,
    "signal": "place-match",
-   "place": "清涧",
-   "action": "1、3纵队分路向清涧发起攻击,至7日攻克外围据点10余处",
-   "date": "1947-10-06"
+   "place": "环县",
+   "action": "彭德怀、习仲勋报告准备在悦乐、元城等地歼敌，或打八十二师，威胁陕甘公路。",
+   "date": "1947-06-17"
   },
   {
-   "orderFid": "f-7140b185ef",
-   "actionFid": "f-0ad4e864c0",
-   "unitId": "pla-xb-hq",
+   "orderFid": "f-297b8ae4bb",
+   "actionFid": "f-a73a6fdcca",
+   "unitId": "org-cmc",
+   "lagDays": 5,
+   "signal": "place-match",
+   "place": "环县",
+   "action": "报告环县战果：攻克环县，歼敌整编八十一师三十五旅等部1100余人，俘敌旅长、团长以下多人。",
+   "date": "1947-06-19"
+  },
+  {
+   "orderFid": "f-297b8ae4bb",
+   "actionFid": "f-4db1e46f1e",
+   "unitId": "org-cmc",
    "lagDays": 7,
    "signal": "place-match",
-   "place": "清涧",
-   "action": "1、3纵队炸开东北门攻入清涧,全歼守敌,俘整编76师师长廖昂",
-   "date": "1947-10-10"
+   "place": "环县",
+   "action": "分析宁马军战力，报告三边敌军部署。后续决定北上收复三边。",
+   "date": "1947-06-21"
   },
   {
-   "orderFid": "f-513d4cce64",
-   "actionFid": "f-bfb55cc9b2",
+   "orderFid": "f-c7cfba793e",
+   "actionFid": "f-2602446762",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "环县",
+   "action": "攻克环县，全歼守敌，陇东战役至此胜利结束。",
+   "date": "1947-06-16"
+  },
+  {
+   "orderFid": "f-c7cfba793e",
+   "actionFid": "f-b8d8ad10a4",
+   "unitId": "org-cmc",
+   "lagDays": 1,
+   "signal": "place-match",
+   "place": "环县",
+   "action": "彭德怀、习仲勋报告准备在悦乐、元城等地歼敌，或打八十二师，威胁陕甘公路。",
+   "date": "1947-06-17"
+  },
+  {
+   "orderFid": "f-c7cfba793e",
+   "actionFid": "f-a73a6fdcca",
+   "unitId": "org-cmc",
+   "lagDays": 3,
+   "signal": "place-match",
+   "place": "环县",
+   "action": "报告环县战果：攻克环县，歼敌整编八十一师三十五旅等部1100余人，俘敌旅长、团长以下多人。",
+   "date": "1947-06-19"
+  },
+  {
+   "orderFid": "f-c7cfba793e",
+   "actionFid": "f-4db1e46f1e",
+   "unitId": "org-cmc",
+   "lagDays": 5,
+   "signal": "place-match",
+   "place": "环县",
+   "action": "分析宁马军战力，报告三边敌军部署。后续决定北上收复三边。",
+   "date": "1947-06-21"
+  },
+  {
+   "orderFid": "f-f684147ca9",
+   "actionFid": "f-a73a6fdcca",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "环县",
+   "action": "报告环县战果：攻克环县，歼敌整编八十一师三十五旅等部1100余人，俘敌旅长、团长以下多人。",
+   "date": "1947-06-19"
+  },
+  {
+   "orderFid": "f-f684147ca9",
+   "actionFid": "f-4db1e46f1e",
+   "unitId": "org-cmc",
+   "lagDays": 2,
+   "signal": "place-match",
+   "place": "环县",
+   "action": "分析宁马军战力，报告三边敌军部署。后续决定北上收复三边。",
+   "date": "1947-06-21"
+  },
+  {
+   "orderFid": "f-06677bf033",
+   "actionFid": "f-a3a6b05940",
+   "unitId": "org-cmc",
+   "lagDays": 1,
+   "signal": "place-match",
+   "place": "沙家店",
+   "action": "西北野战军发起沙家店战役，一举歼灭国民党军整编第36师师部及2个旅共6000余人，扭转西北战局，西北野战军由内线防御转入内线反攻。",
+   "date": "1947-08-20"
+  },
+  {
+   "orderFid": "f-6332befd2a",
+   "actionFid": "f-9314aed4a9",
+   "unitId": "pla-xb-3z",
+   "lagDays": 7,
+   "signal": "place-match",
+   "place": "清涧城",
+   "action": "执行了夺取清涧城的命令。10月4日许光达率第3纵队兵临清涧城下，与第1纵队一起完成包围。10月6日发起攻击，经外围战斗，10日晚以连续爆破炸开东门、北门，突入城",
+   "date": "1947-10-11"
+  },
+  {
+   "orderFid": "f-3dd06d615b",
+   "actionFid": "f-6380f4ec49",
    "unitId": "pla-xb-hq",
    "lagDays": 0,
    "signal": "place-match",
    "place": "清涧",
-   "action": "1、3纵队分路向清涧发起攻击,至7日攻克外围据点10余处",
-   "date": "1947-10-06"
-  },
-  {
-   "orderFid": "f-513d4cce64",
-   "actionFid": "f-0ad4e864c0",
-   "unitId": "pla-xb-hq",
-   "lagDays": 4,
-   "signal": "place-match",
-   "place": "清涧",
    "action": "1、3纵队炸开东北门攻入清涧,全歼守敌,俘整编76师师长廖昂",
-   "date": "1947-10-10"
+   "date": "1947-10-11"
   },
   {
    "orderFid": "f-097b7abcde",
@@ -42750,43 +43606,43 @@
    "date": "1947-10-21"
   },
   {
-   "orderFid": "f-097b7abcde",
-   "actionFid": "f-2f99395059",
-   "unitId": "pla-xb-hq",
-   "lagDays": 6,
+   "orderFid": "f-9ba2fa1150",
+   "actionFid": "f-33f1980f58",
+   "unitId": "org-cmc",
+   "lagDays": 0,
    "signal": "place-match",
-   "place": "宜川",
-   "action": "2、4纵队包围宜川,21日拂晓总攻,守敌突围被歼,俘中将许用修,毙伤俘4000余人",
-   "date": "1947-10-19"
+   "place": "元大滩",
+   "action": "彭德怀报告榆城解围，我军正向元大滩包围攻击前进中。暂九旅三个团附保安二团在元大滩附近，我军三面猛攻",
+   "date": "1947-11-14"
   },
   {
-   "orderFid": "f-097b7abcde",
-   "actionFid": "f-fa68e2d694",
-   "unitId": "pla-xb-hq",
-   "lagDays": 6,
-   "signal": "place-match",
-   "place": "宜川",
-   "action": "2、4纵队包围宜川,21日拂晓总攻,守敌突围被歼,俘中将许用修,毙伤俘4000余人",
-   "date": "1947-10-19"
-  },
-  {
-   "orderFid": "f-097b7abcde",
-   "actionFid": "f-470e98b959",
-   "unitId": "pla-xb-hq",
-   "lagDays": 8,
-   "signal": "place-match",
-   "place": "宜川",
-   "action": "1947年10月21日西野2、4纵队解放宜川,23日主动放弃",
-   "date": "1947-10-21"
-  },
-  {
-   "orderFid": "f-8916e87ad4",
-   "actionFid": "f-46ce518995",
-   "unitId": "pla-xb-hq",
+   "orderFid": "f-9ba2fa1150",
+   "actionFid": "f-29db064aa5",
+   "unitId": "org-cmc",
    "lagDays": 1,
    "signal": "place-match",
-   "place": "榆林",
-   "action": "主力东调三岔湾、归德堡、响水堡地区,准备再攻榆林城",
+   "place": "元大滩",
+   "action": "彭德怀致电中央军委：14日黄昏、15日拂晓三面猛攻元大滩均未大动，仅俘虏三百人。部队疲劳不充实，拟休整数日后隐蔽转至横山北敌侧翼",
+   "date": "1947-11-15"
+  },
+  {
+   "orderFid": "f-1899231272",
+   "actionFid": "f-29db064aa5",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "元大滩",
+   "action": "彭德怀致电中央军委：14日黄昏、15日拂晓三面猛攻元大滩均未大动，仅俘虏三百人。部队疲劳不充实，拟休整数日后隐蔽转至横山北敌侧翼",
+   "date": "1947-11-15"
+  },
+  {
+   "orderFid": "f-1899231272",
+   "actionFid": "f-2bf231d596",
+   "unitId": "org-cmc",
+   "lagDays": 1,
+   "signal": "place-match",
+   "place": "横山",
+   "action": "毛泽东为中央军委起草电报致彭德怀、张宗逊：在十八师向榆林靠拢情况下，我军宜乘虚进攻三边",
    "date": "1947-11-16"
   },
   {
@@ -42800,64 +43656,224 @@
    "date": "1947-11-16"
   },
   {
-   "orderFid": "f-7f35b7f5a8",
-   "actionFid": "f-150449efef",
-   "unitId": "pla-xb-hq",
-   "lagDays": 1,
-   "signal": "place-match",
-   "place": "宜川",
-   "action": "3月2日晚至3日8时攻克宜川城,全歼守敌5000余人,张汉初被俘",
-   "date": "1948-03-02"
-  },
-  {
-   "orderFid": "f-7f35b7f5a8",
-   "actionFid": "f-187988073a",
-   "unitId": "pla-xb-hq",
-   "lagDays": 1,
-   "signal": "place-match",
-   "place": "宜川",
-   "action": "3月2日晚至3日8时攻克宜川城,全歼守敌5000余人,张汉初被俘",
-   "date": "1948-03-02"
-  },
-  {
-   "orderFid": "f-a88d0ad190",
-   "actionFid": "f-eb65a19612",
-   "unitId": "pla-xb-hq",
+   "orderFid": "f-a033c6948e",
+   "actionFid": "f-c61c19515f",
+   "unitId": "org-cmc",
    "lagDays": 0,
    "signal": "place-match",
-   "place": "宝鸡",
-   "action": "因黄龙缺粮，决定提前夺取麟游、陇山山脉诸县及宝鸡，断敌交通，建立根据地；请求归还独三独七旅及调整部署。",
-   "date": "1948-04-20"
+   "place": "波罗、响水、鱼河",
+   "action": "彭德怀致电中央军委：暂放弃攻榆打马，位置于波罗、响水、鱼河休息十天至半月",
+   "date": "1947-11-17"
   },
   {
-   "orderFid": "f-a88d0ad190",
-   "actionFid": "f-484f7f2ffa",
-   "unitId": "pla-xb-hq",
+   "orderFid": "f-863a2b37d0",
+   "actionFid": "f-a1a602a5a2",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "宁条梁",
+   "action": "彭德怀报告计划：待敌喘息未定，四纵、三边兵团突袭宁条梁，调动宁马军回头西救，主力截击",
+   "date": "1947-11-18"
+  },
+  {
+   "orderFid": "f-863a2b37d0",
+   "actionFid": "f-6a15b59467",
+   "unitId": "org-cmc",
+   "lagDays": 7,
+   "signal": "place-match",
+   "place": "宁条梁",
+   "action": "王世泰率第四纵队在三边军分区部队配合下，收复宁条梁",
+   "date": "1947-11-25"
+  },
+  {
+   "orderFid": "f-69a8a6a276",
+   "actionFid": "f-e00158f45b",
+   "unitId": "org-cmc",
+   "lagDays": 8,
+   "signal": "place-match",
+   "place": "安边",
+   "action": "警一旅对安边发起攻击，守敌弃城而逃，安边收复",
+   "date": "1947-11-28"
+  },
+  {
+   "orderFid": "f-228050b556",
+   "actionFid": "f-e00158f45b",
+   "unitId": "org-cmc",
    "lagDays": 5,
    "signal": "place-match",
-   "place": "宝鸡",
-   "action": "25日彭德怀部署多部阻援,令1、2纵队主力向宝鸡攻击前进",
-   "date": "1948-04-25"
+   "place": "安边",
+   "action": "警一旅对安边发起攻击，守敌弃城而逃，安边收复",
+   "date": "1947-11-28"
+  },
+  {
+   "orderFid": "f-7eb9fe9605",
+   "actionFid": "f-203bacaf8d",
+   "unitId": "org-cmc",
+   "lagDays": 5,
+   "signal": "place-match",
+   "place": "宜川",
+   "action": "西北野战军主力开始向宜川方向移动，22日开始围攻宜川",
+   "date": "1948-02-22"
+  },
+  {
+   "orderFid": "f-7eb9fe9605",
+   "actionFid": "f-5a359f6129",
+   "unitId": "org-cmc",
+   "lagDays": 7,
+   "signal": "place-match",
+   "place": "宜川",
+   "action": "西野主力包围宜川城，王震纵队向韩城发起进攻",
+   "date": "1948-02-24"
+  },
+  {
+   "orderFid": "f-7eb9fe9605",
+   "actionFid": "f-d9da77d64b",
+   "unitId": "org-cmc",
+   "lagDays": 15,
+   "signal": "place-match",
+   "place": "宜川",
+   "action": "攻克宜川城，宜川战役大捷，歼敌2.9万余人",
+   "date": "1948-03-03"
+  },
+  {
+   "orderFid": "f-7eb9fe9605",
+   "actionFid": "f-80140a2909",
+   "unitId": "org-cmc",
+   "lagDays": 15,
+   "signal": "place-match",
+   "place": "宜川",
+   "action": "军委收到宜川战役战果报告：歼敌八个团，俘约一万八千人",
+   "date": "1948-03-03"
+  },
+  {
+   "orderFid": "f-7f35b7f5a8",
+   "actionFid": "f-d9da77d64b",
+   "unitId": "org-cmc",
+   "lagDays": 2,
+   "signal": "place-match",
+   "place": "宜川",
+   "action": "攻克宜川城，宜川战役大捷，歼敌2.9万余人",
+   "date": "1948-03-03"
+  },
+  {
+   "orderFid": "f-7f35b7f5a8",
+   "actionFid": "f-80140a2909",
+   "unitId": "org-cmc",
+   "lagDays": 2,
+   "signal": "place-match",
+   "place": "宜川",
+   "action": "军委收到宜川战役战果报告：歼敌八个团，俘约一万八千人",
+   "date": "1948-03-03"
+  },
+  {
+   "orderFid": "f-de8259d7ae",
+   "actionFid": "f-d9da77d64b",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "宜川",
+   "action": "攻克宜川城，宜川战役大捷，歼敌2.9万余人",
+   "date": "1948-03-03"
+  },
+  {
+   "orderFid": "f-de8259d7ae",
+   "actionFid": "f-80140a2909",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "宜川",
+   "action": "军委收到宜川战役战果报告：歼敌八个团，俘约一万八千人",
+   "date": "1948-03-03"
+  },
+  {
+   "orderFid": "f-3f0e705baa",
+   "actionFid": "f-68183080c1",
+   "unitId": "pla-xb-hq",
+   "lagDays": 1,
+   "signal": "place-match",
+   "place": "洛川",
+   "action": "彭德怀执行军委指示，部署围攻洛川并准备打援",
+   "date": "1948-03-16"
+  },
+  {
+   "orderFid": "f-3f0e705baa",
+   "actionFid": "f-3972105dff",
+   "unitId": "pla-xb-hq",
+   "lagDays": 10,
+   "signal": "place-match",
+   "place": "洛川",
+   "action": "军委更正三十八师位置，彭德怀继续执行军事行动",
+   "date": "1948-03-25"
+  },
+  {
+   "orderFid": "f-3f0e705baa",
+   "actionFid": "f-40228603f7",
+   "unitId": "pla-xb-1z",
+   "lagDays": 6,
+   "signal": "place-match",
+   "place": "洛川",
+   "action": "彭德怀、赵寿山报洛川守敌三团以上，预计半月打下，但筹粮困难。洛川围攻持续至4月，因敌工事成僵局、裴昌会兵团不敢北上、筹粮困难。4月13日西北野战军在旬邑马栏镇开",
+   "date": "1948-03-21"
+  },
+  {
+   "orderFid": "f-3f0e705baa",
+   "actionFid": "f-68183080c1",
+   "unitId": "pla-xb-hq",
+   "lagDays": 1,
+   "signal": "place-match",
+   "place": "洛川",
+   "action": "彭德怀执行军委指示，部署围攻洛川并准备打援",
+   "date": "1948-03-16"
+  },
+  {
+   "orderFid": "f-3f0e705baa",
+   "actionFid": "f-3972105dff",
+   "unitId": "pla-xb-hq",
+   "lagDays": 10,
+   "signal": "place-match",
+   "place": "洛川",
+   "action": "军委更正三十八师位置，彭德怀继续执行军事行动",
+   "date": "1948-03-25"
+  },
+  {
+   "orderFid": "f-8a48ef5f08",
+   "actionFid": "f-74251e3175",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "洛川",
+   "action": "彭德怀报告洛川城坚雪大，预计三月底夺取，提出筹粮计划",
+   "date": "1948-03-16"
   },
   {
    "orderFid": "f-a88d0ad190",
-   "actionFid": "f-b8494b1018",
-   "unitId": "pla-xb-hq",
+   "actionFid": "f-2232d0d0bf",
+   "unitId": "org-cmc",
    "lagDays": 6,
    "signal": "place-match",
    "place": "宝鸡",
-   "action": "26日拂晓1、2纵队攻占宝鸡,整76师师长徐保被俘后死亡",
+   "action": "西北野战军第一、二纵队攻克宝鸡，全歼整编第76师",
    "date": "1948-04-26"
   },
   {
    "orderFid": "f-a88d0ad190",
-   "actionFid": "f-a6ec1b50f8",
-   "unitId": "pla-xb-hq",
-   "lagDays": 6,
+   "actionFid": "f-6d3b7bae49",
+   "unitId": "org-cmc",
+   "lagDays": 14,
    "signal": "place-match",
-   "place": "宝鸡",
-   "action": "26日拂晓1、2纵队攻占宝鸡,整76师师长徐保被俘后死亡",
-   "date": "1948-04-26"
+   "place": "麟游",
+   "action": "西北野战军留骑六师在麟游山区坚持游击战，主力北渡泾水",
+   "date": "1948-05-04"
+  },
+  {
+   "orderFid": "f-e50ac004a4",
+   "actionFid": "f-eb3c46558c",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "凤翔",
+   "action": "一纵解放凤翔，二纵追歼扶风逃敌并破坏铁路",
+   "date": "1948-04-23"
   },
   {
    "orderFid": "f-780e8deb68",
@@ -42880,6 +43896,46 @@
    "date": "1948-04-26"
   },
   {
+   "orderFid": "f-a11f710bc3",
+   "actionFid": "f-5fa75bc661",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "千阳",
+   "action": "西北野战军撤出宝鸡，向千阳地区集结",
+   "date": "1948-04-28"
+  },
+  {
+   "orderFid": "f-9dd236af60",
+   "actionFid": "f-6d3b7bae49",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "麟游",
+   "action": "西北野战军留骑六师在麟游山区坚持游击战，主力北渡泾水",
+   "date": "1948-05-04"
+  },
+  {
+   "orderFid": "f-899119fcf9",
+   "actionFid": "f-e3d77b733d",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "正宁",
+   "action": "主力转移至正宁短期休整，准备歼灭马匪一部",
+   "date": "1948-05-10"
+  },
+  {
+   "orderFid": "f-b2be714ef5",
+   "actionFid": "f-405d7b9d43",
+   "unitId": "org-cmc",
+   "lagDays": 3,
+   "signal": "place-match",
+   "place": "冯原镇",
+   "action": "西北野战军向冯原镇三十六师发起进攻，澄合战役（壶梯山战役）打响",
+   "date": "1948-08-08"
+  },
+  {
    "orderFid": "f-7377e87ee1",
    "actionFid": "f-30c1d03abf",
    "unitId": "pla-xb-hq",
@@ -42888,6 +43944,276 @@
    "place": "澄城",
    "action": "西北野战军放弃澄城、合阳向北转移",
    "date": "1948-10-14"
+  },
+  {
+   "orderFid": "f-8547ed024c",
+   "actionFid": "f-ac3f8bc410",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "永丰镇",
+   "action": "中共中央军委复电彭德怀：同意将部队北移安全地点休整一个月，补充与溶化俘虏",
+   "date": "1948-10-13"
+  },
+  {
+   "orderFid": "f-034510b846",
+   "actionFid": "f-65a71b7c0b",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "永丰镇",
+   "action": "西北野战军全歼永丰镇守敌第七十六军，俘军长李日基以下15605人，冬季攻势第一阶段结束",
+   "date": "1948-11-28"
+  },
+  {
+   "orderFid": "f-034510b846",
+   "actionFid": "f-0f79f2ee98",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "永丰镇以北",
+   "action": "战役结束后彭德怀致电中央军委报告：我军有疲劳，拟集结永丰镇以北、洛河两岸休整，准备再战",
+   "date": "1948-11-28"
+  },
+  {
+   "orderFid": "f-b45dcad2cd",
+   "actionFid": "f-9926819231",
+   "unitId": "pla-xb-hq",
+   "lagDays": 6,
+   "signal": "place-match",
+   "place": "同官",
+   "action": "四军十一师进至同官（铜川）外围，国民党军闻风逃窜",
+   "date": "1949-02-19"
+  },
+  {
+   "orderFid": "f-b45dcad2cd",
+   "actionFid": "f-be06246853",
+   "unitId": "pla-xb-hq",
+   "lagDays": 7,
+   "signal": "place-match",
+   "place": "蒲城",
+   "action": "春季攻势仍按计划发起，彭德怀虽赴西柏坡但战前部署已完成",
+   "date": "1949-02-20"
+  },
+  {
+   "orderFid": "f-b45dcad2cd",
+   "actionFid": "f-6d542da7c5",
+   "unitId": "pla-xb-hq",
+   "lagDays": 7,
+   "signal": "place-match",
+   "place": "同官",
+   "action": "四军十一师拂晓进入同官县城，同日十师解放耀县，守敌二十师南逃",
+   "date": "1949-02-20"
+  },
+  {
+   "orderFid": "f-b45dcad2cd",
+   "actionFid": "f-453b5db7d8",
+   "unitId": "pla-xb-hq",
+   "lagDays": 8,
+   "signal": "place-match",
+   "place": "蒲城",
+   "action": "三军、六军联合攻克蒲城，全歼守敌陕西保安第四旅，俘旅长赵国珍以下千余人",
+   "date": "1949-02-21"
+  },
+  {
+   "orderFid": "f-8a7be8bed4",
+   "actionFid": "f-9926819231",
+   "unitId": "pla-xb-hq",
+   "lagDays": 1,
+   "signal": "place-match",
+   "place": "同官",
+   "action": "四军十一师进至同官（铜川）外围，国民党军闻风逃窜",
+   "date": "1949-02-19"
+  },
+  {
+   "orderFid": "f-8a7be8bed4",
+   "actionFid": "f-6d542da7c5",
+   "unitId": "pla-xb-hq",
+   "lagDays": 2,
+   "signal": "place-match",
+   "place": "同官",
+   "action": "四军十一师拂晓进入同官县城，同日十师解放耀县，守敌二十师南逃",
+   "date": "1949-02-20"
+  },
+  {
+   "orderFid": "f-a9127ae198",
+   "actionFid": "f-be06246853",
+   "unitId": "pla-xb-hq",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "蒲城",
+   "action": "春季攻势仍按计划发起，彭德怀虽赴西柏坡但战前部署已完成",
+   "date": "1949-02-20"
+  },
+  {
+   "orderFid": "f-a9127ae198",
+   "actionFid": "f-6d542da7c5",
+   "unitId": "pla-xb-hq",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "同官",
+   "action": "四军十一师拂晓进入同官县城，同日十师解放耀县，守敌二十师南逃",
+   "date": "1949-02-20"
+  },
+  {
+   "orderFid": "f-a9127ae198",
+   "actionFid": "f-453b5db7d8",
+   "unitId": "pla-xb-hq",
+   "lagDays": 1,
+   "signal": "place-match",
+   "place": "蒲城",
+   "action": "三军、六军联合攻克蒲城，全歼守敌陕西保安第四旅，俘旅长赵国珍以下千余人",
+   "date": "1949-02-21"
+  },
+  {
+   "orderFid": "f-a9127ae198",
+   "actionFid": "f-5177ce80fc",
+   "unitId": "org-cmc",
+   "lagDays": 2,
+   "signal": "place-match",
+   "place": "蒲城",
+   "action": "（报军委为战报汇总）第一野战军各军已于2月20-21日攻占同官、耀县、蒲城，消灭国民党军千余人",
+   "date": "1949-02-22"
+  },
+  {
+   "orderFid": "f-6489334c6f",
+   "actionFid": "f-5177ce80fc",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "蒲城",
+   "action": "（报军委为战报汇总）第一野战军各军已于2月20-21日攻占同官、耀县、蒲城，消灭国民党军千余人",
+   "date": "1949-02-22"
+  },
+  {
+   "orderFid": "f-1cd0837198",
+   "actionFid": "f-0cc355667c",
+   "unitId": "org-cmc",
+   "lagDays": 6,
+   "signal": "place-match",
+   "place": "淳化",
+   "action": "胡宗南集中第一、三十八、六十五、六十九、九十军共11个师向北反攻，马步芳派八十二军4个骑兵团向淳化地区进攻",
+   "date": "1949-03-05"
+  },
+  {
+   "orderFid": "f-1cd0837198",
+   "actionFid": "f-b9f598ae2b",
+   "unitId": "org-cmc",
+   "lagDays": 12,
+   "signal": "place-match",
+   "place": "淳化",
+   "action": "第四军第十师在淳化以北墓坳地区给国民党八十二军以严重打击，毙伤二四八师师长马德胜以下1000余人",
+   "date": "1949-03-11"
+  },
+  {
+   "orderFid": "f-d9ddf136ec",
+   "actionFid": "f-6de058ecac",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "口头镇",
+   "action": "第四军全歼国民党第二十师及第十四师四十团残部，俘师长褚静亚以下1500余人",
+   "date": "1949-03-01"
+  },
+  {
+   "orderFid": "f-f6a9ced5e7",
+   "actionFid": "f-13873fc933",
+   "unitId": "pla-xb-hq",
+   "lagDays": 2,
+   "signal": "place-match",
+   "place": "大荔",
+   "action": "第六军及骑兵第二旅东进大荔县境",
+   "date": "1949-03-03"
+  },
+  {
+   "orderFid": "f-f6a9ced5e7",
+   "actionFid": "f-447ce6eae1",
+   "unitId": "pla-xb-hq",
+   "lagDays": 3,
+   "signal": "place-match",
+   "place": "大荔",
+   "action": "第六军十六师、十七师渡过洛河，围攻大荔县城，炸开西门冲进城内，县自卫团缴械投降，大荔县城解放",
+   "date": "1949-03-04"
+  },
+  {
+   "orderFid": "f-2ecaee488e",
+   "actionFid": "f-b51fbd5618",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "大荔",
+   "action": "第六军攻克大荔县城，歼灭国民党守军自卫团及第八专署突击大队，并解放朝邑",
+   "date": "1949-03-04"
+  },
+  {
+   "orderFid": "f-167662c285",
+   "actionFid": "f-07e4232880",
+   "unitId": "org-cmc",
+   "lagDays": 11,
+   "signal": "place-match",
+   "place": "太原",
+   "action": "太原解放，歼敌13.5万余人，摧毁阎锡山集团在山西38年的反动统治",
+   "date": "1949-04-24"
+  },
+  {
+   "orderFid": "f-06d042b971",
+   "actionFid": "f-5b5c05f4ff",
+   "unitId": "pla-xb-hq",
+   "lagDays": 4,
+   "signal": "place-match",
+   "place": "大同",
+   "action": "杨成武兵团（第20兵团）留华北暂不入陕，开赴平绥线；4月29日大同守敌万余人接受和平改编，大同解放。兵团随后控制平绥线整训",
+   "date": "1949-04-29"
+  },
+  {
+   "orderFid": "f-ee776247dc",
+   "actionFid": "f-83379af53a",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "富平",
+   "action": "第一野战军各部推进至耀县、蒲城、富平、羌白、故市地区，对西安形成半包围态势，准备发起陕中战役",
+   "date": "1949-04-30"
+  },
+  {
+   "orderFid": "f-28ede59611",
+   "actionFid": "f-aa34b18703",
+   "unitId": "org-cmc",
+   "lagDays": 9,
+   "signal": "place-match",
+   "place": "西安",
+   "action": "中央军委接报并批准。第六军解放西安，歼灭守军第17军一部及暂编第2旅大部共2000余人。中共中央5月25日发电祝贺西安等地解放",
+   "date": "1949-05-20"
+  },
+  {
+   "orderFid": "f-28ede59611",
+   "actionFid": "f-829e777945",
+   "unitId": "pla-xb-hq",
+   "lagDays": 4,
+   "signal": "place-match",
+   "place": "三原",
+   "action": "第一野战军各部在副司令员张宗逊、赵寿山指挥下开始进军陕中。第1军向临平镇、岐山，第2军向咸阳、武功，第6军向西安，第4军向乾县以西攻击前进，第3军为预备队",
+   "date": "1949-05-15"
+  },
+  {
+   "orderFid": "f-28ede59611",
+   "actionFid": "f-412b95fd5a",
+   "unitId": "pla-xb-hq",
+   "lagDays": 9,
+   "signal": "place-match",
+   "place": "西安",
+   "action": "第一野战军解放西安，第六军在配合二军攻占咸阳后转向西安前进",
+   "date": "1949-05-20"
+  },
+  {
+   "orderFid": "f-5055e2c024",
+   "actionFid": "f-c9db7b3a94",
+   "unitId": "pla-60j",
+   "lagDays": 4,
+   "signal": "place-match",
+   "place": "西安",
+   "action": "第18兵团（周士第兼司令员政委，王新亭为副司令员兼副政委）开始从太原南下。6月7日第61军先头部队到达西安和咸阳地区，6月24日18兵团全部集结西安附近",
+   "date": "1949-05-26"
   },
   {
    "orderFid": "f-141c9e7c6d",
@@ -42900,7 +44226,167 @@
    "date": "1949-05-25"
   },
   {
-   "orderFid": "f-c38ef9ddef",
+   "orderFid": "f-33cce8e165",
+   "actionFid": "f-4f4899d90e",
+   "unitId": "pla-60j",
+   "lagDays": 14,
+   "signal": "place-match",
+   "place": "武功",
+   "action": "第60军拂晓进至杏林镇，于绛帐地区击溃胡宗南部第119军第247师，歼灭第65军第187师主力。",
+   "date": "1949-07-11"
+  },
+  {
+   "orderFid": "f-2b946c52e0",
+   "actionFid": "f-5278f6901e",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "武功",
+   "action": "扶眉战役进行中，第二兵团攻克临平、青化、益店，进占罗局镇及眉县车站，截断敌军西逃退路；第十八兵团收复武功。",
+   "date": "1949-07-12"
+  },
+  {
+   "orderFid": "f-f240a39095",
+   "actionFid": "f-50c23644a1",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "宝鸡",
+   "action": "扶眉战役中，被围胡宗南4个军（38军、65军、119军及兵团部）大部被歼，残敌向宝鸡方向逃窜，一野各部追击。",
+   "date": "1949-07-13"
+  },
+  {
+   "orderFid": "f-f240a39095",
+   "actionFid": "f-3a7ffa8b9b",
+   "unitId": "org-cmc",
+   "lagDays": 1,
+   "signal": "place-match",
+   "place": "宝鸡",
+   "action": "扶眉战役胜利结束，歼灭胡宗南部4.4万余人，攻占宝鸡。",
+   "date": "1949-07-14"
+  },
+  {
+   "orderFid": "f-433dddb4b4",
+   "actionFid": "f-2e8ac6c1aa",
+   "unitId": "pla-jq-xb",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "宝鸡",
+   "action": "贺龙组织后勤支援，第一野战军攻占宝鸡后请求集中汽车汽油运输粮弹，准备修漆河铁桥。十八兵团负责西安至宝鸡一线防务，钳制胡宗南部。",
+   "date": "1949-07-14"
+  },
+  {
+   "orderFid": "f-433dddb4b4",
+   "actionFid": "f-2e8ac6c1aa",
+   "unitId": "pla-jq-xb",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "宝鸡",
+   "action": "贺龙组织后勤支援，第一野战军攻占宝鸡后请求集中汽车汽油运输粮弹，准备修漆河铁桥。十八兵团负责西安至宝鸡一线防务，钳制胡宗南部。",
+   "date": "1949-07-14"
+  },
+  {
+   "orderFid": "f-433dddb4b4",
+   "actionFid": "f-3a7ffa8b9b",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "宝鸡",
+   "action": "扶眉战役胜利结束，歼灭胡宗南部4.4万余人，攻占宝鸡。",
+   "date": "1949-07-14"
+  },
+  {
+   "orderFid": "f-b13e19fc8b",
+   "actionFid": "f-4f2cb49100",
+   "unitId": "pla-xb-hq",
+   "lagDays": 4,
+   "signal": "place-match",
+   "place": "陇县",
+   "action": "第一野战军分三路向陇东挺进，发起陇东追击战。十九兵团沿西兰公路西进，一兵团取陇县，二兵团向华亭方向前进。",
+   "date": "1949-07-24"
+  },
+  {
+   "orderFid": "f-b13e19fc8b",
+   "actionFid": "f-803e6d2cf2",
+   "unitId": "pla-xb-hq",
+   "lagDays": 7,
+   "signal": "place-match",
+   "place": "陇县",
+   "action": "第1、第2兵团进至陇县地区。",
+   "date": "1949-07-27"
+  },
+  {
+   "orderFid": "f-0c2edcfd30",
+   "actionFid": "f-85fd58c20f",
+   "unitId": "pla-jq-xb",
+   "lagDays": 1,
+   "signal": "place-match",
+   "place": "固关",
+   "action": "一兵团第一军和第七军在固关歼灭青马骑兵第十四旅，俘敌500余人，缴获战马2000匹。",
+   "date": "1949-07-28"
+  },
+  {
+   "orderFid": "f-0c2edcfd30",
+   "actionFid": "f-b8c6758ea0",
+   "unitId": "pla-jq-xb",
+   "lagDays": 4,
+   "signal": "place-match",
+   "place": "平凉",
+   "action": "十九兵团进占平凉、镇原；一兵团、二兵团攀越关山向张家川、清水前进。陇东追击战进行中，宁马、青马已被分割。",
+   "date": "1949-07-31"
+  },
+  {
+   "orderFid": "f-0c2edcfd30",
+   "actionFid": "f-e73a24d7a0",
+   "unitId": "org-cmc",
+   "lagDays": 1,
+   "signal": "place-match",
+   "place": "固关",
+   "action": "第一兵团在固关镇歼青马骑兵第十四旅大部，俘副师长以下五百余人，继向骑八师追击，部署迂回。",
+   "date": "1949-07-28"
+  },
+  {
+   "orderFid": "f-b49c32153b",
+   "actionFid": "f-ea19c5e8ff",
+   "unitId": "pla-jq-xb",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "清水",
+   "action": "一兵团第二军两路直插清水，清水敌军闻风西逃，清水解放。",
+   "date": "1949-07-31"
+  },
+  {
+   "orderFid": "f-b49c32153b",
+   "actionFid": "f-b8c6758ea0",
+   "unitId": "pla-jq-xb",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "平凉",
+   "action": "十九兵团进占平凉、镇原；一兵团、二兵团攀越关山向张家川、清水前进。陇东追击战进行中，宁马、青马已被分割。",
+   "date": "1949-07-31"
+  },
+  {
+   "orderFid": "f-0fc14a7caa",
+   "actionFid": "f-8a4fd4569d",
+   "unitId": "org-cmc",
+   "lagDays": 1,
+   "signal": "place-match",
+   "place": "兰州",
+   "action": "彭德怀、张宗逊、阎揆要向各兵团下达进军兰州预备命令，一兵团取西宁断青马退路，二兵团攻兰州城南城西，十九兵团攻兰州城东。",
+   "date": "1949-08-04"
+  },
+  {
+   "orderFid": "f-2c65df30ee",
+   "actionFid": "f-8fc252f0ae",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "天水",
+   "action": "一兵团第七军军长彭绍辉率二十师一部进入天水城，天水解放。陇东追击战役结束，歼敌1.2万余人，解放县城22座。",
+   "date": "1949-08-03"
+  },
+  {
+   "orderFid": "f-d46b1b172f",
    "actionFid": "f-3f3b41df97",
    "unitId": "pla-xb-hq",
    "lagDays": 11,
@@ -42910,17 +44396,17 @@
    "date": "1949-08-19"
   },
   {
-   "orderFid": "f-c38ef9ddef",
-   "actionFid": "f-d2904fc0cf",
+   "orderFid": "f-d46b1b172f",
+   "actionFid": "f-dee766562b",
    "unitId": "pla-xb-hq",
    "lagDays": 11,
    "signal": "place-match",
-   "place": "宁夏",
+   "place": "西宁",
    "action": "详细报告敌情、我军企图、青海情况、干部问题、部队概况和运输困难。",
    "date": "1949-08-19"
   },
   {
-   "orderFid": "f-c38ef9ddef",
+   "orderFid": "f-d46b1b172f",
    "actionFid": "f-289d0e3e54",
    "unitId": "pla-xb-hq",
    "lagDays": 13,
@@ -42930,7 +44416,7 @@
    "date": "1949-08-21"
   },
   {
-   "orderFid": "f-c38ef9ddef",
+   "orderFid": "f-d46b1b172f",
    "actionFid": "f-4ce81f92aa",
    "unitId": "pla-xb-hq",
    "lagDays": 13,
@@ -42940,7 +44426,7 @@
    "date": "1949-08-21"
   },
   {
-   "orderFid": "f-c38ef9ddef",
+   "orderFid": "f-d46b1b172f",
    "actionFid": "f-2fffd70b11",
    "unitId": "pla-xb-hq",
    "lagDays": 14,
@@ -42950,14 +44436,84 @@
    "date": "1949-08-22"
   },
   {
-   "orderFid": "f-c38ef9ddef",
-   "actionFid": "f-7b4dd974ad",
+   "orderFid": "f-d46b1b172f",
+   "actionFid": "f-3f3b41df97",
+   "unitId": "pla-xb-hq",
+   "lagDays": 11,
+   "signal": "place-match",
+   "place": "兰州",
+   "action": "详细报告敌情、我军企图、青海情况、干部问题、部队概况和运输困难。",
+   "date": "1949-08-19"
+  },
+  {
+   "orderFid": "f-d46b1b172f",
+   "actionFid": "f-dee766562b",
+   "unitId": "pla-xb-hq",
+   "lagDays": 11,
+   "signal": "place-match",
+   "place": "西宁",
+   "action": "详细报告敌情、我军企图、青海情况、干部问题、部队概况和运输困难。",
+   "date": "1949-08-19"
+  },
+  {
+   "orderFid": "f-d46b1b172f",
+   "actionFid": "f-289d0e3e54",
+   "unitId": "pla-xb-hq",
+   "lagDays": 13,
+   "signal": "place-match",
+   "place": "兰州",
+   "action": "第19兵团65、63军各一部5个团对马家山、古城岭发起攻击；2兵团6、4军各一部4个团向营盘岭、沈家岭、十里山试探攻击，因准备不足未获进展，随后全线暂停攻击3天",
+   "date": "1949-08-21"
+  },
+  {
+   "orderFid": "f-d46b1b172f",
+   "actionFid": "f-4ce81f92aa",
+   "unitId": "pla-xb-hq",
+   "lagDays": 13,
+   "signal": "place-match",
+   "place": "兰州",
+   "action": "第19兵团65、63军各一部5个团对马家山、古城岭发起攻击；2兵团6、4军各一部4个团向营盘岭、沈家岭、十里山试探攻击",
+   "date": "1949-08-21"
+  },
+  {
+   "orderFid": "f-d46b1b172f",
+   "actionFid": "f-2fffd70b11",
    "unitId": "pla-xb-hq",
    "lagDays": 14,
    "signal": "place-match",
-   "place": "宁夏",
+   "place": "兰州",
    "action": "同意部署；十九兵团向宁夏进军待占领兰州后决定；入新疆部队至少休整一个月；入川部队大体以十八兵团为宜",
    "date": "1949-08-22"
+  },
+  {
+   "orderFid": "f-75f3a167fb",
+   "actionFid": "f-d3182a9b9a",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "陇西",
+   "action": "第一兵团（左路军）从秦安等地出发挥师西进，相继解放陇西、渭源，廓清兰州战役左翼战场。",
+   "date": "1949-08-12"
+  },
+  {
+   "orderFid": "f-6392fea136",
+   "actionFid": "f-f775c91291",
+   "unitId": "pla-xb-hq",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "天水",
+   "action": "通报敌情，确定对天水方针：有条件放弃，以吸引敌人，为后续解决胡宗南做准备。",
+   "date": "1949-08-14"
+  },
+  {
+   "orderFid": "f-6392fea136",
+   "actionFid": "f-f775c91291",
+   "unitId": "pla-xb-hq",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "天水",
+   "action": "通报敌情，确定对天水方针：有条件放弃，以吸引敌人，为后续解决胡宗南做准备。",
+   "date": "1949-08-14"
   },
   {
    "orderFid": "f-d7a398b8ba",
@@ -43001,83 +44557,13 @@
   },
   {
    "orderFid": "f-d7a398b8ba",
-   "actionFid": "f-8f5e04f909",
+   "actionFid": "f-fb5224106a",
    "unitId": "pla-xb-hq",
-   "lagDays": 4,
+   "lagDays": 3,
    "signal": "place-match",
    "place": "兰州",
-   "action": "攻击部队与南山溃入城内之敌激烈巷战，26日中午肃清城内残敌，并攻占桥北白塔山、十里店以北高地，兰州宣告解放。",
-   "date": "1949-08-26"
-  },
-  {
-   "orderFid": "f-d7a398b8ba",
-   "actionFid": "f-6378fb3c93",
-   "unitId": "pla-xb-hq",
-   "lagDays": 10,
-   "signal": "place-match",
-   "place": "兰州",
-   "action": "兰州战役八月二十五日总攻，二十六日解放兰州，歼敌二万三千余，我军伤亡八千七百余。",
-   "date": "1949-09-01"
-  },
-  {
-   "orderFid": "f-d7a398b8ba",
-   "actionFid": "f-829b59b464",
-   "unitId": "pla-xb-hq",
-   "lagDays": 10,
-   "signal": "place-match",
-   "place": "兰州",
-   "action": "兰州战役八月二十五日总攻，二十六日解放兰州，歼敌二万三千余，我军伤亡八千七百余。",
-   "date": "1949-09-01"
-  },
-  {
-   "orderFid": "f-d7a398b8ba",
-   "actionFid": "f-7b518b46ba",
-   "unitId": "pla-xb-hq",
-   "lagDays": 12,
-   "signal": "place-match",
-   "place": "宁夏",
-   "action": "报告十五日可占西宁，九月底可占宁夏省会。",
-   "date": "1949-09-03"
-  },
-  {
-   "orderFid": "f-d7a398b8ba",
-   "actionFid": "f-2fffd70b11",
-   "unitId": "pla-xb-hq",
-   "lagDays": 0,
-   "signal": "place-match",
-   "place": "兰州",
-   "action": "同意部署；十九兵团向宁夏进军待占领兰州后决定；入新疆部队至少休整一个月；入川部队大体以十八兵团为宜",
-   "date": "1949-08-22"
-  },
-  {
-   "orderFid": "f-d7a398b8ba",
-   "actionFid": "f-7b4dd974ad",
-   "unitId": "pla-xb-hq",
-   "lagDays": 0,
-   "signal": "place-match",
-   "place": "宁夏",
-   "action": "同意部署；十九兵团向宁夏进军待占领兰州后决定；入新疆部队至少休整一个月；入川部队大体以十八兵团为宜",
-   "date": "1949-08-22"
-  },
-  {
-   "orderFid": "f-d7a398b8ba",
-   "actionFid": "f-d8dd74a428",
-   "unitId": "pla-xb-hq",
-   "lagDays": 0,
-   "signal": "place-match",
-   "place": "新疆",
-   "action": "同意部署；十九兵团向宁夏进军待占领兰州后决定；入新疆部队至少休整一个月；入川部队大体以十八兵团为宜",
-   "date": "1949-08-22"
-  },
-  {
-   "orderFid": "f-d7a398b8ba",
-   "actionFid": "f-7492b98905",
-   "unitId": "pla-xb-hq",
-   "lagDays": 2,
-   "signal": "place-match",
-   "place": "兰州",
-   "action": "彭德怀、张宗逊致电中央军委，决定乘马鸿逵援军未到前围攻兰州先解决青马主力，确定25日晨开始攻击。",
-   "date": "1949-08-24"
+   "action": "第一野战军对兰州发起总攻，第四军在沈家岭与敌激战14小时，伤亡8700余人",
+   "date": "1949-08-25"
   },
   {
    "orderFid": "f-d7a398b8ba",
@@ -43130,24 +44616,24 @@
    "date": "1949-09-03"
   },
   {
-   "orderFid": "f-32e38cf91c",
-   "actionFid": "f-7b518b46ba",
-   "unitId": "pla-xb-hq",
-   "lagDays": 1,
+   "orderFid": "f-293533859c",
+   "actionFid": "f-939b93d7fc",
+   "unitId": "org-cmc",
+   "lagDays": 9,
    "signal": "place-match",
-   "place": "宁夏",
-   "action": "报告十五日可占西宁，九月底可占宁夏省会。",
-   "date": "1949-09-03"
+   "place": "西宁",
+   "action": "第一兵团司令员王震率部解放西宁，马步芳老巢被捣毁。",
+   "date": "1949-09-05"
   },
   {
-   "orderFid": "f-32e38cf91c",
-   "actionFid": "f-653e59fd6a",
-   "unitId": "pla-xb-hq",
-   "lagDays": 10,
+   "orderFid": "f-77f3ac6abc",
+   "actionFid": "f-939b93d7fc",
+   "unitId": "org-cmc",
+   "lagDays": 5,
    "signal": "place-match",
-   "place": "宁夏",
-   "action": "动员全军穷追残匪，解放宁夏、玉门、新疆，建设国防工业重镇。",
-   "date": "1949-09-12"
+   "place": "西宁",
+   "action": "第一兵团司令员王震率部解放西宁，马步芳老巢被捣毁。",
+   "date": "1949-09-05"
   },
   {
    "orderFid": "f-32e38cf91c",
@@ -43190,6 +44676,46 @@
    "date": "1949-09-12"
   },
   {
+   "orderFid": "f-6b1f593ee0",
+   "actionFid": "f-4386177bf7",
+   "unitId": "pla-xb-hq",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "酒泉",
+   "action": "毛泽东同意彭德怀约包尔汉至酒泉商谈。10月6日彭德怀已在酒泉接见陶峙岳、包尔汉，商定起义部队改编方案。",
+   "date": "1949-10-11"
+  },
+  {
+   "orderFid": "f-6b1f593ee0",
+   "actionFid": "f-611ad2f85e",
+   "unitId": "pla-xb-hq",
+   "lagDays": 1,
+   "signal": "place-match",
+   "place": "酒泉",
+   "action": "第一野战军第二、六军离开酒泉挥师西进进军新疆",
+   "date": "1949-10-12"
+  },
+  {
+   "orderFid": "f-6b1f593ee0",
+   "actionFid": "f-0f287daf3f",
+   "unitId": "pla-xb-hq",
+   "lagDays": 12,
+   "signal": "place-match",
+   "place": "酒泉",
+   "action": "赛福鼎等赴酒泉与彭德怀会谈，就民族军与解放军配合、建立政权等制定计划",
+   "date": "1949-10-23"
+  },
+  {
+   "orderFid": "f-e9c4f77167",
+   "actionFid": "f-5b120f1c97",
+   "unitId": "pla-bt-4",
+   "lagDays": 7,
+   "signal": "place-match",
+   "place": "曲沃",
+   "action": "晋冀鲁豫军区太岳纵队发起晋南反攻，至5月9日结束，共歼敌1.8万余人。",
+   "date": "1947-04-04"
+  },
+  {
    "orderFid": "f-4977b3333d",
    "actionFid": "f-e9164bbc17",
    "unitId": "pla-zy-hq",
@@ -43198,6 +44724,16 @@
    "place": "重庆",
    "action": "蒋介石及反动政府人员狼狈逃走，第二野战军当夜解放重庆",
    "date": "1949-11-30"
+  },
+  {
+   "orderFid": "f-27dd79e01a",
+   "actionFid": "f-0f287daf3f",
+   "unitId": "pla-xb-hq",
+   "lagDays": 8,
+   "signal": "place-match",
+   "place": "酒泉",
+   "action": "赛福鼎等赴酒泉与彭德怀会谈，就民族军与解放军配合、建立政权等制定计划",
+   "date": "1949-10-23"
   },
   {
    "orderFid": "f-9176557f6a",
@@ -43260,44 +44796,264 @@
    "date": "1949-11-30"
   },
   {
-   "orderFid": "f-9e27d96e1f",
-   "actionFid": "f-af1db8356f",
+   "orderFid": "f-d2dbeec1d6",
+   "actionFid": "f-93d78c875f",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "哈密",
+   "action": "执行报告：10月13-15日，郭鹏、王恩茂率领的二军四师3个步兵团、二军指挥所及装甲车营先后抵达并集结哈密。10月18日四师先头部队十二团到达吐鲁番转赴南疆。后",
+   "date": "1949-10-15"
+  },
+  {
+   "orderFid": "f-76d105a2df",
+   "actionFid": "f-0f8bbcf616",
+   "unitId": "org-cmc",
+   "lagDays": 7,
+   "signal": "place-match",
+   "place": "洛川",
+   "action": "西北野战军继续向南进军，围攻洛川",
+   "date": "1948-03-15"
+  },
+  {
+   "orderFid": "f-76d105a2df",
+   "actionFid": "f-74251e3175",
+   "unitId": "org-cmc",
+   "lagDays": 8,
+   "signal": "place-match",
+   "place": "洛川",
+   "action": "彭德怀报告洛川城坚雪大，预计三月底夺取，提出筹粮计划",
+   "date": "1948-03-16"
+  },
+  {
+   "orderFid": "f-318eff7d5a",
+   "actionFid": "f-fb5224106a",
+   "unitId": "pla-xb-hq",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "兰州",
+   "action": "第一野战军对兰州发起总攻，第四军在沈家岭与敌激战14小时，伤亡8700余人",
+   "date": "1949-08-25"
+  },
+  {
+   "orderFid": "f-318eff7d5a",
+   "actionFid": "f-8f5e04f909",
    "unitId": "pla-xb-hq",
    "lagDays": 1,
    "signal": "place-match",
-   "place": "西北",
-   "action": "第一野战军与西北军区合并，彭德怀兼军区司令员，习仲勋为政委，第二兵团兼甘肃军区，第十九兵团兼陕西军区",
-   "date": "1949-11-24"
+   "place": "兰州",
+   "action": "攻击部队与南山溃入城内之敌激烈巷战，26日中午肃清城内残敌，并攻占桥北白塔山、十里店以北高地，兰州宣告解放。",
+   "date": "1949-08-26"
   },
   {
-   "orderFid": "f-9e27d96e1f",
-   "actionFid": "f-e7cfb6771f",
+   "orderFid": "f-318eff7d5a",
+   "actionFid": "f-6378fb3c93",
    "unitId": "pla-xb-hq",
    "lagDays": 7,
    "signal": "place-match",
-   "place": "西北",
-   "action": "同意西北局扩大会议议决：第一野战军与西北军区合并，以彭德怀兼军区司令员，习仲勋为军区政委等干部配备。",
-   "date": "1949-11-30"
+   "place": "兰州",
+   "action": "兰州战役八月二十五日总攻，二十六日解放兰州，歼敌二万三千余，我军伤亡八千七百余。",
+   "date": "1949-09-01"
+  },
+  {
+   "orderFid": "f-318eff7d5a",
+   "actionFid": "f-829b59b464",
+   "unitId": "pla-xb-hq",
+   "lagDays": 7,
+   "signal": "place-match",
+   "place": "兰州",
+   "action": "兰州战役八月二十五日总攻，二十六日解放兰州，歼敌二万三千余，我军伤亡八千七百余。",
+   "date": "1949-09-01"
+  },
+  {
+   "orderFid": "f-318eff7d5a",
+   "actionFid": "f-c39640cb8a",
+   "unitId": "pla-xb-hq",
+   "lagDays": 9,
+   "signal": "place-match",
+   "place": "西宁",
+   "action": "报告十五日可占西宁，九月底可占宁夏省会。",
+   "date": "1949-09-03"
+  },
+  {
+   "orderFid": "f-c2f21290c0",
+   "actionFid": "f-d418ff75a6",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "于田",
+   "action": "王震向西北军区、中央军委报告入藏道路调查情况，确定以于田为起点走小路进藏。5月初王震等上报修筑新藏公路计划，中央批准。5月中旬独立骑兵师展开进藏准备。7月独立骑",
+   "date": "1950-04-18"
+  },
+  {
+   "orderFid": "f-27327c4d79",
+   "actionFid": "f-037bfc4df1",
+   "unitId": "pla-hbjq-1bt",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "宜川",
+   "action": "中央军委命令王震纵队于2月13日左右到达河西归还彭张建制，参加宜川、韩城战役。2月12日西北野战军1、3、4、6纵队向南开进，2月16日王震率第二纵队从晋南西渡",
+   "date": "1948-01-28"
+  },
+  {
+   "orderFid": "f-27327c4d79",
+   "actionFid": "f-24057d0f87",
+   "unitId": "pla-hbjq-1bt",
+   "lagDays": 15,
+   "signal": "place-match",
+   "place": "宜川",
+   "action": "西北野战军第2纵队（王震）从晋南曲沃地区出发，经禹门口西渡黄河，参加宜川战役。宜川战役2月24日发起，3月3日胜利结束，全歼胡宗南集团主力2.9万余人",
+   "date": "1948-02-12"
+  },
+  {
+   "orderFid": "f-77fc4e2c0d",
+   "actionFid": "f-aec5c115b3",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "平凉",
+   "action": "张宗逊、甘泗淇报军委平凉等地回汉民暴动情况。1950年5月平凉地区发生回汉民族冲突事件，西北军区（张宗逊任司令员、甘泗淇任政委）采取军事镇压和政治安抚相结合方针",
+   "date": "1950-05-11"
+  },
+  {
+   "orderFid": "f-f6ddb3224e",
+   "actionFid": "f-f22cbada3d",
+   "unitId": "pla-xb-1z",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "洛川",
+   "action": "彭德怀、张宗逊、赵寿山命令各纵队攻取黄陵、宜君、洛川等地。3月5日发起黄龙山麓战役，一、四纵队向崾崄镇进攻后向黄陵、宜君发展；二纵向石堡攻击后夺取澄城、白水；三",
+   "date": "1948-03-04"
+  },
+  {
+   "orderFid": "f-f6ddb3224e",
+   "actionFid": "f-dbc20fd705",
+   "unitId": "pla-xb-1z",
+   "lagDays": 10,
+   "signal": "place-match",
+   "place": "洛川",
+   "action": "彭德怀、赵寿山令张宗逊避免无把握作战，以牵制罗、鲁、钟三师为主。黄龙山麓战役中，洛川守敌凭坚固工事顽抗，我军缺乏攻城重装备。裴昌会兵团徘徊不前，围城打援目的未能",
+   "date": "1948-03-14"
   },
   {
    "orderFid": "f-aadfedc344",
-   "actionFid": "f-2f54d92b27",
-   "unitId": "pla-xb-hq",
-   "lagDays": 4,
+   "actionFid": "f-0f8bbcf616",
+   "unitId": "org-cmc",
+   "lagDays": 13,
    "signal": "place-match",
    "place": "洛川",
-   "action": "9日第3、6纵队完成对洛川的包围",
-   "date": "1948-03-06"
+   "action": "西北野战军继续向南进军，围攻洛川",
+   "date": "1948-03-15"
   },
   {
-   "orderFid": "f-4dabfc9dd9",
-   "actionFid": "f-470e98b959",
-   "unitId": "pla-xb-hq",
-   "lagDays": 1,
+   "orderFid": "f-aadfedc344",
+   "actionFid": "f-74251e3175",
+   "unitId": "org-cmc",
+   "lagDays": 14,
    "signal": "place-match",
-   "place": "宜川",
-   "action": "1947年10月21日西野2、4纵队解放宜川,23日主动放弃",
-   "date": "1947-10-21"
+   "place": "洛川",
+   "action": "彭德怀报告洛川城坚雪大，预计三月底夺取，提出筹粮计划",
+   "date": "1948-03-16"
+  },
+  {
+   "orderFid": "f-c3f2b83967",
+   "actionFid": "f-dbc20fd705",
+   "unitId": "pla-xb-1z",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "洛川",
+   "action": "彭德怀、赵寿山令张宗逊避免无把握作战，以牵制罗、鲁、钟三师为主。黄龙山麓战役中，洛川守敌凭坚固工事顽抗，我军缺乏攻城重装备。裴昌会兵团徘徊不前，围城打援目的未能",
+   "date": "1948-03-14"
+  },
+  {
+   "orderFid": "f-c3f2b83967",
+   "actionFid": "f-40228603f7",
+   "unitId": "pla-xb-1z",
+   "lagDays": 7,
+   "signal": "place-match",
+   "place": "洛川",
+   "action": "彭德怀、赵寿山报洛川守敌三团以上，预计半月打下，但筹粮困难。洛川围攻持续至4月，因敌工事成僵局、裴昌会兵团不敢北上、筹粮困难。4月13日西北野战军在旬邑马栏镇开",
+   "date": "1948-03-21"
+  },
+  {
+   "orderFid": "f-12a6fd0583",
+   "actionFid": "f-40228603f7",
+   "unitId": "pla-xb-1z",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "洛川",
+   "action": "彭德怀、赵寿山报洛川守敌三团以上，预计半月打下，但筹粮困难。洛川围攻持续至4月，因敌工事成僵局、裴昌会兵团不敢北上、筹粮困难。4月13日西北野战军在旬邑马栏镇开",
+   "date": "1948-03-21"
+  },
+  {
+   "orderFid": "f-31c26f0078",
+   "actionFid": "f-6378fb3c93",
+   "unitId": "pla-xb-hq",
+   "lagDays": 3,
+   "signal": "place-match",
+   "place": "兰州",
+   "action": "兰州战役八月二十五日总攻，二十六日解放兰州，歼敌二万三千余，我军伤亡八千七百余。",
+   "date": "1949-09-01"
+  },
+  {
+   "orderFid": "f-31c26f0078",
+   "actionFid": "f-829b59b464",
+   "unitId": "pla-xb-hq",
+   "lagDays": 3,
+   "signal": "place-match",
+   "place": "兰州",
+   "action": "兰州战役八月二十五日总攻，二十六日解放兰州，歼敌二万三千余，我军伤亡八千七百余。",
+   "date": "1949-09-01"
+  },
+  {
+   "orderFid": "f-31c26f0078",
+   "actionFid": "f-6378fb3c93",
+   "unitId": "pla-xb-hq",
+   "lagDays": 3,
+   "signal": "place-match",
+   "place": "兰州",
+   "action": "兰州战役八月二十五日总攻，二十六日解放兰州，歼敌二万三千余，我军伤亡八千七百余。",
+   "date": "1949-09-01"
+  },
+  {
+   "orderFid": "f-31c26f0078",
+   "actionFid": "f-829b59b464",
+   "unitId": "pla-xb-hq",
+   "lagDays": 3,
+   "signal": "place-match",
+   "place": "兰州",
+   "action": "兰州战役八月二十五日总攻，二十六日解放兰州，歼敌二万三千余，我军伤亡八千七百余。",
+   "date": "1949-09-01"
+  },
+  {
+   "orderFid": "f-5e3a59c372",
+   "actionFid": "f-f05581b3a6",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "临夏",
+   "action": "彭德怀等报军委临夏占领后部署。8月22日第一兵团解放临夏，突破马步芳兰州防线左翼。8月23日永靖解放。26日兰州解放。8月27日王震率1兵团部及2军、1军1师从",
+   "date": "1949-08-23"
+  },
+  {
+   "orderFid": "f-cb6fc2414d",
+   "actionFid": "f-1954bcbdbd",
+   "unitId": "pla-bt-15",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "溧阳",
+   "action": "粟裕、叶飞命令赖传珠部尽一切可能占领溧阳、溧水等县城。1945年8月14日日本投降后，苏浙军区奉朱德总司令命令举行大反攻。8月13日至9月14日，苏浙军区部队先",
+   "date": "1945-08-19"
+  },
+  {
+   "orderFid": "f-5e2d80eb7c",
+   "actionFid": "f-cbbadeecc0",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "玉门",
+   "action": "彭德怀、习仲勋致电军委，请求九师进军玉门敦煌南北之哈萨克族地区长期镇守。第三军第九师随后按部署进军玉门地区，执行剿匪与镇守任务。",
+   "date": "1950-03-02"
   },
   {
    "orderFid": "f-0f2f6686a9",
@@ -43310,14 +45066,24 @@
    "date": "1947-10-21"
   },
   {
-   "orderFid": "f-0f2f6686a9",
-   "actionFid": "f-470e98b959",
-   "unitId": "pla-xb-hq",
+   "orderFid": "f-32ade078fe",
+   "actionFid": "f-78e5dbf087",
+   "unitId": "org-cmc",
    "lagDays": 0,
    "signal": "place-match",
-   "place": "宜川",
-   "action": "1947年10月21日西野2、4纵队解放宜川,23日主动放弃",
-   "date": "1947-10-21"
+   "place": "白水",
+   "action": "彭德怀、张宗逊令王震纵队撤回白水，拟以四纵佯攻同官引敌西援而歼之。这是宜瓦战役后西北野战军调整部署、继续歼敌的作战行动。",
+   "date": "1948-03-11"
+  },
+  {
+   "orderFid": "f-42ddd1f7b3",
+   "actionFid": "f-1e3114010c",
+   "unitId": "pla-xb-1z",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "蒲城",
+   "action": "张宗逊按彭德怀、赵寿山通报的情报，组织部队应对敌军可能诱攻蒲城的企图。1948年3月宜瓦战役胜利后，西北野战军继续向南发展，胡宗南集团转入战略防御。",
+   "date": "1948-03-14"
   },
   {
    "orderFid": "f-3b0c3aa2ba",
@@ -43328,6 +45094,16 @@
    "place": "兰州",
    "action": "彭德怀、张宗逊致电中央军委，决定乘马鸿逵援军未到前围攻兰州先解决青马主力，确定25日晨开始攻击。",
    "date": "1949-08-24"
+  },
+  {
+   "orderFid": "f-3b0c3aa2ba",
+   "actionFid": "f-fb5224106a",
+   "unitId": "pla-xb-hq",
+   "lagDays": 1,
+   "signal": "place-match",
+   "place": "兰州",
+   "action": "第一野战军对兰州发起总攻，第四军在沈家岭与敌激战14小时，伤亡8700余人",
+   "date": "1949-08-25"
   },
   {
    "orderFid": "f-3b0c3aa2ba",
@@ -43360,6 +45136,116 @@
    "date": "1949-09-01"
   },
   {
+   "orderFid": "f-16ab03ba9b",
+   "actionFid": "f-412b95fd5a",
+   "unitId": "pla-xb-hq",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "西安",
+   "action": "第一野战军解放西安，第六军在配合二军攻占咸阳后转向西安前进",
+   "date": "1949-05-20"
+  },
+  {
+   "orderFid": "f-16ab03ba9b",
+   "actionFid": "f-412b95fd5a",
+   "unitId": "pla-xb-hq",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "西安",
+   "action": "第一野战军解放西安，第六军在配合二军攻占咸阳后转向西安前进",
+   "date": "1949-05-20"
+  },
+  {
+   "orderFid": "f-16ab03ba9b",
+   "actionFid": "f-412b95fd5a",
+   "unitId": "pla-xb-hq",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "西安",
+   "action": "第一野战军解放西安，第六军在配合二军攻占咸阳后转向西安前进",
+   "date": "1949-05-20"
+  },
+  {
+   "orderFid": "f-16ab03ba9b",
+   "actionFid": "f-aa34b18703",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "西安",
+   "action": "中央军委接报并批准。第六军解放西安，歼灭守军第17军一部及暂编第2旅大部共2000余人。中共中央5月25日发电祝贺西安等地解放",
+   "date": "1949-05-20"
+  },
+  {
+   "orderFid": "f-ce3323988f",
+   "actionFid": "f-330d53caaf",
+   "unitId": "pla-hbjq-2bt",
+   "lagDays": 1,
+   "signal": "place-match",
+   "place": "银川",
+   "action": "第十九兵团六十四军军长曾思玉急派第一九一师五七二团从仁存渡过黄河，乘马鸿宾派来迎接的卡车连夜进驻银川，控制局势维持治安。",
+   "date": "1949-09-24"
+  },
+  {
+   "orderFid": "f-ce3323988f",
+   "actionFid": "f-3f4a450547",
+   "unitId": "pla-hbjq-2bt",
+   "lagDays": 3,
+   "signal": "place-match",
+   "place": "银川",
+   "action": "第十九兵团举行隆重入城仪式，奉中央军委命令成立银川市军事管制委员会，杨得志任主任。",
+   "date": "1949-09-26"
+  },
+  {
+   "orderFid": "f-ebce91e561",
+   "actionFid": "f-fc455ef1cc",
+   "unitId": "pla-xb-hq",
+   "lagDays": 8,
+   "signal": "place-match",
+   "place": "陕南",
+   "action": "陕南军区成立支前司令部，由陈先瑞兼任司令员，组织群众大力支援前线。",
+   "date": "1949-05-16"
+  },
+  {
+   "orderFid": "f-ebce91e561",
+   "actionFid": "f-fc455ef1cc",
+   "unitId": "pla-xb-hq",
+   "lagDays": 8,
+   "signal": "place-match",
+   "place": "陕南",
+   "action": "陕南军区成立支前司令部，由陈先瑞兼任司令员，组织群众大力支援前线。",
+   "date": "1949-05-16"
+  },
+  {
+   "orderFid": "f-2ea49534c9",
+   "actionFid": "f-aa34b18703",
+   "unitId": "org-cmc",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "西安",
+   "action": "中央军委接报并批准。第六军解放西安，歼灭守军第17军一部及暂编第2旅大部共2000余人。中共中央5月25日发电祝贺西安等地解放",
+   "date": "1949-05-20"
+  },
+  {
+   "orderFid": "f-2ea49534c9",
+   "actionFid": "f-c57b30c24e",
+   "unitId": "org-cmc",
+   "lagDays": 6,
+   "signal": "place-match",
+   "place": "风陵渡",
+   "action": "第18兵团在周士第率领下开始从太原出动，经风陵渡西过黄河，向陕西关中地区进发。至6月24日，18兵团全部集结于西安附近",
+   "date": "1949-05-26"
+  },
+  {
+   "orderFid": "f-2ea49534c9",
+   "actionFid": "f-412b95fd5a",
+   "unitId": "pla-xb-hq",
+   "lagDays": 0,
+   "signal": "place-match",
+   "place": "西安",
+   "action": "第一野战军解放西安，第六军在配合二军攻占咸阳后转向西安前进",
+   "date": "1949-05-20"
+  },
+  {
    "orderFid": "f-cb471d222b",
    "actionFid": "f-e068528182",
    "unitId": "pla-xb-4z",
@@ -43371,33 +45257,33 @@
   },
   {
    "orderFid": "f-cb471d222b",
-   "actionFid": "f-15de178134",
-   "unitId": "pla-xb-hq",
-   "lagDays": 6,
-   "signal": "place-match",
-   "place": "榆林",
-   "action": "主力西移向榆林西北约30公里元大滩地区开进,准备歼击宁马援军",
-   "date": "1947-11-12"
-  },
-  {
-   "orderFid": "f-cb471d222b",
-   "actionFid": "f-1201e0aeb3",
-   "unitId": "pla-xb-hq",
-   "lagDays": 7,
-   "signal": "place-match",
-   "place": "榆林",
-   "action": "元大滩之战,14日总攻,宁马援军15日西撤巴拉素,共歼灭4326人",
-   "date": "1947-11-13"
-  },
-  {
-   "orderFid": "f-cb471d222b",
-   "actionFid": "f-46ce518995",
-   "unitId": "pla-xb-hq",
+   "actionFid": "f-2bf231d596",
+   "unitId": "org-cmc",
    "lagDays": 10,
    "signal": "place-match",
-   "place": "榆林",
-   "action": "主力东调三岔湾、归德堡、响水堡地区,准备再攻榆林城",
+   "place": "横山",
+   "action": "毛泽东为中央军委起草电报致彭德怀、张宗逊：在十八师向榆林靠拢情况下，我军宜乘虚进攻三边",
    "date": "1947-11-16"
+  },
+  {
+   "orderFid": "f-4ea065ac32",
+   "actionFid": "f-e00158f45b",
+   "unitId": "org-cmc",
+   "lagDays": 6,
+   "signal": "place-match",
+   "place": "安边",
+   "action": "警一旅对安边发起攻击，守敌弃城而逃，安边收复",
+   "date": "1947-11-28"
+  },
+  {
+   "orderFid": "f-3d42f4e589",
+   "actionFid": "f-a86c72d9f0",
+   "unitId": "org-cmc",
+   "lagDays": 12,
+   "signal": "place-match",
+   "place": "汉中",
+   "action": "汉中解放，第十九军与第十八兵团在汉中会师，陕南全境解放",
+   "date": "1949-12-06"
   }
  ],
  "relays": [
@@ -43452,9 +45338,19 @@
    "inferred": true
   },
   {
+   "upFid": "f-388f46fc6f",
+   "downFid": "f-4245122ddc",
+   "via": "张宗逊、彭德怀、赵寿山",
+   "lagDays": 7,
+   "places": [
+    "西安"
+   ],
+   "inferred": true
+  },
+  {
    "upFid": "f-7bb115c39f",
    "downFid": "f-b20757aed3",
-   "via": "贺龙",
+   "via": "习仲勋、贺龙",
    "lagDays": 1,
    "places": [
     "伊盟"
@@ -43472,12 +45368,55 @@
    "inferred": true
   },
   {
-   "upFid": "f-ffacf35089",
-   "downFid": "f-1553fba49b",
-   "via": "毛泽东",
-   "lagDays": 7,
+   "upFid": "f-b5efad8e06",
+   "downFid": "f-d2584387d4",
+   "via": "习仲勋",
+   "lagDays": 2,
    "places": [
-    "西南"
+    "青化砭",
+    "梁村"
+   ],
+   "inferred": true
+  },
+  {
+   "upFid": "f-b5efad8e06",
+   "downFid": "f-8f003a84f6",
+   "via": "习仲勋",
+   "lagDays": 1,
+   "places": [
+    "延安"
+   ],
+   "inferred": true
+  },
+  {
+   "upFid": "f-b5efad8e06",
+   "downFid": "f-522c5ae20e",
+   "via": "习仲勋",
+   "lagDays": 2,
+   "places": [
+    "青化砭",
+    "梁村"
+   ],
+   "inferred": true
+  },
+  {
+   "upFid": "f-b5efad8e06",
+   "downFid": "f-2f78cb83fa",
+   "via": "习仲勋",
+   "lagDays": 3,
+   "places": [
+    "东北",
+    "青化砭"
+   ],
+   "inferred": true
+  },
+  {
+   "upFid": "f-b5efad8e06",
+   "downFid": "f-d4e785ee5e",
+   "via": "习仲勋",
+   "lagDays": 5,
+   "places": [
+    "青化砭"
    ],
    "inferred": true
   },
@@ -43867,8 +45806,8 @@
    "via": "彭德怀",
    "lagDays": 11,
    "places": [
-    "西安",
-    "宝鸡"
+    "宝鸡",
+    "西安"
    ],
    "inferred": true
   },
@@ -43879,17 +45818,6 @@
    "lagDays": 15,
    "places": [
     "宝鸡"
-   ],
-   "inferred": true
-  },
-  {
-   "upFid": "f-5055e2c024",
-   "downFid": "f-b9c5d1c18a",
-   "via": "周士第、王新亭、陈漫远",
-   "lagDays": 3,
-   "places": [
-    "西安",
-    "灵石"
    ],
    "inferred": true
   },
@@ -43910,6 +45838,17 @@
    "lagDays": 10,
    "places": [
     "西安"
+   ],
+   "inferred": true
+  },
+  {
+   "upFid": "f-5055e2c024",
+   "downFid": "f-388f46fc6f",
+   "via": "周士第、王新亭、陈漫远",
+   "lagDays": 3,
+   "places": [
+    "西安",
+    "灵石"
    ],
    "inferred": true
   },
@@ -44026,9 +45965,9 @@
   },
   {
    "upFid": "f-1a8dbbd011",
-   "downFid": "f-0774e0dc12",
-   "via": "毛泽东",
-   "lagDays": 5,
+   "downFid": "f-79603d2e2f",
+   "via": "朱德、毛泽东",
+   "lagDays": 7,
    "places": [
     "新疆"
    ],
@@ -44036,9 +45975,9 @@
   },
   {
    "upFid": "f-1a8dbbd011",
-   "downFid": "f-79603d2e2f",
-   "via": "朱德、毛泽东",
-   "lagDays": 7,
+   "downFid": "f-0774e0dc12",
+   "via": "毛泽东",
+   "lagDays": 5,
    "places": [
     "新疆"
    ],
@@ -44075,6 +46014,16 @@
    "inferred": true
   },
   {
+   "upFid": "f-2d9e89dcc6",
+   "downFid": "f-ec37b8cc03",
+   "via": "周恩来",
+   "lagDays": 5,
+   "places": [
+    "和平"
+   ],
+   "inferred": true
+  },
+  {
    "upFid": "f-0eb699de2e",
    "downFid": "f-2a50aedcb1",
    "via": "彭德怀",
@@ -44097,16 +46046,6 @@
   },
   {
    "upFid": "f-56b6c6fe27",
-   "downFid": "f-ffacf35089",
-   "via": "彭德怀",
-   "lagDays": 1,
-   "places": [
-    "西南"
-   ],
-   "inferred": true
-  },
-  {
-   "upFid": "f-56b6c6fe27",
    "downFid": "f-856a240792",
    "via": "彭德怀",
    "lagDays": 0,
@@ -44116,12 +46055,12 @@
    "inferred": true
   },
   {
-   "upFid": "f-a1de634244",
-   "downFid": "f-7beb4d9cfa",
-   "via": "习仲勋、张宗逊",
-   "lagDays": 2,
+   "upFid": "f-56b6c6fe27",
+   "downFid": "f-3d42f4e589",
+   "via": "彭德怀",
+   "lagDays": 1,
    "places": [
-    "张村驿"
+    "西南"
    ],
    "inferred": true
   },
@@ -44142,6 +46081,16 @@
    "lagDays": 4,
    "places": [
     "关中"
+   ],
+   "inferred": true
+  },
+  {
+   "upFid": "f-a1de634244",
+   "downFid": "f-7beb4d9cfa",
+   "via": "习仲勋、张宗逊",
+   "lagDays": 2,
+   "places": [
+    "张村驿"
    ],
    "inferred": true
   },
@@ -44239,9 +46188,9 @@
   },
   {
    "upFid": "f-16ab03ba9b",
-   "downFid": "f-5055e2c024",
-   "via": "彭德怀",
-   "lagDays": 2,
+   "downFid": "f-5c27430bec",
+   "via": "张宗逊、赵寿山",
+   "lagDays": 1,
    "places": [
     "西安"
    ],
@@ -44259,9 +46208,9 @@
   },
   {
    "upFid": "f-16ab03ba9b",
-   "downFid": "f-5c27430bec",
-   "via": "张宗逊、赵寿山",
-   "lagDays": 1,
+   "downFid": "f-5055e2c024",
+   "via": "彭德怀",
+   "lagDays": 2,
    "places": [
     "西安"
    ],
@@ -44288,10 +46237,31 @@
    "inferred": true
   },
   {
-   "upFid": "f-b9c5d1c18a",
+   "upFid": "f-2ea49534c9",
+   "downFid": "f-5c27430bec",
+   "via": "张宗逊、赵寿山",
+   "lagDays": 1,
+   "places": [
+    "西安"
+   ],
+   "inferred": true
+  },
+  {
+   "upFid": "f-2ea49534c9",
    "downFid": "f-4245122ddc",
    "via": "张宗逊、彭德怀、赵寿山",
-   "lagDays": 7,
+   "lagDays": 12,
+   "places": [
+    "潼关",
+    "西安"
+   ],
+   "inferred": true
+  },
+  {
+   "upFid": "f-2ea49534c9",
+   "downFid": "f-5055e2c024",
+   "via": "彭德怀",
+   "lagDays": 2,
    "places": [
     "西安"
    ],
@@ -44318,6 +46288,26 @@
    "inferred": true
   },
   {
+   "upFid": "f-2b7651a446",
+   "downFid": "f-b5efad8e06",
+   "via": "彭德怀",
+   "lagDays": 14,
+   "places": [
+    "延安"
+   ],
+   "inferred": true
+  },
+  {
+   "upFid": "f-2b7651a446",
+   "downFid": "f-8f003a84f6",
+   "via": "彭德怀",
+   "lagDays": 15,
+   "places": [
+    "延安"
+   ],
+   "inferred": true
+  },
+  {
    "upFid": "f-de4889c5a7",
    "downFid": "f-36f81c189c",
    "via": "毛泽东",
@@ -44332,6 +46322,16 @@
    "downFid": "f-f056d7fdc0",
    "via": "毛泽东",
    "lagDays": 2,
+   "places": [
+    "西南"
+   ],
+   "inferred": true
+  },
+  {
+   "upFid": "f-3d42f4e589",
+   "downFid": "f-1553fba49b",
+   "via": "毛泽东",
+   "lagDays": 7,
    "places": [
     "西南"
    ],

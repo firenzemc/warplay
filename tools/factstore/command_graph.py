@@ -34,6 +34,10 @@ ORG_ISSUERS = {"中央", "军委", "中央军委", "中共中央", "中共中央
 BROADCAST = {"各地", "全国同胞", "全党", "全军", "各级党委", "各中央局", "全体指战员"}
 
 # 合称 aliases used in telegram headers
+_ALIAS_DATA = json.loads((Path(__file__).resolve().parent.parent.parent /
+                          "data" / "registry" / "person_aliases.json").read_text(encoding="utf-8"))
+ALIASES = _ALIAS_DATA["aliases"]
+
 COMPOUND = {"刘邓": ["刘伯承", "邓小平"], "陈粟": ["陈毅", "粟裕"],
             "林罗": ["林彪", "罗荣桓"], "林罗刘": ["林彪", "罗荣桓", "刘亚楼"],
             "刘陈邓": ["刘伯承", "陈毅", "邓小平"], "彭习": ["彭德怀", "习仲勋"],
@@ -44,18 +48,18 @@ COMPOUND = {"刘邓": ["刘伯承", "邓小平"], "陈粟": ["陈毅", "粟裕"]
             # unambiguous single-surname telegram shorthand in this corpus
             "彭": ["彭德怀"], "粟": ["粟裕"], "习": ["习仲勋"], "贺": ["贺龙"],
             "聂": ["聂荣臻"], "林": ["林彪"]}
+COMPOUND.update(_ALIAS_DATA.get("compounds", {}))  # kimi-verified expansions
 
 PURSUANT_WINDOW = 15   # days an action may lag its order
 RELAY_WINDOW = 15      # days a commander may relay an order down
 
-ALIASES = json.loads((Path(__file__).resolve().parent.parent.parent /
-                      "data" / "registry" / "person_aliases.json").read_text(encoding="utf-8"))["aliases"]
 
 # routing words inside recipient strings: 中央转林彪同志并告陈赓 = 3 parts
 import re as _re
 ROUTE_SPLIT = _re.compile(r"并请转陈|并请转|转陈|并转|并告|并|转|及|，|,")
 
 PERSON_STOPWORDS = {"同志", "主席", "司令", "首长", "诸位", "先生"}
+PERSON_STOPWORDS |= set(_ALIAS_DATA.get("nonPersons", []))  # kimi-verified
 
 
 def canonical_person(name, fullname_pool):

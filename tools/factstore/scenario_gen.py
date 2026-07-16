@@ -420,6 +420,8 @@ def main():
             track.append(kf)
             prev_pos, prev_ord = pos, _d.fromisoformat(f["date"]["earliest"]).toordinal()
         if len(track) < cfg.get("track_min", 3):
+            if uid.endswith("-v7") or uid.endswith("-v7u"):
+                print(f"    [v7-debug] {uid} {name}: track={len(track)} dropped={dropped} facts={len(fs)}")
             continue
         if dropped:
             print(f"    [物理约束] {name}: 丢弃 {dropped} 帧不可达位置")
