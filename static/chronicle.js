@@ -19,6 +19,7 @@ const KIND_META = {
 const LIFECYCLE_LABEL = {
   created: "组建/成立", destroyed: "被歼灭", disbanded: "撤销/解散", dissolved: "撤销/解散",
   "merged-into": "并入他部", "side-changed": "起义/投诚", renamed: "改称",
+  "left-theater": "撤离战区（撤台）",
   "entered-theater": "进入战区", split: "分编", subordinated: "改隶",
 };
 const FILTERS = ["全部", "战斗", "机动", "命令", "建制", "人事", "隶属", "实力", "控制"];

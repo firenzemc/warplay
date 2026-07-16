@@ -228,9 +228,10 @@ def commander_for(regu, window):
     return "、".join(names[:3]) or None
 
 
-TERMINAL_EVENTS = {"destroyed", "disbanded", "side-changed", "merged-into"}
+TERMINAL_EVENTS = {"destroyed", "disbanded", "side-changed", "merged-into", "left-theater"}
 FATE_TYPE = {"destroyed": "destroyed", "side-changed": "defected",
-             "disbanded": "disbanded", "merged-into": "disbanded"}
+             "disbanded": "disbanded", "merged-into": "disbanded",
+             "left-theater": "withdrawn"}
 
 
 def incarnation_segments(regu):
@@ -326,7 +327,7 @@ def main():
                         o = json.loads(line)
                         overrides[o["fid"]] = o["pos"]
             main._overrides = overrides
-        TRANSPORT_KW = ("海运", "船运", "空运", "铁运", "车运", "输送", "乘车", "乘船", "入关", "登陆", "空投")
+        TRANSPORT_KW = ("海运", "船运", "空运", "铁运", "车运", "输送", "乘车", "乘船", "入关", "登陆", "空投", "军舰", "舰运", "渡海")
         is_naval = bool(regu and regu.get("domain") == "naval")
         # 层级定位规则：指挥机关的位置=指挥部驻地，不被下属部队的作战地点拖拽
         import re as _re2

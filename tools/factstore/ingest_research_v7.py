@@ -186,6 +186,9 @@ def ingest_h():
                 node = {"date": d if len(d) >= 10 else (d + "-15" if len(d) == 7 else d + "-06-15"),
                         "event": ev, "note": desc[:80] + f"（考证v7：{src}）"}
                 m = re.search(r"(?:改编|整编|改称)为?([一-龥第0-9]{3,14}?(?:师|军|兵团))", desc)
+                if m and m.group(1) in ("中国人民解放军", "人民解放军", "解放军",
+                                        "国民革命军", "国民党军"):
+                    m = None  # generic army names are not designations
                 if m and ev == "renamed":
                     node["to"] = m.group(1)
                     if m.group(1) not in u["names"]:

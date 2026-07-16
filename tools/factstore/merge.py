@@ -95,6 +95,10 @@ def resolve_unit(name, name_to_id: dict, side=None, uid_side=None) -> str | None
             tail = name[name.find(n) + len(n):]
             if tail.startswith(("分区", "区")):
                 continue
+            # institutions match by exact name only: "中共中央" inside
+            # "中共中央东北局" must not drag 东北局 facts onto the 军委
+            if uid.startswith("org") and n != name:
+                continue
             return uid
     return None
 
