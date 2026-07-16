@@ -44,9 +44,35 @@ def load_registry():
     return name_to_id, uid_side
 
 
+_ZH_DIGITS = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5,
+              "六": 6, "七": 7, "八": 8, "九": 9}
+
+
+def _zh_num_to_arabic(m):
+    s = m.group(1)
+    if s == "十":
+        return "10"
+    if "十" in s:
+        tens, _, ones = s.partition("十")
+        return str(_ZH_DIGITS.get(tens, 1) * 10 + (_ZH_DIGITS.get(ones, 0) if ones else 0))
+    return str(_ZH_DIGITS[s])
+
+
+def normalize_designation(name):
+    """第十五军 -> 第15军: Chinese-numeral designations match registry aliases."""
+    import re
+    return re.sub(r"([一二三四五六七八九]?十[一二三四五六七八九]?|[一二三四五六七八九])(?=[军师纵旅团兵])",
+                  _zh_num_to_arabic, name)
+
+
 def resolve_unit(name, name_to_id: dict, side=None, uid_side=None) -> str | None:
     if not name:
         return None
+    norm = normalize_designation(name)
+    if norm != name:
+        got = resolve_unit(norm, name_to_id, side, uid_side)
+        if got:
+            return got
     if side and (name, side) in name_to_id:
         return name_to_id[(name, side)]
 
@@ -68,6 +94,10 @@ def resolve_unit(name, name_to_id: dict, side=None, uid_side=None) -> str | None
             # "第16军" inside "第16军分区" is a different echelon, not a match
             tail = name[name.find(n) + len(n):]
             if tail.startswith(("分区", "区")):
+                continue
+            # institutions match by exact name only: "中共中央" inside
+            # "中共中央东北局" must not drag 东北局 facts onto the 军委
+            if uid.startswith("org") and n != name:
                 continue
             return uid
     return None
@@ -120,13 +150,56 @@ def main():
                 continue
             if r.get("pos") and doc.startswith(PACIFIC_DOCS) and r["pos"][1] < 0:
                 r["pos"] = [r["pos"][0], r["pos"][1] + 360]  # dateline-continuous
+            # month-precision dates pad to a full day so every consumer can
+            # parse (earliest -> 15th, mid-month convention)
+            for k in ("earliest", "latest"):
+                if len(d.get(k) or "") == 7:
+                    d[k] = d[k] + "-15"
             records.append(r)
+
+    # kimi-adjudicated designation overrides: (raw designation, fact date) ->
+    # concrete unit. Applied before generic resolution so ambiguous bare
+    # numbers (第四纵队...) land on the adjudicated unit for that date.
+    desig_overrides = {}
+    ov_path = REPO / "data" / "facts" / "designation_overrides.jsonl"
+    if ov_path.exists():
+        for line in ov_path.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                o = json.loads(line)
+                desig_overrides[(o["raw"], o["date"])] = (o["unit"], o.get("side"))
+    # kimi-adjudicated subject corrections (主体张冠李戴): a fact that landed
+    # on the wrong unit, keyed by where it landed + when + where
+    subj_overrides = {}
+    sp = REPO / "data" / "facts" / "subject_overrides.jsonl"
+    if sp.exists():
+        for line in sp.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                o = json.loads(line)
+                subj_overrides[(o["fromUnitId"], o["date"], o.get("place"))] = o["unit"]
 
     # bucket by (unitId, type); then cluster by date-overlap + place proximity
     buckets = defaultdict(list)
     unmatched_units = defaultdict(int)
     for r in records:
-        uid = resolve_unit(r.get("unit") or r.get("issuer") or "", name_to_id, r.get("side"), uid_side)
+        raw_name = r.get("unit") or r.get("issuer") or ""
+        ov = desig_overrides.get((raw_name, r["date"]["earliest"]))
+        if ov:
+            uid = resolve_unit(ov[0], name_to_id, ov[1] or r.get("side"), uid_side)
+            if uid:
+                if uid_side.get(uid):
+                    r["side"] = uid_side[uid]  # adjudicated subject defines the side
+                r["_uid"] = uid
+                r["_pos"] = r.get("pos") or (places.get(r.get("place", "")) or {}).get("pos")
+                buckets[(uid, r.get("type", "movement"))].append(r)
+                continue
+        uid = resolve_unit(raw_name, name_to_id, r.get("side"), uid_side)
+        so = subj_overrides.get((uid, r["date"]["earliest"], (r.get("place") or "").strip() or None))
+        if so:
+            fixed = resolve_unit(so, name_to_id, None, uid_side)
+            if fixed:
+                uid = fixed
+                if uid_side.get(uid):
+                    r["side"] = uid_side[uid]
         if uid is None:
             unmatched_units[r.get("unit", "")] += 1
         r["_uid"] = uid or f"raw:{r.get('unit', '')}"
