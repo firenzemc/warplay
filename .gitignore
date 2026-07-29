@@ -34,3 +34,4 @@ AGENTS.md
 .windsurfrules
 .github/copilot-instructions.md
 *.zip
+.wrangler/
