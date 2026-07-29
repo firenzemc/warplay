@@ -1,0 +1,13 @@
+{
+  "name": "warplay-edge",
+  "private": true,
+  "description": "Edge deployment of warplay: pre-rendered API + thin Cloudflare Worker router",
+  "scripts": {
+    "build": "uv run --with-requirements requirements.txt python3 tools/deploy/export_static.py",
+    "dev": "npm run build && wrangler dev --local --port 8788",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.45.0"
+  }
+}
