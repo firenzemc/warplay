@@ -27,6 +27,11 @@ const state = {
 };
 
 const map = L.map("map", { zoomControl: true });
+// Leaflet 1.9 ships a Ukrainian flag in its attribution prefix; a flag of any
+// present-day war reads as commentary on the one being mapped here. Keep the
+// credit, drop the flag.
+map.attributionControl.setPrefix(
+  '<a href="https://leafletjs.com" title="A JavaScript library for interactive maps">Leaflet</a>');
 const cyclosm = L.tileLayer("https://{s}.tile-cyclosm.openstreetmap.fr/cyclosm/{z}/{x}/{y}.png", {
   maxZoom: 20,
   attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 贡献者 | ' +
